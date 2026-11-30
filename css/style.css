@@ -284,3 +284,20 @@ main {
   border: 0; background: var(--surface-2); color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 14px;
 }
 .group-tag::before { content: '◆ '; color: var(--accent); font-size: 10px; vertical-align: 1px; }
+
+/* ——— Sync ——— */
+.sync-card { padding: 16px; font-size: 15px; line-height: 1.45; }
+.sync-card p { margin: 0 0 8px; }
+.sync-card a { color: var(--accent); font-weight: 600; }
+.sync-card code { font-size: 13px; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; }
+.steps { padding-left: 20px; margin: 8px 0 12px; }
+.steps li { margin-bottom: 6px; }
+.sync-ok { color: var(--ok); font-weight: 600; }
+.sync-err { color: var(--bad); font-size: 14px; min-height: 0; }
+.devices { list-style: none; padding: 0; margin: 0 0 12px; }
+.devices li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.devices li:last-child { border-bottom: 0; }
+.devices span { color: var(--muted); font-size: 13px; }
+.sync-actions { display: flex; gap: 8px; }
+.sync-actions .btn { flex: 1; font-size: 15px; padding: 12px; }
+.btn:disabled { opacity: .5; }

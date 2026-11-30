@@ -28,6 +28,7 @@
     const saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
     const fresh = structuredClone(defaults); // tiefe Kopie, damit die Vorlage nie verändert wird
     state = {
+      ...saved,
       settings: { ...fresh.settings, ...(saved.settings || {}) },
       favorites: saved.favorites || [],
       stats: { ...fresh.stats, ...(saved.stats || {}) },
@@ -35,8 +36,41 @@
   } catch (e) {
     state = structuredClone(defaults);
   }
-  const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  // Sync-Felder: eigene Geräte-ID, Lernstände anderer Geräte, Zeitstempel
+  state.deviceId = state.deviceId || (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2));
+  state.others = state.others || {};
+  state.resetAt = state.resetAt || 0;
+  state.favUpdated = state.favUpdated || 0;
+  state.statsUpdated = state.statsUpdated || 0;
+
+  let mergedCache = null;
+  const saveLocal = () => { mergedCache = null; localStorage.setItem(STORE_KEY, JSON.stringify(state)); };
+  const save = () => { saveLocal(); scheduleSync(); };
   const S = () => state.settings;
+
+  // Lernstand aller Geräte zusammenführen (eigene Zählungen + die der anderen Geräte)
+  function allStats() {
+    if (mergedCache) return mergedCache;
+    const others = Object.values(state.others).filter((d) => d && d.stats && d.updated >= state.resetAt);
+    if (!others.length) return (mergedCache = state.stats);
+    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {} };
+    for (const s of [state.stats, ...others.map((d) => d.stats)]) {
+      m.total.r += s.total?.r || 0;
+      m.total.w += s.total?.w || 0;
+      m.best = Math.max(m.best, s.best || 0);
+      for (const [k, b] of Object.entries(s.byTense || {})) {
+        const t = m.byTense[k] || (m.byTense[k] = { r: 0, w: 0 });
+        t.r += b.r || 0; t.w += b.w || 0;
+      }
+      for (const [k, it] of Object.entries(s.items || {})) {
+        const x = m.items[k];
+        if (!x) { m.items[k] = { ...it }; continue; }
+        x.r += it.r || 0; x.w += it.w || 0;
+        if ((it.t || 0) > (x.t || 0)) { x.last = it.last; x.t = it.t; }
+      }
+    }
+    return (mergedCache = m);
+  }
 
   // ——— Verb-Cache ———
   const cache = new Map();
@@ -129,7 +163,7 @@
     let verb, tense, person;
     // 30 %: gezielt Fehler wiederholen, die zu den aktuellen Einstellungen passen
     const weak = single && Math.random() < 0.3
-      ? Object.entries(state.stats.items).filter(([k, it]) => {
+      ? Object.entries(allStats().items).filter(([k, it]) => {
           const [v, t, p] = k.split('|');
           return it.last === false && verbs.includes(v) && tenses.includes(t) && allowedPersons(t).includes(+p) && k !== lastKey;
         })
@@ -199,6 +233,8 @@
     const it = st.items[key] || (st.items[key] = { r: 0, w: 0, last: null });
     it[correct ? 'r' : 'w']++;
     it.last = correct;
+    it.t = Date.now();
+    state.statsUpdated = it.t;
     const bt = st.byTense[tense] || (st.byTense[tense] = { r: 0, w: 0 });
     bt[correct ? 'r' : 'w']++;
     st.total[correct ? 'r' : 'w']++;
@@ -493,6 +529,7 @@
   function toggleFav(v) {
     const i = state.favorites.indexOf(v);
     if (i >= 0) state.favorites.splice(i, 1); else state.favorites.push(v);
+    state.favUpdated = Date.now();
     save();
   }
   $('#dPractice').addEventListener('click', () => {
@@ -629,7 +666,7 @@
 
   // ═════════════════ STATISTIK ═════════════════
   function renderStats() {
-    const st = state.stats;
+    const st = allStats();
     const total = st.total.r + st.total.w;
     const pct = (r, w) => (r + w ? Math.round((r / (r + w)) * 100) : 0);
     let html = `<div class="stat-grid">
@@ -663,12 +700,18 @@
       html += '</ul>';
     }
     if (!total) html += '<div class="empty">Noch keine Daten – leg im Tab „Üben“ los!</div>';
-    else html += '<button class="danger" id="resetStats">Statistik zurücksetzen</button>';
+    html += '<div class="section-title">Sicherung & Synchronisierung</div><div class="card sync-card" id="syncCard"></div>';
+    if (total) html += '<button class="danger" id="resetStats">Statistik zurücksetzen</button>';
     $('#view-stats').innerHTML = html;
+    renderSyncCard();
     const r = $('#resetStats');
     if (r) r.addEventListener('click', () => {
-      if (!confirm('Gesamte Statistik löschen?')) return;
+      const synced = !!Sync.load();
+      if (!confirm(synced ? 'Gesamte Statistik löschen – auf allen verbundenen Geräten?' : 'Gesamte Statistik löschen?')) return;
       state.stats = structuredClone(defaults.stats);
+      state.others = {};
+      state.resetAt = Date.now();
+      state.statsUpdated = state.resetAt;
       session = { r: 0, w: 0, streak: 0 };
       save();
       renderScore();
@@ -676,10 +719,203 @@
     });
   }
 
+  // ═════════════════ SYNCHRONISIERUNG ═════════════════
+  const TOKEN_URL = 'https://github.com/settings/tokens/new?scopes=gist&description=Conjuga%20Sync';
+
+  function deviceName() {
+    const ua = navigator.userAgent;
+    let n = /iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad'
+      : /Macintosh/.test(ua) ? (navigator.maxTouchPoints > 1 ? 'iPad' : 'Mac')
+      : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows-PC' : 'Computer';
+    const standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+    return n + (standalone ? ' (App)' : ' (Browser)');
+  }
+
+  // Dokument für das Gist bauen: anderer Geräte-Stand + eigener Stand
+  function buildDoc(remote) {
+    const doc = remote ? structuredClone(remote) : {};
+    doc.app = 'conjuga';
+    doc.version = 1;
+    doc.devices = doc.devices || {};
+    for (const [id, d] of Object.entries(state.others)) {
+      if (!doc.devices[id] || (doc.devices[id].updated || 0) < (d.updated || 0)) doc.devices[id] = d;
+    }
+    doc.devices[state.deviceId] = { name: deviceName(), updated: state.statsUpdated, stats: state.stats };
+    doc.resetAt = Math.max(doc.resetAt || 0, state.resetAt);
+    for (const [id, d] of Object.entries(doc.devices)) {
+      if (id !== state.deviceId && (d.updated || 0) < doc.resetAt) delete doc.devices[id];
+    }
+    if (state.favUpdated >= (doc.favUpdated || 0)) {
+      doc.favorites = state.favorites.slice();
+      doc.favUpdated = state.favUpdated;
+    }
+    return doc;
+  }
+
+  // Fremdes Dokument (Gist oder importierte Datei) übernehmen
+  function applyDoc(doc) {
+    if (!doc || typeof doc !== 'object') throw new Error('Ungültige Datei');
+    if ((doc.resetAt || 0) > state.resetAt) {
+      state.resetAt = doc.resetAt;
+      state.others = {};
+      if (state.statsUpdated < doc.resetAt) state.stats = structuredClone(defaults.stats);
+    }
+    for (const [id, d] of Object.entries(doc.devices || {})) {
+      if (id === state.deviceId || !d || !d.stats || (d.updated || 0) < state.resetAt) continue;
+      if (!state.others[id] || (state.others[id].updated || 0) <= (d.updated || 0)) state.others[id] = d;
+    }
+    if ((doc.favUpdated || 0) > state.favUpdated && Array.isArray(doc.favorites)) {
+      state.favorites = doc.favorites.slice();
+      state.favUpdated = doc.favUpdated;
+    }
+    saveLocal();
+  }
+
+  let syncing = false, syncAgain = false, syncTimer = null;
+  function scheduleSync(delay = 8000) {
+    if (!Sync.load()) return;
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(syncNow, delay);
+  }
+  async function syncNow() {
+    clearTimeout(syncTimer);
+    const cfg = Sync.load();
+    if (!cfg) return;
+    if (syncing) { syncAgain = true; return; }
+    syncing = true;
+    renderSyncCard();
+    try {
+      const remote = await Sync.read(cfg);
+      applyDoc(remote);
+      const doc = buildDoc(remote);
+      if (JSON.stringify(doc) !== JSON.stringify(remote)) await Sync.write(cfg, doc);
+      cfg.lastSync = Date.now();
+      cfg.error = null;
+    } catch (e) {
+      cfg.error = e.message;
+    }
+    Sync.store(cfg);
+    syncing = false;
+    refreshAfterSync();
+    if (syncAgain) { syncAgain = false; syncNow(); }
+  }
+  function refreshAfterSync() {
+    if (!$('#view-stats').classList.contains('hidden')) renderStats();
+    else if (!$('#view-verbs').classList.contains('hidden')) renderVerbList();
+  }
+
+  function ago(ts) {
+    const s = Math.round((Date.now() - ts) / 1000);
+    if (s < 60) return 'gerade eben';
+    if (s < 3600) return `vor ${Math.round(s / 60)} Min.`;
+    if (s < 86400) return `vor ${Math.round(s / 3600)} Std.`;
+    return new Date(ts).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  function renderSyncCard() {
+    const el = $('#syncCard');
+    if (!el) return;
+    const cfg = Sync.load();
+    let h = '';
+    if (!cfg) {
+      h = `<p>Sichert deinen Lernstand automatisch in deinem GitHub-Konto und gleicht ihn zwischen deinen Geräten ab (z. B. iPhone und Mac).</p>
+        <ol class="steps">
+          <li><a href="${TOKEN_URL}" target="_blank" rel="noopener">Token auf GitHub erstellen</a> – die Berechtigung „gist“ ist schon ausgewählt.</li>
+          <li>Bei <b>Expiration</b> „No expiration“ wählen, dann unten <b>Generate token</b>.</li>
+          <li>Token kopieren (beginnt mit <code>ghp_</code>) und hier einfügen:</li>
+        </ol>
+        <input class="search" id="tokenInput" type="text" placeholder="ghp_…" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
+        <button class="btn primary block" id="syncConnect">Verbinden</button>
+        <p class="sync-err" id="syncMsg"></p>`;
+    } else {
+      const devices = Object.values(state.others).filter((d) => d.updated >= state.resetAt);
+      h = `<p class="sync-ok">✓ Verbunden mit GitHub (${esc(cfg.login || '')})</p>
+        <p class="hint">${syncing ? 'Synchronisiere …' : cfg.lastSync ? 'Zuletzt synchronisiert: ' + ago(cfg.lastSync) : 'Noch nicht synchronisiert'}</p>
+        ${cfg.error && !syncing ? `<p class="sync-err">⚠︎ ${esc(cfg.error)}</p>` : ''}
+        <div class="sub-title">Geräte</div>
+        <ul class="devices"><li><b>${esc(deviceName())}</b> <span>dieses Gerät</span></li>${devices.map((d) => `<li>${esc(d.name || 'Gerät')} <span>${d.updated ? ago(d.updated) : ''}</span></li>`).join('')}</ul>
+        <div class="sync-actions">
+          <button class="btn" id="syncNowBtn" ${syncing ? 'disabled' : ''}>Jetzt synchronisieren</button>
+          <button class="btn ghost" id="syncDisconnect">Trennen</button>
+        </div>`;
+    }
+    h += `<div class="sub-title">Als Datei</div>
+      <div class="sync-actions">
+        <button class="btn" id="exportBtn">Exportieren</button>
+        <button class="btn" id="importBtn">Importieren</button>
+      </div>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>`;
+    el.innerHTML = h;
+
+    const on = (id, fn) => { const b = $('#' + id); if (b) b.addEventListener('click', fn); };
+    on('syncConnect', async () => {
+      const token = $('#tokenInput').value.trim();
+      const msg = $('#syncMsg');
+      if (!token) { msg.textContent = 'Bitte zuerst den Token einfügen.'; return; }
+      $('#syncConnect').disabled = true;
+      msg.textContent = 'Verbinde …';
+      try {
+        const { existing } = await Sync.connect(token, buildDoc(null));
+        await syncNow();
+        if (existing) alert('Verbunden. Der vorhandene Lernstand deiner anderen Geräte wurde übernommen.');
+      } catch (e) {
+        Sync.store(null);
+        msg.textContent = '⚠︎ ' + e.message;
+        $('#syncConnect').disabled = false;
+      }
+    });
+    on('syncNowBtn', () => syncNow());
+    on('syncDisconnect', () => {
+      if (!confirm('Synchronisierung auf diesem Gerät beenden? Deine Daten bleiben hier und im GitHub-Gist erhalten.')) return;
+      Sync.store(null);
+      renderSyncCard();
+    });
+    on('exportBtn', exportData);
+    on('importBtn', () => $('#importFile').click());
+    const f = $('#importFile');
+    if (f) f.addEventListener('change', async () => {
+      const file = f.files[0];
+      if (!file) return;
+      try {
+        applyDoc(JSON.parse(await file.text()));
+        save();
+        renderStats();
+        alert('Import erfolgreich. Der Lernstand wurde zusammengeführt.');
+      } catch (e) {
+        alert('Import fehlgeschlagen: ' + e.message);
+      }
+    });
+  }
+
+  async function exportData() {
+    const doc = buildDoc(null);
+    const name = `conjuga-sicherung-${new Date().toISOString().slice(0, 10)}.json`;
+    const blob = new Blob([JSON.stringify(doc, null, 1)], { type: 'application/json' });
+    const file = new File([blob], name, { type: 'application/json' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      try { await navigator.share({ files: [file], title: 'Conjuga-Sicherung' }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  }
+
+  // Beim Öffnen/Zurückkehren abgleichen, beim Verlassen sofort sichern
+  document.addEventListener('visibilitychange', () => {
+    if (!Sync.load()) return;
+    if (document.visibilityState === 'visible') syncNow();
+    else if (syncTimer) syncNow();
+  });
+
   // ——— Start ———
+  saveLocal();
   renderVerbFilter();
   renderScore();
   setTab('practice');
+  if (Sync.load()) syncNow();
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('sw.js').catch(() => {});
