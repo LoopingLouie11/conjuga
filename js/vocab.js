@@ -281,7 +281,7 @@
   function filterBar() {
     const fc = VS().focusCat && catById(VS().focusCat);
     if (fc) return `<div class="focus-banner"><span>${esc(t('vocab.only'))}: <b>${esc(fc.icon || '')} ${esc(catName(fc))}</b></span><button id="vFocusClear" aria-label="✕">✕</button></div>`;
-    return `<button class="vfilter" id="vFilterBtn">${esc(filterSummary())} <span>${esc(t('vocab.change'))}</span></button>`;
+    return `<button class="vfilter" id="vFilterBtn"><span class="vf-text">${esc(filterSummary())}</span> <span class="vf-change">${esc(t('vocab.change'))}</span></button>`;
   }
   function wireFilterBar() {
     on('vFilterBtn', openSettings);
@@ -359,6 +359,7 @@
       return;
     }
     h += `<div class="vinfo"><span>${esc(dueCount === 1 ? t('vocab.reviews1') : t('vocab.reviews', { n: dueCount }))} · ${esc(t('vocab.nNew', { n: newCount }))}</span>
+      <span class="vgoal">${A.goalHtml()}</span>
       <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="${esc(t('vocab.undo'))}">↶</button></div>
       <div class="vstage" id="vstage">${deck[1] ? cardHtml(deck[1], false) : ''}${cardHtml(deck[0], true)}</div>
       <div class="vactions">
@@ -372,6 +373,7 @@
     on('vUndo', undo);
     root.querySelectorAll('[data-rate]').forEach((b) => b.addEventListener('click', () => fling({ again: 'left', know: 'right', master: 'up', delete: 'down' }[b.dataset.rate])));
     const el = $('#vcard');
+    fitCard();
     attachSwipe(el);
     el.addEventListener('click', (e) => {
       const act = e.target.closest('[data-act]');
@@ -385,11 +387,29 @@
     if (VS().autoSpeak && card.dir === 'es-de') speak(byId(card.id).es);
   }
 
+  // Passt der Karteninhalt nicht (kleine iPhones), schrittweise kompakter darstellen
+  function fitCard() {
+    const el = $('#vcard');
+    if (!el) return;
+    const main = el.querySelector('.vc-main');
+    el.classList.remove('c1', 'c2', 'c3', 'c4');
+    if (main.scrollHeight <= main.clientHeight + 1) return;
+    el.classList.add('c1');
+    if (main.scrollHeight <= main.clientHeight + 1) return;
+    el.classList.add('c2');
+    if (main.scrollHeight <= main.clientHeight + 1) return;
+    el.classList.add('c3');
+    if (main.scrollHeight <= main.clientHeight + 1) return;
+    el.classList.add('c4'); // letzter Ausweg: Inhalt mit dem Finger scrollbar
+  }
+
   function flip() {
     const el = $('#vcard');
     if (!el) return;
     flipped = !flipped;
     el.classList.toggle('flipped', flipped);
+    if (flipped) el.querySelector('.vc-hint')?.closest('.vc-foot')?.classList.add('revealed');
+    fitCard();
     const hint = el.querySelector('.vc-hint');
     if (hint) hint.textContent = '';
     const card = deck[0];
@@ -763,6 +783,8 @@
     seg.querySelectorAll('button').forEach((b) => b.onclick = () => { mode = b.dataset.mode; render(); window.scrollTo(0, 0); });
   }
   function render() {
+    // Lernansicht passt genau auf den Bildschirm (kein Scrollen)
+    document.body.classList.toggle('vfit', mode === 'learn');
     renderSeg();
     $('#vocabScore').innerHTML = A.goalHtml();
     if (mode === 'learn') renderLearn(); else if (mode === 'cats') renderCats(); else renderList();

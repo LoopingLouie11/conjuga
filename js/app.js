@@ -124,6 +124,7 @@
   let currentTab = 'practice';
   let detailFrom = 'verbs';
   function show(view) {
+    document.body.classList.remove('vfit'); // Vokabel-Lernansicht setzt das wieder
     document.querySelectorAll('.view').forEach((v) => v.classList.add('hidden'));
     $('#view-' + view).classList.remove('hidden');
     $('#backBtn').classList.toggle('hidden', view !== 'detail');
