@@ -99,6 +99,7 @@
 
   // Stamm + Endung mit allen Rechtschreibregeln zusammenfügen
   function join(v, stem, end) {
+    if (v.naive) return stem + end;
     if (v.cls === 'ar') {
       if (/^[eé]/.test(end)) {
         if (stem.endsWith('c')) stem = stem.slice(0, -1) + 'qu';
@@ -169,7 +170,7 @@
     return w + pron;
   }
 
-  function analyze(inf, def) {
+  function analyze(inf, def, opts) {
     const base = inf;
     const m = base.match(/(ar|er|ir|ír)$/);
     if (!m) return null;
@@ -181,6 +182,7 @@
       st: def.st || null,
       uir: /[^gq]uir$/.test(base),
       def,
+      naive: !!(opts && opts.naive),
     };
   }
 
@@ -190,8 +192,8 @@
   }
 
   // Konjugation eines nicht-reflexiven Verbs
-  function conjugateSimple(inf, def) {
-    const v = analyze(inf, def);
+  function conjugateSimple(inf, def, opts) {
+    const v = analyze(inf, def, opts);
     if (!v) return null;
     const o = def.o || {};
     const t = {};
@@ -311,14 +313,22 @@
     return { def, grammar, reflexive, base };
   }
 
-  function conjugateBase(base, grammar, db) {
+  function conjugateBase(base, grammar, db, opts) {
     if (grammar.like) {
       const likeDef = db[grammar.like] || {};
       const prefix = base.slice(0, base.length - grammar.like.length);
-      const r = conjugateSimple(grammar.like, likeDef);
+      const r = conjugateSimple(grammar.like, likeDef, opts);
       return r && prefixForms(prefix, r);
     }
-    return conjugateSimple(base, grammar);
+    return conjugateSimple(base, grammar, opts);
+  }
+
+  // Grammatik-Angaben eines Verbs (inkl. Erbe vom Grundverb bzw. like-Verb)
+  function grammarOf(inf, db) {
+    const { grammar, reflexive, base } = resolveDef(inf, db);
+    const g = grammar.like ? Object.assign({}, db[grammar.like] || {}, { like: grammar.like }) : grammar;
+    const m = base.match(/(ar|er|ir|ír)$/);
+    return { g, base, reflexive, cls: m ? (m[1] === 'ír' ? 'ir' : m[1]) : null };
   }
 
   const GRAMMAR_KEYS = ['st', 'yo', 'pret', 'fut', 'impT', 'impNos', 'part', 'ger', 'o', 'like', 'acc'];
@@ -327,14 +337,15 @@
     const { grammar, base } = resolveDef(inf, db);
     if (GRAMMAR_KEYS.some((k) => grammar[k])) return true;
     // Rein orthografische Änderungen (buscar, coger, conocer, construir, leer) zählen als unregelmäßig
-    return /(car|gar|zar|g[ei]r|guir|[aeiou]c[ei]r|[^gq]uir|[aeo][eí]r)$/.test(base);
+    return /(car|gar|zar|g[ei]r|guir|c[eií]r|[^gq]uir|[aeo][eí]r)$/.test(base);
   }
 
-  function conjugate(inf, db) {
+  // opts.naive: reines Grundmuster ohne Rechtschreibregeln (zum Markieren von Abweichungen)
+  function conjugate(inf, db, opts) {
     db = db || {};
     inf = inf.trim().toLowerCase();
     const { def, grammar, reflexive, base } = resolveDef(inf, db);
-    const r = conjugateBase(base, grammar, db);
+    const r = conjugateBase(base, grammar, db, opts);
     if (!r) return null;
     const out = {
       inf,
@@ -379,7 +390,7 @@
 
   const api = {
     PERSONS, PERSONS_SHORT, IMP_PERSONS, TENSES, REFL,
-    conjugate, isInfinitive, isIrregular, stripAccents, addEnclitic,
+    conjugate, isInfinitive, isIrregular, stripAccents, addEnclitic, grammarOf,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Conj = api;

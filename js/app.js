@@ -2,6 +2,8 @@
   'use strict';
   const { conjugate, isInfinitive, stripAccents, TENSES, PERSONS, IMP_PERSONS } = window.Conj;
   const DB = window.VERBS;
+  const Grammar = window.Grammar;
+  const GROUP = Object.fromEntries(Grammar.GROUPS.map((g) => [g.id, g]));
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const TENSE = Object.fromEntries(TENSES.map((t) => [t.id, t]));
@@ -44,8 +46,20 @@
   }
   const ALL_VERBS = Object.keys(DB).sort((a, b) => a.localeCompare(b, 'es'));
 
+  // Verben je Sonderfall-Gruppe (einmal berechnet)
+  let groupMembers = null;
+  function members(id) {
+    if (!groupMembers) {
+      groupMembers = {};
+      for (const v of ALL_VERBS) for (const g of Grammar.groupsOf(v, DB, window.Conj)) (groupMembers[g] = groupMembers[g] || []).push(v);
+    }
+    return groupMembers[id] || [];
+  }
+  const groupsOfVerb = (v) => (DB[v] || isInfinitive(v) ? Grammar.groupsOf(v, DB, window.Conj) : []);
+
   function verbsForSet(set) {
     if (S().focusVerb) return [S().focusVerb];
+    if (set && set.startsWith('group:')) return members(set.slice(6));
     switch (set) {
       case 'irregular': return ALL_VERBS.filter((v) => conj(v).irregular);
       case 'regular': return ALL_VERBS.filter((v) => !conj(v).irregular);
@@ -63,7 +77,7 @@
     $('#view-' + view).classList.remove('hidden');
     $('#backBtn').classList.toggle('hidden', view !== 'detail');
     $('#settingsBtn').classList.toggle('hidden', view !== 'practice');
-    $('#title').textContent = { practice: 'Üben', verbs: 'Verben', detail: 'Konjugation', stats: 'Statistik' }[view];
+    $('#title').textContent = { practice: 'Üben', verbs: 'Verben', detail: 'Konjugation', grammar: 'Grammatik', stats: 'Statistik' }[view];
     window.scrollTo(0, 0);
   }
   function setTab(tab) {
@@ -72,10 +86,15 @@
     show(tab);
     if (tab === 'verbs') renderVerbList();
     if (tab === 'stats') renderStats();
+    if (tab === 'grammar') renderGrammar();
     if (tab === 'practice') { renderFocusBanner(); if (!current) nextQuestion(); }
   }
   document.querySelectorAll('.tabbar button').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
-  $('#backBtn').addEventListener('click', () => setTab(detailFrom));
+  const scrollPos = {};
+  $('#backBtn').addEventListener('click', () => {
+    setTab(detailFrom);
+    window.scrollTo(0, scrollPos[detailFrom] || 0);
+  });
 
   // ═════════════════ ÜBEN ═════════════════
   let current = null; // { verb, tense, persons:[...], answered }
@@ -264,11 +283,16 @@
 
   function renderFocusBanner() {
     const f = S().focusVerb;
-    $('#focusBanner').classList.toggle('hidden', !f);
-    if (f) $('#focusVerbName').textContent = f;
+    const vs = S().verbSet || '';
+    const grp = vs.startsWith('group:') && GROUP[vs.slice(6)];
+    const label = f || (grp ? grp.name : null);
+    $('#focusBanner').classList.toggle('hidden', !label);
+    if (label) $('#focusVerbName').textContent = label;
   }
   $('#focusClear').addEventListener('click', () => {
-    S().focusVerb = null; save(); renderFocusBanner(); nextQuestion();
+    S().focusVerb = null;
+    if ((S().verbSet || '').startsWith('group:')) S().verbSet = 'all';
+    save(); renderFocusBanner(); nextQuestion();
   });
 
   // ═════════════════ EINSTELLUNGEN ═════════════════
@@ -289,6 +313,7 @@
       el.appendChild(b);
     });
   }
+  const BASE_SETS = [['all', 'Alle'], ['irregular', 'Unregelmäßig'], ['regular', 'Regelmäßig'], ['reflexive', 'Reflexiv'], ['favorites', '★ Favoriten']];
   function toggleIn(arr, v) {
     const i = arr.indexOf(v);
     if (i >= 0) { if (arr.length > 1) arr.splice(i, 1); } else arr.push(v);
@@ -319,7 +344,27 @@
     ['yo', 'tú', 'él/ella/Ud.', 'nosotros', 'vosotros', 'ellos/Uds.'].forEach((label, i) => {
       pc.appendChild(chip(label, s.persons.includes(i), () => { toggleIn(s.persons, i); s.persons.sort(); renderSettings(); }));
     });
-    segmented($('#verbSetSeg'), [['all', 'Alle'], ['irregular', 'Unregelm.'], ['regular', 'Regelm.'], ['reflexive', 'Reflexiv'], ['favorites', '★ Favoriten']], s.verbSet, (v) => { s.verbSet = v; s.focusVerb = null; });
+    const vc = $('#verbSetChips');
+    vc.innerHTML = '';
+    const pickSet = (v) => () => { s.verbSet = v; s.focusVerb = null; renderSettings(); };
+    const base = document.createElement('div');
+    base.className = 'chips wrap';
+    BASE_SETS.forEach(([v, l]) => base.appendChild(chip(l, s.verbSet === v && !s.focusVerb, pickSet(v))));
+    vc.appendChild(base);
+    let cat = '', row;
+    Grammar.GROUPS.filter((g) => g.id !== 'reflexive').forEach((g) => {
+      if (g.cat !== cat) {
+        cat = g.cat;
+        const h = document.createElement('div');
+        h.className = 'tense-group';
+        h.textContent = 'Sonderfälle · ' + cat;
+        vc.appendChild(h);
+        row = document.createElement('div');
+        row.className = 'chips wrap';
+        vc.appendChild(row);
+      }
+      row.appendChild(chip(g.name, s.verbSet === 'group:' + g.id && !s.focusVerb, pickSet('group:' + g.id)));
+    });
     segmented($('#modeSeg'), [['single', 'Einzelform'], ['table', 'Ganze Tabelle']], s.mode, (v) => (s.mode = v));
     segmented($('#accentSeg'), [['lenient', 'Tolerant'], ['strict', 'Streng']], s.accents, (v) => (s.accents = v));
     save();
@@ -352,7 +397,8 @@
   function renderVerbFilter() {
     const el = $('#verbFilter');
     el.innerHTML = '';
-    [['all', 'Alle'], ['irregular', 'Unregelmäßig'], ['regular', 'Regelmäßig'], ['reflexive', 'Reflexiv'], ['favorites', '★ Favoriten']].forEach(([v, l]) => {
+    const opts = BASE_SETS.concat(Grammar.GROUPS.filter((g) => g.id !== 'reflexive').map((g) => ['group:' + g.id, g.name]));
+    opts.forEach(([v, l]) => {
       el.appendChild(chip(l, verbFilter === v, () => { verbFilter = v; renderVerbFilter(); renderVerbList(); }));
     });
   }
@@ -362,6 +408,7 @@
     if (verbFilter === 'irregular') list = list.filter((v) => conj(v).irregular);
     if (verbFilter === 'regular') list = list.filter((v) => !conj(v).irregular);
     if (verbFilter === 'reflexive') list = list.filter((v) => conj(v).reflexive);
+    if (verbFilter.startsWith('group:')) list = members(verbFilter.slice(6));
     if (q) {
       const starts = [], contains = [];
       list.forEach((v) => {
@@ -396,9 +443,10 @@
   function openDetail(inf, from) {
     detailVerb = inf;
     detailFrom = from;
+    scrollPos[from] = window.scrollY;
     const c = conj(inf);
     if (!c) return;
-    const reg = conjugate(inf, {}); // rein regelmäßige Bildung zum Vergleich
+    const reg = conjugate(inf, {}, { naive: true }); // reines Grundmuster zum Vergleich
     show('detail');
     $('#dInf').textContent = inf;
     $('#dDe').textContent = c.de || '';
@@ -407,6 +455,7 @@
       `<span>Partizip: <b class="${c.participio !== reg.participio ? 'irr' : ''}">${esc(c.participio)}</b></span>` +
       `<span>Gerundium: <b class="${c.gerundio !== reg.gerundio ? 'irr' : ''}">${esc(c.gerundio)}</b></span>` +
       (c.irregular ? '<span class="badge irr">unregelmäßig</span>' : '<span class="badge">regelmäßig</span>') +
+      groupsOfVerb(inf).filter((id) => !id.startsWith('reg-')).map((id) => `<button class="group-tag" data-group="${id}">${esc(GROUP[id].name)}</button>`).join('') +
       (c.known ? '' : '<div class="unknown-note">Dieses Verb ist nicht in der Liste und wurde nach den Standardregeln konjugiert. Unregelmäßigkeiten können fehlen.</div>');
     let html = '';
     let mood = '';
@@ -428,6 +477,10 @@
     html += '</div>';
     $('#dTables').innerHTML = html;
   }
+  $('#dMeta').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-group]');
+    if (b) openGroup(b.dataset.group);
+  });
   function updateStar() {
     const fav = state.favorites.includes(detailVerb);
     $('#dStar').textContent = fav ? '★' : '☆';
@@ -448,6 +501,130 @@
     current = null;
     setTab('practice');
     nextQuestion();
+  });
+
+  // ═════════════════ GRAMMATIK ═════════════════
+  let grammarMode = 'tenses';
+  const openCards = new Set();
+  const SHORT_P = ['yo', 'tú', 'él/ella', 'nosotros', 'vosotros', 'ellos'];
+  const SHORT_IMP = [null, 'tú', 'usted', 'nosotros', 'vosotros', 'ustedes'];
+  const COMPOUND = ['perfecto', 'pluscuamperfecto', 'futuroPerfecto', 'condicionalPerfecto', 'subjuntivoPerfecto'];
+
+  // Stamm/Endung trennen: gemeinsamer Anfang aller Formen = Stamm
+  function markEndings(forms, compound) {
+    if (compound) return forms.map((f) => (f == null ? null : `<span class="end">${esc(f.split(' ')[0])}</span> ${esc(f.split(' ').slice(1).join(' '))}`));
+    const fs = forms.filter(Boolean);
+    let p = fs[0];
+    for (const f of fs) while (!f.startsWith(p)) p = p.slice(0, -1);
+    return forms.map((f) => (f == null ? null : esc(f.slice(0, p.length)) + `<span class="end">${esc(f.slice(p.length))}</span>`));
+  }
+
+  function endingsTable(tid) {
+    const verbs = ['hablar', 'comer', 'vivir'];
+    const cols = verbs.map((v) => markEndings(conj(v).tenses[tid], COMPOUND.includes(tid)));
+    const labels = isImp(tid) ? SHORT_IMP : SHORT_P;
+    let h = '<table class="endings"><tr><th></th>' + verbs.map((v) => `<th>${v}</th>`).join('') + '</tr>';
+    for (let i = 0; i < 6; i++) {
+      if (labels[i] == null) continue;
+      h += `<tr><td class="p">${labels[i]}</td>` + cols.map((c) => `<td>${c[i] ?? '–'}</td>`).join('') + '</tr>';
+    }
+    return h + '</table>';
+  }
+
+  // Beispieltabelle mit markierten Abweichungen
+  function exampleCard(verb, tid) {
+    const c = conj(verb);
+    const reg = conjugate(verb, {}, { naive: true });
+    const labels = isImp(tid) ? SHORT_IMP : SHORT_P;
+    let h = `<div class="ex-card" data-verb="${esc(verb)}"><h5>${esc(verb)} <span>· ${esc(TENSE[tid].name.replace('Pretérito ', '').replace(/^./, (m) => m.toUpperCase()))}</span></h5><table>`;
+    c.tenses[tid].forEach((f, i) => {
+      if (f == null) return;
+      h += `<tr><td class="p">${labels[i]}</td><td class="${f !== reg.tenses[tid][i] ? 'irr' : ''}">${esc(f)}</td></tr>`;
+    });
+    return h + '</table></div>';
+  }
+
+  function tensesHtml() {
+    let h = '', mood = '';
+    TENSES.forEach((t) => {
+      const info = Grammar.TENSE_INFO[t.id];
+      if (t.mood !== mood) { mood = t.mood; h += `<div class="gcat">${esc(mood)}</div>`; }
+      const key = 't:' + t.id;
+      h += `<details class="gcard" data-key="${key}" ${openCards.has(key) ? 'open' : ''}>
+        <summary><div><b>${esc(t.name)}</b><span class="sub">${esc(t.de)}</span></div></summary>
+        <div class="gbody">
+          <p><span class="label">Bildung:</span> ${info.form}</p>
+          ${endingsTable(t.id)}
+          <p><span class="label">Verwendung:</span> ${info.use}</p>
+          ${info.signal ? `<p><span class="label">Signalwörter:</span> <i>${info.signal}</i></p>` : ''}
+          <ul class="ex">${info.examples.map((e) => `<li>${e}</li>`).join('')}</ul>
+          ${(info.notes || []).map((n) => `<div class="note">${n}</div>`).join('')}
+          ${info.groups.length ? `<div class="sub-title">Sonderfälle in dieser Zeit</div><div class="chips wrap">${info.groups.map((g) => `<button class="group-tag" data-group="${g}">${esc(GROUP[g].name)}</button>`).join('')}</div>` : ''}
+          <button class="btn primary block" data-practice-tense="${t.id}">Diese Zeit üben</button>
+        </div>
+      </details>`;
+    });
+    return h;
+  }
+
+  function groupsHtml() {
+    let h = '<p class="hint">Verben mit denselben Besonderheiten. Tippe auf ein Verb für die komplette Konjugation. <span class="irr">Rot</span> = weicht vom Grundmuster ab.</p>', cat = '';
+    Grammar.GROUPS.forEach((g) => {
+      if (g.cat !== cat) { cat = g.cat; h += `<div class="gcat">${esc(cat)}</div>`; }
+      const key = 'g:' + g.id;
+      const list = members(g.id);
+      h += `<details class="gcard" id="group-${g.id}" data-key="${key}" ${openCards.has(key) ? 'open' : ''}>
+        <summary><div><b>${esc(g.name)}</b><span class="sub">${esc(g.short)} · ${list.length} Verben</span></div></summary>
+        <div class="gbody">
+          <p>${g.desc}</p>
+          <div class="ex-grid ${g.examples.length === 1 ? 'one' : ''}">${g.examples.map(([v, t]) => exampleCard(v, t)).join('')}</div>
+          <div class="sub-title">Alle Verben dieser Gruppe</div>
+          <div class="chips wrap">${list.map((v) => `<button class="chip small" data-verb="${esc(v)}">${esc(v)}${g.show ? ` <span>· ${esc(g.show(conj(v)))}</span>` : ''}</button>`).join('')}</div>
+          <button class="btn primary block" data-practice-group="${g.id}">Diese Gruppe üben</button>
+        </div>
+      </details>`;
+    });
+    return h;
+  }
+
+  function renderGrammar() {
+    const seg = $('#grammarSeg');
+    seg.innerHTML = '';
+    [['tenses', 'Zeitformen'], ['groups', 'Sonderfälle']].forEach(([v, l]) => {
+      const b = document.createElement('button');
+      b.textContent = l;
+      b.className = v === grammarMode ? 'on' : '';
+      b.addEventListener('click', () => { grammarMode = v; renderGrammar(); window.scrollTo(0, 0); });
+      seg.appendChild(b);
+    });
+    $('#grammarBody').innerHTML = grammarMode === 'tenses' ? tensesHtml() : groupsHtml();
+  }
+
+  function openGroup(id) {
+    grammarMode = 'groups';
+    openCards.add('g:' + id);
+    setTab('grammar');
+    const el = document.getElementById('group-' + id);
+    if (el) el.scrollIntoView({ block: 'start' });
+  }
+
+  $('#grammarBody').addEventListener('toggle', (e) => {
+    const k = e.target.dataset && e.target.dataset.key;
+    if (!k) return;
+    if (e.target.open) openCards.add(k); else openCards.delete(k);
+  }, true);
+  $('#grammarBody').addEventListener('click', (e) => {
+    const el = e.target.closest('[data-verb],[data-group],[data-practice-tense],[data-practice-group]');
+    if (!el) return;
+    const d = el.dataset;
+    if (d.verb) return openDetail(d.verb, 'grammar');
+    if (d.group) return openGroup(d.group);
+    if (d.practiceTense) S().tenses = [d.practiceTense];
+    if (d.practiceGroup) S().verbSet = 'group:' + d.practiceGroup;
+    S().focusVerb = null;
+    save();
+    current = null;
+    setTab('practice');
   });
 
   // ═════════════════ STATISTIK ═════════════════
