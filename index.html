@@ -32,14 +32,17 @@
         <span>Nur: <b id="focusVerbName"></b></span>
         <button id="focusClear" aria-label="Filter entfernen">✕</button>
       </div>
+      <div class="segmented" id="practiceSeg"></div>
+      <div class="srs-info" id="srsInfo"></div>
       <div class="scorebar">
         <span class="ok" id="scoreOk">✓ 0</span>
         <span class="bad" id="scoreBad">✗ 0</span>
+        <span class="goal" id="scoreGoal">🎯 0/30</span>
         <span class="streak" id="scoreStreak">🔥 0</span>
       </div>
 
       <div class="card quiz" id="quiz">
-        <div class="quiz-tense" id="qTense"></div>
+        <div class="quiz-top"><div class="quiz-tense" id="qTense"></div><span class="qbadge hidden" id="qBadge"></span></div>
         <div class="quiz-verb"><span id="qVerb"></span> <span class="quiz-de" id="qDe"></span></div>
         <div id="qBody"></div>
         <div class="feedback" id="feedback" aria-live="polite"></div>
@@ -120,7 +123,13 @@
       <div class="chips wrap" id="personChips"></div>
       <h3>Verben</h3>
       <div id="verbSetChips"></div>
-      <h3>Modus</h3>
+      <h3>Wiederholen</h3>
+      <div class="tense-group">Tagesziel (Antworten pro Tag)</div>
+      <div class="segmented" id="goalSeg"></div>
+      <div class="tense-group">Neue Formen pro Tag</div>
+      <div class="segmented" id="newSeg"></div>
+      <p class="hint">Im Modus „Wiederholen“ kommen fällige Formen zuerst, danach neue. Falsche Antworten kommen nach wenigen Minuten wieder, richtige in wachsenden Abständen (1 → 2–3 → 6 → 15 Tage …).</p>
+      <h3>Abfrage bei „Frei üben“</h3>
       <div class="segmented" id="modeSeg"></div>
       <h3>Akzente</h3>
       <div class="segmented" id="accentSeg"></div>

@@ -19,9 +19,12 @@
       mode: 'single',
       accents: 'lenient',
       focusVerb: null,
+      practiceMode: 'srs', // 'srs' = Wiederholen, 'free' = Frei üben
+      dailyGoal: 30,
+      newPerDay: 20,
     },
     favorites: [],
-    stats: { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {} },
+    stats: { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {} },
   };
   let state;
   try {
@@ -53,7 +56,7 @@
     if (mergedCache) return mergedCache;
     const others = Object.values(state.others).filter((d) => d && d.stats && d.updated >= state.resetAt);
     if (!others.length) return (mergedCache = state.stats);
-    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {} };
+    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {} };
     for (const s of [state.stats, ...others.map((d) => d.stats)]) {
       m.total.r += s.total?.r || 0;
       m.total.w += s.total?.w || 0;
@@ -62,11 +65,14 @@
         const t = m.byTense[k] || (m.byTense[k] = { r: 0, w: 0 });
         t.r += b.r || 0; t.w += b.w || 0;
       }
+      for (const [d, n] of Object.entries(s.days || {})) m.days[d] = (m.days[d] || 0) + n;
       for (const [k, it] of Object.entries(s.items || {})) {
         const x = m.items[k];
         if (!x) { m.items[k] = { ...it }; continue; }
         x.r += it.r || 0; x.w += it.w || 0;
-        if ((it.t || 0) > (x.t || 0)) { x.last = it.last; x.t = it.t; }
+        if (it.f && (!x.f || it.f < x.f)) x.f = it.f;
+        // Wiederholungsplan: der zuletzt geübte Stand gewinnt
+        if ((it.t || 0) > (x.t || 0)) { x.last = it.last; x.t = it.t; x.iv = it.iv; x.due = it.due; }
       }
     }
     return (mergedCache = m);
@@ -143,10 +149,120 @@
     return ps.length ? ps : isImp(tense) ? [1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5];
   }
 
+  // ——— Spaced Repetition ———
+  const MIN = 60e3, DAY = 864e5;
+  const LEARN_MS = 2 * MIN; // falsche Antwort: nach kurzer Zeit nochmal
+  let extraNew = 0;
+  // Ältere Einträge ohne Plan: zuletzt falsch → sofort fällig, zuletzt richtig → 1 Tag nach der Antwort
+  function srsOf(it) {
+    return {
+      iv: it.iv ?? (it.last ? 1 : 0),
+      due: it.due ?? (it.last === false ? 0 : (it.t || 0) + DAY),
+    };
+  }
+  function startOfDay(ts = Date.now()) { const d = new Date(ts); d.setHours(0, 0, 0, 0); return d.getTime(); }
+  function dayKey(ts = Date.now()) {
+    const d = new Date(ts);
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+  function inTime(ts) {
+    const days = Math.round((startOfDay(ts) - startOfDay()) / DAY);
+    if (days <= 0) {
+      const s = (ts - Date.now()) / 1000;
+      if (s < 90) return 'gleich';
+      if (s < 3600) return `in ${Math.round(s / 60)} Minuten`;
+      return `in ${Math.round(s / 3600)} Stunden`;
+    }
+    if (days === 1) return 'morgen';
+    if (days < 60) return `in ${days} Tagen`;
+    return `in ${Math.round(days / 30)} Monaten`;
+  }
+  function ivLabel(iv) {
+    if (iv === 0) return 'gleich nochmal';
+    if (iv === 1) return 'morgen';
+    if (iv < 60) return `in ${iv} Tagen`;
+    return `in ${Math.round(iv / 30)} Monaten`;
+  }
+
+  function srsState(verbs) {
+    const vset = new Set(verbs), tenses = S().tenses, now = Date.now(), today = startOfDay();
+    const items = allStats().items;
+    const due = [], soon = [];
+    let nextDue = Infinity, newToday = 0;
+    for (const [k, it] of Object.entries(items)) {
+      if ((it.f || 0) >= today) newToday++;
+      const [v, t, p] = k.split('|');
+      if (!vset.has(v) || !tenses.includes(t) || !allowedPersons(t).includes(+p) || !TENSE[t]) continue;
+      const s = srsOf(it);
+      if (s.due <= now) due.push({ k, due: s.due, iv: s.iv });
+      else {
+        if (s.due < nextDue) nextDue = s.due;
+        if (s.iv === 0 && s.due - now < 15 * MIN) soon.push({ k, due: s.due, iv: 0 });
+      }
+    }
+    const newLeft = Math.max(0, (S().newPerDay ?? 20) + extraNew - newToday);
+    return { due, soon, nextDue, newLeft, items };
+  }
+  function randomNewKey(verbs, items) {
+    const tenses = S().tenses;
+    for (let i = 0; i < 300; i++) {
+      const v = pick(verbs), t = pick(tenses), p = pick(allowedPersons(t));
+      const k = `${v}|${t}|${p}`;
+      if (!items[k] && conj(v)) return k;
+    }
+    return null;
+  }
+  // Reihenfolge: fällige Wiederholungen → neue Formen → bald fällige Fehler
+  function pickSrs(verbs, st) {
+    const from = (list) => {
+      const l = list.filter((x) => x.k !== lastKey).sort((a, b) => a.due - b.due).slice(0, 6);
+      return l.length ? pick(l) : null;
+    };
+    let x = from(st.due), kind = x ? (x.iv === 0 ? 'again' : 'review') : null;
+    if (!x && st.newLeft > 0) { const k = randomNewKey(verbs, st.items); if (k) { x = { k }; kind = 'new'; } }
+    if (!x) { x = from(st.soon); kind = 'again'; }
+    if (!x) { const l = st.due.concat(st.soon); if (l.length) { x = l[0]; kind = 'again'; } }
+    if (!x) return null;
+    const [verb, tense, p] = x.k.split('|');
+    return { key: x.k, verb, tense, person: +p, kind };
+  }
+  function renderSrsInfo(st) {
+    const el = $('#srsInfo');
+    if (S().practiceMode === 'free' || !st) { el.textContent = ''; return; }
+    el.textContent = `${st.due.length} fällig · ${st.newLeft} neue übrig heute`;
+  }
+  function renderPracticeSeg() {
+    const seg = $('#practiceSeg');
+    seg.innerHTML = '';
+    [['srs', 'Wiederholen'], ['free', 'Frei üben']].forEach(([v, l]) => {
+      const b = document.createElement('button');
+      b.textContent = l;
+      b.className = (S().practiceMode === 'free' ? 'free' : 'srs') === v ? 'on' : '';
+      b.addEventListener('click', () => { S().practiceMode = v; save(); renderPracticeSeg(); nextQuestion(); });
+      seg.appendChild(b);
+    });
+  }
+  function renderDone(st) {
+    current = null;
+    $('#quiz').classList.add('done');
+    $('#qBadge').classList.add('hidden');
+    $('#qTense').textContent = 'Wiederholen';
+    $('#qVerb').textContent = 'Alles erledigt 🎉';
+    $('#qDe').textContent = 'Für heute ist nichts mehr fällig.' + (st.nextDue < Infinity ? ` Nächste Wiederholung ${inTime(st.nextDue)}.` : '');
+    $('#qBody').innerHTML = `<div class="done-actions">
+      <button class="btn primary" id="moreNew">10 weitere neue Formen</button>
+      <button class="btn" id="goFree">Frei üben</button></div>`;
+    $('#moreNew').addEventListener('click', () => { extraNew += 10; nextQuestion(); });
+    $('#goFree').addEventListener('click', () => { S().practiceMode = 'free'; save(); renderPracticeSeg(); nextQuestion(); });
+  }
+
   function nextQuestion() {
     const verbs = verbsForSet(S().verbSet);
     const body = $('#qBody');
     $('#feedback').innerHTML = '';
+    $('#quiz').classList.remove('done');
+    $('#qBadge').classList.add('hidden');
+    renderSrsInfo(null);
     if (!verbs.length) {
       current = null;
       $('#qTense').textContent = '';
@@ -158,6 +274,20 @@
     }
     $('#checkBtn').disabled = false;
     const tenses = S().tenses;
+
+    if (S().practiceMode !== 'free') {
+      const st = srsState(verbs);
+      renderSrsInfo(st);
+      const q = pickSrs(verbs, st);
+      if (!q) return renderDone(st);
+      current = { verb: q.verb, tense: q.tense, persons: [q.person], answered: false, single: true, kind: q.kind };
+      lastKey = q.key;
+      const badge = $('#qBadge');
+      badge.textContent = { new: 'Neu', review: 'Wiederholung', again: 'Nochmal' }[q.kind];
+      badge.className = 'qbadge ' + q.kind;
+      return renderQuestion();
+    }
+
     const single = S().mode === 'single';
 
     let verb, tense, person;
@@ -177,7 +307,7 @@
         if (`${verb}|${tense}|${person}` !== lastKey && (verbs.length === 1 || verb !== current?.verb)) break;
       }
     }
-    current = { verb, tense, persons: single ? [person] : allowedPersons(tense), answered: false };
+    current = { verb, tense, persons: single ? [person] : allowedPersons(tense), answered: false, single };
     lastKey = `${verb}|${tense}|${person}`;
     renderQuestion();
   }
@@ -193,7 +323,7 @@
     const placeholder = tense === 'imperativoNegativo' ? 'no …' : c.reflexive && !isImp(tense) ? 'me / te / se …' : 'Form eingeben';
     const inputAttrs = `class="answer" type="text" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="es"`;
     let html = '';
-    if (S().mode === 'single') {
+    if (current.single) {
       html = `<div class="quiz-person"><b>${esc(labels[persons[0]])}</b></div>`;
       if (c.reflexive) html += `<div class="refl-note">Reflexiv – Pronomen mitschreiben (z. B. „me levanto“, „levántate“)</div>`;
       html += `<input ${inputAttrs} enterkeyhint="go" id="answer0" placeholder="${esc(placeholder)}">`;
@@ -230,11 +360,24 @@
   function record(verb, tense, person, correct) {
     const st = state.stats;
     const key = `${verb}|${tense}|${person}`;
-    const it = st.items[key] || (st.items[key] = { r: 0, w: 0, last: null });
+    const now = Date.now();
+    const known = allStats().items[key]; // Stand über alle Geräte, vor dieser Antwort
+    const prev = known ? srsOf(known) : null;
+    const it = st.items[key] || (st.items[key] = { r: 0, w: 0, last: null, f: (known && known.f) || now });
     it[correct ? 'r' : 'w']++;
     it.last = correct;
-    it.t = Date.now();
-    state.statsUpdated = it.t;
+    it.t = now;
+    state.statsUpdated = now;
+    // Wiederholungsplan: falsch → gleich nochmal; richtig & fällig → Abstand wächst (×2,5, max. 180 Tage)
+    let iv, due;
+    if (!correct) { iv = 0; due = now + LEARN_MS; }
+    else if (!prev) { iv = 2; due = now + 2 * DAY; }
+    else if (prev.iv === 0 || prev.due <= now + MIN) { iv = prev.iv === 0 ? 1 : Math.min(180, Math.round(prev.iv * 2.5)); due = startOfDay(now + iv * DAY) + 4 * 3600e3; }
+    else { iv = prev.iv; due = prev.due; }
+    if (iv === 2 && !prev) due = startOfDay(now + 2 * DAY) + 4 * 3600e3;
+    it.iv = iv; it.due = due;
+    st.days = st.days || {};
+    st.days[dayKey(now)] = (st.days[dayKey(now)] || 0) + 1;
     const bt = st.byTense[tense] || (st.byTense[tense] = { r: 0, w: 0 });
     bt[correct ? 'r' : 'w']++;
     st.total[correct ? 'r' : 'w']++;
@@ -242,12 +385,28 @@
     st.best = Math.max(st.best || 0, session.streak);
     save();
     renderScore();
+    return { iv, changed: !prev || !correct || prev.iv === 0 || prev.due <= now + MIN };
+  }
+
+  function dayStreak(days, goal) {
+    let n = 0;
+    const d = new Date();
+    if ((days[dayKey(d)] || 0) < goal) d.setDate(d.getDate() - 1);
+    while ((days[dayKey(d)] || 0) >= goal) { n++; d.setDate(d.getDate() - 1); }
+    return n;
   }
 
   function renderScore() {
     $('#scoreOk').textContent = `✓ ${session.r}`;
     $('#scoreBad').textContent = `✗ ${session.w}`;
-    $('#scoreStreak').textContent = `🔥 ${session.streak}`;
+    const days = allStats().days || {};
+    const goal = S().dailyGoal || 30;
+    const today = days[dayKey()] || 0;
+    const g = $('#scoreGoal');
+    g.textContent = `🎯 ${Math.min(today, goal)}/${goal}`;
+    g.classList.toggle('reached', today >= goal);
+    $('#scoreStreak').textContent = `🔥 ${dayStreak(days, goal)}`;
+    $('#scoreStreak').title = 'Lerntage in Folge mit erreichtem Tagesziel';
   }
 
   function check(reveal = false) {
@@ -258,15 +417,21 @@
     const fb = $('#feedback');
     const { verb, tense, persons } = current;
     let allOk = true;
-    const msgs = [];
+    const msgs = [], extra = [];
     persons.forEach((p, i) => {
       const inp = $('#answer' + i);
       const r = judge(reveal ? '' : inp.value, verb, tense, p);
       const correct = r.res === 'ok' || (r.res === 'accent' && lenient);
       inp.classList.add(r.res === 'ok' ? 'ok' : r.res === 'accent' ? (lenient ? 'warn' : 'bad') : 'bad');
       if (!correct) allOk = false;
-      record(verb, tense, p, correct);
-      if (S().mode === 'single') {
+      const goal = S().dailyGoal || 30;
+      const before = (allStats().days || {})[dayKey()] || 0;
+      const rec = record(verb, tense, p, correct);
+      if (before < goal && before + 1 >= goal) extra.push('<span class="ok">🎯 Tagesziel erreicht!</span>');
+      if (current.single && S().practiceMode !== 'free' && rec.changed) {
+        extra.push(`<span class="next-review">Nächste Abfrage: ${ivLabel(rec.iv)}</span>`);
+      }
+      if (current.single) {
         if (r.res === 'ok') msgs.push(`<span class="ok">¡Correcto!</span>`);
         else if (r.res === 'accent') msgs.push(`<span class="warn">${lenient ? 'Fast – ' : 'Akzent falsch: '}</span> richtig ist <span class="sol">${esc(r.expected)}</span>`);
         else msgs.push(`<span class="bad">${reveal ? 'Lösung:' : 'Leider falsch.'}</span> Richtig: <span class="sol">${esc(r.expected)}</span>`);
@@ -276,11 +441,12 @@
         sol.className = 'solution ' + (r.res === 'accent' ? 'warn' : 'bad');
       }
     });
-    if (S().mode !== 'single') {
+    if (!current.single) {
       const n = persons.filter((p, i) => $('#answer' + i).classList.contains('ok') || ($('#answer' + i).classList.contains('warn'))).length;
       msgs.push(allOk ? `<span class="ok">¡Perfecto! Alle ${n} richtig.</span>` : `<span class="${n ? 'warn' : 'bad'}">${n} von ${persons.length} richtig</span>`);
     }
-    fb.innerHTML = msgs.join('<br>');
+    fb.innerHTML = msgs.concat(extra).join('<br>');
+    if (S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
     $('#checkBtn').textContent = 'Weiter';
     $('#revealBtn').classList.add('hidden');
   }
@@ -294,7 +460,7 @@
     e.preventDefault();
     const id = e.target.id || '';
     const idx = +id.replace('answer', '');
-    if (!current.answered && S().mode !== 'single') {
+    if (!current.answered && !current.single) {
       const next = $('#answer' + (idx + 1));
       if (next) { next.focus(); return; }
     }
@@ -402,6 +568,8 @@
       row.appendChild(chip(g.name, s.verbSet === 'group:' + g.id && !s.focusVerb, pickSet('group:' + g.id)));
     });
     segmented($('#modeSeg'), [['single', 'Einzelform'], ['table', 'Ganze Tabelle']], s.mode, (v) => (s.mode = v));
+    segmented($('#goalSeg'), [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], s.dailyGoal, (v) => (s.dailyGoal = v));
+    segmented($('#newSeg'), [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], s.newPerDay, (v) => (s.newPerDay = v));
     segmented($('#accentSeg'), [['lenient', 'Tolerant'], ['strict', 'Streng']], s.accents, (v) => (s.accents = v));
     save();
   }
@@ -422,6 +590,7 @@
     $('#sheet').classList.add('hidden');
     $('#sheetBackdrop').classList.add('hidden');
     renderFocusBanner();
+    renderScore();
     if (JSON.stringify(S()) !== settingsSnapshot) nextQuestion();
   }
   $('#settingsBtn').addEventListener('click', openSheet);
@@ -674,6 +843,7 @@
       <div class="stat"><div class="v">${pct(st.total.r, st.total.w)}%</div><div class="l">richtig</div></div>
       <div class="stat"><div class="v">${st.best || 0}</div><div class="l">beste Serie</div></div>
     </div>`;
+    html += srsStatsHtml(st);
     const tenseRows = TENSES.filter((t) => st.byTense[t.id]);
     if (tenseRows.length) {
       html += '<div class="section-title">Nach Zeitform</div><div class="bars">';
@@ -717,6 +887,47 @@
       renderScore();
       renderStats();
     });
+  }
+
+  function colChart(cols) {
+    const max = Math.max(1, ...cols.map((c) => c.v));
+    return '<div class="colchart">' + cols.map((c) =>
+      `<div class="col"><b>${c.v || ''}</b><i class="${c.v ? (c.cls || '') : 'zero'}" style="height:${Math.round((c.v / max) * 70)}%"></i><span>${c.l}</span></div>`).join('') + '</div>';
+  }
+  function srsStatsHtml(st) {
+    const items = Object.values(st.items);
+    if (!items.length) return '';
+    const now = Date.now(), today = startOfDay();
+    let dueNow = 0, learned = 0, solid = 0;
+    const fc = Array(7).fill(0);
+    for (const it of items) {
+      const s = srsOf(it);
+      if (s.due <= now) dueNow++;
+      if (s.iv >= 1) learned++;
+      if (s.iv >= 21) solid++;
+      const d = Math.max(0, Math.floor((startOfDay(s.due) - today) / DAY));
+      if (d < 7) fc[d]++;
+    }
+    const wd = (i) => (i === 0 ? 'heute' : new Date(today + i * DAY + 12 * 3600e3).toLocaleDateString('de-DE', { weekday: 'short' }).replace('.', ''));
+    const goal = S().dailyGoal || 30;
+    const days = st.days || {};
+    const act = [];
+    for (let i = 13; i >= 0; i--) {
+      const ts = today - i * DAY + 12 * 3600e3;
+      const v = days[dayKey(ts)] || 0;
+      act.push({ v, l: i === 0 ? '<em>heute</em>' : String(new Date(ts).getDate()), cls: v >= goal ? 'goal' : '' });
+    }
+    return `<div class="section-title">Wiederholen</div>
+      <div class="stat-grid">
+        <div class="stat"><div class="v">${dueNow}</div><div class="l">jetzt fällig</div></div>
+        <div class="stat"><div class="v">${learned}</div><div class="l">in Wiederholung</div></div>
+        <div class="stat"><div class="v">${solid}</div><div class="l">gefestigt</div></div>
+      </div>
+      <div class="section-title">Fällig in den nächsten 7 Tagen</div>
+      ${colChart(fc.map((v, i) => ({ v, l: wd(i) })))}
+      <div class="section-title">Antworten der letzten 14 Tage</div>
+      ${colChart(act)}
+      <p class="hint">🔥 ${dayStreak(days, goal)} Tage in Folge · Grün = Tagesziel (${goal}) erreicht · „gefestigt“ = Abstand ≥ 3 Wochen</p>`;
   }
 
   // ═════════════════ SYNCHRONISIERUNG ═════════════════
@@ -800,6 +1011,9 @@
     if (syncAgain) { syncAgain = false; syncNow(); }
   }
   function refreshAfterSync() {
+    renderScore();
+    if (!$('#view-practice').classList.contains('hidden') && current && !current.answered && S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
+    if (!$('#view-practice').classList.contains('hidden') && !current) nextQuestion();
     if (!$('#view-stats').classList.contains('hidden')) renderStats();
     else if (!$('#view-verbs').classList.contains('hidden')) renderVerbList();
   }
@@ -913,6 +1127,7 @@
   // ——— Start ———
   saveLocal();
   renderVerbFilter();
+  renderPracticeSeg();
   renderScore();
   setTab('practice');
   if (Sync.load()) syncNow();

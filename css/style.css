@@ -301,3 +301,25 @@ main {
 .sync-actions { display: flex; gap: 8px; }
 .sync-actions .btn { flex: 1; font-size: 15px; padding: 12px; }
 .btn:disabled { opacity: .5; }
+
+/* ——— Wiederholen ——— */
+#practiceSeg { margin: 2px 0 6px; }
+.srs-info { text-align: center; font-size: 13px; color: var(--muted); min-height: 18px; }
+.scorebar .goal { color: var(--muted); }
+.scorebar .goal.reached { color: var(--ok); }
+.quiz-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.qbadge { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 6px; white-space: nowrap; background: var(--surface-2); color: var(--muted); }
+.qbadge.new { background: var(--ok-bg); color: var(--ok); }
+.qbadge.again { background: var(--bad-bg); color: var(--bad); }
+.next-review { color: var(--muted); font-size: 14px; }
+.quiz.done .accentbar, .quiz.done .quiz-actions, .quiz.done .feedback { display: none; }
+.done-actions { display: grid; gap: 10px; margin-top: 18px; }
+.colchart { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 110px; padding: 10px 12px 6px; background: var(--surface); border-radius: 14px; }
+.colchart .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 3px; min-width: 0; }
+.colchart .col i { display: block; width: 100%; max-width: 26px; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 2px; }
+.colchart .col i.zero { background: var(--line); }
+.colchart .col i.goal { background: var(--ok); }
+.colchart .col b { font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.colchart .col span { font-size: 10px; color: var(--muted); }
+.colchart .col span em { font-style: normal; color: var(--accent); font-weight: 600; }
+.colchart .col span { white-space: nowrap; }
