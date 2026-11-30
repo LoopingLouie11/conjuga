@@ -1,0 +1,26 @@
+/* Übungs-Ansicht: Konjugationstabelle nach dem Prüfen (gepflegt getrennt von style.css) */
+
+.quiz.answered .accentbar { display: none; }
+.ctable { margin: 4px 0 12px; background: var(--surface-2); border-radius: 12px; overflow: hidden; }
+.ctable > summary {
+  list-style: none; cursor: pointer; padding: 10px 12px; font-size: 14px; font-weight: 600; color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.ctable > summary::-webkit-details-marker { display: none; }
+.ctable > summary::after { content: '›'; font-size: 20px; transition: transform .15s; }
+.ctable[open] > summary::after { transform: rotate(90deg); }
+.ctable-t { width: 100%; border-collapse: collapse; font-size: 17px; }
+.ctable-t td { padding: 6px 12px; border-top: 1px solid var(--line); }
+.ctable-t td.p { color: var(--muted); font-size: 13px; width: 42%; }
+.ctable-t tr.cur td { background: color-mix(in srgb, var(--accent) 10%, transparent); font-weight: 600; }
+.ctable-t tr.cur td.p { color: var(--accent); }
+.ctable-legend { font-size: 12px; color: var(--muted); padding: 6px 12px 10px; }
+.ce { color: #2563c9; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .ce { color: #8fb8ff; } }
+.cx { color: #fff; background: var(--bad); border-radius: 4px; padding: 0 2px; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .cx { color: #1a0d0a; } }
+
+/* Aussprache-Knopf: pulsiert, solange gesprochen wird */
+.vc-speak.speaking { background: var(--accent); animation: speakpulse 1s ease-in-out infinite; }
+@keyframes speakpulse { 50% { transform: scale(1.08); } }
+.vtoast span { line-height: 1.35; }

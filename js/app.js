@@ -274,6 +274,7 @@
     const verbs = verbsForSet(S().verbSet);
     const body = $('#qBody');
     $('#feedback').innerHTML = '';
+    hideConjTable();
     $('#quiz').classList.remove('done');
     $('#qBadge').classList.add('hidden');
     renderSrsInfo(null);
@@ -425,6 +426,68 @@
     if (vsc) vsc.innerHTML = goalHtml();
   }
 
+  // ——— Konjugationstabelle nach dem Prüfen ———
+  // Markiert je Form: Endung (Akzentfarbe) und Abweichungen vom reinen Grundmuster (rot)
+  function markForm(form, naive, endLen) {
+    if (form == null) return '–';
+    const cls = Array(form.length).fill('');
+    if (form !== naive) {
+      let p = 0;
+      while (p < form.length && p < naive.length && form[p] === naive[p]) p++;
+      let q = 0;
+      while (q < form.length - p && q < naive.length - p && form[form.length - 1 - q] === naive[naive.length - 1 - q]) q++;
+      if (p < form.length - q) for (let i = p; i < form.length - q; i++) cls[i] = 'x';
+      else cls[Math.max(0, p - 1)] = 'x'; // nur etwas weggefallen (pon statt pone)
+    }
+    for (let i = Math.max(0, form.length - endLen); i < form.length; i++) if (!cls[i] && form[i] !== ' ') cls[i] = 'e';
+    let h = '', cur = null, buf = '';
+    const flush = () => { if (buf) h += cur ? `<span class="${cur === 'x' ? 'cx' : 'ce'}">${esc(buf)}</span>` : esc(buf); buf = ''; };
+    for (let i = 0; i < form.length; i++) { if (cls[i] !== cur) { flush(); cur = cls[i]; } buf += form[i]; }
+    flush();
+    return h;
+  }
+  const COMPOUND_TENSES = new Set(['perfecto', 'pluscuamperfecto', 'futuroPerfecto', 'condicionalPerfecto', 'subjuntivoPerfecto']);
+  function conjTableHtml(verb, tense, person) {
+    const c = conj(verb), reg = conjugate(verb, {}, { naive: true });
+    const forms = c.tenses[tense], naive = reg.tenses[tense];
+    const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
+    const lastWord = (f) => f.split(' ').pop();
+    let rows = '';
+    if (COMPOUND_TENSES.has(tense)) {
+      forms.forEach((f, i) => {
+        if (f == null) return;
+        const words = f.split(' '), part = words.pop(), nPart = lastWord(naive[i]);
+        rows += `<tr class="${i === person ? 'cur' : ''}"><td class="p">${esc(labels[i])}</td><td><span class="ce">${esc(words.join(' '))}</span> ${markForm(part, nPart, 0)}</td></tr>`;
+      });
+    } else {
+      // Endungslänge aus dem Grundmuster: gemeinsamer Anfang aller (letzten) Wörter = Stamm
+      const nw = naive.filter(Boolean).map(lastWord);
+      let pre = nw[0] || '';
+      for (const w of nw) while (!w.startsWith(pre)) pre = pre.slice(0, -1);
+      forms.forEach((f, i) => {
+        if (f == null) return;
+        const endLen = naive[i] ? Math.max(0, lastWord(naive[i]).length - pre.length) : 0;
+        rows += `<tr class="${i === person ? 'cur' : ''}"><td class="p">${esc(labels[i])}</td><td>${markForm(f, naive[i] || f, endLen)}</td></tr>`;
+      });
+    }
+    return `<table class="ctable-t">${rows}</table>
+      <div class="ctable-legend"><span class="ce">${esc(t('ctable.ending'))}</span> · <span class="cx">${esc(t('ctable.irregular'))}</span></div>`;
+  }
+  function showConjTable(verb, tense, person) {
+    let el = $('#ctable');
+    if (!el) {
+      el = document.createElement('details');
+      el.id = 'ctable';
+      el.className = 'ctable';
+      $('#feedback').after(el);
+      el.addEventListener('toggle', () => { S().showTable = el.open; saveLocal(); });
+    }
+    el.open = S().showTable !== false;
+    el.innerHTML = `<summary>${esc(t('ctable.title'))} · ${esc(TENSE[tense].name)}</summary>${conjTableHtml(verb, tense, person)}`;
+    el.classList.remove('hidden');
+  }
+  function hideConjTable() { const el = $('#ctable'); if (el) el.classList.add('hidden'); $('#quiz').classList.remove('answered'); }
+
   function check(reveal = false) {
     if (!current) return;
     if (current.answered) return nextQuestion();
@@ -462,6 +525,8 @@
       msgs.push(allOk ? `<span class="ok">${esc(t('fb.perfect', { n }))}</span>` : `<span class="${n ? 'warn' : 'bad'}">${esc(t('fb.nOfM', { n, m: persons.length }))}</span>`);
     }
     fb.innerHTML = msgs.concat(extra).join('<br>');
+    $('#quiz').classList.add('answered');
+    if (current.single) showConjTable(verb, tense, persons[0]);
     if (S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
     $('#checkBtn').textContent = t('practice.next');
     $('#revealBtn').classList.add('hidden');

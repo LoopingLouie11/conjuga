@@ -142,14 +142,37 @@
     voice = vs.find((v) => v.lang === 'es-ES' && /Mónica|Monica|Jorge|Google/.test(v.name)) || vs.find((v) => v.lang === 'es-ES') || vs.find((v) => v.lang.startsWith('es')) || null;
   }
   if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  function speak(es) {
-    if (!('speechSynthesis' in window)) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(speakText(es));
-    u.lang = 'es-ES';
-    if (voice) u.voice = voice;
-    u.rate = 0.92;
-    speechSynthesis.speak(u);
+  // Aussprache über die Sprachausgabe des Geräts.
+  // iOS: nicht im selben Moment abbrechen und neu starten (wird sonst verschluckt);
+  // Knopf zeigt, dass gesprochen wird; ohne Ton nach kurzer Zeit ein Hinweis.
+  let speakBtn = null, speakTimer = null;
+  function setSpeaking(on) {
+    document.querySelectorAll('.vc-speak.speaking').forEach((b) => b.classList.remove('speaking'));
+    if (on && speakBtn) speakBtn.classList.add('speaking');
+  }
+  function speak(es, btn) {
+    if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+      toast(t('vocab.speakUnsupported'));
+      return;
+    }
+    speakBtn = btn || null;
+    const synth = window.speechSynthesis;
+    const start = () => {
+      if (!voice) pickVoice();
+      const u = new SpeechSynthesisUtterance(speakText(es));
+      u.lang = 'es-ES';
+      if (voice) u.voice = voice;
+      u.rate = 0.92;
+      let started = false;
+      u.onstart = () => { started = true; clearTimeout(speakTimer); setSpeaking(true); };
+      u.onend = () => setSpeaking(false);
+      u.onerror = (e) => { setSpeaking(false); if (e.error !== 'interrupted' && e.error !== 'canceled') toast(t('vocab.speakFailed')); };
+      synth.speak(u);
+      clearTimeout(speakTimer);
+      // Nur bei manuellem Tippen nachfragen – automatische Ausgabe bleibt still
+      if (btn) speakTimer = setTimeout(() => { if (!started) toast(t('vocab.speakFailed')); }, 2500);
+    };
+    if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(start, 120); } else start();
   }
 
   // ═════════════════ LERNEN ═════════════════
@@ -380,7 +403,7 @@
       if (!act) return;
       e.stopPropagation();
       const w = byId(deck[0].id);
-      if (act.dataset.act === 'speak') speak(w.es);
+      if (act.dataset.act === 'speak') speak(w.es, act);
       if (act.dataset.act === 'conj') A.openVerb(w.es, 'vocab');
     });
     const card = deck[0];
@@ -650,7 +673,7 @@
         ${w.custom ? `<div class="vword-actions"><button class="btn ghost" id="vwEdit">${esc(t('vocab.edit'))}</button><button class="btn ghost danger-text" id="vwRemove">${esc(t('vocab.remove'))}</button></div>` : ''}
       </div>`, (sh) => {
       onSheetClose = () => render();
-      sh.querySelector('#vwSpeak').onclick = () => speak(w.es);
+      sh.querySelector('#vwSpeak').onclick = (e) => speak(w.es, e.currentTarget);
       const c = sh.querySelector('#vwConj');
       if (c) c.onclick = () => { closeSheet(); A.openVerb(w.es, 'vocab'); };
       sh.querySelectorAll('[data-set]').forEach((b) => b.onclick = () => { setWord(id, b.dataset.set); closeSheet(); });

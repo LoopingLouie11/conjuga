@@ -4,6 +4,7 @@ const ASSETS = [
   './',
   './index.html',
   './css/style.css',
+  './css/practice.css',
   './js/i18n.js',
   './js/verbs.js',
   './js/conjugate.js',
