@@ -8,19 +8,26 @@
   const { $, esc } = A;
   const MIN = 60e3, DAY = 864e5;
 
-  const POS = { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', adv: 'Adverb', prep: 'Präposition', conj: 'Konjunktion', pron: 'Pronomen', num: 'Zahl', phrase: 'Ausdruck', other: 'Sonstiges' };
+  const I18N = window.I18N;
+  const t = I18N.t;
+  // Übersetzung/Beispiel/Notiz in der Oberflächensprache (Fallback: Deutsch; eigene Wörter speichern die Muttersprache in de/exDe/note)
+  const tr = (w) => I18N.pick(w.de, w.en) || '';
+  const exTr = (w) => I18N.pick(w.exDe, w.exEn) || '';
+  const noteTr = (w) => I18N.pick(w.note, w.noteEn) || '';
+  const topicName = (tp) => I18N.topic(tp);
+  const POS = Object.fromEntries(['noun', 'verb', 'adj', 'adv', 'prep', 'conj', 'pron', 'num', 'phrase', 'other'].map((k) => [k, t('pos.' + k)]));
   const POS_GROUPS = [
-    ['noun', 'Nomen', ['noun']],
-    ['verb', 'Verben', ['verb']],
-    ['adj', 'Adjektive', ['adj']],
-    ['adv', 'Adverbien', ['adv']],
-    ['phrase', 'Ausdrücke', ['phrase']],
-    ['small', 'Kleine Wörter', ['prep', 'conj', 'pron', 'num', 'other']],
+    ['noun', t('posg.noun'), ['noun']],
+    ['verb', t('posg.verb'), ['verb']],
+    ['adj', t('posg.adj'), ['adj']],
+    ['adv', t('posg.adv'), ['adv']],
+    ['phrase', t('posg.phrase'), ['phrase']],
+    ['small', t('posg.small'), ['prep', 'conj', 'pron', 'num', 'other']],
   ];
   const POS_GROUP = Object.fromEntries(POS_GROUPS.map(([id, , list]) => [id, list]));
   const LEVELS = ['A1', 'A2', 'B1'];
   const CUSTOM_TOPIC = 'Eigene Wörter';
-  const STATUS = { new: 'Neu', learning: 'Lernen', known: 'Gelernt', mastered: 'Kann ich sehr gut', deleted: 'Gelöscht' };
+  const STATUS = Object.fromEntries(['new', 'learning', 'known', 'mastered', 'deleted'].map((k) => [k, t('status.' + k)]));
 
   // ——— Zustand ———
   function vs() {
@@ -32,7 +39,7 @@
   }
   function VS() {
     const s = A.S();
-    s.vocab = Object.assign({ dir: 'es-de', newPerDay: 15, pos: [], lvl: [], topics: [], autoSpeak: false }, s.vocab || {});
+    s.vocab = Object.assign({ dir: 'es-de', newPerDay: 15, pos: [], lvl: [], topics: [], autoSpeak: false, focusCat: null }, s.vocab || {});
     return s.vocab;
   }
 
@@ -93,7 +100,19 @@
     return 'known';
   }
 
+  // Feine Kategorien (aus den Daten) + Pseudo-Kategorie für eigene Wörter
+  const CUSTOM_CAT = '__custom';
+  function cats() {
+    const list = (window.VOCAB_CATS || []).slice();
+    if (Object.keys(allCustom()).length) list.push({ id: CUSTOM_CAT, topic: CUSTOM_TOPIC, de: 'Eigene Wörter', en: 'My words', icon: '✍️' });
+    return list;
+  }
+  const catById = (id) => cats().find((c) => c.id === id);
+  const catName = (c) => I18N.pick(c.de, c.en);
+
   function matches(w, f) {
+    // Gezieltes Lernen einer Kategorie überschreibt die übrigen Filter
+    if (f.focusCat) return f.focusCat === CUSTOM_CAT ? !!w.custom : w.cat === f.focusCat;
     if (f.pos.length && !f.pos.some((g) => (POS_GROUP[g] || []).includes(w.pos))) return false;
     if (f.lvl.length && !w.custom && !f.lvl.includes(w.lvl)) return false;
     if (f.topics.length && !f.topics.includes(w.topic)) return false;
@@ -225,7 +244,7 @@
     if (history.length > 50) history.shift();
     A.save();
     flipped = false;
-    if (action === 'delete') toast('Gelöscht', true);
+    if (action === 'delete') toast(t('vocab.deleted'), true);
   }
 
   function undo() {
@@ -249,7 +268,7 @@
   function toast(text, withUndo) {
     let el = $('#vtoast');
     if (!el) { el = document.createElement('div'); el.id = 'vtoast'; el.className = 'vtoast'; document.body.appendChild(el); }
-    el.innerHTML = `<span>${esc(text)}</span>${withUndo ? '<button id="vtoastUndo">Rückgängig</button>' : ''}`;
+    el.innerHTML = `<span>${esc(text)}</span>${withUndo ? `<button id="vtoastUndo">${esc(t('vocab.undo'))}</button>` : ''}`;
     el.classList.add('show');
     const b = $('#vtoastUndo');
     if (b) b.addEventListener('click', undo);
@@ -259,12 +278,21 @@
   function hideToast() { const el = $('#vtoast'); if (el) el.classList.remove('show'); }
 
   // ——— Darstellung ———
+  function filterBar() {
+    const fc = VS().focusCat && catById(VS().focusCat);
+    if (fc) return `<div class="focus-banner"><span>${esc(t('vocab.only'))}: <b>${esc(fc.icon || '')} ${esc(catName(fc))}</b></span><button id="vFocusClear" aria-label="✕">✕</button></div>`;
+    return `<button class="vfilter" id="vFilterBtn">${esc(filterSummary())} <span>${esc(t('vocab.change'))}</span></button>`;
+  }
+  function wireFilterBar() {
+    on('vFilterBtn', openSettings);
+    on('vFocusClear', () => { VS().focusCat = null; built = false; listLimit = 200; A.save(); render(); });
+  }
   function filterSummary() {
     const f = VS();
-    const pos = f.pos.length ? f.pos.map((p) => POS_GROUPS.find((g) => g[0] === p)[1]).join(', ') : 'Alle Wortarten';
+    const pos = f.pos.length ? f.pos.map((p) => POS_GROUPS.find((g) => g[0] === p)[1]).join(', ') : t('vocab.allPos');
     const lvl = f.lvl.length ? f.lvl.join(', ') : 'A1–B1';
-    const tp = f.topics.length ? (f.topics.length === 1 ? f.topics[0] : `${f.topics.length} Themen`) : 'alle Themen';
-    const dir = { 'es-de': 'ES → DE', 'de-es': 'DE → ES', mixed: 'gemischt' }[f.dir];
+    const tp = f.topics.length ? (f.topics.length === 1 ? topicName(f.topics[0]) : t('vocab.nTopics', { n: f.topics.length })) : t('vocab.allTopics');
+    const dir = { 'es-de': t('vocab.dir.esde'), 'de-es': t('vocab.dir.dees'), mixed: t('vocab.dir.mixed') }[f.dir];
     return `${pos} · ${lvl} · ${tp} · ${dir}`;
   }
 
@@ -272,29 +300,33 @@
     const w = byId(card.id);
     if (!w) return '';
     const esFirst = card.dir === 'es-de';
-    const prompt = esFirst ? articleHtml(w.es) : esc(w.de);
-    const answer = esFirst ? esc(w.de) : articleHtml(w.es);
-    const tags = [POS[w.pos] || '', w.g ? { m: 'm', f: 'f', mf: 'm/f' }[w.g] : '', w.lvl && !w.custom ? w.lvl : '', w.topic].filter(Boolean);
-    const badge = { new: 'Neu', due: 'Wiederholung', again: 'Nochmal' }[card.kind];
+    const icon = w.icon ? `<div class="vc-icon">${esc(w.icon)}</div>` : '';
+    const prompt = esFirst ? articleHtml(w.es) : esc(tr(w));
+    const answer = esFirst ? esc(tr(w)) : articleHtml(w.es);
+    const wc = w.cat && catById(w.cat);
+    const tags = [POS[w.pos] || '', w.g ? { m: 'm', f: 'f', mf: 'm/f' }[w.g] : '', w.lvl && !w.custom ? w.lvl : '', wc ? catName(wc) : topicName(w.topic)].filter(Boolean);
+    const badge = t('vocab.badge.' + card.kind);
     const isVerb = w.pos === 'verb' && A.hasVerb(w.es);
-    return `<div class="vcard ${isTop ? 'top' : 'under'} ${isTop && flipped ? 'flipped' : ''}" ${isTop ? 'id="vcard"' : ''}>
-      <div class="ov ov-left">NOCHMAL</div><div class="ov ov-right">KANN ICH</div>
-      <div class="ov ov-up">SEHR GUT</div><div class="ov ov-down">LÖSCHEN</div>
+    return `<div class="vcard ${isTop ? 'top' : 'under'} ${isTop && flipped ? 'flipped' : ''} ${esFirst ? '' : 'dir-native'}" ${isTop ? 'id="vcard"' : ''}>
+      <div class="ov ov-left">${esc(t('vocab.ov.again'))}</div><div class="ov ov-right">${esc(t('vocab.ov.know'))}</div>
+      <div class="ov ov-up">${esc(t('vocab.ov.master'))}</div><div class="ov ov-down">${esc(t('vocab.ov.delete'))}</div>
       <div class="vc-head"><span class="vc-tags">${tags.map(esc).join(' · ')}</span><span class="qbadge ${card.kind === 'due' ? 'review' : card.kind}">${badge}</span></div>
       <div class="vc-main">
-        <div class="vc-dir">${esFirst ? 'Spanisch' : 'Deutsch'}</div>
+        ${esFirst ? '' : icon}
+        <div class="vc-dir">${esc(esFirst ? t('lang.spanish') : t('lang.native'))}</div>
         <div class="vc-prompt">${prompt}</div>
         <div class="vc-answer">
-          <div class="vc-dir">${esFirst ? 'Deutsch' : 'Spanisch'}</div>
+          ${esFirst ? icon : ''}
+          <div class="vc-dir">${esc(esFirst ? t('lang.native') : t('lang.spanish'))}</div>
           <div class="vc-translation">${answer}</div>
-          ${w.ex ? `<div class="vc-ex"><div>${esc(w.ex)}</div><div class="de">${esc(w.exDe || '')}</div></div>` : ''}
-          ${w.note ? `<div class="vc-note">💡 ${esc(w.note)}</div>` : ''}
-          ${isVerb ? `<button class="vc-link" data-act="conj">Konjugation ansehen ›</button>` : ''}
+          ${w.ex ? `<div class="vc-ex"><div>${esc(w.ex)}</div><div class="de">${esc(exTr(w))}</div></div>` : ''}
+          ${noteTr(w) ? `<div class="vc-note">💡 ${esc(noteTr(w))}</div>` : ''}
+          ${isVerb ? `<button class="vc-link" data-act="conj">${esc(t('vocab.viewConj'))} ›</button>` : ''}
         </div>
       </div>
       <div class="vc-foot">
-        <button class="vc-speak" data-act="speak" aria-label="Aussprechen">🔊</button>
-        <span class="vc-hint">${isTop && !flipped ? 'Tippen zum Aufdecken' : ''}</span>
+        <button class="vc-speak" data-act="speak" aria-label="${esc(t('vocab.speak'))}">🔊</button>
+        <span class="vc-hint">${isTop && !flipped ? esc(t('vocab.tapToReveal')) : ''}</span>
       </div>
     </div>`;
   }
@@ -305,38 +337,38 @@
     const items = allItems();
     const dueCount = deck.filter((c) => c.kind !== 'new').length;
     const newCount = deck.filter((c) => c.kind === 'new').length;
-    let h = `<button class="vfilter" id="vFilterBtn">${esc(filterSummary())} <span>Ändern</span></button>`;
+    let h = filterBar();
     if (!deck.length) {
       const f = VS();
       let next = Infinity;
       for (const w of words()) { const it = items[w.id]; if (it && !it.del && matches(w, f)) next = Math.min(next, it.due); }
       const anyNew = words().some((w) => matches(w, f) && !items[w.id]);
       h += `<div class="card vdone">
-        <div class="quiz-tense">Vokabeln</div>
-        <div class="quiz-verb">${sessionCount ? 'Super gemacht! 🎉' : 'Alles erledigt 🎉'}</div>
-        <p class="quiz-de">${sessionCount ? `${sessionCount} Karten in dieser Runde. ` : ''}Für heute ist nichts mehr fällig.${next < Infinity ? ` Nächste Wiederholung ${A.inTime(next)}.` : ''}</p>
+        <div class="quiz-tense">${esc(t('vocab.title'))}</div>
+        <div class="quiz-verb">${esc(sessionCount ? t('vocab.wellDone') : t('practice.allDone'))}</div>
+        <p class="quiz-de">${esc((sessionCount ? (sessionCount === 1 ? t('vocab.cardsRound1') : t('vocab.cardsRound', { n: sessionCount })) : '') + t('practice.nothingDue') + (next < Infinity ? t('practice.nextReview', { when: A.inTime(next) }) : ''))}</p>
         <div class="done-actions">
-          ${anyNew ? '<button class="btn primary" id="vMoreNew">10 weitere neue Wörter</button>' : '<p class="hint">In dieser Auswahl gibt es keine neuen Wörter mehr.</p>'}
-          ${history.length ? '<button class="btn" id="vUndo">↶ Letzte Karte zurück</button>' : ''}
+          ${anyNew ? `<button class="btn primary" id="vMoreNew">${esc(t('vocab.moreNew'))}</button>` : `<p class="hint">${esc(t('vocab.noMoreNew'))}</p>`}
+          ${history.length ? `<button class="btn" id="vUndo">${esc(t('vocab.undoLast'))}</button>` : ''}
         </div>
       </div>`;
       root.innerHTML = h;
-      on('vFilterBtn', openSettings);
+      wireFilterBar();
       on('vMoreNew', () => { extraNew += 10; built = false; renderLearn(); });
       on('vUndo', undo);
       return;
     }
-    h += `<div class="vinfo"><span>${dueCount} Wiederholung${dueCount === 1 ? '' : 'en'} · ${newCount} neu</span>
-      <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="Rückgängig">↶</button></div>
+    h += `<div class="vinfo"><span>${esc(dueCount === 1 ? t('vocab.reviews1') : t('vocab.reviews', { n: dueCount }))} · ${esc(t('vocab.nNew', { n: newCount }))}</span>
+      <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="${esc(t('vocab.undo'))}">↶</button></div>
       <div class="vstage" id="vstage">${deck[1] ? cardHtml(deck[1], false) : ''}${cardHtml(deck[0], true)}</div>
       <div class="vactions">
-        <button class="va va-left" data-rate="again"><b>←</b>Kann ich nicht</button>
-        <button class="va va-down" data-rate="delete"><b>↓</b>Löschen</button>
-        <button class="va va-up" data-rate="master"><b>↑</b>Sehr gut</button>
-        <button class="va va-right" data-rate="know"><b>→</b>Kann ich</button>
+        <button class="va va-left" data-rate="again"><b>←</b>${esc(t('vocab.again'))}</button>
+        <button class="va va-down" data-rate="delete"><b>↓</b>${esc(t('vocab.delete'))}</button>
+        <button class="va va-up" data-rate="master"><b>↑</b>${esc(t('vocab.master'))}</button>
+        <button class="va va-right" data-rate="know"><b>→</b>${esc(t('vocab.know'))}</button>
       </div>`;
     root.innerHTML = h;
-    on('vFilterBtn', openSettings);
+    wireFilterBar();
     on('vUndo', undo);
     root.querySelectorAll('[data-rate]').forEach((b) => b.addEventListener('click', () => fling({ again: 'left', know: 'right', master: 'up', delete: 'down' }[b.dataset.rate])));
     const el = $('#vcard');
@@ -444,7 +476,7 @@
     if (q) {
       const core = (s) => A.strip(s.toLowerCase()).replace(/^(el\/la|los\/las|el|la|los|las)\s+/, '');
       const score = (w) => {
-        const e = core(w.es), d = A.strip(w.de.toLowerCase()).replace(/^(der|die|das)\s+/, '');
+        const e = core(w.es), d = A.strip(tr(w).toLowerCase()).replace(/^(der|die|das|the|a|an|to)\s+/, '');
         if (e === q || d === q) return 0;
         if (e.startsWith(q) || d.startsWith(q)) return 1;
         if (e.includes(q) || d.includes(q)) return 2;
@@ -452,31 +484,31 @@
       };
       list = list.map((w) => [score(w), w]).filter(([sc]) => sc < 9).sort((a, b) => a[0] - b[0]).map(([, w]) => w);
     }
-    let h = `<button class="vfilter" id="vFilterBtn">${esc(filterSummary())} <span>Ändern</span></button>
-      <input class="search" id="vSearch" type="search" placeholder="Suchen (spanisch oder deutsch)" value="${esc(listQ)}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
-      <div class="chips scroll" id="vStatus">${[['all', 'Alle'], ['new', 'Neu'], ['learning', 'Lernen'], ['known', 'Gelernt'], ['mastered', 'Sehr gut'], ['deleted', 'Gelöscht']]
-        .map(([v, l]) => `<button class="chip ${listStatus === v ? 'on' : ''}" data-status="${v}">${l} <span class="cnt">${v === 'all' ? all.length - counts.deleted : counts[v]}</span></button>`).join('')}</div>
+    let h = `${filterBar()}
+      <input class="search" id="vSearch" type="search" placeholder="${esc(t('vocab.search'))}" value="${esc(listQ)}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
+      <div class="chips scroll" id="vStatus">${[['all', t('common.all')], ['new', STATUS.new], ['learning', STATUS.learning], ['known', STATUS.known], ['mastered', t('status.masteredShort')], ['deleted', STATUS.deleted]]
+        .map(([v, l]) => `<button class="chip ${listStatus === v ? 'on' : ''}" data-status="${v}">${esc(l)} <span class="cnt">${v === 'all' ? all.length - counts.deleted : counts[v]}</span></button>`).join('')}</div>
       <div class="vlist-actions">
-        <button class="btn small" id="vAdd">＋ Eigenes Wort</button>
-        ${counts.new && (listStatus === 'all' || listStatus === 'new') && !q ? `<button class="btn small ghost" id="vBulk">Alle ${counts.new} neuen als „sehr gut“</button>` : ''}
+        <button class="btn small" id="vAdd">${esc(t('vocab.addWord'))}</button>
+        ${counts.new && (listStatus === 'all' || listStatus === 'new') && !q ? `<button class="btn small ghost" id="vBulk">${esc(t('vocab.bulk', { n: counts.new }))}</button>` : ''}
       </div>`;
     h += '<ul class="verb-list vlist">';
     list.slice(0, listLimit).forEach((w) => {
       const it = items[w.id], s = statusOf(it);
-      const when = it && !it.del ? (s === 'learning' ? 'gleich' : A.inTime(it.due).replace(/^in /, '')) : '';
-      h += `<li data-id="${esc(w.id)}"><div class="main"><div class="inf">${articleHtml(w.es)}</div><div class="de">${esc(w.de)}</div></div>
+      const when = it && !it.del ? (s === 'learning' ? t('time.soon') : A.inTime(it.due).replace(/^in /, '')) : '';
+      h += `<li data-id="${esc(w.id)}"><span class="vicon">${w.icon ? esc(w.icon) : ''}</span><div class="main"><div class="inf">${articleHtml(w.es)}</div><div class="de">${esc(tr(w))}</div></div>
         <span class="vstatus s-${s}">${s === 'known' || s === 'mastered' ? esc(when) : esc(STATUS[s])}</span></li>`;
     });
-    if (!list.length) h += '<div class="empty">Keine Wörter gefunden.</div>';
+    if (!list.length) h += `<div class="empty">${esc(t('vocab.noWords'))}</div>`;
     h += '</ul>';
-    if (list.length > listLimit) h += `<button class="btn block" id="vMore">Weitere ${Math.min(200, list.length - listLimit)} anzeigen (${list.length - listLimit} übrig)</button>`;
+    if (list.length > listLimit) h += `<button class="btn block" id="vMore">${esc(t('vocab.showMore', { n: Math.min(200, list.length - listLimit), m: list.length - listLimit }))}</button>`;
     root.innerHTML = h;
-    on('vFilterBtn', openSettings);
+    wireFilterBar();
     on('vAdd', () => openEditor(null));
     on('vMore', () => { listLimit += 200; renderList(); });
     on('vBulk', () => {
       const ids = all.filter((w) => !items[w.id]).map((w) => w.id);
-      if (!confirm(`${ids.length} neue Wörter als „kann ich sehr gut“ markieren? Sie kommen dann erst in etwa 6 Monaten zur Wiederholung.`)) return;
+      if (!confirm(t('vocab.bulkConfirm', { n: ids.length }))) return;
       const now = Date.now();
       for (const id of ids) vs().items[id] = { r: 1, w: 0, f: now, sk: 1, iv: 180, due: dayAt(180), t: now };
       A.state.statsUpdated = now;
@@ -503,7 +535,7 @@
       bd.addEventListener('click', closeSheet);
     }
     const sh = $('#vsheet');
-    sh.innerHTML = `<div class="sheet-grip"></div><div class="sheet-head"><h2>${esc(title)}</h2><button class="btn primary small" id="vSheetDone">Fertig</button></div><div class="sheet-body">${bodyHtml}</div>`;
+    sh.innerHTML = `<div class="sheet-grip"></div><div class="sheet-head"><h2>${esc(title)}</h2><button class="btn primary small" id="vSheetDone">${esc(t('common.done'))}</button></div><div class="sheet-body">${bodyHtml}</div>`;
     sh.classList.remove('hidden'); bd.classList.remove('hidden');
     $('#vSheetDone').addEventListener('click', closeSheet);
     if (onReady) onReady(sh);
@@ -529,33 +561,34 @@
       const chips = (list, sel, key) => list.map(([v, l]) => `<button class="chip ${sel.includes(v) ? 'on' : ''}" data-${key}="${esc(v)}">${esc(l)}</button>`).join('');
       const seg = (opts, val, key) => opts.map(([v, l]) => `<button class="${val === v ? 'on' : ''}" data-${key}="${v}">${l}</button>`).join('');
       sh.querySelector('.sheet-body').innerHTML = `
-        <h3>Abfragerichtung</h3>
-        <div class="segmented">${seg([['es-de', 'ES → DE'], ['de-es', 'DE → ES'], ['mixed', 'Gemischt']], f.dir, 'dir')}</div>
-        <h3>Neue Wörter pro Tag</h3>
+        <h3>${esc(t('vocab.direction'))}</h3>
+        <div class="segmented">${seg([['es-de', t('vocab.dir.esde')], ['de-es', t('vocab.dir.dees')], ['mixed', t('vocab.dir.mixedSeg')]], f.dir, 'dir')}</div>
+        <h3>${esc(t('vocab.newPerDay'))}</h3>
         <div class="segmented">${seg([[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30'], [50, '50']], f.newPerDay, 'new')}</div>
-        <p class="hint">„Sehr gut“ und „Löschen“ bei neuen Wörtern zählen nicht mit – so kannst du Bekanntes schnell aussortieren.</p>
-        <h3>Wortarten <span class="quick"><button data-clear="pos">Alle</button></span></h3>
+        <p class="hint">${esc(t('vocab.newHint'))}</p>
+        <h3>${esc(t('vocab.pos'))} <span class="quick"><button data-clear="pos">${esc(t('common.all'))}</button></span></h3>
         <div class="chips wrap">${chips(POS_GROUPS.map(([v, l]) => [v, l]), f.pos, 'pos')}</div>
-        <h3>Niveau <span class="quick"><button data-clear="lvl">Alle</button></span></h3>
+        <h3>${esc(t('vocab.level'))} <span class="quick"><button data-clear="lvl">${esc(t('common.all'))}</button></span></h3>
         <div class="chips wrap">${chips(LEVELS.map((l) => [l, l]), f.lvl, 'lvl')}</div>
-        <h3>Themen <span class="quick"><button data-clear="topics">Alle</button></span></h3>
-        <div class="chips wrap">${chips(topics().map((t) => [t, t]), f.topics, 'topic')}</div>
-        <p class="hint">Nichts ausgewählt = alles. ${words().filter((w) => matches(w, f)).length} Wörter in deiner Auswahl.</p>
-        <h3>Aussprache</h3>
-        <div class="segmented">${seg([['off', 'Nur auf Tippen'], ['on', 'Automatisch']], f.autoSpeak ? 'on' : 'off', 'speak')}</div>
-        <h3>Lernstand</h3>
-        <button class="danger" id="vReset">Vokabel-Lernstand zurücksetzen</button>`;
+        <h3>${esc(t('vocab.topics'))} <span class="quick"><button data-clear="topics">${esc(t('common.all'))}</button></span></h3>
+        <div class="chips wrap">${chips(topics().map((tp) => [tp, topicName(tp)]), f.topics, 'topic')}</div>
+        <p class="hint">${esc(t('vocab.selection', { n: words().filter((w) => matches(w, f)).length }))}</p>
+        <h3>${esc(t('vocab.pronunciation'))}</h3>
+        <div class="segmented">${seg([['off', t('vocab.speakTap')], ['on', t('vocab.speakAuto')]], f.autoSpeak ? 'on' : 'off', 'speak')}</div>
+        <h3>${esc(t('vocab.progress'))}</h3>
+        <button class="danger" id="vReset">${esc(t('vocab.reset'))}</button>`;
       const body = sh.querySelector('.sheet-body');
       const tog = (arr, v) => { const i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); };
       body.querySelectorAll('[data-dir]').forEach((b) => b.onclick = () => { f.dir = b.dataset.dir; draw(sh); });
       body.querySelectorAll('[data-new]').forEach((b) => b.onclick = () => { f.newPerDay = +b.dataset.new; draw(sh); });
+      body.querySelectorAll('[data-pos],[data-lvl],[data-topic],[data-clear]').forEach((b) => b.addEventListener('click', () => { f.focusCat = null; }, true));
       body.querySelectorAll('[data-pos]').forEach((b) => b.onclick = () => { tog(f.pos, b.dataset.pos); draw(sh); });
       body.querySelectorAll('[data-lvl]').forEach((b) => b.onclick = () => { tog(f.lvl, b.dataset.lvl); draw(sh); });
       body.querySelectorAll('[data-topic]').forEach((b) => b.onclick = () => { tog(f.topics, b.dataset.topic); draw(sh); });
       body.querySelectorAll('[data-clear]').forEach((b) => b.onclick = () => { f[b.dataset.clear] = []; draw(sh); });
       body.querySelectorAll('[data-speak]').forEach((b) => b.onclick = () => { f.autoSpeak = b.dataset.speak === 'on'; draw(sh); });
       $('#vReset').onclick = () => {
-        if (!confirm('Gesamten Vokabel-Lernstand löschen (auf allen verbundenen Geräten)? Eigene Wörter bleiben erhalten.')) return;
+        if (!confirm(t('vocab.resetConfirm'))) return;
         const now = Date.now();
         A.state.vocabResetAt = now;
         vs().items = {};
@@ -565,7 +598,7 @@
         closeSheet();
       };
     };
-    sheet('Vokabeln', '', draw);
+    sheet(t('vocab.title'), '', draw);
   }
 
   // ——— Wort-Details ———
@@ -575,26 +608,26 @@
     const it = allItems()[id];
     const s = statusOf(it);
     const isVerb = w.pos === 'verb' && A.hasVerb(w.es);
-    const info = !it ? 'Noch nicht gelernt'
-      : s === 'deleted' ? 'Gelöscht – wird nicht abgefragt'
-      : s === 'learning' ? 'Wird gerade gelernt'
-      : `Nächste Wiederholung ${A.inTime(it.due)} · Abstand ${it.iv} Tage`;
+    const info = !it ? t('vocab.info.new')
+      : s === 'deleted' ? t('vocab.info.deleted')
+      : s === 'learning' ? t('vocab.info.learning')
+      : t('vocab.info.next', { when: A.inTime(it.due), n: it.iv });
     sheet(w.es, `
       <div class="vword">
-        <div class="vc-tags">${[POS[w.pos], w.g ? { m: 'maskulin', f: 'feminin', mf: 'maskulin/feminin' }[w.g] : '', w.custom ? '' : w.lvl, w.topic].filter(Boolean).map(esc).join(' · ')}</div>
-        <div class="vword-es">${articleHtml(w.es)} <button class="vc-speak" id="vwSpeak">🔊</button></div>
-        <div class="vword-de">${esc(w.de)}</div>
-        ${w.ex ? `<div class="vc-ex"><div>${esc(w.ex)}</div><div class="de">${esc(w.exDe || '')}</div></div>` : ''}
-        ${w.note ? `<div class="vc-note">💡 ${esc(w.note)}</div>` : ''}
-        <p class="hint">${esc(info)}${it && it.r + it.w ? ` · ${it.r || 0}× gewusst, ${it.w || 0}× nicht` : ''}</p>
-        ${isVerb ? '<button class="btn block" id="vwConj">Konjugation ansehen</button>' : ''}
+        <div class="vc-tags">${[POS[w.pos], w.g ? t('gender.' + w.g) : '', w.custom ? '' : w.lvl, topicName(w.topic)].filter(Boolean).map(esc).join(' · ')}</div>
+        <div class="vword-es">${w.icon ? `<span class="vword-icon">${esc(w.icon)}</span>` : ''}${articleHtml(w.es)} <button class="vc-speak" id="vwSpeak" aria-label="${esc(t('vocab.speak'))}">🔊</button></div>
+        <div class="vword-de">${esc(tr(w))}</div>
+        ${w.ex ? `<div class="vc-ex"><div>${esc(w.ex)}</div><div class="de">${esc(exTr(w))}</div></div>` : ''}
+        ${noteTr(w) ? `<div class="vc-note">💡 ${esc(noteTr(w))}</div>` : ''}
+        <p class="hint">${esc(info)}${it && it.r + it.w ? esc(t('vocab.info.counts', { r: it.r || 0, w: it.w || 0 })) : ''}</p>
+        ${isVerb ? `<button class="btn block" id="vwConj">${esc(t('vocab.viewConj'))}</button>` : ''}
         <div class="vword-actions">
-          <button class="btn" data-set="again">Neu lernen</button>
-          <button class="btn" data-set="know">Kann ich</button>
-          <button class="btn" data-set="master">Sehr gut</button>
-          ${s === 'deleted' ? '<button class="btn" data-set="restore">Wiederherstellen</button>' : '<button class="btn" data-set="delete">Löschen</button>'}
+          <button class="btn" data-set="again">${esc(t('vocab.relearn'))}</button>
+          <button class="btn" data-set="know">${esc(t('vocab.know'))}</button>
+          <button class="btn" data-set="master">${esc(t('vocab.master'))}</button>
+          ${s === 'deleted' ? `<button class="btn" data-set="restore">${esc(t('vocab.restore'))}</button>` : `<button class="btn" data-set="delete">${esc(t('vocab.delete'))}</button>`}
         </div>
-        ${w.custom ? `<div class="vword-actions"><button class="btn ghost" id="vwEdit">Bearbeiten</button><button class="btn ghost danger-text" id="vwRemove">Wort entfernen</button></div>` : ''}
+        ${w.custom ? `<div class="vword-actions"><button class="btn ghost" id="vwEdit">${esc(t('vocab.edit'))}</button><button class="btn ghost danger-text" id="vwRemove">${esc(t('vocab.remove'))}</button></div>` : ''}
       </div>`, (sh) => {
       onSheetClose = () => render();
       sh.querySelector('#vwSpeak').onclick = () => speak(w.es);
@@ -605,7 +638,7 @@
       if (ed) ed.onclick = () => { closeSheet(); openEditor(id.slice(2)); };
       const rm = sh.querySelector('#vwRemove');
       if (rm) rm.onclick = () => {
-        if (!confirm('Dieses eigene Wort endgültig entfernen?')) return;
+        if (!confirm(t('vocab.removeConfirm'))) return;
         vs().custom[id.slice(2)] = { del: true, t: Date.now() };
         A.state.statsUpdated = Date.now();
         invalidate(); built = false; A.save(); closeSheet();
@@ -635,29 +668,29 @@
   // ——— Eigene Wörter ———
   function openEditor(cid) {
     const w = cid ? allCustom()[cid] : null;
-    const opts = Object.entries(POS).map(([v, l]) => `<option value="${v}" ${w && w.pos === v ? 'selected' : ''}>${l}</option>`).join('');
+    const opts = Object.entries(POS).map(([v, l]) => `<option value="${v}" ${w && w.pos === v ? 'selected' : ''}>${esc(l)}</option>`).join('');
     const field = (id, label, val, ph) => `<label class="vfield"><span>${label}</span><input class="search" id="${id}" value="${esc(val || '')}" placeholder="${esc(ph || '')}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"></label>`;
-    sheet(cid ? 'Wort bearbeiten' : 'Eigenes Wort', `
-      ${field('cEs', 'Spanisch', w?.es, 'z. B. la playa')}
-      ${field('cDe', 'Deutsch', w?.de, 'z. B. der Strand')}
-      <label class="vfield"><span>Wortart</span><select class="search" id="cPos">${opts}</select></label>
-      <label class="vfield"><span>Genus (bei Nomen)</span><select class="search" id="cG">
-        <option value="">–</option><option value="m" ${w?.g === 'm' ? 'selected' : ''}>maskulin</option><option value="f" ${w?.g === 'f' ? 'selected' : ''}>feminin</option><option value="mf" ${w?.g === 'mf' ? 'selected' : ''}>beides</option></select></label>
-      ${field('cEx', 'Beispielsatz (optional)', w?.ex, 'z. B. Vamos a la playa.')}
-      ${field('cExDe', 'Übersetzung des Beispiels (optional)', w?.exDe, '')}
-      ${field('cNote', 'Notiz (optional)', w?.note, '')}
-      <button class="btn primary block" id="cSave">${cid ? 'Speichern' : 'Hinzufügen'}</button>
+    sheet(cid ? t('vocab.editTitle') : t('vocab.customTitle'), `
+      ${field('cEs', esc(t('vocab.f.es')), w?.es, t('vocab.f.esPh'))}
+      ${field('cDe', esc(t('vocab.f.native')), w?.de, t('vocab.f.nativePh'))}
+      <label class="vfield"><span>${esc(t('vocab.f.pos'))}</span><select class="search" id="cPos">${opts}</select></label>
+      <label class="vfield"><span>${esc(t('vocab.f.gender'))}</span><select class="search" id="cG">
+        <option value="">–</option><option value="m" ${w?.g === 'm' ? 'selected' : ''}>${esc(t('gender.m'))}</option><option value="f" ${w?.g === 'f' ? 'selected' : ''}>${esc(t('gender.f'))}</option><option value="mf" ${w?.g === 'mf' ? 'selected' : ''}>${esc(t('gender.both'))}</option></select></label>
+      ${field('cEx', esc(t('vocab.f.ex')), w?.ex, t('vocab.f.exPh'))}
+      ${field('cExDe', esc(t('vocab.f.exTr')), w?.exDe, '')}
+      ${field('cNote', esc(t('vocab.f.note')), w?.note, '')}
+      <button class="btn primary block" id="cSave">${esc(cid ? t('vocab.save') : t('vocab.add'))}</button>
       <p class="sync-err" id="cErr"></p>`, (sh) => {
       onSheetClose = () => render();
       if (!w) sh.querySelector('#cPos').value = 'noun';
       sh.querySelector('#cSave').onclick = () => {
         const v = (id) => sh.querySelector('#' + id).value.trim();
-        if (!v('cEs') || !v('cDe')) { sh.querySelector('#cErr').textContent = 'Bitte Spanisch und Deutsch ausfüllen.'; return; }
+        if (!v('cEs') || !v('cDe')) { sh.querySelector('#cErr').textContent = t('vocab.fillBoth'); return; }
         const norm = (s) => A.strip(s.toLowerCase()).replace(/^(el\/la|los\/las|el|la|los|las)\s+/, '').trim();
         const dup = words().find((x) => x.id !== 'c:' + cid && norm(x.es) === norm(v('cEs')));
         const err = sh.querySelector('#cErr');
         if (dup && err.dataset.warned !== '1') {
-          err.textContent = `„${dup.es}“ (${dup.de}) gibt es schon in der Liste. Nochmal tippen, um es trotzdem hinzuzufügen.`;
+          err.textContent = t('vocab.dup', { es: dup.es, tr: tr(dup) });
           err.dataset.warned = '1';
           return;
         }
@@ -670,8 +703,54 @@
         invalidate(); built = false;
         A.save();
         closeSheet();
-        if (!cid) toast('Wort hinzugefügt – es kommt beim Lernen als neues Wort');
+        if (!cid) toast(t('vocab.added'));
       };
+    });
+  }
+
+  // ═════════════════ KATEGORIEN ═════════════════
+  function renderCats() {
+    const root = $('#vocabBody');
+    const items = allItems(), now = Date.now();
+    const stat = {};
+    for (const w of words()) {
+      const id = w.custom ? CUSTOM_CAT : w.cat;
+      if (!id) continue;
+      const c = stat[id] || (stat[id] = { n: 0, done: 0, due: 0, fresh: 0 });
+      const it = items[w.id], st = statusOf(it);
+      if (st === 'deleted') continue;
+      c.n++;
+      if (st === 'known' || st === 'mastered') c.done++;
+      if (st === 'new') c.fresh++;
+      if (it && !it.del && it.due <= now) c.due++;
+    }
+    let h = `<p class="hint">${esc(t('vocab.catsHint'))}</p>`, topic = null;
+    for (const c of cats()) {
+      const s = stat[c.id];
+      if (!s || !s.n) continue;
+      if (c.topic !== topic) {
+        if (topic !== null) h += '</div>';
+        topic = c.topic;
+        h += `<div class="gcat">${esc(topicName(topic))}</div><div class="vcats">`;
+      }
+      const p = Math.round((s.done / s.n) * 100);
+      h += `<button class="vcat" data-cat="${esc(c.id)}">
+        <span class="vcat-icon">${esc(c.icon || '📚')}</span>
+        <span class="vcat-name">${esc(catName(c))}</span>
+        <span class="vcat-meta">${esc(t('vocab.catWords', { n: s.n }))}${s.due ? ` · <b>${esc(t('vocab.catDue', { n: s.due }))}</b>` : ''}</span>
+        <span class="bar"><i style="width:${p}%"></i></span>
+      </button>`;
+    }
+    if (topic !== null) h += '</div>';
+    if (topic === null) h += `<div class="empty">${esc(t('vocab.noWords'))}</div>`;
+    root.innerHTML = h;
+    root.querySelectorAll('[data-cat]').forEach((b) => b.onclick = () => {
+      VS().focusCat = b.dataset.cat;
+      built = false; extraNew = 0; listLimit = 200;
+      mode = 'learn';
+      A.save();
+      render();
+      window.scrollTo(0, 0);
     });
   }
 
@@ -680,13 +759,13 @@
 
   function renderSeg() {
     const seg = $('#vocabSeg');
-    seg.innerHTML = [['learn', 'Lernen'], ['list', 'Wörterliste']].map(([v, l]) => `<button class="${mode === v ? 'on' : ''}" data-mode="${v}">${l}</button>`).join('');
+    seg.innerHTML = [['learn', t('vocab.learn')], ['cats', t('vocab.cats')], ['list', t('vocab.list')]].map(([v, l]) => `<button class="${mode === v ? 'on' : ''}" data-mode="${v}">${esc(l)}</button>`).join('');
     seg.querySelectorAll('button').forEach((b) => b.onclick = () => { mode = b.dataset.mode; render(); window.scrollTo(0, 0); });
   }
   function render() {
     renderSeg();
     $('#vocabScore').innerHTML = A.goalHtml();
-    if (mode === 'learn') renderLearn(); else renderList();
+    if (mode === 'learn') renderLearn(); else if (mode === 'cats') renderCats(); else renderList();
   }
 
   // Statistik-Abschnitt
@@ -701,13 +780,13 @@
       c[statusOf(it)]++;
       if (it && !it.del && it.due <= now) dueNow++;
     }
-    return `<div class="section-title">Vokabeln</div>
+    return `<div class="section-title">${esc(t('vocab.title'))}</div>
       <div class="stat-grid">
-        <div class="stat"><div class="v">${dueNow}</div><div class="l">jetzt fällig</div></div>
-        <div class="stat"><div class="v">${c.known + c.learning}</div><div class="l">in Wiederholung</div></div>
-        <div class="stat"><div class="v">${c.mastered}</div><div class="l">sehr gut</div></div>
+        <div class="stat"><div class="v">${dueNow}</div><div class="l">${esc(t('stats.dueNow'))}</div></div>
+        <div class="stat"><div class="v">${c.known + c.learning}</div><div class="l">${esc(t('stats.inReview'))}</div></div>
+        <div class="stat"><div class="v">${c.mastered}</div><div class="l">${esc(t('vocab.stats.mastered'))}</div></div>
       </div>
-      <p class="hint">${all.length} Wörter insgesamt · ${c.new} noch neu · ${c.deleted} gelöscht</p>`;
+      <p class="hint">${esc(t('vocab.stats.summary', { n: all.length, nw: c.new, del: c.deleted }))}</p>`;
   }
 
   window.Vocab = {

@@ -63,8 +63,8 @@
   "g": "m",
   "lvl": "A1",
   "topic": "Zeit & Kalender",
-  "ex": "El sábado duermo hasta tarde.",
-  "exDe": "Am Samstag schlafe ich lange.",
+  "ex": "El sábado vamos al mercado.",
+  "exDe": "Am Samstag gehen wir auf den Markt.",
   "id": "sabado.noun"
  },
  {
@@ -131,8 +131,8 @@
   "g": "m",
   "lvl": "A1",
   "topic": "Zeit & Kalender",
-  "ex": "¿Qué haces el fin de semana?",
-  "exDe": "Was machst du am Wochenende?",
+  "ex": "Este fin de semana vamos a la montaña.",
+  "exDe": "Dieses Wochenende fahren wir in die Berge.",
   "id": "fin-de-semana.noun"
  },
  {
@@ -473,16 +473,6 @@
   "id": "nunca.adv"
  },
  {
-  "es": "a veces",
-  "de": "manchmal",
-  "pos": "phrase",
-  "lvl": "A1",
-  "topic": "Zeit & Kalender",
-  "ex": "A veces trabajo los sábados.",
-  "exDe": "Manchmal arbeite ich samstags.",
-  "id": "a-veces.phrase"
- },
- {
   "es": "luego",
   "de": "später, dann",
   "pos": "adv",
@@ -760,8 +750,8 @@
   "pos": "num",
   "lvl": "A1",
   "topic": "Zahlen & Farben",
-  "ex": "Tengo un hermano y una hermana.",
-  "exDe": "Ich habe einen Bruder und eine Schwester.",
+  "ex": "—¿Cuántos hijos tenéis? —Solo uno.",
+  "exDe": "„Wie viele Kinder habt ihr?“ – „Nur eins.“",
   "note": "vor Nomen: un (m) / una (f)",
   "id": "uno.num"
  },
@@ -1203,7 +1193,7 @@
   "es": "noveno/a",
   "de": "neunte(r/s)",
   "pos": "adj",
-  "lvl": "B1",
+  "lvl": "A2",
   "topic": "Zahlen & Farben",
   "ex": "Es la novena edición del festival.",
   "exDe": "Es ist die neunte Ausgabe des Festivals.",
@@ -1320,7 +1310,7 @@
   "lvl": "A2",
   "topic": "Zahlen & Farben",
   "ex": "Tiene una mochila naranja.",
-  "exDe": "Sie hat einen orangen Rucksack.",
+  "exDe": "Sie hat einen orangefarbenen Rucksack.",
   "note": "meist unveränderlich; la naranja = die Orange",
   "id": "naranja.adj"
  },
@@ -1679,7 +1669,7 @@
  },
  {
   "es": "el trabajador / la trabajadora",
-  "de": "der Arbeiter / die Arbeiterin, der Arbeitnehmer / die Arbeitnehmerin",
+  "de": "der Arbeiter / die Arbeiterin",
   "pos": "noun",
   "g": "mf",
   "lvl": "A2",
@@ -1796,8 +1786,8 @@
   "g": "f",
   "lvl": "A1",
   "topic": "Schule & Studium",
-  "ex": "Estudio Medicina en la universidad.",
-  "exDe": "Ich studiere Medizin an der Uni.",
+  "ex": "Mi hermano estudia en la Universidad de Salamanca.",
+  "exDe": "Mein Bruder studiert an der Universität Salamanca.",
   "id": "universidad.noun"
  },
  {
@@ -2632,17 +2622,6 @@
   "id": "pagina-web.noun"
  },
  {
-  "es": "la red social",
-  "de": "das soziale Netzwerk",
-  "pos": "noun",
-  "g": "f",
-  "lvl": "A2",
-  "topic": "Medien & Technik",
-  "ex": "Uso poco las redes sociales.",
-  "exDe": "Ich nutze soziale Netzwerke wenig.",
-  "id": "red-social.noun"
- },
- {
   "es": "la aplicación",
   "de": "die App",
   "pos": "noun",
@@ -2661,8 +2640,8 @@
   "g": "f",
   "lvl": "A2",
   "topic": "Medien & Technik",
-  "ex": "He olvidado mi contraseña.",
-  "exDe": "Ich habe mein Passwort vergessen.",
+  "ex": "La contraseña debe tener al menos ocho caracteres.",
+  "exDe": "Das Passwort muss mindestens acht Zeichen haben.",
   "id": "contrasena.noun"
  },
  {

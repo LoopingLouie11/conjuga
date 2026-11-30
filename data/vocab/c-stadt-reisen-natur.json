@@ -390,8 +390,8 @@
   "g": "m",
   "lvl": "B1",
   "topic": "Stadt & Verkehr",
-  "ex": "Hay un accidente en el cruce.",
-  "exDe": "An der Kreuzung gibt es einen Unfall.",
+  "ex": "Ha habido un accidente en el cruce.",
+  "exDe": "An der Kreuzung ist ein Unfall passiert.",
   "id": "cruce.noun"
  },
  {
@@ -937,12 +937,12 @@
  },
  {
   "es": "con desayuno incluido",
-  "de": "mit Frühstück",
+  "de": "inklusive Frühstück",
   "pos": "phrase",
   "lvl": "A2",
   "topic": "Reisen",
-  "ex": "La habitación es con desayuno incluido.",
-  "exDe": "Das Zimmer ist mit Frühstück.",
+  "ex": "¿El precio de la habitación es con desayuno incluido?",
+  "exDe": "Ist der Zimmerpreis inklusive Frühstück?",
   "id": "con-desayuno-incluido.phrase"
  },
  {
@@ -1418,6 +1418,7 @@
   "topic": "Natur & Wetter",
   "ex": "Hoy está nublado.",
   "exDe": "Heute ist es bewölkt.",
+  "note": "Adjektiv: nublado/a = bewölkt (el cielo está nublado)",
   "id": "esta-nublado.phrase"
  },
  {
@@ -1504,8 +1505,9 @@
   "g": "m",
   "lvl": "A1",
   "topic": "Natur & Wetter",
-  "ex": "En invierno hace mucho frío.",
-  "exDe": "Im Winter ist es sehr kalt.",
+  "ex": "No soporto el frío.",
+  "exDe": "Ich kann die Kälte nicht ertragen.",
+  "note": "Wetter: hace frío = es ist kalt",
   "id": "frio.noun"
  },
  {
@@ -1670,18 +1672,8 @@
   "lvl": "A2",
   "topic": "Natur & Wetter",
   "ex": "Mañana será un día soleado.",
-  "exDe": "Morgen wird ein sonniger Tag.",
+  "exDe": "Morgen wird es ein sonniger Tag.",
   "id": "soleado-a.adj"
- },
- {
-  "es": "nublado/a",
-  "de": "bewölkt",
-  "pos": "adj",
-  "lvl": "A2",
-  "topic": "Natur & Wetter",
-  "ex": "El cielo está nublado.",
-  "exDe": "Der Himmel ist bewölkt.",
-  "id": "nublado-a.adj"
  },
  {
   "es": "lluvioso/a",
@@ -1985,7 +1977,7 @@
   "lvl": "B1",
   "topic": "Natur & Wetter",
   "ex": "Después de la lluvia salió un arcoíris.",
-  "exDe": "Nach dem Regen kam ein Regenbogen heraus.",
+  "exDe": "Nach dem Regen erschien ein Regenbogen.",
   "id": "arcoiris.noun"
  },
  {
@@ -2499,7 +2491,7 @@
   "lvl": "B1",
   "topic": "Tiere",
   "ex": "Un zorro entró en la granja.",
-  "exDe": "Ein Fuchs ist in den Bauernhof eingedrungen.",
+  "exDe": "Ein Fuchs ist auf den Bauernhof gekommen.",
   "id": "zorro.noun"
  },
  {
@@ -2676,8 +2668,8 @@
   "pos": "phrase",
   "lvl": "A1",
   "topic": "Länder & Orte",
-  "ex": "¿De dónde eres? – Soy de Austria.",
-  "exDe": "Woher kommst du? – Ich komme aus Österreich.",
+  "ex": "—¿De dónde eres? —Soy de Austria.",
+  "exDe": "„Woher kommst du?“ – „Ich komme aus Österreich.“",
   "note": "Formell: ¿De dónde es usted?",
   "id": "de-donde-eres.phrase"
  },
@@ -2897,7 +2889,7 @@
   "lvl": "A1",
   "topic": "Länder & Orte",
   "ex": "Me encanta la comida francesa.",
-  "exDe": "Ich liebe das französische Essen.",
+  "exDe": "Ich liebe die französische Küche.",
   "id": "frances-francesa.adj"
  },
  {
@@ -2928,7 +2920,7 @@
   "lvl": "A1",
   "topic": "Länder & Orte",
   "ex": "La comida mexicana es picante.",
-  "exDe": "Das mexikanische Essen ist scharf.",
+  "exDe": "Mexikanisches Essen ist scharf.",
   "id": "mexicano-a.adj"
  },
  {
@@ -3194,7 +3186,7 @@
   "lvl": "A2",
   "topic": "Länder & Orte",
   "ex": "La carne argentina es muy buena.",
-  "exDe": "Das argentinische Fleisch ist sehr gut.",
+  "exDe": "Argentinisches Fleisch ist sehr gut.",
   "id": "argentino-a.adj"
  },
  {
@@ -3263,8 +3255,8 @@
   "pos": "adj",
   "lvl": "A2",
   "topic": "Länder & Orte",
-  "ex": "España es miembro de la Unión Europea.",
-  "exDe": "Spanien ist Mitglied der Europäischen Union.",
+  "ex": "Tengo muchos amigos europeos.",
+  "exDe": "Ich habe viele europäische Freunde.",
   "id": "europeo-a.adj"
  },
  {
@@ -3334,15 +3326,14 @@
   "id": "comunidad-autonoma.noun"
  },
  {
-  "es": "el habitante",
-  "de": "der Einwohner",
+  "es": "el/la habitante",
+  "de": "der Einwohner, die Einwohnerin",
   "pos": "noun",
-  "g": "m",
+  "g": "mf",
   "lvl": "B1",
   "topic": "Länder & Orte",
   "ex": "Madrid tiene más de tres millones de habitantes.",
   "exDe": "Madrid hat mehr als drei Millionen Einwohner.",
-  "note": "Weiblich: la habitante",
   "id": "habitante.noun"
  },
  {

@@ -286,6 +286,7 @@ main {
 .group-tag::before { content: '◆ '; color: var(--accent); font-size: 10px; vertical-align: 1px; }
 
 /* ——— Sync ——— */
+.lang-card { padding: 12px; }
 .sync-card { padding: 16px; font-size: 15px; line-height: 1.45; }
 .sync-card p { margin: 0 0 8px; }
 .sync-card a { color: var(--accent); font-weight: 600; }
@@ -414,3 +415,22 @@ main {
 .vfield { display: block; margin: 10px 0; }
 .vfield span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
 select.search { appearance: none; -webkit-appearance: none; }
+
+/* ——— Vokabeln: Icons & Kategorien ——— */
+.vc-icon { font-size: 54px; line-height: 1; margin-bottom: 10px; }
+.vicon { width: 28px; flex: none; font-size: 22px; text-align: center; }
+.vword-icon { font-size: 34px; margin-right: 4px; }
+.vcats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.vcat {
+  border: 0; background: var(--surface); border-radius: 14px; padding: 12px; text-align: left;
+  display: flex; flex-direction: column; gap: 4px; min-height: 112px;
+}
+.vcat:active { transform: scale(.98); }
+.vcat-icon { font-size: 26px; line-height: 1.1; }
+.vcat-name { font-size: 15px; font-weight: 600; line-height: 1.25; }
+.vcat-meta { font-size: 12px; color: var(--muted); margin-top: auto; }
+.vcat-meta b { color: var(--accent); font-weight: 600; }
+.vcat .bar { height: 5px; border-radius: 3px; background: var(--surface-2); overflow: hidden; display: block; }
+.vcat .bar i { display: block; height: 100%; background: var(--ok); }
+#view-vocab .focus-banner { margin-bottom: 10px; }
+.vcard.dir-native:not(.flipped) .vc-speak { visibility: hidden; } /* würde sonst die Lösung vorsprechen */

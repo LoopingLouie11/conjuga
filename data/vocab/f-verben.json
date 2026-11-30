@@ -38,8 +38,8 @@
   "pos": "verb",
   "lvl": "A1",
   "topic": "Verben",
-  "ex": "Hay mucha gente en la plaza.",
-  "exDe": "Auf dem Platz sind viele Leute.",
+  "ex": "¿Hay un supermercado por aquí?",
+  "exDe": "Gibt es hier in der Nähe einen Supermarkt?",
   "note": "hay = es gibt; Hilfsverb im Perfekt: he comido",
   "id": "haber.verb"
  },
@@ -543,8 +543,8 @@
   "pos": "verb",
   "lvl": "A1",
   "topic": "Verben",
-  "ex": "No entiendo esta palabra.",
-  "exDe": "Ich verstehe dieses Wort nicht.",
+  "ex": "¿Entiendes lo que dice el profesor?",
+  "exDe": "Verstehst du, was der Lehrer sagt?",
   "id": "entender.verb"
  },
  {
@@ -584,8 +584,8 @@
   "pos": "verb",
   "lvl": "A2",
   "topic": "Verben",
-  "ex": "Lo siento mucho.",
-  "exDe": "Es tut mir sehr leid.",
+  "ex": "Siento mucho llegar tarde.",
+  "exDe": "Es tut mir sehr leid, dass ich zu spät komme.",
   "note": "lo siento = es tut mir leid; sentirse = sich fühlen",
   "id": "sentir.verb"
  },
@@ -747,7 +747,7 @@
   "topic": "Verben",
   "ex": "Hoy almorzamos en un bar del centro.",
   "exDe": "Heute essen wir in einer Bar im Zentrum zu Mittag.",
-  "note": "in Spanien meist comer für das Mittagessen",
+  "note": "in Spanien oft = Imbiss am Vormittag; Mittagessen meist: comer",
   "id": "almorzar.verb"
  },
  {
@@ -886,8 +886,8 @@
   "pos": "verb",
   "lvl": "A2",
   "topic": "Verben",
-  "ex": "¿Puede repetir, por favor?",
-  "exDe": "Können Sie das bitte wiederholen?",
+  "ex": "El profesor repite la pregunta.",
+  "exDe": "Der Lehrer wiederholt die Frage.",
   "id": "repetir.verb"
  },
  {
@@ -918,7 +918,7 @@
   "lvl": "B1",
   "topic": "Verben",
   "ex": "Siempre viste de negro.",
-  "exDe": "Er kleidet sich immer schwarz.",
+  "exDe": "Er trägt immer Schwarz.",
   "note": "vestirse = sich anziehen",
   "id": "vestir.verb"
  },
@@ -1462,7 +1462,7 @@
   "es": "creer",
   "de": "glauben",
   "pos": "verb",
-  "lvl": "A2",
+  "lvl": "A1",
   "topic": "Verben",
   "ex": "Creo que tienes razón.",
   "exDe": "Ich glaube, du hast recht.",
@@ -1742,8 +1742,8 @@
   "pos": "verb",
   "lvl": "A1",
   "topic": "Verben",
-  "ex": "¿Qué te pasa?",
-  "exDe": "Was ist los mit dir?",
+  "ex": "Pasamos las vacaciones en la costa.",
+  "exDe": "Wir verbringen den Urlaub an der Küste.",
   "note": "pasar las vacaciones = den Urlaub verbringen; ¿qué pasa? = was ist los?",
   "id": "pasar.verb"
  },
@@ -2582,8 +2582,8 @@
   "pos": "verb",
   "lvl": "A1",
   "topic": "Verben",
-  "ex": "¿Cómo te llamas?",
-  "exDe": "Wie heißt du?",
+  "ex": "¿Cómo se llama tu profesora?",
+  "exDe": "Wie heißt deine Lehrerin?",
   "note": "me llamo...",
   "id": "llamarse.verb"
  },
@@ -2748,8 +2748,8 @@
   "pos": "verb",
   "lvl": "A2",
   "topic": "Verben",
-  "ex": "No te preocupes, todo va bien.",
-  "exDe": "Mach dir keine Sorgen, alles läuft gut.",
+  "ex": "Mi madre se preocupa mucho por mí.",
+  "exDe": "Meine Mutter macht sich viele Sorgen um mich.",
   "note": "preocuparse por algo/alguien",
   "id": "preocuparse.verb"
  },

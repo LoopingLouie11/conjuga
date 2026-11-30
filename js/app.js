@@ -9,6 +9,17 @@
   const TENSE = Object.fromEntries(TENSES.map((t) => [t.id, t]));
   const isImp = (t) => t === 'imperativo' || t === 'imperativoNegativo';
 
+  // ——— Sprache ———
+  const I18N = window.I18N;
+  const t = I18N.t;
+  const EN = I18N.lang === 'en';
+  const GEN = () => (EN && window.GRAMMAR_EN) || null;
+  // Kurzbeschreibung einer Zeitform, Bedeutung eines Verbs, Texte einer Sonderfall-Gruppe (Fallback: Deutsch)
+  const tenseDesc = (tt) => (GEN() && GEN().tenses && GEN().tenses[tt.id]) || tt.de;
+  const meaning = (inf, c) => I18N.pick((c ? c.de : DB[inf] && DB[inf].de) || '', DB[inf] && DB[inf].en);
+  const groupText = (g, f) => (GEN() && GEN().groups && GEN().groups[g.id] && GEN().groups[g.id][f]) || g[f];
+  const tenseInfo = (id, f) => (GEN() && GEN().info && GEN().info[id] && GEN().info[id][f]) || Grammar.TENSE_INFO[id][f];
+
   // ——— Speicher ———
   const STORE_KEY = 'conjuga:v1';
   const defaults = {
@@ -117,7 +128,7 @@
     $('#view-' + view).classList.remove('hidden');
     $('#backBtn').classList.toggle('hidden', view !== 'detail');
     $('#settingsBtn').classList.toggle('hidden', view !== 'practice' && view !== 'vocab');
-    $('#title').textContent = { practice: 'Üben', verbs: 'Verben', detail: 'Konjugation', grammar: 'Grammatik', stats: 'Statistik', vocab: 'Vokabeln' }[view];
+    $('#title').textContent = t('view.' + view);
     window.scrollTo(0, 0);
   }
   function setTab(tab) {
@@ -170,19 +181,20 @@
     const days = Math.round((startOfDay(ts) - startOfDay()) / DAY);
     if (days <= 0) {
       const s = (ts - Date.now()) / 1000;
-      if (s < 90) return 'gleich';
-      if (s < 3600) return `in ${Math.round(s / 60)} Minuten`;
-      return `in ${Math.round(s / 3600)} Stunden`;
+      if (s < 90) return t('time.soon');
+      if (s < 3600) return t('time.inMinutes', { n: Math.round(s / 60) });
+      const h = Math.round(s / 3600);
+      return h === 1 ? t('time.inHour') : t('time.inHours', { n: h });
     }
-    if (days === 1) return 'morgen';
-    if (days < 60) return `in ${days} Tagen`;
-    return `in ${Math.round(days / 30)} Monaten`;
+    if (days === 1) return t('time.tomorrow');
+    if (days < 60) return t('time.inDays', { n: days });
+    return t('time.inMonths', { n: Math.round(days / 30) });
   }
   function ivLabel(iv) {
-    if (iv === 0) return 'gleich nochmal';
-    if (iv === 1) return 'morgen';
-    if (iv < 60) return `in ${iv} Tagen`;
-    return `in ${Math.round(iv / 30)} Monaten`;
+    if (iv === 0) return t('time.againSoon');
+    if (iv === 1) return t('time.tomorrow');
+    if (iv < 60) return t('time.inDays', { n: iv });
+    return t('time.inMonths', { n: Math.round(iv / 30) });
   }
 
   function srsState(verbs) {
@@ -230,12 +242,12 @@
   function renderSrsInfo(st) {
     const el = $('#srsInfo');
     if (S().practiceMode === 'free' || !st) { el.textContent = ''; return; }
-    el.textContent = `${st.due.length} fällig · ${st.newLeft} neue übrig heute`;
+    el.textContent = t('practice.srsInfo', { due: st.due.length, n: st.newLeft });
   }
   function renderPracticeSeg() {
     const seg = $('#practiceSeg');
     seg.innerHTML = '';
-    [['srs', 'Wiederholen'], ['free', 'Frei üben']].forEach(([v, l]) => {
+    [['srs', t('practice.srs')], ['free', t('practice.free')]].forEach(([v, l]) => {
       const b = document.createElement('button');
       b.textContent = l;
       b.className = (S().practiceMode === 'free' ? 'free' : 'srs') === v ? 'on' : '';
@@ -247,12 +259,12 @@
     current = null;
     $('#quiz').classList.add('done');
     $('#qBadge').classList.add('hidden');
-    $('#qTense').textContent = 'Wiederholen';
-    $('#qVerb').textContent = 'Alles erledigt 🎉';
-    $('#qDe').textContent = 'Für heute ist nichts mehr fällig.' + (st.nextDue < Infinity ? ` Nächste Wiederholung ${inTime(st.nextDue)}.` : '');
+    $('#qTense').textContent = t('practice.srs');
+    $('#qVerb').textContent = t('practice.allDone');
+    $('#qDe').textContent = t('practice.nothingDue') + (st.nextDue < Infinity ? t('practice.nextReview', { when: inTime(st.nextDue) }) : '');
     $('#qBody').innerHTML = `<div class="done-actions">
-      <button class="btn primary" id="moreNew">10 weitere neue Formen</button>
-      <button class="btn" id="goFree">Frei üben</button></div>`;
+      <button class="btn primary" id="moreNew">${esc(t('practice.moreNew'))}</button>
+      <button class="btn" id="goFree">${esc(t('practice.free'))}</button></div>`;
     $('#moreNew').addEventListener('click', () => { extraNew += 10; nextQuestion(); });
     $('#goFree').addEventListener('click', () => { S().practiceMode = 'free'; save(); renderPracticeSeg(); nextQuestion(); });
   }
@@ -267,8 +279,8 @@
     if (!verbs.length) {
       current = null;
       $('#qTense').textContent = '';
-      $('#qVerb').textContent = 'Keine Verben';
-      $('#qDe').textContent = 'Markiere Verben unter „Verben“ mit ☆ als Favorit oder wähle eine andere Verbauswahl.';
+      $('#qVerb').textContent = t('practice.noVerbs');
+      $('#qDe').textContent = t('practice.noVerbsHint');
       body.innerHTML = '';
       $('#checkBtn').disabled = true;
       return;
@@ -284,7 +296,7 @@
       current = { verb: q.verb, tense: q.tense, persons: [q.person], answered: false, single: true, kind: q.kind };
       lastKey = q.key;
       const badge = $('#qBadge');
-      badge.textContent = { new: 'Neu', review: 'Wiederholung', again: 'Nochmal' }[q.kind];
+      badge.textContent = t('practice.badge.' + q.kind);
       badge.className = 'qbadge ' + q.kind;
       return renderQuestion();
     }
@@ -316,20 +328,20 @@
   function renderQuestion() {
     const { verb, tense, persons } = current;
     const c = conj(verb);
-    const t = TENSE[tense];
-    $('#qTense').innerHTML = `${esc(t.name)}<small>${esc(t.de)}</small>`;
+    const tt = TENSE[tense];
+    $('#qTense').innerHTML = `${esc(tt.name)}<small>${esc(tenseDesc(tt))}</small>`;
     $('#qVerb').textContent = verb;
-    $('#qDe').textContent = c.de || '';
+    $('#qDe').textContent = meaning(verb, c);
     const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
-    const placeholder = tense === 'imperativoNegativo' ? 'no …' : c.reflexive && !isImp(tense) ? 'me / te / se …' : 'Form eingeben';
+    const placeholder = tense === 'imperativoNegativo' ? 'no …' : c.reflexive && !isImp(tense) ? 'me / te / se …' : t('practice.placeholder');
     const inputAttrs = `class="answer" type="text" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="es"`;
     let html = '';
     if (current.single) {
       html = `<div class="quiz-person"><b>${esc(labels[persons[0]])}</b></div>`;
-      if (c.reflexive) html += `<div class="refl-note">Reflexiv – Pronomen mitschreiben (z. B. „me levanto“, „levántate“)</div>`;
+      if (c.reflexive) html += `<div class="refl-note">${esc(t('practice.reflNote'))}</div>`;
       html += `<input ${inputAttrs} enterkeyhint="go" id="answer0" placeholder="${esc(placeholder)}">`;
     } else {
-      if (c.reflexive) html += `<div class="refl-note">Reflexiv – Pronomen mitschreiben</div>`;
+      if (c.reflexive) html += `<div class="refl-note">${esc(t('practice.reflNoteShort'))}</div>`;
       html += '<div class="table-quiz">';
       persons.forEach((p, i) => {
         const last = i === persons.length - 1;
@@ -339,7 +351,7 @@
       html += '</div>';
     }
     $('#qBody').innerHTML = html;
-    $('#checkBtn').textContent = 'Prüfen';
+    $('#checkBtn').textContent = t('practice.check');
     $('#revealBtn').classList.remove('hidden');
     const first = $('#answer0');
     first.focus({ preventScroll: true });
@@ -407,7 +419,7 @@
     g.textContent = `🎯 ${Math.min(today, goal)}/${goal}`;
     g.classList.toggle('reached', today >= goal);
     $('#scoreStreak').textContent = `🔥 ${dayStreak(days, goal)}`;
-    $('#scoreStreak').title = 'Lerntage in Folge mit erreichtem Tagesziel';
+    $('#scoreStreak').title = t('practice.streakTitle');
     const vsc = $('#vocabScore');
     if (vsc) vsc.innerHTML = goalHtml();
   }
@@ -430,14 +442,14 @@
       const goal = S().dailyGoal || 30;
       const before = (allStats().days || {})[dayKey()] || 0;
       const rec = record(verb, tense, p, correct);
-      if (before < goal && before + 1 >= goal) extra.push('<span class="ok">🎯 Tagesziel erreicht!</span>');
+      if (before < goal && before + 1 >= goal) extra.push(`<span class="ok">${esc(t('fb.goalReached'))}</span>`);
       if (current.single && S().practiceMode !== 'free' && rec.changed) {
-        extra.push(`<span class="next-review">Nächste Abfrage: ${ivLabel(rec.iv)}</span>`);
+        extra.push(`<span class="next-review">${esc(t('fb.nextReview', { when: ivLabel(rec.iv) }))}</span>`);
       }
       if (current.single) {
         if (r.res === 'ok') msgs.push(`<span class="ok">¡Correcto!</span>`);
-        else if (r.res === 'accent') msgs.push(`<span class="warn">${lenient ? 'Fast – ' : 'Akzent falsch: '}</span> richtig ist <span class="sol">${esc(r.expected)}</span>`);
-        else msgs.push(`<span class="bad">${reveal ? 'Lösung:' : 'Leider falsch.'}</span> Richtig: <span class="sol">${esc(r.expected)}</span>`);
+        else if (r.res === 'accent') msgs.push(`<span class="warn">${esc(lenient ? t('fb.almost') : t('fb.accentWrong'))}</span> ${esc(t('fb.correctIs'))} <span class="sol">${esc(r.expected)}</span>`);
+        else msgs.push(`<span class="bad">${esc(reveal ? t('fb.solution') : t('fb.wrong'))}</span> ${esc(t('fb.correct'))} <span class="sol">${esc(r.expected)}</span>`);
       } else if (r.res !== 'ok') {
         const sol = $('#sol' + i);
         sol.textContent = r.expected;
@@ -446,11 +458,11 @@
     });
     if (!current.single) {
       const n = persons.filter((p, i) => $('#answer' + i).classList.contains('ok') || ($('#answer' + i).classList.contains('warn'))).length;
-      msgs.push(allOk ? `<span class="ok">¡Perfecto! Alle ${n} richtig.</span>` : `<span class="${n ? 'warn' : 'bad'}">${n} von ${persons.length} richtig</span>`);
+      msgs.push(allOk ? `<span class="ok">${esc(t('fb.perfect', { n }))}</span>` : `<span class="${n ? 'warn' : 'bad'}">${esc(t('fb.nOfM', { n, m: persons.length }))}</span>`);
     }
     fb.innerHTML = msgs.concat(extra).join('<br>');
     if (S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
-    $('#checkBtn').textContent = 'Weiter';
+    $('#checkBtn').textContent = t('practice.next');
     $('#revealBtn').classList.add('hidden');
   }
 
@@ -490,7 +502,7 @@
     const f = S().focusVerb;
     const vs = S().verbSet || '';
     const grp = vs.startsWith('group:') && GROUP[vs.slice(6)];
-    const label = f || (grp ? grp.name : null);
+    const label = f || (grp ? groupText(grp, 'name') : null);
     $('#focusBanner').classList.toggle('hidden', !label);
     if (label) $('#focusVerbName').textContent = label;
   }
@@ -518,7 +530,7 @@
       el.appendChild(b);
     });
   }
-  const BASE_SETS = [['all', 'Alle'], ['irregular', 'Unregelmäßig'], ['regular', 'Regelmäßig'], ['reflexive', 'Reflexiv'], ['favorites', '★ Favoriten']];
+  const BASE_SETS = ['all', 'irregular', 'regular', 'reflexive', 'favorites'].map((v) => [v, t('set.' + v)]);
   function toggleIn(arr, v) {
     const i = arr.indexOf(v);
     if (i >= 0) { if (arr.length > 1) arr.splice(i, 1); } else arr.push(v);
@@ -529,9 +541,9 @@
     tc.innerHTML = '';
     let mood = '';
     let wrap;
-    TENSES.forEach((t) => {
-      if (t.mood !== mood) {
-        mood = t.mood;
+    TENSES.forEach((tn) => {
+      if (tn.mood !== mood) {
+        mood = tn.mood;
         const g = document.createElement('div');
         g.className = 'tense-group';
         g.textContent = mood;
@@ -540,9 +552,9 @@
         wrap.className = 'chips wrap';
         tc.appendChild(wrap);
       }
-      let label = t.name.replace('Pretérito ', '').replace(' de subjuntivo', '').replace('Imperativo ', '');
+      let label = tn.name.replace('Pretérito ', '').replace(' de subjuntivo', '').replace('Imperativo ', '');
       label = label[0].toUpperCase() + label.slice(1);
-      wrap.appendChild(chip(label, s.tenses.includes(t.id), () => { toggleIn(s.tenses, t.id); renderSettings(); }));
+      wrap.appendChild(chip(label, s.tenses.includes(tn.id), () => { toggleIn(s.tenses, tn.id); renderSettings(); }));
     });
     const pc = $('#personChips');
     pc.innerHTML = '';
@@ -562,24 +574,24 @@
         cat = g.cat;
         const h = document.createElement('div');
         h.className = 'tense-group';
-        h.textContent = 'Sonderfälle · ' + cat;
+        h.textContent = t('settings.groupsPrefix') + ' · ' + groupText(g, 'cat');
         vc.appendChild(h);
         row = document.createElement('div');
         row.className = 'chips wrap';
         vc.appendChild(row);
       }
-      row.appendChild(chip(g.name, s.verbSet === 'group:' + g.id && !s.focusVerb, pickSet('group:' + g.id)));
+      row.appendChild(chip(groupText(g, 'name'), s.verbSet === 'group:' + g.id && !s.focusVerb, pickSet('group:' + g.id)));
     });
-    segmented($('#modeSeg'), [['single', 'Einzelform'], ['table', 'Ganze Tabelle']], s.mode, (v) => (s.mode = v));
+    segmented($('#modeSeg'), [['single', t('settings.single')], ['table', t('settings.table')]], s.mode, (v) => (s.mode = v));
     segmented($('#goalSeg'), [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], s.dailyGoal, (v) => (s.dailyGoal = v));
     segmented($('#newSeg'), [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], s.newPerDay, (v) => (s.newPerDay = v));
-    segmented($('#accentSeg'), [['lenient', 'Tolerant'], ['strict', 'Streng']], s.accents, (v) => (s.accents = v));
+    segmented($('#accentSeg'), [['lenient', t('settings.lenient')], ['strict', t('settings.strict')]], s.accents, (v) => (s.accents = v));
     save();
   }
   document.querySelector('.quick').addEventListener('click', (e) => {
     const p = e.target.dataset.preset;
     if (!p) return;
-    S().tenses = p === 'all' ? TENSES.map((t) => t.id) : ['presente', 'indefinido', 'imperfecto'];
+    S().tenses = p === 'all' ? TENSES.map((tn) => tn.id) : ['presente', 'indefinido', 'imperfecto'];
     renderSettings();
   });
   let settingsSnapshot = '';
@@ -605,7 +617,7 @@
   function renderVerbFilter() {
     const el = $('#verbFilter');
     el.innerHTML = '';
-    const opts = BASE_SETS.concat(Grammar.GROUPS.filter((g) => g.id !== 'reflexive').map((g) => ['group:' + g.id, g.name]));
+    const opts = BASE_SETS.concat(Grammar.GROUPS.filter((g) => g.id !== 'reflexive').map((g) => ['group:' + g.id, groupText(g, 'name')]));
     opts.forEach(([v, l]) => {
       el.appendChild(chip(l, verbFilter === v, () => { verbFilter = v; renderVerbFilter(); renderVerbList(); }));
     });
@@ -620,9 +632,9 @@
     if (q) {
       const starts = [], contains = [];
       list.forEach((v) => {
-        const inf = stripAccents(v), de = stripAccents((DB[v]?.de || '').toLowerCase());
+        const inf = stripAccents(v), de = stripAccents((DB[v]?.de || '').toLowerCase()), en = stripAccents((DB[v]?.en || '').toLowerCase());
         if (inf.startsWith(q)) starts.push(v);
-        else if (inf.includes(q) || de.includes(q)) contains.push(v);
+        else if (inf.includes(q) || de.includes(q) || en.includes(q)) contains.push(v);
       });
       list = starts.concat(contains);
     }
@@ -630,14 +642,14 @@
     let html = '';
     const raw = $('#search').value.trim().toLowerCase();
     if (raw && isInfinitive(raw) && !DB[raw]) {
-      html += `<li data-verb="${esc(raw)}"><div class="main"><div class="inf">${esc(raw)}</div><div class="de">Nicht in der Liste – nach den Regeln konjugieren</div></div><span>›</span></li>`;
+      html += `<li data-verb="${esc(raw)}"><div class="main"><div class="inf">${esc(raw)}</div><div class="de">${esc(t('verbs.notInList'))}</div></div><span>›</span></li>`;
     }
     list.forEach((v) => {
       const c = conj(v);
       const fav = state.favorites.includes(v);
-      html += `<li data-verb="${esc(v)}"><div class="main"><div class="inf">${esc(v)} ${fav ? '<span class="fav">★</span>' : ''}</div><div class="de">${esc(c.de || '')}</div></div>${c.irregular ? '<span class="badge irr">unregelm.</span>' : ''}</li>`;
+      html += `<li data-verb="${esc(v)}"><div class="main"><div class="inf">${esc(v)} ${fav ? '<span class="fav">★</span>' : ''}</div><div class="de">${esc(meaning(v, c))}</div></div>${c.irregular ? `<span class="badge irr">${esc(t('verbs.irrShort'))}</span>` : ''}</li>`;
     });
-    if (!html) html = `<div class="empty">${verbFilter === 'favorites' && !state.favorites.length ? 'Noch keine Favoriten. Öffne ein Verb und tippe auf ☆.' : 'Kein Verb gefunden.'}</div>`;
+    if (!html) html = `<div class="empty">${verbFilter === 'favorites' && !state.favorites.length ? esc(t('verbs.noFavorites')) : esc(t('verbs.notFound'))}</div>`;
     ul.innerHTML = html;
   }
   $('#search').addEventListener('input', renderVerbList);
@@ -657,27 +669,27 @@
     const reg = conjugate(inf, {}, { naive: true }); // reines Grundmuster zum Vergleich
     show('detail');
     $('#dInf').textContent = inf;
-    $('#dDe').textContent = c.de || '';
+    $('#dDe').textContent = meaning(inf, c);
     updateStar();
     $('#dMeta').innerHTML =
-      `<span>Partizip: <b class="${c.participio !== reg.participio ? 'irr' : ''}">${esc(c.participio)}</b></span>` +
-      `<span>Gerundium: <b class="${c.gerundio !== reg.gerundio ? 'irr' : ''}">${esc(c.gerundio)}</b></span>` +
-      (c.irregular ? '<span class="badge irr">unregelmäßig</span>' : '<span class="badge">regelmäßig</span>') +
-      groupsOfVerb(inf).filter((id) => !id.startsWith('reg-')).map((id) => `<button class="group-tag" data-group="${id}">${esc(GROUP[id].name)}</button>`).join('') +
-      (c.known ? '' : '<div class="unknown-note">Dieses Verb ist nicht in der Liste und wurde nach den Standardregeln konjugiert. Unregelmäßigkeiten können fehlen.</div>');
+      `<span>${esc(t('detail.participle'))} <b class="${c.participio !== reg.participio ? 'irr' : ''}">${esc(c.participio)}</b></span>` +
+      `<span>${esc(t('detail.gerund'))} <b class="${c.gerundio !== reg.gerundio ? 'irr' : ''}">${esc(c.gerundio)}</b></span>` +
+      (c.irregular ? `<span class="badge irr">${esc(t('detail.irregular'))}</span>` : `<span class="badge">${esc(t('detail.regular'))}</span>`) +
+      groupsOfVerb(inf).filter((id) => !id.startsWith('reg-')).map((id) => `<button class="group-tag" data-group="${id}">${esc(groupText(GROUP[id], 'name'))}</button>`).join('') +
+      (c.known ? '' : `<div class="unknown-note">${esc(t('detail.unknown'))}</div>`);
     let html = '';
     let mood = '';
-    TENSES.forEach((t) => {
-      if (t.mood !== mood) {
+    TENSES.forEach((tn) => {
+      if (tn.mood !== mood) {
         if (mood) html += '</div>';
-        mood = t.mood;
+        mood = tn.mood;
         html += `<div class="mood">${esc(mood)}</div><div class="tables">`;
       }
-      const labels = isImp(t.id) ? IMP_PERSONS : PERSONS;
-      html += `<div class="tense-card"><h4>${esc(t.name)}</h4><div class="sub">${esc(t.de)}</div><table>`;
-      c.tenses[t.id].forEach((f, i) => {
+      const labels = isImp(tn.id) ? IMP_PERSONS : PERSONS;
+      html += `<div class="tense-card"><h4>${esc(tn.name)}</h4><div class="sub">${esc(tenseDesc(tn))}</div><table>`;
+      c.tenses[tn.id].forEach((f, i) => {
         if (f == null) return;
-        const irr = f !== reg.tenses[t.id][i];
+        const irr = f !== reg.tenses[tn.id][i];
         html += `<tr><td class="p">${esc(labels[i])}</td><td class="${irr ? 'irr' : ''}">${esc(f)}</td></tr>`;
       });
       html += '</table></div>';
@@ -755,21 +767,22 @@
 
   function tensesHtml() {
     let h = '', mood = '';
-    TENSES.forEach((t) => {
-      const info = Grammar.TENSE_INFO[t.id];
-      if (t.mood !== mood) { mood = t.mood; h += `<div class="gcat">${esc(mood)}</div>`; }
-      const key = 't:' + t.id;
+    TENSES.forEach((tn) => {
+      const info = Grammar.TENSE_INFO[tn.id];
+      if (tn.mood !== mood) { mood = tn.mood; h += `<div class="gcat">${esc(mood)}</div>`; }
+      const key = 't:' + tn.id;
+      const notes = tenseInfo(tn.id, 'notes');
       h += `<details class="gcard" data-key="${key}" ${openCards.has(key) ? 'open' : ''}>
-        <summary><div><b>${esc(t.name)}</b><span class="sub">${esc(t.de)}</span></div></summary>
+        <summary><div><b>${esc(tn.name)}</b><span class="sub">${esc(tenseDesc(tn))}</span></div></summary>
         <div class="gbody">
-          <p><span class="label">Bildung:</span> ${info.form}</p>
-          ${endingsTable(t.id)}
-          <p><span class="label">Verwendung:</span> ${info.use}</p>
-          ${info.signal ? `<p><span class="label">Signalwörter:</span> <i>${info.signal}</i></p>` : ''}
+          <p><span class="label">${esc(t('grammar.form'))}</span> ${tenseInfo(tn.id, 'form')}</p>
+          ${endingsTable(tn.id)}
+          <p><span class="label">${esc(t('grammar.use'))}</span> ${tenseInfo(tn.id, 'use')}</p>
+          ${info.signal ? `<p><span class="label">${esc(t('grammar.signal'))}</span> <i>${info.signal}</i></p>` : ''}
           <ul class="ex">${info.examples.map((e) => `<li>${e}</li>`).join('')}</ul>
-          ${(info.notes || []).map((n) => `<div class="note">${n}</div>`).join('')}
-          ${info.groups.length ? `<div class="sub-title">Sonderfälle in dieser Zeit</div><div class="chips wrap">${info.groups.map((g) => `<button class="group-tag" data-group="${g}">${esc(GROUP[g].name)}</button>`).join('')}</div>` : ''}
-          <button class="btn primary block" data-practice-tense="${t.id}">Diese Zeit üben</button>
+          ${(notes ? [].concat(notes) : []).map((n) => `<div class="note">${n}</div>`).join('')}
+          ${info.groups.length ? `<div class="sub-title">${esc(t('grammar.groupsInTense'))}</div><div class="chips wrap">${info.groups.map((g) => `<button class="group-tag" data-group="${g}">${esc(groupText(GROUP[g], 'name'))}</button>`).join('')}</div>` : ''}
+          <button class="btn primary block" data-practice-tense="${tn.id}">${esc(t('grammar.practiceTense'))}</button>
         </div>
       </details>`;
     });
@@ -777,19 +790,19 @@
   }
 
   function groupsHtml() {
-    let h = '<p class="hint">Verben mit denselben Besonderheiten. Tippe auf ein Verb für die komplette Konjugation. <span class="irr">Rot</span> = weicht vom Grundmuster ab.</p>', cat = '';
+    let h = `<p class="hint">${t('grammar.groupsHint')}</p>`, cat = '';
     Grammar.GROUPS.forEach((g) => {
-      if (g.cat !== cat) { cat = g.cat; h += `<div class="gcat">${esc(cat)}</div>`; }
+      if (g.cat !== cat) { cat = g.cat; h += `<div class="gcat">${esc(groupText(g, 'cat'))}</div>`; }
       const key = 'g:' + g.id;
       const list = members(g.id);
       h += `<details class="gcard" id="group-${g.id}" data-key="${key}" ${openCards.has(key) ? 'open' : ''}>
-        <summary><div><b>${esc(g.name)}</b><span class="sub">${esc(g.short)} · ${list.length} Verben</span></div></summary>
+        <summary><div><b>${esc(groupText(g, 'name'))}</b><span class="sub">${esc(groupText(g, 'short'))} · ${esc(list.length === 1 ? t('grammar.verbCount1') : t('grammar.verbCount', { n: list.length }))}</span></div></summary>
         <div class="gbody">
-          <p>${g.desc}</p>
+          <p>${groupText(g, 'desc')}</p>
           <div class="ex-grid ${g.examples.length === 1 ? 'one' : ''}">${g.examples.map(([v, t]) => exampleCard(v, t)).join('')}</div>
-          <div class="sub-title">Alle Verben dieser Gruppe</div>
+          <div class="sub-title">${esc(t('grammar.allVerbs'))}</div>
           <div class="chips wrap">${list.map((v) => `<button class="chip small" data-verb="${esc(v)}">${esc(v)}${g.show ? ` <span>· ${esc(g.show(conj(v)))}</span>` : ''}</button>`).join('')}</div>
-          <button class="btn primary block" data-practice-group="${g.id}">Diese Gruppe üben</button>
+          <button class="btn primary block" data-practice-group="${g.id}">${esc(t('grammar.practiceGroup'))}</button>
         </div>
       </details>`;
     });
@@ -799,7 +812,7 @@
   function renderGrammar() {
     const seg = $('#grammarSeg');
     seg.innerHTML = '';
-    [['tenses', 'Zeitformen'], ['groups', 'Sonderfälle']].forEach(([v, l]) => {
+    [['tenses', t('grammar.tenses')], ['groups', t('grammar.groups')]].forEach(([v, l]) => {
       const b = document.createElement('button');
       b.textContent = l;
       b.className = v === grammarMode ? 'on' : '';
@@ -842,19 +855,19 @@
     const total = st.total.r + st.total.w;
     const pct = (r, w) => (r + w ? Math.round((r / (r + w)) * 100) : 0);
     let html = `<div class="stat-grid">
-      <div class="stat"><div class="v">${total}</div><div class="l">Antworten</div></div>
-      <div class="stat"><div class="v">${pct(st.total.r, st.total.w)}%</div><div class="l">richtig</div></div>
-      <div class="stat"><div class="v">${st.best || 0}</div><div class="l">beste Serie</div></div>
+      <div class="stat"><div class="v">${total}</div><div class="l">${esc(t('stats.answers'))}</div></div>
+      <div class="stat"><div class="v">${pct(st.total.r, st.total.w)}%</div><div class="l">${esc(t('stats.correct'))}</div></div>
+      <div class="stat"><div class="v">${st.best || 0}</div><div class="l">${esc(t('stats.best'))}</div></div>
     </div>`;
     html += srsStatsHtml(st);
     if (window.Vocab) html += window.Vocab.statsHtml();
-    const tenseRows = TENSES.filter((t) => st.byTense[t.id]);
+    const tenseRows = TENSES.filter((tn) => st.byTense[tn.id]);
     if (tenseRows.length) {
-      html += '<div class="section-title">Nach Zeitform</div><div class="bars">';
-      tenseRows.forEach((t) => {
-        const b = st.byTense[t.id];
+      html += `<div class="section-title">${esc(t('stats.byTense'))}</div><div class="bars">`;
+      tenseRows.forEach((tn) => {
+        const b = st.byTense[tn.id];
         const p = pct(b.r, b.w);
-        html += `<div class="bar-row"><span>${esc(t.name)}</span><span class="n">${p}% · ${b.r + b.w}</span><div class="bar"><i style="width:${p}%"></i></div></div>`;
+        html += `<div class="bar-row"><span>${esc(tn.name)}</span><span class="n">${p}% · ${b.r + b.w}</span><div class="bar"><i style="width:${p}%"></i></div></div>`;
       });
       html += '</div>';
     }
@@ -863,25 +876,32 @@
       .sort((a, b) => (b[1].last === false) - (a[1].last === false) || b[1].w - b[1].r - (a[1].w - a[1].r) || b[1].w - a[1].w)
       .slice(0, 20);
     if (mistakes.length) {
-      html += '<div class="section-title">Häufigste Fehler</div><ul class="mistakes">';
+      html += `<div class="section-title">${esc(t('stats.mistakes'))}</div><ul class="mistakes">`;
       mistakes.forEach(([k, it]) => {
-        const [v, t, p] = k.split('|');
+        const [v, tid, p] = k.split('|');
         const c = conj(v);
-        if (!c || !c.tenses[t]) return;
-        const labels = isImp(t) ? IMP_PERSONS : PERSONS;
-        html += `<li><div><b>${esc(c.tenses[t][p])}</b><div class="meta">${esc(v)} · ${esc(TENSE[t].name)} · ${esc(labels[p])}</div></div><span class="cnt">${it.w}✗ ${it.r}✓</span></li>`;
+        if (!c || !c.tenses[tid]) return;
+        const labels = isImp(tid) ? IMP_PERSONS : PERSONS;
+        html += `<li><div><b>${esc(c.tenses[tid][p])}</b><div class="meta">${esc(v)} · ${esc(TENSE[tid].name)} · ${esc(labels[p])}</div></div><span class="cnt">${it.w}✗ ${it.r}✓</span></li>`;
       });
       html += '</ul>';
     }
-    if (!total) html += '<div class="empty">Noch keine Daten – leg im Tab „Üben“ los!</div>';
-    html += '<div class="section-title">Sicherung & Synchronisierung</div><div class="card sync-card" id="syncCard"></div>';
-    if (total) html += '<button class="danger" id="resetStats">Statistik zurücksetzen</button>';
+    if (!total) html += `<div class="empty">${esc(t('stats.empty'))}</div>`;
+    html += `<div class="section-title">${esc(t('lang.title'))}</div><div class="card lang-card"><div class="segmented" id="langSeg">${
+      [['de', 'Deutsch'], ['en', 'English']].map(([v, l]) => `<button class="${I18N.lang === v ? 'on' : ''}" data-lang="${v}" lang="${v}">${l}</button>`).join('')}</div></div>`;
+    html += `<div class="section-title">${esc(t('stats.backup'))}</div><div class="card sync-card" id="syncCard"></div>`;
+    if (total) html += `<button class="danger" id="resetStats">${esc(t('stats.reset'))}</button>`;
     $('#view-stats').innerHTML = html;
+    $('#langSeg').querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.lang === I18N.lang) return;
+      I18N.setLang(b.dataset.lang);
+      location.reload();
+    }));
     renderSyncCard();
     const r = $('#resetStats');
     if (r) r.addEventListener('click', () => {
       const synced = !!Sync.load();
-      if (!confirm(synced ? 'Gesamte Statistik löschen – auf allen verbundenen Geräten?' : 'Gesamte Statistik löschen?')) return;
+      if (!confirm(synced ? t('stats.resetConfirmSync') : t('stats.resetConfirm'))) return;
       state.stats = structuredClone(defaults.stats);
       state.others = {};
       state.resetAt = Date.now();
@@ -912,26 +932,26 @@
       const d = Math.max(0, Math.floor((startOfDay(s.due) - today) / DAY));
       if (d < 7) fc[d]++;
     }
-    const wd = (i) => (i === 0 ? 'heute' : new Date(today + i * DAY + 12 * 3600e3).toLocaleDateString('de-DE', { weekday: 'short' }).replace('.', ''));
+    const wd = (i) => (i === 0 ? esc(t('time.today')) : new Date(today + i * DAY + 12 * 3600e3).toLocaleDateString(I18N.locale, { weekday: 'short' }).replace('.', ''));
     const goal = S().dailyGoal || 30;
     const days = st.days || {};
     const act = [];
     for (let i = 13; i >= 0; i--) {
       const ts = today - i * DAY + 12 * 3600e3;
       const v = days[dayKey(ts)] || 0;
-      act.push({ v, l: i === 0 ? '<em>heute</em>' : String(new Date(ts).getDate()), cls: v >= goal ? 'goal' : '' });
+      act.push({ v, l: i === 0 ? `<em>${esc(t('time.today'))}</em>` : String(new Date(ts).getDate()), cls: v >= goal ? 'goal' : '' });
     }
-    return `<div class="section-title">Wiederholen</div>
+    return `<div class="section-title">${esc(t('stats.review'))}</div>
       <div class="stat-grid">
-        <div class="stat"><div class="v">${dueNow}</div><div class="l">jetzt fällig</div></div>
-        <div class="stat"><div class="v">${learned}</div><div class="l">in Wiederholung</div></div>
-        <div class="stat"><div class="v">${solid}</div><div class="l">gefestigt</div></div>
+        <div class="stat"><div class="v">${dueNow}</div><div class="l">${esc(t('stats.dueNow'))}</div></div>
+        <div class="stat"><div class="v">${learned}</div><div class="l">${esc(t('stats.inReview'))}</div></div>
+        <div class="stat"><div class="v">${solid}</div><div class="l">${esc(t('stats.solid'))}</div></div>
       </div>
-      <div class="section-title">Fällig in den nächsten 7 Tagen</div>
+      <div class="section-title">${esc(t('stats.next7'))}</div>
       ${colChart(fc.map((v, i) => ({ v, l: wd(i) })))}
-      <div class="section-title">Antworten der letzten 14 Tage</div>
+      <div class="section-title">${esc(t('stats.last14'))}</div>
       ${colChart(act)}
-      <p class="hint">🔥 ${dayStreak(days, goal)} Tage in Folge · Grün = Tagesziel (${goal}) erreicht · „gefestigt“ = Abstand ≥ 3 Wochen</p>`;
+      <p class="hint">${esc(t('stats.srsHint', { n: dayStreak(days, goal), goal }))}</p>`;
   }
 
   // ═════════════════ SYNCHRONISIERUNG ═════════════════
@@ -970,7 +990,7 @@
 
   // Fremdes Dokument (Gist oder importierte Datei) übernehmen
   function applyDoc(doc) {
-    if (!doc || typeof doc !== 'object') throw new Error('Ungültige Datei');
+    if (!doc || typeof doc !== 'object') throw new Error(t('sync.invalidFile'));
     if ((doc.resetAt || 0) > state.resetAt) {
       state.resetAt = doc.resetAt;
       state.others = {};
@@ -1031,10 +1051,10 @@
 
   function ago(ts) {
     const s = Math.round((Date.now() - ts) / 1000);
-    if (s < 60) return 'gerade eben';
-    if (s < 3600) return `vor ${Math.round(s / 60)} Min.`;
-    if (s < 86400) return `vor ${Math.round(s / 3600)} Std.`;
-    return new Date(ts).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' });
+    if (s < 60) return t('time.justNow');
+    if (s < 3600) return t('time.minAgo', { n: Math.round(s / 60) });
+    if (s < 86400) return t('time.hAgo', { n: Math.round(s / 3600) });
+    return new Date(ts).toLocaleDateString(I18N.locale, { day: 'numeric', month: 'short', year: 'numeric' });
   }
 
   function renderSyncCard() {
@@ -1043,31 +1063,31 @@
     const cfg = Sync.load();
     let h = '';
     if (!cfg) {
-      h = `<p>Sichert deinen Lernstand automatisch in deinem GitHub-Konto und gleicht ihn zwischen deinen Geräten ab (z. B. iPhone und Mac).</p>
+      h = `<p>${esc(t('sync.intro'))}</p>
         <ol class="steps">
-          <li><a href="${TOKEN_URL}" target="_blank" rel="noopener">Token auf GitHub erstellen</a> – die Berechtigung „gist“ ist schon ausgewählt.</li>
-          <li>Bei <b>Expiration</b> „No expiration“ wählen, dann unten <b>Generate token</b>.</li>
-          <li>Token kopieren (beginnt mit <code>ghp_</code>) und hier einfügen:</li>
+          <li>${t('sync.step1', { url: TOKEN_URL })}</li>
+          <li>${t('sync.step2')}</li>
+          <li>${t('sync.step3')}</li>
         </ol>
         <input class="search" id="tokenInput" type="text" placeholder="ghp_…" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
-        <button class="btn primary block" id="syncConnect">Verbinden</button>
+        <button class="btn primary block" id="syncConnect">${esc(t('sync.connect'))}</button>
         <p class="sync-err" id="syncMsg"></p>`;
     } else {
       const devices = Object.values(state.others).filter((d) => d.updated >= state.resetAt);
-      h = `<p class="sync-ok">✓ Verbunden mit GitHub (${esc(cfg.login || '')})</p>
-        <p class="hint">${syncing ? 'Synchronisiere …' : cfg.lastSync ? 'Zuletzt synchronisiert: ' + ago(cfg.lastSync) : 'Noch nicht synchronisiert'}</p>
+      h = `<p class="sync-ok">${esc(t('sync.connected', { login: cfg.login || '' }))}</p>
+        <p class="hint">${esc(syncing ? t('sync.syncing') : cfg.lastSync ? t('sync.lastSync', { when: ago(cfg.lastSync) }) : t('sync.never'))}</p>
         ${cfg.error && !syncing ? `<p class="sync-err">⚠︎ ${esc(cfg.error)}</p>` : ''}
-        <div class="sub-title">Geräte</div>
-        <ul class="devices"><li><b>${esc(deviceName())}</b> <span>dieses Gerät</span></li>${devices.map((d) => `<li>${esc(d.name || 'Gerät')} <span>${d.updated ? ago(d.updated) : ''}</span></li>`).join('')}</ul>
+        <div class="sub-title">${esc(t('sync.devices'))}</div>
+        <ul class="devices"><li><b>${esc(deviceName())}</b> <span>${esc(t('sync.thisDevice'))}</span></li>${devices.map((d) => `<li>${esc(d.name || t('sync.device'))} <span>${d.updated ? ago(d.updated) : ''}</span></li>`).join('')}</ul>
         <div class="sync-actions">
-          <button class="btn" id="syncNowBtn" ${syncing ? 'disabled' : ''}>Jetzt synchronisieren</button>
-          <button class="btn ghost" id="syncDisconnect">Trennen</button>
+          <button class="btn" id="syncNowBtn" ${syncing ? 'disabled' : ''}>${esc(t('sync.now'))}</button>
+          <button class="btn ghost" id="syncDisconnect">${esc(t('sync.disconnect'))}</button>
         </div>`;
     }
-    h += `<div class="sub-title">Als Datei</div>
+    h += `<div class="sub-title">${esc(t('sync.asFile'))}</div>
       <div class="sync-actions">
-        <button class="btn" id="exportBtn">Exportieren</button>
-        <button class="btn" id="importBtn">Importieren</button>
+        <button class="btn" id="exportBtn">${esc(t('sync.export'))}</button>
+        <button class="btn" id="importBtn">${esc(t('sync.import'))}</button>
       </div>
       <input type="file" id="importFile" accept="application/json,.json" hidden>`;
     el.innerHTML = h;
@@ -1076,13 +1096,13 @@
     on('syncConnect', async () => {
       const token = $('#tokenInput').value.trim();
       const msg = $('#syncMsg');
-      if (!token) { msg.textContent = 'Bitte zuerst den Token einfügen.'; return; }
+      if (!token) { msg.textContent = t('sync.needToken'); return; }
       $('#syncConnect').disabled = true;
-      msg.textContent = 'Verbinde …';
+      msg.textContent = t('sync.connecting');
       try {
         const { existing } = await Sync.connect(token, buildDoc(null));
         await syncNow();
-        if (existing) alert('Verbunden. Der vorhandene Lernstand deiner anderen Geräte wurde übernommen.');
+        if (existing) alert(t('sync.connectedExisting'));
       } catch (e) {
         Sync.store(null);
         msg.textContent = '⚠︎ ' + e.message;
@@ -1091,7 +1111,7 @@
     });
     on('syncNowBtn', () => syncNow());
     on('syncDisconnect', () => {
-      if (!confirm('Synchronisierung auf diesem Gerät beenden? Deine Daten bleiben hier und im GitHub-Gist erhalten.')) return;
+      if (!confirm(t('sync.disconnectConfirm'))) return;
       Sync.store(null);
       renderSyncCard();
     });
@@ -1105,20 +1125,20 @@
         applyDoc(JSON.parse(await file.text()));
         save();
         renderStats();
-        alert('Import erfolgreich. Der Lernstand wurde zusammengeführt.');
+        alert(t('sync.importOk'));
       } catch (e) {
-        alert('Import fehlgeschlagen: ' + e.message);
+        alert(t('sync.importFail', { msg: e.message }));
       }
     });
   }
 
   async function exportData() {
     const doc = buildDoc(null);
-    const name = `conjuga-sicherung-${new Date().toISOString().slice(0, 10)}.json`;
+    const name = `${t('sync.fileName')}-${new Date().toISOString().slice(0, 10)}.json`;
     const blob = new Blob([JSON.stringify(doc, null, 1)], { type: 'application/json' });
     const file = new File([blob], name, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ files: [file], title: 'Conjuga-Sicherung' }); return; } catch (e) { if (e.name === 'AbortError') return; }
+      try { await navigator.share({ files: [file], title: t('sync.shareTitle') }); return; } catch (e) { if (e.name === 'AbortError') return; }
     }
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
@@ -1153,7 +1173,7 @@
   }
   window.App = {
     get state() { return state; },
-    S, $, esc, save, addActivity, goalHtml, startOfDay, inTime,
+    S, $, esc, save, addActivity, goalHtml, startOfDay, inTime, t,
     strip: stripAccents,
     hasVerb: (inf) => !!DB[inf],
     openVerb: (inf, from) => openDetail(inf, from),
@@ -1161,6 +1181,7 @@
   };
 
   // ——— Start ———
+  I18N.apply();
   saveLocal();
   renderVerbFilter();
   renderPracticeSeg();

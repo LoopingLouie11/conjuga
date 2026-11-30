@@ -12,6 +12,15 @@ Konjugationstrainer für Spanisch. Läuft offline und lässt sich auf dem iPhone
 - 14 Zeitformen: Indicativo (Presente, Indefinido, Imperfecto, Perfecto, Pluscuamperfecto, Futuro I/II,
   Condicional I/II), Subjuntivo (Presente, Imperfecto, Perfecto), Imperativo (bejaht/verneint).
 
+## Vokabeln
+- ~1.770 Wörter (A1–B1) mit Beispielsätzen, Genus, Niveau, 25 Themen und 107 Kategorien, ~530 mit Emoji-Icon.
+- Quelldaten: `data/vocab/*.json` (Deutsch), `data/vocab-en/*.json` (Englisch), `data/vocab-icons/`, `data/vocab-cats/`.
+- Nach Änderungen: `node tools/build-vocab.mjs` → erzeugt `js/vocab-data.js` (prüft Format, entfernt Duplikate).
+- **Das Feld `id` eines Worts nie ändern** – daran hängt der Lernfortschritt. Neue Wörter bekommen beim Build automatisch eine id.
+
+## Sprache
+Oberfläche Deutsch/Englisch (`js/i18n.js`), umschaltbar im Tab „Statistik“.
+
 ## Lokal starten
 ```sh
 python3 -m http.server 8000

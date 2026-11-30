@@ -1,0 +1,1382 @@
+{
+ "familia.noun": {
+  "en": "the family",
+  "exEn": "My family is very big."
+ },
+ "padre.noun": {
+  "en": "the father",
+  "exEn": "My father works at a bank."
+ },
+ "madre.noun": {
+  "en": "the mother",
+  "exEn": "My mother's name is Carmen."
+ },
+ "padres.noun": {
+  "en": "the parents",
+  "exEn": "My parents live in Seville.",
+  "noteEn": "los padres = the parents (father and mother)"
+ },
+ "hermano.noun": {
+  "en": "the brother",
+  "exEn": "I have an older brother.",
+  "noteEn": "los hermanos = siblings or brothers"
+ },
+ "hermana.noun": {
+  "en": "the sister",
+  "exEn": "My sister studies medicine."
+ },
+ "hijo.noun": {
+  "en": "the son",
+  "exEn": "His son is five years old.",
+  "noteEn": "los hijos = the children (sons and daughters)"
+ },
+ "hija.noun": {
+  "en": "the daughter",
+  "exEn": "Our daughter lives in London."
+ },
+ "abuelo.noun": {
+  "en": "the grandfather, the grandpa",
+  "exEn": "My grandfather is eighty years old.",
+  "noteEn": "los abuelos = the grandparents"
+ },
+ "abuela.noun": {
+  "en": "the grandmother, the grandma",
+  "exEn": "Grandma cooks very well."
+ },
+ "tio.noun": {
+  "en": "the uncle",
+  "exEn": "My uncle lives in Mexico.",
+  "noteEn": "los tíos = uncle and aunt"
+ },
+ "tia.noun": {
+  "en": "the aunt",
+  "exEn": "My aunt has a clothing store."
+ },
+ "primo.noun": {
+  "en": "the cousin (male)",
+  "exEn": "My cousin Juan is a lot of fun."
+ },
+ "prima.noun": {
+  "en": "the cousin (female)",
+  "exEn": "This afternoon I'm going to the movies with my cousin."
+ },
+ "sobrino.noun": {
+  "en": "the nephew",
+  "exEn": "My nephew is three years old."
+ },
+ "sobrina.noun": {
+  "en": "the niece",
+  "exEn": "My niece can already read."
+ },
+ "nieto.noun": {
+  "en": "the grandson",
+  "exEn": "Grandma is playing with her grandson.",
+  "noteEn": "los nietos = the grandchildren"
+ },
+ "nieta.noun": {
+  "en": "the granddaughter",
+  "exEn": "Her granddaughter studies in Madrid."
+ },
+ "marido.noun": {
+  "en": "the husband",
+  "exEn": "My husband is a teacher."
+ },
+ "mujer.noun": {
+  "en": "the woman, the wife",
+  "exEn": "That woman is my Spanish teacher.",
+  "noteEn": "means “woman” in general and also “wife” (mi mujer)"
+ },
+ "esposo.noun": {
+  "en": "the husband, the spouse",
+  "exEn": "Her husband works at the hospital.",
+  "noteEn": "a bit more formal than el marido"
+ },
+ "esposa.noun": {
+  "en": "the wife, the spouse",
+  "exEn": "Let me introduce you to my wife, Laura."
+ },
+ "hombre.noun": {
+  "en": "the man",
+  "exEn": "That man is my neighbor."
+ },
+ "nino.noun": {
+  "en": "the boy, the child",
+  "exEn": "The boy is playing in the park.",
+  "noteEn": "los niños = the children"
+ },
+ "nina.noun": {
+  "en": "the girl",
+  "exEn": "The girl has long hair."
+ },
+ "chico.noun": {
+  "en": "the boy, the young man",
+  "exEn": "That guy is my classmate."
+ },
+ "chica.noun": {
+  "en": "the girl, the young woman",
+  "exEn": "The girl at the store is very nice."
+ },
+ "bebe.noun": {
+  "en": "the baby",
+  "exEn": "The baby sleeps a lot.",
+  "noteEn": "usually el bebé, even for girls"
+ },
+ "persona.noun": {
+  "en": "the person",
+  "exEn": "He's a very kind person.",
+  "noteEn": "always feminine, even when referring to men"
+ },
+ "gente.noun": {
+  "en": "the people",
+  "exEn": "There are a lot of people in the street.",
+  "noteEn": "Singular in Spanish! La gente es simpática. = People are nice."
+ },
+ "amigo.noun": {
+  "en": "the friend (male)",
+  "exEn": "My friend Pablo lives near here."
+ },
+ "amiga.noun": {
+  "en": "the friend (female)",
+  "exEn": "I'm having dinner with a friend tonight."
+ },
+ "novio.noun": {
+  "en": "the boyfriend, the groom",
+  "exEn": "My sister is going out with her boyfriend."
+ },
+ "novia.noun": {
+  "en": "the girlfriend, the bride",
+  "exEn": "Let me introduce you to my girlfriend, Elena."
+ },
+ "pareja.noun": {
+  "en": "the couple, the partner",
+  "exEn": "I live with my partner in Madrid.",
+  "noteEn": "always feminine, even when referring to men"
+ },
+ "vecino.noun": {
+  "en": "the neighbor",
+  "exEn": "My neighbor is very nice.",
+  "noteEn": "feminine: la vecina"
+ },
+ "companero.noun": {
+  "en": "the colleague, the classmate",
+  "exEn": "My coworker is from Chile.",
+  "noteEn": "feminine: la compañera; compañero de piso = roommate, flatmate"
+ },
+ "joven.noun": {
+  "en": "the young person",
+  "exEn": "Young people go out a lot on weekends.",
+  "noteEn": "plural: los jóvenes"
+ },
+ "adulto.noun": {
+  "en": "the adult",
+  "exEn": "Admission for adults costs ten euros.",
+  "noteEn": "feminine: la adulta"
+ },
+ "adolescente.noun": {
+  "en": "the teenager, the adolescent",
+  "exEn": "Teenagers need a lot of sleep."
+ },
+ "senor.noun": {
+  "en": "the gentleman, Mr.",
+  "exEn": "Mr. García isn't in the office.",
+  "noteEn": "with the article when talking about someone: el señor García; when addressing directly: ¡Buenos días, señor García!"
+ },
+ "senora.noun": {
+  "en": "the lady, Mrs.",
+  "exEn": "Mrs. López is my neighbor."
+ },
+ "anciano.noun": {
+  "en": "the old man, the elderly person",
+  "exEn": "The old man walks in the park every morning.",
+  "noteEn": "feminine: la anciana; more polite: una persona mayor"
+ },
+ "pariente.noun": {
+  "en": "the relative",
+  "exEn": "I have relatives in Argentina.",
+  "noteEn": "feminine: la pariente; careful: parents = los padres"
+ },
+ "suegro.noun": {
+  "en": "the father-in-law",
+  "exEn": "My father-in-law is from Granada.",
+  "noteEn": "los suegros = the in-laws (parents-in-law)"
+ },
+ "suegra.noun": {
+  "en": "the mother-in-law",
+  "exEn": "On Sundays we have lunch with my mother-in-law."
+ },
+ "cunado.noun": {
+  "en": "the brother-in-law",
+  "exEn": "My brother-in-law works in a restaurant.",
+  "noteEn": "feminine: la cuñada = the sister-in-law"
+ },
+ "gemelos.noun": {
+  "en": "the twins",
+  "exEn": "My cousins are twins.",
+  "noteEn": "feminine: las gemelas"
+ },
+ "nombre.noun": {
+  "en": "the name, the first name",
+  "exEn": "What's your name?"
+ },
+ "apellido.noun": {
+  "en": "the last name, the surname",
+  "exEn": "My last name is Martínez.",
+  "noteEn": "In Spain, people usually have two last names."
+ },
+ "edad.noun": {
+  "en": "the age",
+  "exEn": "How old is your son?"
+ },
+ "vida.noun": {
+  "en": "the life",
+  "exEn": "Life in the village is peaceful."
+ },
+ "cumpleanos.noun": {
+  "en": "the birthday",
+  "exEn": "Happy birthday, Ana!",
+  "noteEn": "plural: los cumpleaños"
+ },
+ "nacimiento.noun": {
+  "en": "the birth",
+  "exEn": "We're celebrating the birth of my niece."
+ },
+ "boda.noun": {
+  "en": "the wedding",
+  "exEn": "The wedding is in June."
+ },
+ "matrimonio.noun": {
+  "en": "the marriage, the married couple",
+  "exEn": "My parents have been married for thirty years."
+ },
+ "divorcio.noun": {
+  "en": "the divorce",
+  "exEn": "After the divorce, he moved to Valencia."
+ },
+ "infancia.noun": {
+  "en": "the childhood",
+  "exEn": "I had a very happy childhood."
+ },
+ "juventud.noun": {
+  "en": "the youth",
+  "exEn": "In my youth, I traveled a lot."
+ },
+ "muerte.noun": {
+  "en": "the death",
+  "exEn": "His grandfather's death was very sad."
+ },
+ "relacion.noun": {
+  "en": "the relationship",
+  "exEn": "I have a very good relationship with my parents.",
+  "noteEn": "plural: las relaciones"
+ },
+ "estado-civil.noun": {
+  "en": "the marital status",
+  "exEn": "What is your marital status?"
+ },
+ "soltero-a.adj": {
+  "en": "single, unmarried",
+  "exEn": "My brother is still single."
+ },
+ "casado-a.adj": {
+  "en": "married",
+  "exEn": "My parents have been married since 1990.",
+  "noteEn": "usually with estar: estar casado con alguien (to be married to someone)"
+ },
+ "divorciado-a.adj": {
+  "en": "divorced",
+  "exEn": "My uncle is divorced."
+ },
+ "viudo-a.adj": {
+  "en": "widowed",
+  "exEn": "My grandmother has been a widow for years.",
+  "noteEn": "also a noun: el viudo = the widower, la viuda = the widow"
+ },
+ "embarazada.adj": {
+  "en": "pregnant",
+  "exEn": "My sister is pregnant.",
+  "noteEn": "False friend: “embarrassed” = avergonzado/a; “embarrassing” = embarazoso/a"
+ },
+ "mayor.adj": {
+  "en": "older; old (person)",
+  "exEn": "My older brother lives in Berlin.",
+  "noteEn": "polite way to refer to elderly people: una persona mayor"
+ },
+ "menor.adj": {
+  "en": "younger",
+  "exEn": "My younger sister is fifteen."
+ },
+ "joven.adj": {
+  "en": "young",
+  "exEn": "Your mother is very young.",
+  "noteEn": "plural: jóvenes"
+ },
+ "cuerpo.noun": {
+  "en": "the body",
+  "exEn": "Exercise is good for the body."
+ },
+ "cabeza.noun": {
+  "en": "the head",
+  "exEn": "My head hurts."
+ },
+ "pelo.noun": {
+  "en": "the hair",
+  "exEn": "She has long blond hair."
+ },
+ "cara.noun": {
+  "en": "the face",
+  "exEn": "Wash your face before bed."
+ },
+ "ojo.noun": {
+  "en": "the eye",
+  "exEn": "My daughter has blue eyes."
+ },
+ "nariz.noun": {
+  "en": "the nose",
+  "exEn": "My nose is red from the cold.",
+  "noteEn": "plural: las narices"
+ },
+ "boca.noun": {
+  "en": "the mouth",
+  "exEn": "Open your mouth, please."
+ },
+ "diente.noun": {
+  "en": "the tooth",
+  "exEn": "I brush my teeth after eating."
+ },
+ "muela.noun": {
+  "en": "the molar, the back tooth",
+  "exEn": "I have a toothache.",
+  "noteEn": "dolor de muelas = toothache"
+ },
+ "oreja.noun": {
+  "en": "the ear (outer)",
+  "exEn": "The dog has really big ears.",
+  "noteEn": "outer ear; inner ear/hearing: el oído"
+ },
+ "oido.noun": {
+  "en": "the inner ear, the hearing",
+  "exEn": "The boy has an earache.",
+  "noteEn": "outer ear: la oreja"
+ },
+ "labio.noun": {
+  "en": "the lip",
+  "exEn": "My lips are very dry."
+ },
+ "lengua.noun": {
+  "en": "the tongue; the language",
+  "exEn": "Stick out your tongue, please.",
+  "noteEn": "also: language (la lengua materna = the mother tongue)"
+ },
+ "frente.noun": {
+  "en": "the forehead",
+  "exEn": "Your forehead is very hot."
+ },
+ "cuello.noun": {
+  "en": "the neck",
+  "exEn": "I'm wearing a scarf around my neck."
+ },
+ "garganta.noun": {
+  "en": "the throat",
+  "exEn": "I have a sore throat."
+ },
+ "hombro.noun": {
+  "en": "the shoulder",
+  "exEn": "She carries her backpack on one shoulder."
+ },
+ "brazo.noun": {
+  "en": "the arm",
+  "exEn": "He broke his arm skiing."
+ },
+ "codo.noun": {
+  "en": "the elbow",
+  "exEn": "I bumped my elbow."
+ },
+ "muneca.noun": {
+  "en": "the wrist; the doll",
+  "exEn": "I wear my watch on my left wrist.",
+  "noteEn": "also: the doll"
+ },
+ "mano.noun": {
+  "en": "the hand",
+  "exEn": "Wash your hands before eating.",
+  "noteEn": "feminine despite the -o: la mano"
+ },
+ "dedo.noun": {
+  "en": "the finger, the toe",
+  "exEn": "I cut my finger with a knife.",
+  "noteEn": "dedo del pie = the toe"
+ },
+ "una.noun": {
+  "en": "the nail (fingernail, toenail)",
+  "exEn": "My nails are very short."
+ },
+ "pecho.noun": {
+  "en": "the chest, the breast",
+  "exEn": "I feel a pain in my chest."
+ },
+ "espalda.noun": {
+  "en": "the back",
+  "exEn": "I have back pain."
+ },
+ "estomago.noun": {
+  "en": "the stomach",
+  "exEn": "My stomach hurts."
+ },
+ "barriga.noun": {
+  "en": "the belly, the tummy",
+  "exEn": "The baby has a tummy ache.",
+  "noteEn": "also colloquial: la tripa"
+ },
+ "pierna.noun": {
+  "en": "the leg",
+  "exEn": "My legs hurt after running."
+ },
+ "rodilla.noun": {
+  "en": "the knee",
+  "exEn": "I fell and hurt my knee."
+ },
+ "tobillo.noun": {
+  "en": "the ankle",
+  "exEn": "I twisted my ankle playing soccer."
+ },
+ "pie.noun": {
+  "en": "the foot",
+  "exEn": "I walk to work.",
+  "noteEn": "plural: los pies; a pie = on foot"
+ },
+ "corazon.noun": {
+  "en": "the heart",
+  "exEn": "My grandmother has a big heart.",
+  "noteEn": "plural: los corazones"
+ },
+ "sangre.noun": {
+  "en": "the blood",
+  "exEn": "He lost a lot of blood in the accident."
+ },
+ "piel.noun": {
+  "en": "the skin",
+  "exEn": "Your skin is very soft.",
+  "noteEn": "feminine: la piel"
+ },
+ "hueso.noun": {
+  "en": "the bone",
+  "exEn": "He broke a bone in his foot."
+ },
+ "salud.noun": {
+  "en": "the health",
+  "exEn": "Smoking is bad for your health."
+ },
+ "sano-a.adj": {
+  "en": "healthy",
+  "exEn": "Eating fruit is very healthy."
+ },
+ "enfermo-a.adj": {
+  "en": "sick, ill",
+  "exEn": "I'm not going to class today because I'm sick.",
+  "noteEn": "with estar: estar enfermo"
+ },
+ "cansado-a.adj": {
+  "en": "tired",
+  "exEn": "I'm very tired after work.",
+  "noteEn": "with estar"
+ },
+ "sueno.noun": {
+  "en": "the sleep, the dream; sleepiness",
+  "exEn": "I'm really sleepy.",
+  "noteEn": "tener sueño = to be sleepy"
+ },
+ "estres.noun": {
+  "en": "the stress",
+  "exEn": "I'm under a lot of stress at work."
+ },
+ "medico.noun": {
+  "en": "the doctor",
+  "exEn": "I have to go to the doctor.",
+  "noteEn": "feminine: la médica"
+ },
+ "doctor.noun": {
+  "en": "the doctor",
+  "exEn": "Dr. Ruiz is very nice.",
+  "noteEn": "feminine: la doctora"
+ },
+ "enfermero.noun": {
+  "en": "the nurse",
+  "exEn": "The nurse takes my temperature.",
+  "noteEn": "feminine: la enfermera"
+ },
+ "dentista.noun": {
+  "en": "the dentist",
+  "exEn": "Tomorrow I have an appointment with the dentist."
+ },
+ "paciente.noun": {
+  "en": "the patient",
+  "exEn": "The patient is in the waiting room."
+ },
+ "cita.noun": {
+  "en": "the appointment, the date",
+  "exEn": "I'd like to make an appointment with the doctor.",
+  "noteEn": "pedir cita = to make an appointment"
+ },
+ "consulta.noun": {
+  "en": "the doctor's office, the consultation",
+  "exEn": "The doctor's office opens at nine."
+ },
+ "centro-de-salud.noun": {
+  "en": "the health center, the clinic",
+  "exEn": "I'm going to the health center in the morning.",
+  "noteEn": "in Spain: public primary care clinic"
+ },
+ "hospital.noun2": {
+  "en": "the hospital",
+  "exEn": "My grandfather is in the hospital."
+ },
+ "urgencias.noun": {
+  "en": "the emergency room, the ER",
+  "exEn": "Last night they took him to the ER.",
+  "noteEn": "usually plural"
+ },
+ "ambulancia.noun": {
+  "en": "the ambulance",
+  "exEn": "Call an ambulance!"
+ },
+ "farmacia.noun2": {
+  "en": "the pharmacy, the drugstore",
+  "exEn": "Is there a pharmacy near here?"
+ },
+ "medicamento.noun": {
+  "en": "the medication, the medicine",
+  "exEn": "Take this medication after eating."
+ },
+ "medicina.noun": {
+  "en": "the medicine",
+  "exEn": "Have you taken your medicine yet?",
+  "noteEn": "also the field of study: estudiar Medicina (to study medicine)"
+ },
+ "pastilla.noun": {
+  "en": "the pill, the tablet",
+  "exEn": "Take a pill for your headache."
+ },
+ "receta.noun": {
+  "en": "the prescription; the recipe",
+  "exEn": "You need a prescription for this medication.",
+  "noteEn": "also: the (cooking) recipe"
+ },
+ "tirita.noun": {
+  "en": "the Band-Aid, the plaster",
+  "exEn": "Do you have a Band-Aid? I cut myself.",
+  "noteEn": "Spain; in Latin America: la curita"
+ },
+ "vacuna.noun": {
+  "en": "the vaccine, the vaccination",
+  "exEn": "Have you gotten the vaccine yet?"
+ },
+ "analisis.noun": {
+  "en": "the (lab) test, the analysis",
+  "exEn": "Tomorrow I'm having a blood test.",
+  "noteEn": "plural: los análisis"
+ },
+ "seguro-medico.noun": {
+  "en": "the health insurance",
+  "exEn": "Do you have health insurance?"
+ },
+ "enfermedad.noun": {
+  "en": "the illness, the disease",
+  "exEn": "It's an uncommon disease."
+ },
+ "dolor.noun": {
+  "en": "the pain",
+  "exEn": "I have a very bad pain in my back."
+ },
+ "dolor-de-cabeza.noun": {
+  "en": "the headache",
+  "exEn": "I've had a headache since yesterday."
+ },
+ "sintoma.noun": {
+  "en": "the symptom",
+  "exEn": "What symptoms do you have?",
+  "noteEn": "masculine despite the -a"
+ },
+ "fiebre.noun": {
+  "en": "the fever",
+  "exEn": "The child has a fever.",
+  "noteEn": "tener fiebre = to have a fever"
+ },
+ "gripe.noun": {
+  "en": "the flu",
+  "exEn": "I'm in bed with the flu."
+ },
+ "resfriado.noun": {
+  "en": "the cold",
+  "exEn": "I have a really bad cold."
+ },
+ "estar-resfriado-a.phrase": {
+  "en": "to have a cold",
+  "exEn": "I'm not going to the party because I have a cold."
+ },
+ "tos.noun": {
+  "en": "the cough",
+  "exEn": "I've had a cough for a week.",
+  "noteEn": "feminine: la tos"
+ },
+ "alergia.noun": {
+  "en": "the allergy",
+  "exEn": "I'm allergic to pollen.",
+  "noteEn": "tener alergia a algo = to be allergic to something"
+ },
+ "herida.noun": {
+  "en": "the wound, the injury",
+  "exEn": "You have to clean the wound well."
+ },
+ "mareo.noun": {
+  "en": "the dizziness, the nausea",
+  "exEn": "I get seasick when I travel by boat."
+ },
+ "me-duele-me-duelen.phrase": {
+  "en": "my ... hurts / my ... hurt",
+  "exEn": "My feet really hurt.",
+  "noteEn": "like gustar: me duele + singular, me duelen + plural"
+ },
+ "que-te-pasa.phrase": {
+  "en": "What's wrong? What's the matter?",
+  "exEn": "What's wrong? You don't look well.",
+  "noteEn": "formal: ¿Qué le pasa?"
+ },
+ "que-te-mejores.phrase": {
+  "en": "Get well soon!",
+  "exEn": "Get well soon, Marta!",
+  "noteEn": "formal: ¡Que se mejore!"
+ },
+ "ropa.noun": {
+  "en": "the clothes, the clothing",
+  "exEn": "At home I wear comfortable clothes.",
+  "noteEn": "singular in Spanish: la ropa = clothes"
+ },
+ "camisa.noun": {
+  "en": "the shirt",
+  "exEn": "He's wearing a white shirt."
+ },
+ "camiseta.noun": {
+  "en": "the T-shirt",
+  "exEn": "In summer I always wear a T-shirt."
+ },
+ "pantalones.noun": {
+  "en": "the pants, the trousers",
+  "exEn": "These pants are too big for me.",
+  "noteEn": "also singular: el pantalón"
+ },
+ "vaqueros.noun": {
+  "en": "the jeans",
+  "exEn": "I put on some jeans and a T-shirt.",
+  "noteEn": "in Latin America: los jeans"
+ },
+ "falda.noun": {
+  "en": "the skirt",
+  "exEn": "My sister is wearing a red skirt."
+ },
+ "vestido.noun": {
+  "en": "the dress",
+  "exEn": "This dress is perfect for the wedding."
+ },
+ "chaqueta.noun": {
+  "en": "the jacket",
+  "exEn": "Take your jacket, it's cold."
+ },
+ "abrigo.noun": {
+  "en": "the coat",
+  "exEn": "In winter I need a coat."
+ },
+ "jersey.noun": {
+  "en": "the sweater, the jumper",
+  "exEn": "This sweater is made of wool.",
+  "noteEn": "plural: los jerséis; in Latin America: el suéter"
+ },
+ "sudadera.noun": {
+  "en": "the sweatshirt, the hoodie",
+  "exEn": "I'm wearing a hooded sweatshirt."
+ },
+ "zapato.noun": {
+  "en": "the shoe",
+  "exEn": "I bought some black shoes."
+ },
+ "zapatilla.noun": {
+  "en": "the sneaker, the slipper",
+  "exEn": "I put on my sneakers to go running.",
+  "noteEn": "usually plural"
+ },
+ "bota.noun": {
+  "en": "the boot",
+  "exEn": "In winter I wear boots."
+ },
+ "sandalia.noun": {
+  "en": "the sandal",
+  "exEn": "At the beach I wear sandals."
+ },
+ "calcetin.noun": {
+  "en": "the sock",
+  "exEn": "I have a hole in my sock.",
+  "noteEn": "plural: los calcetines"
+ },
+ "ropa-interior.noun": {
+  "en": "the underwear",
+  "exEn": "Put some underwear in the suitcase."
+ },
+ "pijama.noun": {
+  "en": "the pajamas",
+  "exEn": "The kids already have their pajamas on."
+ },
+ "banador.noun": {
+  "en": "the swimsuit, the swim trunks",
+  "exEn": "Don't forget your swimsuit for the pool."
+ },
+ "traje.noun": {
+  "en": "the suit",
+  "exEn": "He's wearing a gray suit to the wedding.",
+  "noteEn": "el traje de baño = the swimsuit"
+ },
+ "corbata.noun": {
+  "en": "the tie",
+  "exEn": "My father wears a tie at work."
+ },
+ "cinturon.noun": {
+  "en": "the belt",
+  "exEn": "This belt is too small for me.",
+  "noteEn": "plural: los cinturones"
+ },
+ "sombrero.noun": {
+  "en": "the hat",
+  "exEn": "My grandfather always wears a hat."
+ },
+ "gorra.noun": {
+  "en": "the cap, the baseball cap",
+  "exEn": "Put on your cap, it's really sunny."
+ },
+ "gorro.noun": {
+  "en": "the beanie, the winter hat",
+  "exEn": "In this cold I need a hat."
+ },
+ "bufanda.noun": {
+  "en": "the scarf",
+  "exEn": "I'm putting on my scarf because it's cold."
+ },
+ "guante.noun": {
+  "en": "the glove",
+  "exEn": "Where are my gloves?",
+  "noteEn": "usually plural"
+ },
+ "bolso.noun": {
+  "en": "the purse, the handbag",
+  "exEn": "The keys are in my purse."
+ },
+ "mochila.noun2": {
+  "en": "the backpack",
+  "exEn": "I carry my books in my backpack."
+ },
+ "cartera.noun": {
+  "en": "the wallet",
+  "exEn": "I've lost my wallet."
+ },
+ "bolsillo.noun": {
+  "en": "the pocket",
+  "exEn": "My cell phone is in my pocket."
+ },
+ "gafas.noun": {
+  "en": "the glasses",
+  "exEn": "I can't see well without my glasses.",
+  "noteEn": "always plural; las gafas de sol = the sunglasses"
+ },
+ "reloj.noun": {
+  "en": "the watch, the clock",
+  "exEn": "My watch doesn't work.",
+  "noteEn": "plural: los relojes"
+ },
+ "anillo.noun": {
+  "en": "the ring",
+  "exEn": "She's wearing a gold ring."
+ },
+ "collar.noun": {
+  "en": "the necklace",
+  "exEn": "I gave my mother a necklace."
+ },
+ "pendiente.noun": {
+  "en": "the earring",
+  "exEn": "What pretty earrings you're wearing!",
+  "noteEn": "usually plural; in Latin America: el arete"
+ },
+ "paraguas.noun": {
+  "en": "the umbrella",
+  "exEn": "Take the umbrella, it's going to rain.",
+  "noteEn": "plural: los paraguas"
+ },
+ "boton.noun": {
+  "en": "the button",
+  "exEn": "A button fell off my shirt.",
+  "noteEn": "plural: los botones"
+ },
+ "manga.noun": {
+  "en": "the sleeve",
+  "exEn": "I'm looking for a short-sleeved shirt.",
+  "noteEn": "de manga larga = long-sleeved"
+ },
+ "talla.noun": {
+  "en": "the size (clothing)",
+  "exEn": "Do you have this skirt in a size 38?"
+ },
+ "numero.noun": {
+  "en": "the number; the shoe size",
+  "exEn": "What's your shoe size?",
+  "noteEn": "for shoes: el número instead of la talla"
+ },
+ "probador.noun": {
+  "en": "the fitting room",
+  "exEn": "Where are the fitting rooms?"
+ },
+ "moda.noun": {
+  "en": "the fashion",
+  "exEn": "This color is in fashion.",
+  "noteEn": "estar de moda = to be in fashion"
+ },
+ "algodon.noun": {
+  "en": "the cotton",
+  "exEn": "This T-shirt is made of cotton."
+ },
+ "lana.noun": {
+  "en": "the wool",
+  "exEn": "My grandmother made me a wool scarf."
+ },
+ "cuero.noun": {
+  "en": "the leather",
+  "exEn": "I have a leather jacket."
+ },
+ "seda.noun": {
+  "en": "the silk",
+  "exEn": "It's a silk tie."
+ },
+ "comodo-a.adj": {
+  "en": "comfortable",
+  "exEn": "These shoes are very comfortable."
+ },
+ "elegante.adj": {
+  "en": "elegant",
+  "exEn": "You look so elegant today!"
+ },
+ "ajustado-a.adj": {
+  "en": "tight, close-fitting",
+  "exEn": "These jeans are too tight."
+ },
+ "de-rayas.phrase": {
+  "en": "striped",
+  "exEn": "He's wearing a striped shirt.",
+  "noteEn": "de cuadros = checkered, plaid; de lunares = polka-dot"
+ },
+ "te-queda-bien.phrase": {
+  "en": "it looks good on you, it fits you",
+  "exEn": "That jacket looks really good on you.",
+  "noteEn": "also: me queda grande/pequeño = it's too big/small for me"
+ },
+ "contento-a.adj": {
+  "en": "happy, pleased",
+  "exEn": "I'm very happy with my new job.",
+  "noteEn": "with estar"
+ },
+ "feliz.adj": {
+  "en": "happy",
+  "exEn": "We're very happy here.",
+  "noteEn": "plural: felices"
+ },
+ "triste.adj": {
+  "en": "sad",
+  "exEn": "I'm a little sad today."
+ },
+ "alegre.adj": {
+  "en": "cheerful",
+  "exEn": "My grandmother is a very cheerful person."
+ },
+ "enfadado-a.adj": {
+  "en": "angry, mad",
+  "exEn": "Why are you angry with me?",
+  "noteEn": "in Latin America: enojado/a"
+ },
+ "nervioso-a.adj": {
+  "en": "nervous",
+  "exEn": "I'm nervous before the exam."
+ },
+ "tranquilo-a.adj": {
+  "en": "calm, relaxed",
+  "exEn": "Relax, it's no big deal."
+ },
+ "preocupado-a.adj": {
+  "en": "worried",
+  "exEn": "My mother is worried about me."
+ },
+ "aburrido-a.adj": {
+  "en": "bored; boring",
+  "exEn": "The kids are bored at home.",
+  "noteEn": "estar aburrido = to be bored; ser aburrido = to be boring"
+ },
+ "sorprendido-a.adj": {
+  "en": "surprised",
+  "exEn": "I'm surprised by the news."
+ },
+ "asustado-a.adj": {
+  "en": "scared, frightened",
+  "exEn": "The boy is scared of the storm."
+ },
+ "enamorado-a.adj": {
+  "en": "in love",
+  "exEn": "Pablo is in love with Lucía.",
+  "noteEn": "enamorado de = in love with"
+ },
+ "celoso-a.adj": {
+  "en": "jealous",
+  "exEn": "My boyfriend is very jealous."
+ },
+ "harto-a.adj": {
+  "en": "fed up, sick of",
+  "exEn": "I'm sick of waiting.",
+  "noteEn": "estar harto de = to be fed up with"
+ },
+ "orgulloso-a.adj": {
+  "en": "proud",
+  "exEn": "I'm very proud of you.",
+  "noteEn": "orgulloso de = proud of"
+ },
+ "simpatico-a.adj": {
+  "en": "nice, friendly",
+  "exEn": "Your brother is very nice."
+ },
+ "antipatico-a.adj": {
+  "en": "unpleasant, unfriendly",
+  "exEn": "The waiter was very unfriendly."
+ },
+ "amable.adj": {
+  "en": "kind, friendly",
+  "exEn": "The receptionist is very friendly.",
+  "noteEn": "Muy amable. = That's very kind (of you)."
+ },
+ "inteligente.adj": {
+  "en": "intelligent, smart",
+  "exEn": "She's a very intelligent girl."
+ },
+ "listo-a.adj": {
+  "en": "smart, clever; ready",
+  "exEn": "Your son is very smart.",
+  "noteEn": "ser listo = to be smart; estar listo = to be ready"
+ },
+ "tonto-a.adj": {
+  "en": "silly, stupid",
+  "exEn": "How silly of me! I forgot my keys."
+ },
+ "divertido-a.adj": {
+  "en": "fun, funny",
+  "exEn": "My uncle is a lot of fun."
+ },
+ "gracioso-a.adj": {
+  "en": "funny",
+  "exEn": "What a funny joke!"
+ },
+ "serio-a.adj": {
+  "en": "serious",
+  "exEn": "My boss is a very serious person."
+ },
+ "timido-a.adj": {
+  "en": "shy",
+  "exEn": "As a child, he was very shy."
+ },
+ "sociable.adj": {
+  "en": "sociable, outgoing",
+  "exEn": "Marta is very sociable and has lots of friends."
+ },
+ "abierto-a.adj": {
+  "en": "open, open-minded",
+  "exEn": "She's a very open person."
+ },
+ "carinoso-a.adj": {
+  "en": "affectionate, loving",
+  "exEn": "My grandmother is very affectionate."
+ },
+ "trabajador-a.adj": {
+  "en": "hardworking",
+  "exEn": "My father is very hardworking.",
+  "noteEn": "feminine: trabajadora; also a noun: the worker"
+ },
+ "vago-a.adj": {
+  "en": "lazy",
+  "exEn": "My brother is a bit lazy.",
+  "noteEn": "also: perezoso/a"
+ },
+ "generoso-a.adj": {
+  "en": "generous",
+  "exEn": "My grandfather is very generous with everyone."
+ },
+ "egoista.adj": {
+  "en": "selfish",
+  "exEn": "Don't be so selfish.",
+  "noteEn": "same form for masculine and feminine"
+ },
+ "educado-a.adj": {
+  "en": "polite, well-mannered",
+  "exEn": "Your children are very polite.",
+  "noteEn": "False friend: “educated” = culto/a or instruido/a"
+ },
+ "maleducado-a.adj": {
+  "en": "rude, ill-mannered",
+  "exEn": "That boy is very rude."
+ },
+ "paciente.adj": {
+  "en": "patient",
+  "exEn": "You have to be patient with children."
+ },
+ "responsable.adj": {
+  "en": "responsible",
+  "exEn": "Ana is very responsible at work."
+ },
+ "sincero-a.adj": {
+  "en": "sincere, honest",
+  "exEn": "I'm going to be honest with you."
+ },
+ "honesto-a.adj": {
+  "en": "honest, decent",
+  "exEn": "He's a very honest man."
+ },
+ "valiente.adj": {
+  "en": "brave",
+  "exEn": "Firefighters are very brave."
+ },
+ "optimista.adj": {
+  "en": "optimistic",
+  "exEn": "I'm optimistic: everything is going to turn out fine.",
+  "noteEn": "same form for masculine and feminine"
+ },
+ "pesimista.adj": {
+  "en": "pessimistic",
+  "exEn": "Don't be so pessimistic.",
+  "noteEn": "same form for masculine and feminine"
+ },
+ "amor.noun": {
+  "en": "the love",
+  "exEn": "Love changes everything."
+ },
+ "alegria.noun": {
+  "en": "the joy",
+  "exEn": "It's so nice to see you!"
+ },
+ "tristeza.noun": {
+  "en": "the sadness",
+  "exEn": "The news makes me very sad."
+ },
+ "felicidad.noun": {
+  "en": "the happiness",
+  "exEn": "Money can't buy happiness."
+ },
+ "suerte.noun": {
+  "en": "the luck",
+  "exEn": "Good luck on the exam!",
+  "noteEn": "tener suerte = to be lucky"
+ },
+ "miedo.noun": {
+  "en": "the fear",
+  "exEn": "I'm afraid of dogs.",
+  "noteEn": "tener miedo a/de = to be afraid of"
+ },
+ "verguenza.noun": {
+  "en": "the shame, the embarrassment",
+  "exEn": "I'm embarrassed to speak in public.",
+  "noteEn": "dar vergüenza = to be embarrassing; ¡Qué vergüenza! = How embarrassing!"
+ },
+ "sorpresa.noun": {
+  "en": "the surprise",
+  "exEn": "What a surprise to see you here!"
+ },
+ "humor.noun": {
+  "en": "the mood, the humor",
+  "exEn": "I'm in a good mood today.",
+  "noteEn": "estar de buen/mal humor = to be in a good/bad mood"
+ },
+ "sentimiento.noun": {
+  "en": "the feeling",
+  "exEn": "It's not easy to talk about feelings."
+ },
+ "emocion.noun": {
+  "en": "the emotion, the excitement",
+  "exEn": "How exciting! Tomorrow we're going on vacation.",
+  "noteEn": "plural: las emociones"
+ },
+ "confianza.noun": {
+  "en": "the trust, the confidence",
+  "exEn": "I trust her a lot."
+ },
+ "paciencia.noun": {
+  "en": "the patience",
+  "exEn": "You have to be patient with children."
+ },
+ "caracter.noun": {
+  "en": "the character, the personality",
+  "exEn": "My sister has a strong personality.",
+  "noteEn": "plural: los caracteres (the stress shifts)"
+ },
+ "personalidad.noun": {
+  "en": "the personality",
+  "exEn": "He has a very strong personality."
+ },
+ "rabia.noun": {
+  "en": "the anger, the rage",
+  "exEn": "How annoying! We missed the train.",
+  "noteEn": "¡Qué rabia! = How annoying!"
+ },
+ "tener-ganas-de.phrase": {
+  "en": "to feel like, to look forward to",
+  "exEn": "I really can't wait to see you."
+ },
+ "que-pena.phrase": {
+  "en": "What a shame! What a pity!",
+  "exEn": "You can't come? What a shame!"
+ },
+ "palabra.noun": {
+  "en": "the word",
+  "exEn": "I don't understand this word."
+ },
+ "frase.noun": {
+  "en": "the sentence, the phrase",
+  "exEn": "Write a sentence with this word."
+ },
+ "pregunta.noun": {
+  "en": "the question",
+  "exEn": "Can I ask a question?",
+  "noteEn": "hacer una pregunta = to ask a question"
+ },
+ "respuesta.noun": {
+  "en": "the answer",
+  "exEn": "I don't know the answer."
+ },
+ "idioma.noun": {
+  "en": "the language",
+  "exEn": "What languages do you speak?",
+  "noteEn": "masculine despite the -a"
+ },
+ "conversacion.noun": {
+  "en": "the conversation",
+  "exEn": "We had a very interesting conversation.",
+  "noteEn": "plural: las conversaciones"
+ },
+ "mensaje.noun": {
+  "en": "the message, the text",
+  "exEn": "I'll text you later."
+ },
+ "telefono.noun": {
+  "en": "the telephone, the phone",
+  "exEn": "What's your phone number?"
+ },
+ "movil.noun": {
+  "en": "the cell phone, the mobile",
+  "exEn": "Call me on my cell.",
+  "noteEn": "in Latin America: el celular"
+ },
+ "llamada.noun": {
+  "en": "the call",
+  "exEn": "I have a missed call from my mother."
+ },
+ "correo-electronico.noun": {
+  "en": "the email",
+  "exEn": "I'll send you the details by email.",
+  "noteEn": "short: el correo; also: el email"
+ },
+ "carta.noun": {
+  "en": "the letter",
+  "exEn": "My grandmother still writes letters.",
+  "noteEn": "also: the menu (in a restaurant)"
+ },
+ "sobre.noun": {
+  "en": "the envelope",
+  "exEn": "Put the letter in the envelope."
+ },
+ "sello.noun": {
+  "en": "the stamp",
+  "exEn": "I need a stamp for this letter."
+ },
+ "postal.noun2": {
+  "en": "the postcard",
+  "exEn": "I'll send you a postcard from Seville."
+ },
+ "direccion.noun2": {
+  "en": "the address; the direction",
+  "exEn": "Can you give me your address?"
+ },
+ "noticia.noun": {
+  "en": "the news (item)",
+  "exEn": "I have some good news for you.",
+  "noteEn": "las noticias = the news (TV, radio)"
+ },
+ "informacion.noun": {
+  "en": "the information",
+  "exEn": "I need more information about the course."
+ },
+ "saludo.noun": {
+  "en": "the greeting",
+  "exEn": "Say hi to your family for me.",
+  "noteEn": "Un saludo / Saludos = Best regards (in emails)"
+ },
+ "opinion.noun": {
+  "en": "the opinion",
+  "exEn": "In my opinion, it's a good idea."
+ },
+ "idea.noun": {
+  "en": "the idea",
+  "exEn": "What a good idea!"
+ },
+ "tema.noun": {
+  "en": "the topic, the subject",
+  "exEn": "Let's change the subject.",
+  "noteEn": "masculine despite the -a"
+ },
+ "verdad.noun": {
+  "en": "the truth",
+  "exEn": "Tell me the truth.",
+  "noteEn": "¿verdad? = right?, isn't it?"
+ },
+ "mentira.noun": {
+  "en": "the lie",
+  "exEn": "That's a lie."
+ },
+ "secreto.noun": {
+  "en": "the secret",
+  "exEn": "Can you keep a secret?"
+ },
+ "chiste.noun": {
+  "en": "the joke",
+  "exEn": "My father always tells bad jokes."
+ },
+ "consejo.noun": {
+  "en": "the advice, the tip",
+  "exEn": "Can you give me some advice?"
+ },
+ "discusion.noun": {
+  "en": "the argument, the discussion",
+  "exEn": "They had a big argument.",
+  "noteEn": "often in the sense of an argument"
+ },
+ "reunion.noun": {
+  "en": "the meeting",
+  "exEn": "I have a meeting at ten.",
+  "noteEn": "plural: las reuniones"
+ },
+ "invitacion.noun": {
+  "en": "the invitation",
+  "exEn": "Thanks for the invitation."
+ },
+ "redes-sociales.noun": {
+  "en": "the social media, the social networks",
+  "exEn": "I spend too much time on social media."
+ },
+ "acento.noun": {
+  "en": "the accent",
+  "exEn": "You have a really nice accent.",
+  "noteEn": "also: the written accent mark, e.g. á"
+ },
+ "pronunciacion.noun": {
+  "en": "the pronunciation",
+  "exEn": "Your pronunciation is very good."
+ },
+ "vocabulario.noun": {
+  "en": "the vocabulary",
+  "exEn": "I learn vocabulary every day."
+ },
+ "gramatica.noun": {
+  "en": "the grammar",
+  "exEn": "Spanish grammar isn't that difficult."
+ },
+ "diccionario.noun": {
+  "en": "the dictionary",
+  "exEn": "Look up the word in the dictionary."
+ },
+ "significado.noun": {
+  "en": "the meaning",
+  "exEn": "What's the meaning of this word?"
+ },
+ "traduccion.noun": {
+  "en": "the translation",
+  "exEn": "This translation isn't correct."
+ },
+ "silencio.noun": {
+  "en": "the silence",
+  "exEn": "Quiet, please!"
+ },
+ "como-estas.phrase": {
+  "en": "How are you?",
+  "exEn": "Hi, Pedro! How are you?",
+  "noteEn": "formal: ¿Cómo está usted?"
+ },
+ "mucho-gusto.phrase": {
+  "en": "nice to meet you",
+  "exEn": "My name is Ana. Nice to meet you."
+ },
+ "encantado-a.phrase": {
+  "en": "pleased to meet you",
+  "exEn": "Pleased to meet you.",
+  "noteEn": "women say encantada, men say encantado"
+ },
+ "por-favor.phrase": {
+  "en": "please",
+  "exEn": "A coffee, please."
+ },
+ "gracias.phrase": {
+  "en": "thank you, thanks",
+  "exEn": "Thank you so much for your help."
+ },
+ "de-nada.phrase": {
+  "en": "you're welcome",
+  "exEn": "—Thank you. —You're welcome."
+ },
+ "perdon.phrase": {
+  "en": "sorry, excuse me",
+  "exEn": "Excuse me, where's the bathroom?",
+  "noteEn": "also: perdone (formal), disculpa / disculpe"
+ },
+ "lo-siento.phrase": {
+  "en": "I'm sorry",
+  "exEn": "I'm sorry, I can't go."
+ },
+ "de-acuerdo.phrase": {
+  "en": "OK, agreed",
+  "exEn": "—Shall we meet at eight? —OK.",
+  "noteEn": "estar de acuerdo = to agree"
+ },
+ "vale.other": {
+  "en": "OK, all right",
+  "exEn": "—Shall we go to the movies? —OK!",
+  "noteEn": "very common in Spain"
+ },
+ "claro.other": {
+  "en": "of course, sure",
+  "exEn": "Of course! I'll help you with your suitcase."
+ },
+ "como-se-dice.phrase": {
+  "en": "How do you say ...?",
+  "exEn": "Excuse me, how do you say this in Spanish?"
+ },
+ "que-significa.phrase": {
+  "en": "What does ... mean?",
+  "exEn": "What does this word mean?"
+ },
+ "puedes-repetir-por-favor.phrase": {
+  "en": "Can you repeat that, please?",
+  "exEn": "Sorry, I didn't hear you. Can you repeat that, please?",
+  "noteEn": "formal: ¿Puede repetir, por favor?"
+ },
+ "mas-despacio.phrase": {
+  "en": "more slowly",
+  "exEn": "Can you speak more slowly, please?"
+ },
+ "digame.phrase": {
+  "en": "Hello? (on the phone)",
+  "exEn": "—Hello? —Hi, it's Juan.",
+  "noteEn": "Spain, when answering the phone; also: ¿Diga?, ¿Sí?"
+ },
+ "en-serio.phrase": {
+  "en": "Seriously? Really?",
+  "exEn": "Seriously? I can't believe it!"
+ },
+ "por-cierto.phrase": {
+  "en": "by the way",
+  "exEn": "By the way, have you talked to Ana?"
+ }
+}

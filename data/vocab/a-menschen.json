@@ -493,14 +493,14 @@
  },
  {
   "es": "el pariente",
-  "de": "der/die Verwandte",
+  "de": "der Verwandte",
   "pos": "noun",
   "g": "m",
   "lvl": "B1",
   "topic": "Familie & Personen",
   "ex": "Tengo parientes en Argentina.",
   "exDe": "Ich habe Verwandte in Argentinien.",
-  "note": "Achtung: Eltern = los padres",
+  "note": "weiblich: la pariente; Achtung: Eltern = los padres",
   "id": "pariente.noun"
  },
  {
@@ -1288,7 +1288,7 @@
   "lvl": "A2",
   "topic": "Körper & Gesundheit",
   "ex": "El enfermero me toma la temperatura.",
-  "exDe": "Der Krankenpfleger misst meine Temperatur.",
+  "exDe": "Der Krankenpfleger misst mir Fieber.",
   "note": "weiblich: la enfermera = die Krankenschwester",
   "id": "enfermero.noun"
  },
@@ -1686,7 +1686,7 @@
   "lvl": "A1",
   "topic": "Kleidung",
   "ex": "En verano siempre llevo camiseta.",
-  "exDe": "Im Sommer trage ich immer T-Shirt.",
+  "exDe": "Im Sommer trage ich immer T-Shirts.",
   "id": "camiseta.noun"
  },
  {
@@ -1867,7 +1867,7 @@
   "lvl": "A2",
   "topic": "Kleidung",
   "ex": "No olvides el bañador para la piscina.",
-  "exDe": "Vergiss die Badesachen fürs Schwimmbad nicht.",
+  "exDe": "Vergiss die Badehose nicht fürs Schwimmbad.",
   "id": "banador.noun"
  },
  {
@@ -1946,7 +1946,7 @@
   "lvl": "A2",
   "topic": "Kleidung",
   "ex": "Me pongo la bufanda porque hace frío.",
-  "exDe": "Ich ziehe den Schal an, weil es kalt ist.",
+  "exDe": "Ich lege den Schal um, weil es kalt ist.",
   "id": "bufanda.noun"
  },
  {
@@ -2311,7 +2311,7 @@
   "lvl": "A1",
   "topic": "Gefühle & Charakter",
   "ex": "Tranquilo, no pasa nada.",
-  "exDe": "Keine Sorge, es ist nichts passiert.",
+  "exDe": "Ganz ruhig, das ist nicht schlimm.",
   "id": "tranquilo-a.adj"
  },
  {
@@ -2477,7 +2477,7 @@
   "lvl": "A2",
   "topic": "Gefühle & Charakter",
   "ex": "¡Qué chiste tan gracioso!",
-  "exDe": "Was für ein witziger Witz!",
+  "exDe": "Was für ein lustiger Witz!",
   "id": "gracioso-a.adj"
  },
  {
@@ -3432,8 +3432,8 @@
   "pos": "phrase",
   "lvl": "A1",
   "topic": "Kommunikation",
-  "ex": "¿Cómo se dice «Brille» en español?",
-  "exDe": "Wie sagt man „Brille“ auf Spanisch?",
+  "ex": "Perdona, ¿cómo se dice esto en español?",
+  "exDe": "Entschuldigung, wie sagt man das auf Spanisch?",
   "id": "como-se-dice.phrase"
  },
  {

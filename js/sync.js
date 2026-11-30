@@ -7,6 +7,7 @@
   const KEY = 'conjuga:sync';
   const FILE = 'conjuga-data.json';
   const API = 'https://api.github.com';
+  const t = (k, v) => (root.I18N ? root.I18N.t(k, v) : k);
 
   function load() {
     try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; }
@@ -30,12 +31,12 @@
         },
       });
     } catch (e) {
-      throw new Error('Keine Verbindung zu GitHub (offline?)');
+      throw new Error(t('sync.err.offline'));
     }
     if (!res.ok) {
-      const msg = res.status === 401 ? 'Token ungültig oder abgelaufen'
-        : res.status === 403 || res.status === 404 ? 'Kein Zugriff – hat der Token die Berechtigung „gist“?'
-        : 'GitHub-Fehler ' + res.status;
+      const msg = res.status === 401 ? t('sync.err.token')
+        : res.status === 403 || res.status === 404 ? t('sync.err.access')
+        : t('sync.err.status', { status: res.status });
       const err = new Error(msg);
       err.status = res.status;
       throw err;
@@ -46,7 +47,7 @@
   async function read(cfg) {
     const g = await gh(cfg.token, '/gists/' + cfg.gistId);
     const f = g.files && g.files[FILE];
-    if (!f) throw new Error('Sync-Datei im Gist nicht gefunden');
+    if (!f) throw new Error(t('sync.err.noFile'));
     let content = f.content;
     if (f.truncated) content = await (await fetch(f.raw_url, { cache: 'no-store' })).text();
     return JSON.parse(content || '{}');
@@ -75,7 +76,7 @@
       const g = await gh(token, '/gists', {
         method: 'POST',
         body: JSON.stringify({
-          description: 'Conjuga – Lernstand (automatische Synchronisierung)',
+          description: t('sync.gistDescription'),
           public: false,
           files: { [FILE]: { content: JSON.stringify(initialDoc) } },
         }),

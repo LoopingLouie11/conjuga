@@ -1574,8 +1574,8 @@
   "pos": "phrase",
   "lvl": "A1",
   "topic": "Einkaufen & Geld",
-  "ex": "¿Algo más? —No, nada más, gracias.",
-  "exDe": "Noch etwas? – Nein, das ist alles, danke.",
+  "ex": "—¿Algo más? —No, nada más, gracias.",
+  "exDe": "„Noch etwas?“ – „Nein, das ist alles, danke.“",
   "id": "algo-mas.phrase"
  },
  {
@@ -2796,7 +2796,7 @@
   "lvl": "B1",
   "topic": "Haus & Wohnen",
   "ex": "Cambio las sábanas cada semana.",
-  "exDe": "Ich wechsle jede Woche die Bettwäsche.",
+  "exDe": "Ich wechsle jede Woche die Bettlaken.",
   "id": "sabana.noun"
  },
  {
