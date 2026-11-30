@@ -56,6 +56,13 @@
       </div>
     </section>
 
+    <!-- VOKABELN -->
+    <section class="view hidden" id="view-vocab">
+      <div class="segmented" id="vocabSeg"></div>
+      <div class="scorebar vscore" id="vocabScore"></div>
+      <div id="vocabBody"></div>
+    </section>
+
     <!-- VERBEN -->
     <section class="view hidden" id="view-verbs">
       <input class="search" id="search" type="search" placeholder="Verb suchen (spanisch oder deutsch)"
@@ -93,6 +100,10 @@
     <button data-tab="practice" class="active">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
       <span>Üben</span>
+    </button>
+    <button data-tab="vocab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="13" height="16" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/><path d="M10 9h5M10 13h3"/></svg>
+      <span>Vokabeln</span>
     </button>
     <button data-tab="verbs">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
@@ -142,5 +153,7 @@
   <script src="js/grammar.js"></script>
   <script src="js/sync.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/vocab-data.js"></script>
+  <script src="js/vocab.js"></script>
 </body>
 </html>

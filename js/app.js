@@ -116,8 +116,8 @@
     document.querySelectorAll('.view').forEach((v) => v.classList.add('hidden'));
     $('#view-' + view).classList.remove('hidden');
     $('#backBtn').classList.toggle('hidden', view !== 'detail');
-    $('#settingsBtn').classList.toggle('hidden', view !== 'practice');
-    $('#title').textContent = { practice: 'Üben', verbs: 'Verben', detail: 'Konjugation', grammar: 'Grammatik', stats: 'Statistik' }[view];
+    $('#settingsBtn').classList.toggle('hidden', view !== 'practice' && view !== 'vocab');
+    $('#title').textContent = { practice: 'Üben', verbs: 'Verben', detail: 'Konjugation', grammar: 'Grammatik', stats: 'Statistik', vocab: 'Vokabeln' }[view];
     window.scrollTo(0, 0);
   }
   function setTab(tab) {
@@ -127,6 +127,7 @@
     if (tab === 'verbs') renderVerbList();
     if (tab === 'stats') renderStats();
     if (tab === 'grammar') renderGrammar();
+    if (tab === 'vocab' && window.Vocab) window.Vocab.show();
     if (tab === 'practice') { renderFocusBanner(); if (!current) nextQuestion(); }
   }
   document.querySelectorAll('.tabbar button').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
@@ -407,6 +408,8 @@
     g.classList.toggle('reached', today >= goal);
     $('#scoreStreak').textContent = `🔥 ${dayStreak(days, goal)}`;
     $('#scoreStreak').title = 'Lerntage in Folge mit erreichtem Tagesziel';
+    const vsc = $('#vocabScore');
+    if (vsc) vsc.innerHTML = goalHtml();
   }
 
   function check(reveal = false) {
@@ -593,7 +596,7 @@
     renderScore();
     if (JSON.stringify(S()) !== settingsSnapshot) nextQuestion();
   }
-  $('#settingsBtn').addEventListener('click', openSheet);
+  $('#settingsBtn').addEventListener('click', () => (currentTab === 'vocab' && window.Vocab ? window.Vocab.openSettings() : openSheet()));
   $('#sheetDone').addEventListener('click', closeSheet);
   $('#sheetBackdrop').addEventListener('click', closeSheet);
 
@@ -844,6 +847,7 @@
       <div class="stat"><div class="v">${st.best || 0}</div><div class="l">beste Serie</div></div>
     </div>`;
     html += srsStatsHtml(st);
+    if (window.Vocab) html += window.Vocab.statsHtml();
     const tenseRows = TENSES.filter((t) => st.byTense[t.id]);
     if (tenseRows.length) {
       html += '<div class="section-title">Nach Zeitform</div><div class="bars">';
@@ -951,8 +955,9 @@
     for (const [id, d] of Object.entries(state.others)) {
       if (!doc.devices[id] || (doc.devices[id].updated || 0) < (d.updated || 0)) doc.devices[id] = d;
     }
-    doc.devices[state.deviceId] = { name: deviceName(), updated: state.statsUpdated, stats: state.stats };
+    doc.devices[state.deviceId] = { name: deviceName(), updated: state.statsUpdated, stats: state.stats, vocab: state.vocab || {} };
     doc.resetAt = Math.max(doc.resetAt || 0, state.resetAt);
+    doc.vocabResetAt = Math.max(doc.vocabResetAt || 0, state.vocabResetAt || 0);
     for (const [id, d] of Object.entries(doc.devices)) {
       if (id !== state.deviceId && (d.updated || 0) < doc.resetAt) delete doc.devices[id];
     }
@@ -975,11 +980,17 @@
       if (id === state.deviceId || !d || !d.stats || (d.updated || 0) < state.resetAt) continue;
       if (!state.others[id] || (state.others[id].updated || 0) <= (d.updated || 0)) state.others[id] = d;
     }
+    if ((doc.vocabResetAt || 0) > (state.vocabResetAt || 0)) {
+      state.vocabResetAt = doc.vocabResetAt;
+      const own = (state.vocab && state.vocab.items) || {};
+      for (const k of Object.keys(own)) if ((own[k].t || 0) < doc.vocabResetAt) delete own[k];
+    }
     if ((doc.favUpdated || 0) > state.favUpdated && Array.isArray(doc.favorites)) {
       state.favorites = doc.favorites.slice();
       state.favUpdated = doc.favUpdated;
     }
     saveLocal();
+    if (window.Vocab) window.Vocab.onSync();
   }
 
   let syncing = false, syncAgain = false, syncTimer = null;
@@ -1123,6 +1134,31 @@
     if (document.visibilityState === 'visible') syncNow();
     else if (syncTimer) syncNow();
   });
+
+  // ——— Schnittstelle für das Vokabel-Modul ———
+  function addActivity(n) {
+    const st = state.stats;
+    st.days = st.days || {};
+    const k = dayKey();
+    st.days[k] = Math.max(0, (st.days[k] || 0) + n);
+    state.statsUpdated = Date.now();
+    mergedCache = null;
+    renderScore();
+  }
+  function goalHtml() {
+    const days = allStats().days || {};
+    const goal = S().dailyGoal || 30;
+    const today = days[dayKey()] || 0;
+    return `<span class="goal ${today >= goal ? 'reached' : ''}">🎯 ${Math.min(today, goal)}/${goal}</span><span class="streak">🔥 ${dayStreak(days, goal)}</span>`;
+  }
+  window.App = {
+    get state() { return state; },
+    S, $, esc, save, addActivity, goalHtml, startOfDay, inTime,
+    strip: stripAccents,
+    hasVerb: (inf) => !!DB[inf],
+    openVerb: (inf, from) => openDetail(inf, from),
+    currentTab: () => currentTab,
+  };
 
   // ——— Start ———
   saveLocal();

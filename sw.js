@@ -1,5 +1,5 @@
 // Offline-Cache. Bei Änderungen an der App VERSION erhöhen.
-const VERSION = 'conjuga-v6';
+const VERSION = 'conjuga-v7';
 const ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,8 @@ const ASSETS = [
   './js/grammar.js',
   './js/sync.js',
   './js/app.js',
+  './js/vocab-data.js',
+  './js/vocab.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
