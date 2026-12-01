@@ -502,3 +502,9 @@ body.vfit .vfilter .vf-text { overflow: hidden; }
 .vcard.c3 .vc-translation { font-size: 18px; }
 .vcard.c3 .vc-answer { margin-top: 6px; padding-top: 6px; }
 .vcard.c4 .vc-main { touch-action: pan-y; }
+
+/* ——— Kurswahl ——— */
+.course-seg { display: grid; grid-template-columns: 1fr 1fr; }
+.course-seg button { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 6px; }
+.course-seg .flag { font-size: 18px; line-height: 1; }
+.lang-card .hint { margin: 10px 2px 0; }

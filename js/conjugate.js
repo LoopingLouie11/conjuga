@@ -388,7 +388,28 @@
     return /^[a-zñáéíóúü]+(ar|er|ir|ír)(se)?$/.test(s.trim().toLowerCase());
   }
 
+  // Angaben für die App (gleiche Schnittstelle wie die Pakete in js/pt, js/fr, js/it – siehe docs/courses.md)
+  const SHORT_IMP = [null, 'tú', 'usted', 'nosotros', 'vosotros', 'ustedes'];
+  for (const tn of TENSES) {
+    const s = tn.name.replace('Pretérito ', '').replace(' de subjuntivo', '').replace('Imperativo ', '');
+    tn.short = s[0].toUpperCase() + s.slice(1);
+  }
+  const META = {
+    SHORT_IMP,
+    DEFAULT_PERSONS: [0, 1, 2, 3, 4, 5],
+    DEFAULT_TENSES: ['presente', 'indefinido', 'imperfecto'],
+    COMPOUND: ['perfecto', 'pluscuamperfecto', 'futuroPerfecto', 'condicionalPerfecto', 'subjuntivoPerfecto'],
+    IMP_TENSES: ['imperativo', 'imperativoNegativo'],
+    MODEL_VERBS: ['hablar', 'comer', 'vivir'],
+    ACCENT_KEYS: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü'],
+    PLACEHOLDER: { reflexive: 'me / te / se …', negImp: 'no …' },
+    LOCALE: 'es',
+    PERSON_CHIPS: ['yo', 'tú', 'él/ella/Ud.', 'nosotros', 'vosotros', 'ellos/Uds.'],
+    TABLE_PERSONS: ['yo', 'tú', 'él/ella', 'nosotros', 'vosotros', 'ellos'],
+  };
+
   const api = {
+    ...META,
     PERSONS, PERSONS_SHORT, IMP_PERSONS, TENSES, REFL,
     conjugate, isInfinitive, isIrregular, stripAccents, addEnclitic, grammarOf,
   };

@@ -14,6 +14,8 @@
       'lang.native': 'Deutsch',
       'lang.spanish': 'Spanisch',
       'lang.title': 'Sprache · Language',
+      'course.title': 'Ich lerne · I\'m learning',
+      'course.hint': 'Jede Sprache hat ihren eigenen Lernstand. Portugiesisch (Brasilien), Französisch und Italienisch gibt es nur mit englischer Oberfläche.',
 
       // Navigation
       'tab.practice': 'Üben', 'tab.vocab': 'Vokabeln', 'tab.verbs': 'Verben', 'tab.grammar': 'Grammatik', 'tab.stats': 'Statistik',
@@ -251,6 +253,8 @@
       'lang.native': 'English',
       'lang.spanish': 'Spanish',
       'lang.title': 'Sprache · Language',
+      'course.title': 'I\'m learning',
+      'course.hint': 'Each language keeps its own progress. Portuguese (Brazil), French and Italian are available with an English interface.',
 
       'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.verbs': 'Verbs', 'tab.grammar': 'Grammar', 'tab.stats': 'Stats',
       'view.practice': 'Practice', 'view.vocab': 'Vocabulary', 'view.verbs': 'Verbs', 'view.detail': 'Conjugation', 'view.grammar': 'Grammar', 'view.stats': 'Statistics',
@@ -505,17 +509,23 @@
     'Eigene Wörter': 'My words',
   };
 
+  // Kurs: neue Sprachen (pt, fr, it) gibt es nur mit englischer Oberfläche
+  const COURSE = root.COURSE || { id: 'es', en: 'Spanish', ui: LANGS, strings: {} };
   let lang = null;
   try { lang = localStorage.getItem(KEY); } catch (e) { /* kein Speicher */ }
   if (!LANGS.includes(lang)) {
     const nav = (typeof navigator !== 'undefined' && (navigator.language || '')) || '';
     lang = nav.toLowerCase().startsWith('de') ? 'de' : 'en';
   }
+  if (!COURSE.ui.includes(lang)) lang = COURSE.ui[0];
 
   function t(key, vars) {
-    let s = DICT[lang][key];
+    let s = lang === 'en' ? COURSE.strings[key] : null;
+    if (s == null) s = DICT[lang][key];
     if (s == null) s = DICT.de[key];
     if (s == null) return key;
+    // Englische Texte nennen „Spanish“ – für andere Kurse die jeweilige Sprache einsetzen
+    if (lang === 'en' && COURSE.id !== 'es') s = s.replace(/Spanish/g, COURSE.en).replace(/\bES\b/g, COURSE.id.toUpperCase());
     if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
     return s;
   }
@@ -543,6 +553,6 @@
     r.querySelectorAll('[data-i18n-content]').forEach((el) => { el.setAttribute('content', t(el.dataset.i18nContent)); });
   }
 
-  const api = { lang, locale: lang === 'de' ? 'de-DE' : 'en-US', t, setLang, apply, pick, topic, LANGS };
+  const api = { lang, locale: lang === 'de' ? 'de-DE' : 'en-US', t, setLang, apply, pick, topic, LANGS: COURSE.ui };
   root.I18N = api;
 })(typeof self !== 'undefined' ? self : this);

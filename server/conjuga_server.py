@@ -19,7 +19,7 @@ Home-Bildschirm-App einen eigenen Speicher hat.
 API:
   GET  /api/me     → {"user": "…", "code": "…"}
   POST /api/logout → Cookie löschen
-  GET  /api/data  → Sync-Dokument des Benutzers ({} wenn leer), Header ETag
+  GET  /api/data[?course=pt|fr|it] → Sync-Dokument des Benutzers je Kurs ({} wenn leer), Header ETag
   PUT  /api/data  → Dokument speichern; mit If-Match gegen gleichzeitige Änderungen geschützt (412)
 """
 import argparse
@@ -40,6 +40,7 @@ APP_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_DATA = os.environ.get('CONJUGA_DATA') or os.path.join(APP_ROOT, 'storage')
 MAX_BODY = 8 * 1024 * 1024
 NAME_RE = re.compile(r'^[a-z0-9_-]{1,32}$')
+COURSES = ('es', 'pt', 'fr', 'it')  # es = ursprüngliche Datei <name>.json
 COOKIE = 'conjuga'
 COOKIE_MAX_AGE = 10 * 365 * 24 * 3600
 CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'  # ohne 0/O, 1/I – gut abtippbar
@@ -110,12 +111,12 @@ class Store:
         with self._locks_guard:
             return self._locks.setdefault(name, threading.Lock())
 
-    def data_path(self, name):
-        return os.path.join(self.user_dir, name + '.json')
+    def data_path(self, name, course='es'):
+        return os.path.join(self.user_dir, name + ('' if course == 'es' else '.' + course) + '.json')
 
-    def read(self, name):
+    def read(self, name, course='es'):
         try:
-            with open(self.data_path(name), 'rb') as f:
+            with open(self.data_path(name, course), 'rb') as f:
                 return f.read()
         except FileNotFoundError:
             return None
@@ -166,7 +167,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         path, _, query = self.path.partition('?')
         if path.startswith('/api/'):
-            return self.api(path)
+            return self.api(path, query)
         if path == '/manifest.webmanifest' and query:
             return self.personal_manifest(query)
         return self.static(path)
@@ -184,9 +185,9 @@ class Handler(BaseHTTPRequestHandler):
     do_HEAD = do_GET
 
     def do_PUT(self):
-        path = self.path.split('?', 1)[0]
+        path, _, query = self.path.partition('?')
         if path.startswith('/api/'):
-            return self.api(path)
+            return self.api(path, query)
         self.error(HTTPStatus.METHOD_NOT_ALLOWED, 'method not allowed')
 
     do_POST = do_PUT
@@ -230,12 +231,15 @@ class Handler(BaseHTTPRequestHandler):
         ctype = MIME.get(os.path.splitext(full)[1], 'application/octet-stream')
         self.send(HTTPStatus.OK, body, ctype, headers)
 
-    def api(self, path):
+    def api(self, path, query=''):
         if path == '/api/logout' and self.command == 'POST':
             return self.send(HTTPStatus.OK, {'ok': True}, headers={'Set-Cookie': self.cookie_header('', 0)})
 
         auth = self.headers.get('Authorization', '')
         code = normalize_code(auth[7:] if auth.startswith('Bearer ') else self.cookie_code())
+        if not code and path == '/api/me':
+            # Stille Prüfung der App beim Start, ob ein Cookie existiert: kein Fehler, nicht ausbremsen
+            return self.send(HTTPStatus.OK, {'user': None}, headers={'Cache-Control': 'no-store'})
         user = self.store.authenticate(code)
         if not user:
             time.sleep(0.5)  # Raten ausbremsen
@@ -248,16 +252,19 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(HTTPStatus.OK, {'user': user, 'code': code}, headers=headers)
 
         if path == '/api/data':
+            course = dict(p.partition('=')[::2] for p in query.split('&') if p).get('course', 'es')
+            if course not in COURSES:
+                return self.error(HTTPStatus.BAD_REQUEST, 'unknown course')
             if self.command in ('GET', 'HEAD'):
-                data = self.store.read(user)
+                data = self.store.read(user, course)
                 return self.send(HTTPStatus.OK, data if data is not None else b'{}',
                                  headers={**headers, 'ETag': etag_of(data)})
             if self.command == 'PUT':
-                return self.put_data(user, headers)
+                return self.put_data(user, course, headers)
 
         self.error(HTTPStatus.NOT_FOUND, 'not found')
 
-    def put_data(self, user, headers):
+    def put_data(self, user, course, headers):
         try:
             length = int(self.headers.get('Content-Length', ''))
         except ValueError:
@@ -272,12 +279,12 @@ class Handler(BaseHTTPRequestHandler):
         if not isinstance(doc, dict):
             return self.error(HTTPStatus.BAD_REQUEST, 'expected object')
         data = json.dumps(doc, separators=(',', ':'), ensure_ascii=False).encode()
-        with self.store.lock(user):
-            current = etag_of(self.store.read(user))
+        with self.store.lock(user + '/' + course):
+            current = etag_of(self.store.read(user, course))
             want = self.headers.get('If-Match')
             if want and want != '*' and want != current:
                 return self.error(HTTPStatus.PRECONDITION_FAILED, 'changed meanwhile')
-            atomic_write(self.store.data_path(user), data)
+            atomic_write(self.store.data_path(user, course), data)
         self.send(HTTPStatus.OK, {'ok': True}, headers={**headers, 'ETag': etag_of(data)})
 
 
@@ -348,11 +355,14 @@ def main():
         if not users:
             print('Noch keine Benutzer. Anlegen mit: adduser NAME')
         for name in sorted(users):
-            try:
-                st = os.stat(store.data_path(name))
-                info = f'{st.st_size // 1024} KB, zuletzt {time.strftime("%Y-%m-%d %H:%M", time.localtime(st.st_mtime))}'
-            except FileNotFoundError:
-                info = 'noch keine Daten'
+            parts = []
+            for course in COURSES:
+                try:
+                    st = os.stat(store.data_path(name, course))
+                    parts.append(f'{course}: {st.st_size // 1024} KB, {time.strftime("%Y-%m-%d %H:%M", time.localtime(st.st_mtime))}')
+                except FileNotFoundError:
+                    pass
+            info = ' · '.join(parts) or 'noch keine Daten'
             print(f'{name:20} {info}')
 
 

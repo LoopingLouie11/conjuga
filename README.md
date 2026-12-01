@@ -19,8 +19,14 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 - Nach Änderungen: `node tools/build-vocab.mjs` → erzeugt `js/vocab-data.js` (prüft Format, entfernt Duplikate).
 - **Das Feld `id` eines Worts nie ändern** – daran hängt der Lernfortschritt. Neue Wörter bekommen beim Build automatisch eine id.
 
-## Sprache
-Oberfläche Deutsch/Englisch (`js/i18n.js`), umschaltbar im Tab „Statistik“.
+## Sprachen (Kurse)
+Die App gibt es für **Spanisch**, **Portugiesisch (Brasilien)**, **Französisch** und **Italienisch** – umschaltbar
+im Tab „Statistik“ unter „Ich lerne“ oder per Link `…/?course=pt` (`es`, `pt`, `fr`, `it`).
+Jeder Kurs hat seinen eigenen Lernstand (lokal und auf dem Server).
+- Spanisch: Oberfläche Deutsch/Englisch (`js/i18n.js`)
+- Portugiesisch, Französisch, Italienisch: nur Englisch; Sprachpakete in `js/pt/`, `js/fr/`, `js/it/`,
+  Vokabel-Quellen in `data/<kurs>/vocab/` → `node tools/build-vocab-course.mjs <kurs>`
+- Aufbau und Schnittstelle der Sprachpakete: [docs/courses.md](docs/courses.md)
 
 ## Aufbau
 - **App** (`index.html`, `css/`, `js/`): PWA, läuft offline, Lernstand zuerst lokal im Browser.

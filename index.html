@@ -47,9 +47,7 @@
         <div class="quiz-verb"><span id="qVerb"></span> <span class="quiz-de" id="qDe"></span></div>
         <div id="qBody"></div>
         <div class="feedback" id="feedback" aria-live="polite"></div>
-        <div class="accentbar" id="accentbar">
-          <button>á</button><button>é</button><button>í</button><button>ó</button><button>ú</button><button>ñ</button><button>ü</button>
-        </div>
+        <div class="accentbar" id="accentbar"></div>
         <div class="quiz-actions">
           <button class="btn ghost" id="revealBtn" data-i18n="practice.reveal">Lösung</button>
           <button class="btn primary" id="checkBtn" data-i18n="practice.check">Prüfen</button>
@@ -67,7 +65,7 @@
     <!-- VERBEN -->
     <section class="view hidden" id="view-verbs">
       <input class="search" id="search" type="search" placeholder="Verb suchen (spanisch oder deutsch)" data-i18n-placeholder="verbs.search"
-             autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="es">
+             autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
       <div class="chips scroll" id="verbFilter"></div>
       <ul class="verb-list" id="verbList"></ul>
     </section>
@@ -149,14 +147,12 @@
     </div>
   </div>
 
+  <script src="js/course.js"></script>
   <script src="js/i18n.js"></script>
-  <script src="js/verbs.js"></script>
-  <script src="js/conjugate.js"></script>
-  <script src="js/grammar.js"></script>
-  <script src="js/grammar-en.js"></script>
+  <!-- Sprachpaket des gewählten Kurses (Verben, Konjugation, Grammatik, Vokabeln) -->
+  <script>COURSE.loadScripts();</script>
   <script src="js/sync.js"></script>
   <script src="js/app.js"></script>
-  <script src="js/vocab-data.js"></script>
   <script src="js/vocab.js"></script>
 </body>
 </html>

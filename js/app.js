@@ -1,13 +1,20 @@
 (function () {
   'use strict';
-  const { conjugate, isInfinitive, stripAccents, TENSES, PERSONS, IMP_PERSONS } = window.Conj;
+  const Conj = window.Conj;
+  const { conjugate, isInfinitive, stripAccents, TENSES, PERSONS, IMP_PERSONS } = Conj;
   const DB = window.VERBS;
+  const COURSE = window.COURSE;
+  // Kursabhängige Angaben aus dem Sprachpaket (siehe docs/courses.md)
+  const IMP_TENSES = Conj.IMP_TENSES;
+  const COMPOUND = Conj.COMPOUND;
+  const LOCALE = Conj.LOCALE;
+  const DEFAULT_TENSES = Conj.DEFAULT_TENSES;
   const Grammar = window.Grammar;
   const GROUP = Object.fromEntries(Grammar.GROUPS.map((g) => [g.id, g]));
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const TENSE = Object.fromEntries(TENSES.map((t) => [t.id, t]));
-  const isImp = (t) => t === 'imperativo' || t === 'imperativoNegativo';
+  const isImp = (t) => IMP_TENSES.includes(t);
 
   // ——— Sprache ———
   const I18N = window.I18N;
@@ -15,17 +22,17 @@
   const EN = I18N.lang === 'en';
   const GEN = () => (EN && window.GRAMMAR_EN) || null;
   // Kurzbeschreibung einer Zeitform, Bedeutung eines Verbs, Texte einer Sonderfall-Gruppe (Fallback: Deutsch)
-  const tenseDesc = (tt) => (GEN() && GEN().tenses && GEN().tenses[tt.id]) || tt.de;
+  const tenseDesc = (tt) => (GEN() && GEN().tenses && GEN().tenses[tt.id]) || tt.en || tt.de;
   const meaning = (inf, c) => I18N.pick((c ? c.de : DB[inf] && DB[inf].de) || '', DB[inf] && DB[inf].en);
   const groupText = (g, f) => (GEN() && GEN().groups && GEN().groups[g.id] && GEN().groups[g.id][f]) || g[f];
   const tenseInfo = (id, f) => (GEN() && GEN().info && GEN().info[id] && GEN().info[id][f]) || Grammar.TENSE_INFO[id][f];
 
   // ——— Speicher ———
-  const STORE_KEY = 'conjuga:v1';
+  const STORE_KEY = COURSE.storeKey; // Spanisch: conjuga:v1 – nie ändern
   const defaults = {
     settings: {
-      tenses: ['presente', 'indefinido', 'imperfecto'],
-      persons: [0, 1, 2, 3, 4, 5],
+      tenses: DEFAULT_TENSES.slice(),
+      persons: Conj.DEFAULT_PERSONS.slice(),
       verbSet: 'all',
       mode: 'single',
       accents: 'lenient',
@@ -95,7 +102,7 @@
     if (!cache.has(inf)) cache.set(inf, conjugate(inf, DB));
     return cache.get(inf);
   }
-  const ALL_VERBS = Object.keys(DB).sort((a, b) => a.localeCompare(b, 'es'));
+  const ALL_VERBS = Object.keys(DB).sort((a, b) => a.localeCompare(b, LOCALE));
 
   // Verben je Sonderfall-Gruppe (einmal berechnet)
   let groupMembers = null;
@@ -158,8 +165,9 @@
 
   function allowedPersons(tense) {
     let ps = S().persons.slice();
-    if (isImp(tense)) ps = ps.filter((p) => p !== 0);
-    return ps.length ? ps : isImp(tense) ? [1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5];
+    const all = [0, 1, 2, 3, 4, 5].filter((p) => !isImp(tense) || IMP_PERSONS[p] != null);
+    ps = ps.filter((p) => all.includes(p));
+    return ps.length ? ps : all;
   }
 
   // ——— Spaced Repetition ———
@@ -335,8 +343,8 @@
     $('#qVerb').textContent = verb;
     $('#qDe').textContent = meaning(verb, c);
     const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
-    const placeholder = tense === 'imperativoNegativo' ? 'no …' : c.reflexive && !isImp(tense) ? 'me / te / se …' : t('practice.placeholder');
-    const inputAttrs = `class="answer" type="text" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="es"`;
+    const placeholder = tense === IMP_TENSES[1] ? Conj.PLACEHOLDER.negImp : c.reflexive && !isImp(tense) ? Conj.PLACEHOLDER.reflexive : t('practice.placeholder');
+    const inputAttrs = `class="answer" type="text" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="${COURSE.id}"`;
     let html = '';
     if (current.single) {
       html = `<div class="quiz-person"><b>${esc(labels[persons[0]])}</b></div>`;
@@ -364,7 +372,8 @@
     const c = conj(verb);
     const expected = c.tenses[tense][person];
     const alts = (c.alternatives[tense] || [])[person] || [];
-    const norm = (s) => s.trim().toLowerCase().replace(/\s+/g, ' ');
+    // typografische Apostrophe (iPhone-Tastatur: ’) wie ' behandeln – wichtig für Französisch/Italienisch
+    const norm = (s) => s.trim().toLowerCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ');
     const a = norm(input);
     const all = [expected, ...alts];
     if (all.some((e) => norm(e) === a)) return { res: 'ok', expected };
@@ -446,7 +455,7 @@
     flush();
     return h;
   }
-  const COMPOUND_TENSES = new Set(['perfecto', 'pluscuamperfecto', 'futuroPerfecto', 'condicionalPerfecto', 'subjuntivoPerfecto']);
+  const COMPOUND_TENSES = new Set(COMPOUND);
   function conjTableHtml(verb, tense, person) {
     const c = conj(verb), reg = conjugate(verb, {}, { naive: true });
     const forms = c.tenses[tense], naive = reg.tenses[tense];
@@ -551,6 +560,7 @@
   // Akzent-Tasten: Fokus im Eingabefeld behalten, damit die iPhone-Tastatur offen bleibt
   let lastInput = null;
   $('#qBody').addEventListener('focusin', (e) => { if (e.target.matches('.answer')) lastInput = e.target; });
+  $('#accentbar').innerHTML = Conj.ACCENT_KEYS.map((k) => `<button>${esc(k)}</button>`).join('');
   $('#accentbar').addEventListener('pointerdown', (e) => {
     const b = e.target.closest('button');
     if (!b) return;
@@ -618,13 +628,11 @@
         wrap.className = 'chips wrap';
         tc.appendChild(wrap);
       }
-      let label = tn.name.replace('Pretérito ', '').replace(' de subjuntivo', '').replace('Imperativo ', '');
-      label = label[0].toUpperCase() + label.slice(1);
-      wrap.appendChild(chip(label, s.tenses.includes(tn.id), () => { toggleIn(s.tenses, tn.id); renderSettings(); }));
+      wrap.appendChild(chip(tn.short || tn.name, s.tenses.includes(tn.id), () => { toggleIn(s.tenses, tn.id); renderSettings(); }));
     });
     const pc = $('#personChips');
     pc.innerHTML = '';
-    ['yo', 'tú', 'él/ella/Ud.', 'nosotros', 'vosotros', 'ellos/Uds.'].forEach((label, i) => {
+    (Conj.PERSON_CHIPS || PERSONS).forEach((label, i) => {
       pc.appendChild(chip(label, s.persons.includes(i), () => { toggleIn(s.persons, i); s.persons.sort(); renderSettings(); }));
     });
     const vc = $('#verbSetChips');
@@ -657,7 +665,7 @@
   document.querySelector('.quick').addEventListener('click', (e) => {
     const p = e.target.dataset.preset;
     if (!p) return;
-    S().tenses = p === 'all' ? TENSES.map((tn) => tn.id) : ['presente', 'indefinido', 'imperfecto'];
+    S().tenses = p === 'all' ? TENSES.map((tn) => tn.id) : DEFAULT_TENSES.slice();
     renderSettings();
   });
   let settingsSnapshot = '';
@@ -690,7 +698,7 @@
   }
   function renderVerbList() {
     const q = stripAccents($('#search').value.trim().toLowerCase());
-    let list = verbFilter === 'favorites' ? state.favorites.slice().sort((a, b) => a.localeCompare(b, 'es')) : ALL_VERBS;
+    let list = verbFilter === 'favorites' ? state.favorites.slice().sort((a, b) => a.localeCompare(b, LOCALE)) : ALL_VERBS;
     if (verbFilter === 'irregular') list = list.filter((v) => conj(v).irregular);
     if (verbFilter === 'regular') list = list.filter((v) => !conj(v).irregular);
     if (verbFilter === 'reflexive') list = list.filter((v) => conj(v).reflexive);
@@ -793,9 +801,8 @@
   // ═════════════════ GRAMMATIK ═════════════════
   let grammarMode = 'tenses';
   const openCards = new Set();
-  const SHORT_P = ['yo', 'tú', 'él/ella', 'nosotros', 'vosotros', 'ellos'];
-  const SHORT_IMP = [null, 'tú', 'usted', 'nosotros', 'vosotros', 'ustedes'];
-  const COMPOUND = ['perfecto', 'pluscuamperfecto', 'futuroPerfecto', 'condicionalPerfecto', 'subjuntivoPerfecto'];
+  const SHORT_P = Conj.TABLE_PERSONS || Conj.PERSONS_SHORT;
+  const SHORT_IMP = Conj.SHORT_IMP;
 
   // Stamm/Endung trennen: gemeinsamer Anfang aller Formen = Stamm
   function markEndings(forms, compound) {
@@ -807,7 +814,7 @@
   }
 
   function endingsTable(tid) {
-    const verbs = ['hablar', 'comer', 'vivir'];
+    const verbs = Conj.MODEL_VERBS;
     const cols = verbs.map((v) => markEndings(conj(v).tenses[tid], COMPOUND.includes(tid)));
     const labels = isImp(tid) ? SHORT_IMP : SHORT_P;
     let h = '<table class="endings"><tr><th></th>' + verbs.map((v) => `<th>${v}</th>`).join('') + '</tr>';
@@ -953,12 +960,24 @@
       html += '</ul>';
     }
     if (!total) html += `<div class="empty">${esc(t('stats.empty'))}</div>`;
-    html += `<div class="section-title">${esc(t('lang.title'))}</div><div class="card lang-card"><div class="segmented" id="langSeg">${
-      [['de', 'Deutsch'], ['en', 'English']].map(([v, l]) => `<button class="${I18N.lang === v ? 'on' : ''}" data-lang="${v}" lang="${v}">${l}</button>`).join('')}</div></div>`;
+    html += `<div class="section-title">${esc(t('course.title'))}</div><div class="card lang-card"><div class="segmented course-seg" id="courseSeg">${
+      COURSE.ORDER.map((id) => { const c = COURSE.ALL[id]; return `<button class="${COURSE.id === id ? 'on' : ''}" data-course="${id}" lang="${id}"><span class="flag">${c.flag}</span>${esc(c.name)}</button>`; }).join('')}</div>
+      <p class="hint">${esc(t('course.hint'))}</p></div>`;
+    if (I18N.LANGS.length > 1) {
+      html += `<div class="section-title">${esc(t('lang.title'))}</div><div class="card lang-card"><div class="segmented" id="langSeg">${
+        [['de', 'Deutsch'], ['en', 'English']].map(([v, l]) => `<button class="${I18N.lang === v ? 'on' : ''}" data-lang="${v}" lang="${v}">${l}</button>`).join('')}</div></div>`;
+    }
     html += `<div class="section-title">${esc(t('stats.backup'))}</div><div class="card sync-card" id="syncCard"></div>`;
     if (total) html += `<button class="danger" id="resetStats">${esc(t('stats.reset'))}</button>`;
     $('#view-stats').innerHTML = html;
-    $('#langSeg').querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+    $('#courseSeg').querySelectorAll('[data-course]').forEach((b) => b.addEventListener('click', async () => {
+      const id = b.dataset.course;
+      if (id === COURSE.id) return;
+      if (Sync.load() && syncTimer) await syncNow(); // offene Änderungen vorher sichern
+      COURSE.select(id);
+      location.reload();
+    }));
+    if ($('#langSeg')) $('#langSeg').querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
       if (b.dataset.lang === I18N.lang) return;
       I18N.setLang(b.dataset.lang);
       location.reload();

@@ -135,11 +135,14 @@
       .replace(/\/\w+\b/g, '')
       .split(/\s+\/\s+|,\s+/)[0];
   }
+  const SPEECH_LANG = (window.COURSE && window.COURSE.speech) || 'es-ES';
   let voice = null;
   function pickVoice() {
     if (!('speechSynthesis' in window)) return;
     const vs = speechSynthesis.getVoices();
-    voice = vs.find((v) => v.lang === 'es-ES' && /Mónica|Monica|Jorge|Google/.test(v.name)) || vs.find((v) => v.lang === 'es-ES') || vs.find((v) => v.lang.startsWith('es')) || null;
+    const L = SPEECH_LANG, norm = (l) => l.replace('_', '-');
+    voice = (L === 'es-ES' && vs.find((v) => v.lang === 'es-ES' && /Mónica|Monica|Jorge|Google/.test(v.name))) ||
+      vs.find((v) => norm(v.lang) === L) || vs.find((v) => v.lang.startsWith(L.slice(0, 2))) || null;
   }
   if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   // Aussprache über die Sprachausgabe des Geräts.
@@ -160,7 +163,7 @@
     const start = () => {
       if (!voice) pickVoice();
       const u = new SpeechSynthesisUtterance(speakText(es));
-      u.lang = 'es-ES';
+      u.lang = SPEECH_LANG;
       if (voice) u.voice = voice;
       u.rate = 0.92;
       let started = false;

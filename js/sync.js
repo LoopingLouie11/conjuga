@@ -5,6 +5,8 @@
 (function (root) {
   'use strict';
   const KEY = 'conjuga:server';
+  const course = (root.COURSE && root.COURSE.id) || 'es';
+  const DATA = course === 'es' ? 'data' : 'data?course=' + course;
   const t = (k, v) => (root.I18N ? root.I18N.t(k, v) : k);
 
   function load() {
@@ -58,13 +60,13 @@
 
   // → { doc, etag }
   async function read(cfg) {
-    const res = await api(cfg.code, 'data');
+    const res = await api(cfg.code, DATA);
     return { doc: await res.json(), etag: res.headers.get('ETag') };
   }
 
   // Wirft err.status === 412, wenn ein anderes Gerät inzwischen gespeichert hat
   async function write(cfg, doc, etag) {
-    await api(cfg.code, 'data', {
+    await api(cfg.code, DATA, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json', ...(etag ? { 'If-Match': etag } : {}) },
       body: JSON.stringify(doc),

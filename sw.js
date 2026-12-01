@@ -1,10 +1,11 @@
 // Offline-Cache. Bei Änderungen an der App VERSION erhöhen.
-const VERSION = 'conjuga-v12';
+const VERSION = 'conjuga-v13';
 const ASSETS = [
   './',
   './index.html',
   './css/style.css',
   './css/practice.css',
+  './js/course.js',
   './js/i18n.js',
   './js/verbs.js',
   './js/conjugate.js',
@@ -14,6 +15,8 @@ const ASSETS = [
   './js/app.js',
   './js/vocab-data.js',
   './js/vocab.js',
+  // Sprachpakete der weiteren Kurse (damit der Kurswechsel auch offline geht)
+  ...['pt', 'fr', 'it'].flatMap((c) => ['verbs', 'conjugate', 'grammar', 'vocab-data'].map((f) => `./js/${c}/${f}.js`)),
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
