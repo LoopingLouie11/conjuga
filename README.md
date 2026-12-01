@@ -1,6 +1,7 @@
 # Conjuga – Spanische Verben (PWA)
 
-Konjugationstrainer für Spanisch. Läuft offline und lässt sich auf dem iPhone wie eine App installieren.
+Konjugationstrainer für Spanisch. Läuft offline, lässt sich auf dem iPhone wie eine App installieren
+und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi).
 
 ## Funktionen
 - **Üben**: Einzelform oder ganze Tabelle abfragen; Zeiten, Personen und Verbauswahl einstellbar;
@@ -21,25 +22,72 @@ Konjugationstrainer für Spanisch. Läuft offline und lässt sich auf dem iPhone
 ## Sprache
 Oberfläche Deutsch/Englisch (`js/i18n.js`), umschaltbar im Tab „Statistik“.
 
+## Aufbau
+- **App** (`index.html`, `css/`, `js/`): PWA, läuft offline, Lernstand zuerst lokal im Browser.
+- **Server** (`server/conjuga_server.py`): liefert die App aus und speichert den Lernstand pro Benutzer
+  als JSON-Datei. Nur Python-Standardbibliothek, ~15 MB RAM – passt auf einen Raspberry Pi mit 256 MB.
+- Die App gleicht ihren Stand automatisch mit dem Server ab (beim Öffnen, nach Änderungen, beim Verlassen).
+  Mehrere Geräte pro Benutzer werden zusammengeführt; gleichzeitiges Speichern erkennt der Server (ETag/412).
+- **Anmeldung**: Jeder Benutzer bekommt einen Zugangscode (`ABCD-EFGH-JKLM-NPQR`), am einfachsten per
+  Einladungslink `https://…/#code=…`. Kein Passwort, keine E-Mail, kein Ablaufdatum. Der Server speichert nur den Hash.
+
 ## Lokal starten
 ```sh
-python3 -m http.server 8000
-# → http://localhost:8000
+python3 server/conjuga_server.py adduser elias --url http://localhost:8080
+python3 server/conjuga_server.py serve
+# → http://localhost:8080  (Daten liegen in ./storage, nicht im Git)
 ```
 
-## Tests
+## Server auf dem Raspberry Pi
+Gedacht für Raspberry Pi OS **Lite** (ohne Desktop) – auch auf Pi 1 / Zero (ARMv6, 256 MB).
+Python 3 ist dort vorinstalliert; für HTTPS kommt [Caddy](https://caddyserver.com) dazu (~30 MB RAM).
+
+**1. App installieren**
 ```sh
-node test/conjugate.test.js
+sudo apt update && sudo apt install -y git caddy
+sudo git clone https://github.com/LoopingLouie11/conjuga.git /opt/conjuga
+sudo useradd --system --no-create-home conjuga
+sudo cp /opt/conjuga/deploy/conjuga.service /etc/systemd/system/
+sudo systemctl enable --now conjuga
 ```
 
-## Aufs iPhone bringen
-Offline-Modus und „Zum Home-Bildschirm“ als echte App brauchen **HTTPS**. Am einfachsten:
-1. Ordner auf GitHub Pages, Netlify oder Cloudflare Pages hochladen (reine statische Dateien, kein Build).
-2. URL in **Safari** öffnen → Teilen-Symbol → **Zum Home-Bildschirm**.
+**2. Von außen per HTTPS erreichbar machen** (nötig für iPhone-App und Offline-Modus)
+1. Kostenlose Adresse anlegen, z. B. bei [DuckDNS](https://www.duckdns.org) (`meinname.duckdns.org` → deine IP).
+2. Im Router die Ports **80 und 443** auf den Pi weiterleiten.
+3. Adresse in `deploy/Caddyfile` eintragen, dann:
+   ```sh
+   sudo cp /opt/conjuga/deploy/Caddyfile /etc/caddy/Caddyfile && sudo systemctl reload caddy
+   ```
+   Caddy holt das Zertifikat automatisch und erneuert es.
 
-## Updates veröffentlichen
-Nach Änderungen in `sw.js` die `VERSION` erhöhen (z. B. `conjuga-v2`), damit das iPhone neue Dateien lädt.
-Die App aktualisiert sich dann beim nächsten bzw. übernächsten Öffnen.
+Ohne Portweiterleitung geht es auch über Cloudflare Tunnel oder Tailscale Funnel → dort auf `http://127.0.0.1:8080` zeigen.
+
+**3. Benutzer verwalten**
+```sh
+alias conjuga='sudo -u conjuga python3 /opt/conjuga/server/conjuga_server.py --data /var/lib/conjuga'
+conjuga adduser anna --url https://meinname.duckdns.org   # zeigt Code + Einladungslink
+conjuga users                                              # Übersicht
+conjuga newcode anna                                       # Code vergessen → neuer Code
+conjuga deluser anna                                       # Zugang entfernen (Daten bleiben)
+```
+Einladungslink in **Safari** öffnen → angemeldet. Danach Teilen → **Zum Home-Bildschirm**.
+Man bleibt dauerhaft angemeldet: Der Code liegt im Gerät, steckt in der Start-Adresse des
+Home-Bildschirm-Symbols und zusätzlich in einem 10 Jahre gültigen Server-Cookie, über das sich die App
+selbst wieder anmeldet, falls ihr Speicher leer ist.
+Nur falls das auf einem Gerät nicht greift: Code im Tab „Statistik“ eingeben (steht unter „Zugangscode anzeigen“).
+
+**4. Updates**
+```sh
+cd /opt/conjuga && sudo git pull && sudo systemctl restart conjuga
+```
+Bei Änderungen an der App in `sw.js` die `VERSION` erhöhen, damit Geräte die neuen Dateien laden.
+
+**5. Sicherung**: Alle Benutzerdaten liegen in `/var/lib/conjuga` – diesen Ordner regelmäßig kopieren, z. B.
+`sudo tar czf ~/conjuga-$(date +%F).tgz -C /var/lib conjuga`.
+
+### Umzug von der GitHub-Pages-Version
+Die neue Adresse hat einen eigenen Speicher. Daher: in der alten App unter „Statistik“ → **Exportieren**,
+in der neuen App anmelden → **Importieren**. Der Lernstand wird zusammengeführt und auf den Server übertragen.
 
 ## Verben hinzufügen
 In `js/verbs.js` eintragen. Regelmäßige Verben brauchen nur `de`; Rechtschreibänderungen

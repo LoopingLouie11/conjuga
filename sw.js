@@ -1,5 +1,5 @@
 // Offline-Cache. Bei Änderungen an der App VERSION erhöhen.
-const VERSION = 'conjuga-v10';
+const VERSION = 'conjuga-v12';
 const ASSETS = [
   './',
   './index.html',
@@ -40,7 +40,10 @@ self.addEventListener('activate', (e) => {
 // Stale-while-revalidate: sofort aus dem Cache, im Hintergrund aktualisieren
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
+  // API-Anfragen (Lernstand) und persönliches Manifest nie aus dem Cache beantworten
+  if (req.method !== 'GET' || url.origin !== location.origin || url.pathname.includes('/api/')) return;
+  if (url.pathname.endsWith('.webmanifest') && url.search) return;
   e.respondWith(
     caches.open(VERSION).then(async (cache) => {
       const cached = await cache.match(req, { ignoreSearch: true }) ||

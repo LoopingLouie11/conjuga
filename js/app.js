@@ -1021,8 +1021,6 @@
   }
 
   // ═════════════════ SYNCHRONISIERUNG ═════════════════
-  const TOKEN_URL = 'https://github.com/settings/tokens/new?scopes=gist&description=Conjuga%20Sync';
-
   function deviceName() {
     const ua = navigator.userAgent;
     let n = /iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad'
@@ -1032,7 +1030,7 @@
     return n + (standalone ? ' (App)' : ' (Browser)');
   }
 
-  // Dokument für das Gist bauen: anderer Geräte-Stand + eigener Stand
+  // Dokument für den Server bauen: anderer Geräte-Stand + eigener Stand
   function buildDoc(remote) {
     const doc = remote ? structuredClone(remote) : {};
     doc.app = 'conjuga';
@@ -1054,7 +1052,7 @@
     return doc;
   }
 
-  // Fremdes Dokument (Gist oder importierte Datei) übernehmen
+  // Fremdes Dokument (vom Server oder importierte Datei) übernehmen
   function applyDoc(doc) {
     if (!doc || typeof doc !== 'object') throw new Error(t('sync.invalidFile'));
     if ((doc.resetAt || 0) > state.resetAt) {
@@ -1093,16 +1091,25 @@
     syncing = true;
     renderSyncCard();
     try {
-      const remote = await Sync.read(cfg);
-      applyDoc(remote);
-      const doc = buildDoc(remote);
-      if (JSON.stringify(doc) !== JSON.stringify(remote)) await Sync.write(cfg, doc);
+      // Hat ein anderes Gerät zwischen Lesen und Schreiben gespeichert (412), erneut zusammenführen
+      for (let attempt = 1; ; attempt++) {
+        const { doc: remote, etag } = await Sync.read(cfg);
+        applyDoc(remote);
+        const doc = buildDoc(remote);
+        if (JSON.stringify(doc) === JSON.stringify(remote)) break;
+        try {
+          await Sync.write(cfg, doc, etag);
+          break;
+        } catch (e) {
+          if (e.status !== 412 || attempt >= 3) throw e;
+        }
+      }
       cfg.lastSync = Date.now();
       cfg.error = null;
     } catch (e) {
       cfg.error = e.message;
     }
-    Sync.store(cfg);
+    if (Sync.load()) Sync.store(cfg); // nicht wieder anlegen, falls inzwischen abgemeldet
     syncing = false;
     refreshAfterSync();
     if (syncAgain) { syncAgain = false; syncNow(); }
@@ -1123,6 +1130,23 @@
     return new Date(ts).toLocaleDateString(I18N.locale, { day: 'numeric', month: 'short', year: 'numeric' });
   }
 
+  // Anmelden; bei anderem Konto als zuvor den lokalen Lernstand nicht mit dem neuen Konto vermischen
+  async function loginWith(code, known) {
+    const cfg = known || await Sync.login(code);
+    if (state.account && state.account !== cfg.user) {
+      if (!confirm(t('sync.switchUser', { from: state.account, to: cfg.user }))) return false;
+      localStorage.setItem(STORE_KEY, JSON.stringify({ settings: state.settings, account: cfg.user }));
+      Sync.store(cfg);
+      location.reload();
+      return true;
+    }
+    state.account = cfg.user;
+    saveLocal();
+    Sync.store(cfg);
+    await syncNow();
+    return true;
+  }
+
   function renderSyncCard() {
     const el = $('#syncCard');
     if (!el) return;
@@ -1130,17 +1154,12 @@
     let h = '';
     if (!cfg) {
       h = `<p>${esc(t('sync.intro'))}</p>
-        <ol class="steps">
-          <li>${t('sync.step1', { url: TOKEN_URL })}</li>
-          <li>${t('sync.step2')}</li>
-          <li>${t('sync.step3')}</li>
-        </ol>
-        <input class="search" id="tokenInput" type="text" placeholder="ghp_…" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
+        <input class="search" id="tokenInput" type="text" placeholder="XXXX-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="btn primary block" id="syncConnect">${esc(t('sync.connect'))}</button>
         <p class="sync-err" id="syncMsg"></p>`;
     } else {
       const devices = Object.values(state.others).filter((d) => d.updated >= state.resetAt);
-      h = `<p class="sync-ok">${esc(t('sync.connected', { login: cfg.login || '' }))}</p>
+      h = `<p class="sync-ok">${esc(t('sync.connected', { user: cfg.user || '' }))}</p>
         <p class="hint">${esc(syncing ? t('sync.syncing') : cfg.lastSync ? t('sync.lastSync', { when: ago(cfg.lastSync) }) : t('sync.never'))}</p>
         ${cfg.error && !syncing ? `<p class="sync-err">⚠︎ ${esc(cfg.error)}</p>` : ''}
         <div class="sub-title">${esc(t('sync.devices'))}</div>
@@ -1148,7 +1167,8 @@
         <div class="sync-actions">
           <button class="btn" id="syncNowBtn" ${syncing ? 'disabled' : ''}>${esc(t('sync.now'))}</button>
           <button class="btn ghost" id="syncDisconnect">${esc(t('sync.disconnect'))}</button>
-        </div>`;
+        </div>
+        <details class="hint"><summary>${esc(t('sync.showCode'))}</summary><p>${esc(t('sync.codeHint'))}</p><p><code>${esc(cfg.code)}</code></p></details>`;
     }
     h += `<div class="sub-title">${esc(t('sync.asFile'))}</div>
       <div class="sync-actions">
@@ -1166,11 +1186,8 @@
       $('#syncConnect').disabled = true;
       msg.textContent = t('sync.connecting');
       try {
-        const { existing } = await Sync.connect(token, buildDoc(null));
-        await syncNow();
-        if (existing) alert(t('sync.connectedExisting'));
+        if (!(await loginWith(token))) { msg.textContent = ''; $('#syncConnect').disabled = false; }
       } catch (e) {
-        Sync.store(null);
         msg.textContent = '⚠︎ ' + e.message;
         $('#syncConnect').disabled = false;
       }
@@ -1178,7 +1195,7 @@
     on('syncNowBtn', () => syncNow());
     on('syncDisconnect', () => {
       if (!confirm(t('sync.disconnectConfirm'))) return;
-      Sync.store(null);
+      Sync.logout();
       renderSyncCard();
     });
     on('exportBtn', exportData);
@@ -1253,7 +1270,18 @@
   renderPracticeSeg();
   renderScore();
   setTab('practice');
-  if (Sync.load()) syncNow();
+  const invite = Sync.codeFromUrl();
+  if (invite) {
+    const before = Sync.load();
+    if (before && before.code === invite) syncNow();
+    else loginWith(invite)
+      .then((ok) => { if (ok && !$('#view-stats').classList.contains('hidden')) renderStats(); if (ok) alert(t('sync.welcome', { user: Sync.load()?.user || '' })); })
+      .catch((e) => alert(t('sync.loginFail', { msg: e.message })));
+  } else if (Sync.load()) syncNow();
+  else {
+    // Lokaler Speicher leer (neues Home-Bildschirm-Icon, Safari hat aufgeräumt) → still per Cookie wieder anmelden
+    Sync.restore().then((cfg) => { if (cfg && !Sync.load()) return loginWith(null, cfg); }).catch(() => {});
+  }
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     // Neue Version aktiv → einmal neu laden, damit sie sofort sichtbar ist

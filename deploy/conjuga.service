@@ -1,0 +1,25 @@
+# systemd-Dienst für den Conjuga-Server
+# Installation: siehe README.md → „Server auf dem Raspberry Pi“
+[Unit]
+Description=Conjuga – Spanisch-Trainer
+After=network.target
+
+[Service]
+User=conjuga
+Environment=CONJUGA_DATA=/var/lib/conjuga
+ExecStart=/usr/bin/python3 /opt/conjuga/server/conjuga_server.py serve --host 127.0.0.1 --port 8080
+Restart=on-failure
+RestartSec=5
+
+# Daten in /var/lib/conjuga, sonst kein Schreibzugriff
+StateDirectory=conjuga
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+
+# Schutz für den kleinen Pi (normal: ~15 MB)
+MemoryMax=64M
+
+[Install]
+WantedBy=multi-user.target

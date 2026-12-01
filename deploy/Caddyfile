@@ -1,0 +1,6 @@
+# /etc/caddy/Caddyfile – HTTPS mit automatischem Let's-Encrypt-Zertifikat
+# "conjuga.example.duckdns.org" durch deine eigene Adresse ersetzen.
+conjuga.example.duckdns.org {
+	encode gzip
+	reverse_proxy 127.0.0.1:8080
+}

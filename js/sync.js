@@ -1,92 +1,107 @@
 /*
- * Synchronisierung über ein geheimes GitHub-Gist.
- * Der Token wird nur lokal gespeichert (eigener Schlüssel, nicht im Export enthalten).
+ * Synchronisierung mit dem eigenen Conjuga-Server (server/conjuga_server.py).
+ * Der Zugangscode wird nur lokal gespeichert (eigener Schlüssel, nicht im Export enthalten).
  */
 (function (root) {
   'use strict';
-  const KEY = 'conjuga:sync';
-  const FILE = 'conjuga-data.json';
-  const API = 'https://api.github.com';
+  const KEY = 'conjuga:server';
   const t = (k, v) => (root.I18N ? root.I18N.t(k, v) : k);
 
   function load() {
-    try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; }
+    try {
+      const cfg = JSON.parse(localStorage.getItem(KEY) || 'null');
+      return cfg && cfg.code ? cfg : null;
+    } catch (e) { return null; }
   }
   function store(cfg) {
     if (cfg) localStorage.setItem(KEY, JSON.stringify(cfg));
     else localStorage.removeItem(KEY);
+    updateManifest();
   }
 
-  async function gh(token, path, opts = {}) {
+  // Angemeldet → Manifest mit Code, damit die Home-Bildschirm-App gleich angemeldet startet
+  function updateManifest() {
+    const link = typeof document !== 'undefined' && document.querySelector('link[rel="manifest"]');
+    if (!link) return;
+    const cfg = load();
+    const href = cfg ? 'manifest.webmanifest?c=' + encodeURIComponent(cfg.code.replace(/-/g, '')) : 'manifest.webmanifest';
+    if (link.getAttribute('href') !== href) link.setAttribute('href', href);
+  }
+  updateManifest();
+
+  // Code einheitlich darstellen: ABCD-EFGH-JKLM-NPQR
+  function formatCode(code) {
+    const c = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    return c.match(/.{1,4}/g)?.join('-') || '';
+  }
+
+  async function api(code, path, opts = {}) {
     let res;
     try {
-      res = await fetch(API + path, {
+      res = await fetch('api/' + path, {
         ...opts,
         cache: 'no-store',
-        headers: {
-          Authorization: 'Bearer ' + token,
-          Accept: 'application/vnd.github+json',
-          'X-GitHub-Api-Version': '2022-11-28',
-          ...(opts.body ? { 'Content-Type': 'application/json' } : {}),
-        },
+        headers: { Authorization: 'Bearer ' + code, ...(opts.headers || {}) },
       });
     } catch (e) {
       throw new Error(t('sync.err.offline'));
     }
     if (!res.ok) {
-      const msg = res.status === 401 ? t('sync.err.token')
-        : res.status === 403 || res.status === 404 ? t('sync.err.access')
-        : t('sync.err.status', { status: res.status });
-      const err = new Error(msg);
+      const err = new Error(res.status === 401 ? t('sync.err.code')
+        : res.status === 412 ? 'conflict'
+        : t('sync.err.status', { status: res.status }));
       err.status = res.status;
       throw err;
     }
-    return res.status === 204 ? null : res.json();
+    return res;
   }
 
+  // → { doc, etag }
   async function read(cfg) {
-    const g = await gh(cfg.token, '/gists/' + cfg.gistId);
-    const f = g.files && g.files[FILE];
-    if (!f) throw new Error(t('sync.err.noFile'));
-    let content = f.content;
-    if (f.truncated) content = await (await fetch(f.raw_url, { cache: 'no-store' })).text();
-    return JSON.parse(content || '{}');
+    const res = await api(cfg.code, 'data');
+    return { doc: await res.json(), etag: res.headers.get('ETag') };
   }
 
-  async function write(cfg, doc) {
-    await gh(cfg.token, '/gists/' + cfg.gistId, {
-      method: 'PATCH',
-      body: JSON.stringify({ files: { [FILE]: { content: JSON.stringify(doc) } } }),
+  // Wirft err.status === 412, wenn ein anderes Gerät inzwischen gespeichert hat
+  async function write(cfg, doc, etag) {
+    await api(cfg.code, 'data', {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json', ...(etag ? { 'If-Match': etag } : {}) },
+      body: JSON.stringify(doc),
     });
   }
 
-  // Token prüfen, vorhandenes Sync-Gist suchen oder neu anlegen
-  async function connect(token, initialDoc) {
-    const user = await gh(token, '/user');
-    let found = null;
-    for (let page = 1; page <= 10 && !found; page++) {
-      const list = await gh(token, `/gists?per_page=100&page=${page}`);
-      found = list.find((g) => g.files && g.files[FILE]);
-      if (list.length < 100) break;
-    }
-    let gistId;
-    if (found) {
-      gistId = found.id;
-    } else {
-      const g = await gh(token, '/gists', {
-        method: 'POST',
-        body: JSON.stringify({
-          description: t('sync.gistDescription'),
-          public: false,
-          files: { [FILE]: { content: JSON.stringify(initialDoc) } },
-        }),
-      });
-      gistId = g.id;
-    }
-    const cfg = { token, gistId, login: user.login, lastSync: null, error: null };
-    store(cfg);
-    return { cfg, existing: !!found };
+  // Code prüfen → { code, user }
+  async function login(code) {
+    code = formatCode(code);
+    const res = await api(code, 'me');
+    const { user } = await res.json();
+    return { code, user, lastSync: null, error: null };
   }
 
-  root.Sync = { load, store, read, write, connect, FILE };
+  // Anmeldung über das Server-Cookie wiederherstellen (falls der lokale Speicher leer ist) → { code, user } | null
+  async function restore() {
+    try {
+      const res = await fetch('api/me', { cache: 'no-store' });
+      if (!res.ok) return null;
+      const { user, code } = await res.json();
+      return code ? { code: formatCode(code), user, lastSync: null, error: null } : null;
+    } catch (e) { return null; }
+  }
+
+  // Abmelden: Cookie auf dem Server löschen (offline egal)
+  function logout() {
+    store(null);
+    return fetch('api/logout', { method: 'POST' }).catch(() => {});
+  }
+
+  // Einladungslink …/#code=XXXX-… auslesen und aus der Adresse entfernen
+  function codeFromUrl() {
+    const m = /(?:^#|&)code=([^&]+)/.exec(location.hash);
+    if (!m) return null;
+    history.replaceState(null, '', location.pathname + location.search);
+    return formatCode(decodeURIComponent(m[1]));
+  }
+
+  root.Sync = { load, store, read, write, login, restore, logout, codeFromUrl, formatCode };
 })(typeof self !== 'undefined' ? self : this);
