@@ -46,7 +46,8 @@
       },
     },
   };
-  const ORDER = ['es', 'pt', 'fr', 'it'];
+  // Französisch ausgeblendet, bis js/fr/grammar.js fertig ist (dann 'fr' wieder eintragen)
+  const ORDER = ['es', 'pt', 'it'];
 
   let id = null;
   try { id = localStorage.getItem(KEY); } catch (e) { /* kein Speicher */ }
@@ -56,7 +57,7 @@
     id = fromUrl[1];
     try { localStorage.setItem(KEY, id); } catch (e) { /* kein Speicher */ }
   }
-  if (!COURSES[id]) id = 'es';
+  if (!COURSES[id] || !ORDER.includes(id)) id = 'es';
 
   root.COURSE = Object.assign({}, COURSES[id], {
     ALL: COURSES,
