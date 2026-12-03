@@ -36,6 +36,10 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 - **Abzeichen** im Profil (Serie, Antworten, Wörter, Lektionen, Duelle …), sichtbar für Freunde.
 - **Wochenrückblick** und **„Heute“**-Karte (fällige Verbformen, Vokabeln, Auffrischungen) im Tab „Üben“.
 
+## Design
+6 Farbthemen (Terracotta, Ocean, Forest, Lavender, Mono, Sunset), jeweils hell/dunkel, plus System/Hell/Dunkel –
+in Profile › Settings › Appearance (pro Gerät gespeichert). Paletten: `css/themes.css`, Umschaltung: `js/theme.js`.
+
 ## Vokabeln
 - ~1.770 Wörter (A1–B1) mit Beispielsätzen, Genus, Niveau, 25 Themen und 107 Kategorien, ~530 mit Emoji-Icon.
 - Quelldaten: `data/vocab/*.json` (Deutsch, nur noch Build-Quelle), `data/vocab-en/*.json` (Englisch, wird ausgeliefert), `data/vocab-icons/`, `data/vocab-cats/`.

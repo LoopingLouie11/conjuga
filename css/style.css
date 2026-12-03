@@ -1,50 +1,15 @@
 :root {
-  --bg: #f6f3ee;
-  --surface: #ffffff;
-  --surface-2: #efebe4;
-  --text: #1d1b19;
-  --muted: #6b655e;
-  --line: #e3ded6;
-  --sep: rgb(60 50 40 / .16);
-  --chev: #bdb6ad;
-  --accent: #bd3c25;
-  --accent-ink: #ffffff;
-  --ok: #267a43;
-  --ok-bg: #e5f3e9;
-  --bad: #c03a2b;
-  --bad-bg: #fbe7e4;
-  --warn: #8f5a00;
-  --warn-bg: #fdf1d8;
-  --blue: #2c6fcc;
+  /* Farben: css/themes.css (Theme × hell/dunkel); hier nur abgeleitete Werte */
+  --sep: color-mix(in srgb, var(--text) 16%, transparent);
+  --chev: color-mix(in srgb, var(--text) 28%, var(--bg));
+  --press: color-mix(in srgb, var(--text) 8%, transparent);
+  --info-bg: color-mix(in srgb, var(--blue) 14%, var(--surface));
   --radius: 14px;
   --shadow: 0 1px 2px rgb(60 40 20 / .05), 0 2px 10px rgb(60 40 20 / .04);
-  --press: rgb(60 50 40 / .08);
   --tabbar-h: 50px;
-  color-scheme: light dark;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #16161a;
-    --surface: #222228;
-    --surface-2: #2c2c33;
-    --text: #f1efeb;
-    --muted: #a39e97;
-    --line: #34343c;
-    --sep: rgb(255 255 255 / .11);
-    --chev: #5c5a60;
-    --blue: #7fb0ff;
-    --shadow: none;
-    --press: rgb(255 255 255 / .08);
-    --accent: #ff6a4d;
-    --accent-ink: #1a0d0a;
-    --ok: #5cc985;
-    --ok-bg: #1d3326;
-    --bad: #ff7b6b;
-    --bad-bg: #3a2220;
-    --warn: #f2b84b;
-    --warn-bg: #3a3020;
-  }
-}
+:root { color-scheme: light; }
+:root[data-mode="dark"] { --shadow: none; color-scheme: dark; }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; }
@@ -375,10 +340,9 @@ main {
 .vc-foot { display: flex; align-items: center; gap: 10px; min-height: 44px; }
 .vc-speak { border: 0; background: var(--surface-2); border-radius: 50%; width: 44px; height: 44px; font-size: 19px; flex: none; }
 .vc-hint { font-size: 13px; color: var(--muted); }
-.art.m { color: #3b7dd8; }
-.art.f { color: #d0457a; }
-.art.mf { color: #8a63d2; }
-@media (prefers-color-scheme: dark) { .art.m { color: #7fb0ff; } .art.f { color: #ff86b3; } .art.mf { color: #b99cff; } }
+.art.m { color: var(--art-m); }
+.art.f { color: var(--art-f); }
+.art.mf { color: var(--art-mf); }
 
 .ov {
   position: absolute; z-index: 2; pointer-events: none; opacity: 0; font-weight: 800; font-size: 22px; letter-spacing: .06em;
@@ -386,7 +350,7 @@ main {
 }
 .ov-right { top: 22px; left: 18px; color: var(--ok); transform: rotate(-12deg); }
 .ov-left { top: 22px; right: 18px; color: var(--bad); transform: rotate(12deg); }
-.ov-up { bottom: 70px; left: 50%; transform: translateX(-50%); color: #3b7dd8; }
+.ov-up { bottom: 70px; left: 50%; transform: translateX(-50%); color: var(--art-m); }
 .ov-down { top: 60px; left: 50%; transform: translateX(-50%); color: var(--muted); }
 
 .vactions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
@@ -395,7 +359,7 @@ main {
   display: flex; flex-direction: column; align-items: center; gap: 2px; background: var(--surface);
 }
 .va b { font-size: 20px; }
-.va-left { color: var(--bad); } .va-right { color: var(--ok); } .va-up { color: #3b7dd8; } .va-down { color: var(--muted); }
+.va-left { color: var(--bad); } .va-right { color: var(--ok); } .va-up { color: var(--art-m); } .va-down { color: var(--muted); }
 .va:active { transform: scale(.96); }
 .vdone { text-align: left; }
 
@@ -414,8 +378,7 @@ main {
 .vstatus { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 6px; white-space: nowrap; background: var(--surface-2); color: var(--muted); }
 .vstatus.s-learning { background: var(--bad-bg); color: var(--bad); }
 .vstatus.s-known { background: var(--ok-bg); color: var(--ok); }
-.vstatus.s-mastered { background: #e3edfb; color: #2c63b5; }
-@media (prefers-color-scheme: dark) { .vstatus.s-mastered { background: #1f2c40; color: #8fb8ff; } }
+.vstatus.s-mastered { background: var(--info-bg); color: var(--blue); }
 
 .vword { padding-bottom: 8px; }
 .vword-es { font-size: 28px; font-weight: 700; margin: 6px 0 2px; display: flex; align-items: center; gap: 10px; }

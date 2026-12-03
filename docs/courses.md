@@ -1,6 +1,6 @@
 # Sprachkurse (Spanisch, Portugiesisch, Französisch, Italienisch)
 
-Die App besteht aus einem gemeinsamen Kern (`js/app.js`, `js/vocab.js`, `js/sync.js`, `js/i18n.js`) und einem
+Die App besteht aus einem gemeinsamen Kern (`js/core/`, `js/app.js` und Ansichts-Module, `js/vocab.js`, `js/sync.js`, `js/i18n.js`) und einem
 **Sprachpaket pro Kurs**. Beim Start wird nur das Paket des gewählten Kurses geladen (`js/course.js`).
 
 | Kurs | Paket | Oberfläche | Vorlesestimme |
@@ -16,6 +16,22 @@ Alle Dateien: reines ES2019-JavaScript ohne Abhängigkeiten, Muster wie in den s
 ```js
 (function (root) { 'use strict'; …; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.X = api; })(typeof self !== 'undefined' ? self : this);
 ```
+
+## Aufbau der App-Skripte
+Reine Skripte ohne Bundler (IIFE je Datei), Reihenfolge per `<script>` in `index.html` (und `ASSETS` in `sw.js`).
+Gemeinsame Hilfen und Funktionen hängen in `window.AppCore`; die öffentliche Schnittstelle für alle anderen Module ist `window.App`.
+
+| Datei | Inhalt |
+|---|---|
+| `js/core/util.js` | `$`, `esc`, `t`, Verb-Cache (`conj`, `ALL_VERBS`), Zeit-/Wiederholungshilfen, `chip`/`segmented` |
+| `js/core/state.js` | Lernstand laden/speichern (`conjuga:v1` …), `save()`, `allStats()` (Geräte zusammenführen) |
+| `js/core/sync-glue.js` | `buildDoc`/`applyDoc`/`syncNow`, Konto-Karte, Export/Import |
+| `js/practice.js` | Üben: Fragenauswahl (Wiederholen/Frei), Prüfen, Bewerten, Tagesziel-Anzeige |
+| `js/settings.js` | Einstellungs-Blatt |
+| `js/verbs-view.js` | Verbliste, Verb-Detail, Grammatik-Ansichten |
+| `js/stats-view.js` | Profil-Tab: Übersicht, Fehleranalyse, Einstellungen |
+| `js/motiv.js` | Leiste „Today · Duel · Recap · Friends“ im Tab Üben |
+| `js/app.js` | Tabs/Navigation, `window.App`, Start |
 
 ## 1. `js/<kurs>/verbs.js` → `window.VERBS`
 Objekt `{ infinitiv: { en: 'to speak', …Grammatik-Schlüssel } }`, ca. 250 häufigste Verben (A1–B1),

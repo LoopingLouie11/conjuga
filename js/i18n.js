@@ -14,7 +14,7 @@
       'course.title': 'I\'m learning',
       'course.hint': 'Each language keeps its own progress.',
 
-      'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.verbs': 'Verbs', 'tab.grammar': 'Grammar', 'tab.stats': 'Profile', 'tab.lessons': 'Learn',
+      'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.grammar': 'Grammar', 'tab.stats': 'Profile', 'tab.lessons': 'Learn',
       'view.practice': 'Practice', 'view.vocab': 'Vocabulary', 'view.verbs': 'Verbs', 'view.detail': 'Conjugation', 'view.grammar': 'Grammar', 'view.stats': 'Profile', 'view.lessons': 'Learn',
       'les.progress': '{done} of {total} lessons completed', 'les.exercises': '{n} exercises', 'les.new': 'New', 'les.refresh': 'Refresh', 'les.due': 'Due',
       'les.refreshOk': 'Nice! Next refresh in {d} days.', 'les.refreshBad': 'Not quite there yet – we will ask again in {d} days.',
@@ -117,13 +117,11 @@
       'grammar.practiceGroup': 'Practice this group',
 
       'prof.overview': 'Overview', 'prof.friends': 'Friends', 'prof.settings': 'Settings',
-      'prof.guest': 'Guest', 'prof.signInCta': 'Sign in to sync & join friends', 'prof.signInHint': 'Your progress is saved on this device only.',
-      'prof.goalToday': 'Today', 'prof.badgesAll': 'All', 'prof.noBadges': 'No badges yet – a 3-day streak is the first one.',
-      'prof.editName': 'Edit display name', 'prof.changePhoto': 'Change photo', 'prof.namePh': 'Your name',
-      'prof.statsTitle': 'Statistics', 'prof.startPractice': 'Start practicing',
+
+      'prof.startPractice': 'Start practicing',
       'prof.goals': 'Goals', 'prof.dailyGoal': 'Daily goal (answers per day)', 'prof.newPerDay': 'New forms per day', 'prof.moreSettings': 'More practice settings',
       'prof.account': 'Account & sync', 'prof.danger': 'Danger zone',
-      'prof.friendsSignedOut': 'Sign in to see your friends, the weekly ranking and to challenge them to duels.',
+
       'stats.answers': 'answers',
       'stats.correct': 'correct',
       'stats.best': 'best streak',
@@ -135,7 +133,7 @@
       'an.accent': '{n}× only the accent was wrong – watch the accent marks.',
       'stats.mistakes': 'Most frequent mistakes',
       'stats.empty': 'No data yet – get started in the “Practice” tab!',
-      'stats.backup': 'Backup & sync',
+
       'stats.reset': 'Reset statistics',
       'stats.resetConfirmSync': 'Delete all statistics – on all connected devices?',
       'stats.resetConfirm': 'Delete all statistics?',
@@ -175,7 +173,7 @@
       'sync.showCode': 'Show access code',
       'sync.codeHint': 'You need it e.g. for the home-screen app or another device:',
       'sync.switchUser': 'This device still holds the progress of “{from}”. Start fresh for “{to}”? (The data of “{from}” stays on the server.)',
-      'sync.welcome': 'Welcome, {user}! Your progress is now saved on the server.',
+
       'sync.loginFail': 'Sign-in failed: {msg}',
 
       'pos.noun': 'Noun', 'pos.verb': 'Verb', 'pos.adj': 'Adjective', 'pos.adv': 'Adverb', 'pos.prep': 'Preposition',

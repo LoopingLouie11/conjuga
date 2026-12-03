@@ -50,3 +50,17 @@
 .invite-lang { display: flex; gap: 6px; margin-bottom: 8px; }
 .invite-lang button { flex: 1; height: 44px; font-size: 24px; line-height: 1; border: 2px solid transparent; border-radius: 12px; background: var(--surface-2); touch-action: manipulation; }
 .invite-lang button.on { border-color: var(--accent); background: var(--surface); }
+
+/* ——— Darstellung (Farbthemen) ——— */
+.appearance-card { padding: 14px; }
+.theme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+.theme-swatch { border: 0; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; min-height: 44px; touch-action: manipulation; }
+.sw-prev { position: relative; display: block; width: 100%; height: 64px; border-radius: 12px; border: 2px solid var(--line); overflow: hidden; transition: border-color .15s, box-shadow .15s; }
+.sw-card { position: absolute; left: 8px; right: 8px; bottom: 8px; height: 26px; border-radius: 7px; box-shadow: 0 0 0 1px rgb(128 128 128 / .25); display: flex; align-items: center; padding: 0 7px; }
+.sw-card i { display: block; width: 55%; height: 7px; border-radius: 4px; }
+.sw-dot { position: absolute; left: 10px; top: 9px; width: 16px; height: 16px; border-radius: 50%; }
+.sw-check { position: absolute; right: 6px; top: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 700; display: none; place-items: center; line-height: 1; }
+.theme-swatch.on .sw-prev { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.theme-swatch.on .sw-check { display: grid; }
+.sw-name { font-size: 14px; color: var(--text); }
+.theme-swatch.on .sw-name { font-weight: 600; }

@@ -15,10 +15,8 @@
 .ctable-t tr.cur td { background: color-mix(in srgb, var(--accent) 10%, transparent); font-weight: 600; }
 .ctable-t tr.cur td.p { color: var(--accent); }
 .ctable-legend { font-size: 12px; color: var(--muted); padding: 6px 12px 10px; }
-.ce { color: #2563c9; font-weight: 600; }
-@media (prefers-color-scheme: dark) { .ce { color: #8fb8ff; } }
-.cx { color: #fff; background: var(--bad); border-radius: 4px; padding: 0 2px; font-weight: 600; }
-@media (prefers-color-scheme: dark) { .cx { color: #1a0d0a; } }
+.ce { color: var(--blue); font-weight: 600; }
+.cx { color: var(--on-status); background: var(--bad); border-radius: 4px; padding: 0 2px; font-weight: 600; }
 
 /* Aussprache-Knopf: pulsiert, solange gesprochen wird */
 .vc-speak.speaking { background: var(--accent); animation: speakpulse 1s ease-in-out infinite; }
@@ -27,6 +25,7 @@
 
 /* Nach dem Prüfen bleibt „Next“ über der Tab-Leiste sichtbar, auch wenn die Konjugationstabelle lang ist */
 .quiz.answered .quiz-actions {
-  position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 8px);
-  background: var(--surface); padding-top: 8px; box-shadow: 0 -8px 8px -4px var(--surface);
+  /* direkt an der Tab-Leiste andocken (kein Spalt, durch den Inhalt durchscheint) */
+  position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  background: var(--surface); padding: 8px 0; box-shadow: 0 -8px 8px -4px var(--surface);
 }

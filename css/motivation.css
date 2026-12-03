@@ -6,7 +6,7 @@
 
 .today-list { list-style: none; margin: 0; padding: 0 14px 8px; }
 .today-list li { display: flex; align-items: center; gap: 8px; min-height: 38px; border-top: 1px solid var(--surface-2); font-size: 14px; }
-.today-list .t-mark { width: 18px; height: 18px; flex: none; border: 2px solid var(--line); border-radius: 50%; font-size: 11px; line-height: 14px; text-align: center; color: #fff; }
+.today-list .t-mark { width: 18px; height: 18px; flex: none; border: 2px solid var(--line); border-radius: 50%; font-size: 11px; line-height: 14px; text-align: center; color: var(--on-status); }
 .today-list li.done .t-mark { background: var(--ok); border-color: var(--ok); }
 .today-list li.done { color: var(--muted); }
 .today-list .t-lbl { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

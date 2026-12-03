@@ -25,6 +25,7 @@
       ranking: 'This week', lastWeek: 'Last week', answers: 'answers', days: 'active days', words: 'new words', lessons: 'lessons', rank: 'Rank {n} of {total}',
       weeklyEmpty: 'Practice this week – your recap shows up here next Monday.', friendsSignedOut: 'Sign in to see your friends, the weekly ranking and to challenge them to duels.',
       signIn: 'Sign in', noFriends2: 'You are the only one here so far. Friends are invited by the admin and then show up here.', photoCard: 'Profile photo',
+      appearance: 'Appearance', modeSystem: 'System', modeLight: 'Light', modeDark: 'Dark', themeGroup: 'Color theme',
       photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share',
     },
   };
@@ -44,7 +45,7 @@
     let h = 0;
     for (const c of user) h = (h * 31 + c.charCodeAt(0)) % 360;
     const init = (display || user).trim().slice(0, 1).toUpperCase();
-    return `<span class="avatar initials" style="width:${size}px;height:${size}px;font-size:${Math.round(size * 0.45)}px;background:hsl(${h} 55% 55%)">${esc(init)}</span>`;
+    return `<span class="avatar initials" style="width:${size}px;height:${size}px;font-size:${Math.round(size * 0.45)}px;background:hsl(${h} 50% 36%)">${esc(init)}</span>`;
   }
   // Kennzahlen aus den Kurz-Statistiken aller Kurse; „heute“/„Woche“ immer relativ zu jetzt
   function figures(courses) {
@@ -184,8 +185,28 @@
   }
   // ——— Reiter „Settings“: Profilfoto ———
   function settingsHtml() {
-    if (!Sync.load()) return '';
-    return `<div class="section-title">${esc(tt('photoCard'))}</div><div class="card profile-card" id="profileCard"></div>`;
+    // Darstellung steht immer im Reiter (wird in bindStats unter „I'm learning“ verschoben)
+    const ap = `<div id="appearanceWrap"><div class="section-title">${esc(tt('appearance'))}</div><div class="card appearance-card" id="appearanceCard"></div></div>`;
+    if (!Sync.load()) return ap;
+    return ap + `<div class="section-title">${esc(tt('photoCard'))}</div><div class="card profile-card" id="profileCard"></div>`;
+  }
+
+  // ——— Darstellung: Farbthema + System/Hell/Dunkel ———
+  function renderAppearance() {
+    const el = $('#appearanceCard'), T = window.Theme;
+    if (!el || !T) return;
+    const wrap = $('#appearanceWrap'), course = $('#courseCard');
+    if (wrap && course && course.nextElementSibling !== wrap) course.after(wrap);
+    const cur = T.getTheme(), mode = T.getMode(), dark = T.effective(mode) === 'dark';
+    el.innerHTML = `<div class="theme-grid" role="radiogroup" aria-label="${esc(tt('themeGroup'))}">${Object.entries(T.THEMES).map(([id, [name, l, d]]) => {
+      const c = dark ? d : l;
+      return `<button type="button" class="theme-swatch${id === cur ? ' on' : ''}" role="radio" aria-checked="${id === cur}" data-theme-id="${id}">
+        <span class="sw-prev" style="background:${c[0]}"><span class="sw-card" style="background:${c[1]}"><i style="background:${c[2]}"></i></span><span class="sw-dot" style="background:${c[2]}"></span><span class="sw-check" aria-hidden="true">✓</span></span>
+        <span class="sw-name">${esc(name)}</span></button>`;
+    }).join('')}</div>
+      <div class="segmented" id="modeSegAp" role="radiogroup">${T.MODES.map((m) => `<button type="button" role="radio" aria-checked="${m === mode}" class="${m === mode ? 'on' : ''}" data-mode-id="${m}">${esc(tt('mode' + m[0].toUpperCase() + m.slice(1)))}</button>`).join('')}</div>`;
+    el.querySelectorAll('[data-theme-id]').forEach((b) => b.addEventListener('click', () => { T.setTheme(b.dataset.themeId); renderAppearance(); }));
+    el.querySelectorAll('[data-mode-id]').forEach((b) => b.addEventListener('click', () => { T.setMode(b.dataset.modeId); renderAppearance(); }));
   }
 
   // Abzeichen der Freunde (Vereinigung über alle Kurse): Anzahl + die wichtigsten
@@ -305,7 +326,7 @@
 
   window.Social = {
     friendsHtml, settingsHtml, renderHead,
-    bindStats() { renderHead(); if (Sync.load()) refresh(); },
+    bindStats() { renderAppearance(); renderHead(); if (Sync.load()) refresh(); },
     refreshLine: renderFriendsLine,
     loadFriends, avatarHtml, me: () => me,
   };
