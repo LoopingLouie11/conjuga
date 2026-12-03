@@ -630,13 +630,13 @@
     b.addEventListener('click', onClick);
     return b;
   }
-  function segmented(el, options, value, onChange) {
+  function segmented(el, options, value, onChange, rerender = renderSettings) {
     el.innerHTML = '';
     options.forEach(([v, label]) => {
       const b = document.createElement('button');
       b.textContent = label;
       b.className = v === value ? 'on' : '';
-      b.addEventListener('click', () => { onChange(v); renderSettings(); });
+      b.addEventListener('click', () => { onChange(v); rerender(); });
       el.appendChild(b);
     });
   }
@@ -959,52 +959,86 @@
     setTab('practice');
   });
 
-  // ═════════════════ STATISTIK ═════════════════
+  // ═════════════════ PROFIL (Tab „stats“) ═════════════════
+  // Kopfkarte (Avatar, Name, Kurs, Serie, Tagesziel, Abzeichen) + Reiter Overview · Friends · Settings
+  let profSeg = 'overview';
+  const PROF_SEGS = [['overview', 'prof.overview'], ['friends', 'prof.friends'], ['settings', 'prof.settings']];
+  function setProfSeg(id) {
+    profSeg = id;
+    document.querySelectorAll('#profSeg button').forEach((b) => { const on = b.dataset.seg === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    document.querySelectorAll('#view-stats .prof-pane').forEach((p) => p.classList.toggle('hidden', p.id !== 'pp-' + id));
+  }
+  // Profil öffnen (optional Reiter + Abschnitt, zu dem gescrollt wird)
+  function openProfile(seg, targetSel) {
+    if (seg) profSeg = seg;
+    setTab('stats');
+    if (targetSel) {
+      const el = document.querySelector(targetSel);
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+    }
+  }
   function renderStats() {
     const st = allStats();
     const total = st.total.r + st.total.w;
     const pct = (r, w) => (r + w ? Math.round((r / (r + w)) * 100) : 0);
-    let html = `<div class="stat-grid">
+    // ——— Overview ———
+    let ov = `<div class="stat-grid">
       <div class="stat"><div class="v">${total}</div><div class="l">${esc(t('stats.answers'))}</div></div>
       <div class="stat"><div class="v">${pct(st.total.r, st.total.w)}%</div><div class="l">${esc(t('stats.correct'))}</div></div>
       <div class="stat"><div class="v">${st.best || 0}</div><div class="l">${esc(t('stats.best'))}</div></div>
     </div>`;
-    html += srsStatsHtml(st);
-    html += analysisHtml(st);
-    if (window.Vocab) html += window.Vocab.statsHtml();
+    if (!total) ov += `<div class="card empty-card"><div class="empty-ic">📈</div><p>${esc(t('stats.empty'))}</p><button class="btn primary" id="goPractice">${esc(t('prof.startPractice'))}</button></div>`;
+    ov += srsStatsHtml(st);
+    ov += analysisHtml(st);
+    if (window.Vocab) ov += window.Vocab.statsHtml();
     const tenseRows = TENSES.filter((tn) => st.byTense[tn.id]);
     if (tenseRows.length) {
-      html += `<div class="section-title">${esc(t('stats.byTense'))}</div><div class="bars">`;
+      ov += `<div class="section-title">${esc(t('stats.byTense'))}</div><div class="bars">`;
       tenseRows.forEach((tn) => {
         const b = st.byTense[tn.id];
         const p = pct(b.r, b.w);
-        html += `<div class="bar-row"><span>${esc(tn.name)}</span><span class="n">${p}% · ${b.r + b.w}</span><div class="bar"><i style="width:${p}%"></i></div></div>`;
+        ov += `<div class="bar-row"><span>${esc(tn.name)}</span><span class="n">${p}% · ${b.r + b.w}</span><div class="bar"><i style="width:${p}%"></i></div></div>`;
       });
-      html += '</div>';
+      ov += '</div>';
     }
     const mistakes = Object.entries(st.items)
       .filter(([, it]) => it.w > 0)
       .sort((a, b) => (b[1].last === false) - (a[1].last === false) || b[1].w - b[1].r - (a[1].w - a[1].r) || b[1].w - a[1].w)
       .slice(0, 20);
     if (mistakes.length) {
-      html += `<div class="section-title">${esc(t('stats.mistakes'))}</div><ul class="mistakes">`;
+      ov += `<div class="section-title">${esc(t('stats.mistakes'))}</div><ul class="mistakes">`;
       mistakes.forEach(([k, it]) => {
         const [v, tid, p] = k.split('|');
         const c = conj(v);
         if (!c || !c.tenses[tid]) return;
         const labels = isImp(tid) ? IMP_PERSONS : PERSONS;
-        html += `<li><div><b>${esc(c.tenses[tid][p])}</b><div class="meta">${esc(v)} · ${esc(TENSE[tid].name)} · ${esc(labels[p])}</div></div><span class="cnt">${it.w}✗ ${it.r}✓</span></li>`;
+        ov += `<li><div><b>${esc(c.tenses[tid][p])}</b><div class="meta">${esc(v)} · ${esc(TENSE[tid].name)} · ${esc(labels[p])}</div></div><span class="cnt">${it.w}✗ ${it.r}✓</span></li>`;
       });
-      html += '</ul>';
+      ov += '</ul>';
     }
-    if (!total) html += `<div class="empty">${esc(t('stats.empty'))}</div>`;
-    if (window.Social) html += window.Social.statsHtml(); // Freunde, Profil, Einladen (js/social.js)
-    html += `<div class="section-title">${esc(t('course.title'))}</div><div class="card lang-card"><div class="segmented course-seg" id="courseSeg">${
+    if (window.Badges) ov += `<div class="card badges-card" id="allBadges">${window.Badges.html()}</div>`;
+    // ——— Friends ———
+    const fr = window.Social ? window.Social.friendsHtml() : '';
+    // ——— Settings ———
+    let se = `<div class="section-title first">${esc(t('course.title'))}</div><div class="card lang-card" id="courseCard"><div class="segmented course-seg" id="courseSeg">${
       COURSE.ORDER.map((id) => { const c = COURSE.ALL[id]; return `<button class="${COURSE.id === id ? 'on' : ''}" data-course="${id}" lang="${id}"><span class="flag">${c.flag}</span>${esc(c.name)}</button>`; }).join('')}</div>
       <p class="hint">${esc(t('course.hint'))}</p></div>`;
-    html += `<div class="section-title">${esc(t('stats.backup'))}</div><div class="card sync-card" id="syncCard"></div>`;
-    if (total) html += `<button class="danger" id="resetStats">${esc(t('stats.reset'))}</button>`;
-    $('#view-stats').innerHTML = html;
+    se += `<div class="section-title">${esc(t('prof.goals'))}</div><div class="card goals-card">
+      <div class="tense-group">${esc(t('prof.dailyGoal'))}</div><div class="segmented" id="pGoalSeg"></div>
+      <div class="tense-group">${esc(t('prof.newPerDay'))}</div><div class="segmented" id="pNewSeg"></div>
+      <button class="btn block row-btn" id="moreSettings"><span>${esc(t('prof.moreSettings'))}</span><span aria-hidden="true">›</span></button></div>`;
+    se += `<div class="section-title" id="accountTitle">${esc(t('prof.account'))}</div><div class="card sync-card" id="syncCard"></div>`;
+    if (window.Social) se += window.Social.settingsHtml();
+    se += `<div class="section-title danger-title">${esc(t('prof.danger'))}</div><button class="btn danger-btn" id="resetStats">${esc(t('stats.reset'))}</button>`;
+    $('#view-stats').innerHTML = `<div class="card prof-head" id="profHead"></div>
+      <div class="segmented prof-seg" id="profSeg" role="tablist">${PROF_SEGS.map(([id, k]) => `<button role="tab" data-seg="${id}">${esc(t(k))}</button>`).join('')}</div>
+      <div class="prof-pane" id="pp-overview">${ov}</div>
+      <div class="prof-pane" id="pp-friends">${fr}</div>
+      <div class="prof-pane" id="pp-settings">${se}</div>`;
+    setProfSeg(profSeg);
+    document.querySelectorAll('#profSeg button').forEach((b) => b.addEventListener('click', () => { setProfSeg(b.dataset.seg); window.scrollTo(0, 0); }));
+    const gp = $('#goPractice');
+    if (gp) gp.addEventListener('click', () => setTab('practice'));
     $('#courseSeg').querySelectorAll('[data-course]').forEach((b) => b.addEventListener('click', async () => {
       const id = b.dataset.course;
       if (id === COURSE.id) return;
@@ -1012,11 +1046,13 @@
       COURSE.select(id);
       location.reload();
     }));
+    renderProfileGoals();
+    $('#moreSettings').addEventListener('click', openSheet);
     renderSyncCard();
     if (window.Social) window.Social.bindStats();
     document.querySelectorAll('[data-drill]').forEach((b) => b.addEventListener('click', () => drill(b.dataset.drill)));
-    const r = $('#resetStats');
-    if (r) r.addEventListener('click', () => {
+    document.querySelectorAll('[data-open-seg]').forEach((b) => b.addEventListener('click', () => openProfile(b.dataset.openSeg, b.dataset.target)));
+    $('#resetStats').addEventListener('click', () => {
       const synced = !!Sync.load();
       if (!confirm(synced ? t('stats.resetConfirmSync') : t('stats.resetConfirm'))) return;
       state.stats = structuredClone(defaults.stats);
@@ -1028,6 +1064,12 @@
       renderScore();
       renderStats();
     });
+  }
+  function renderProfileGoals() {
+    const s = S();
+    const again = () => { save(); renderScore(); renderProfileGoals(); if (window.Social) window.Social.renderHead(); };
+    segmented($('#pGoalSeg'), [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], s.dailyGoal, (v) => (s.dailyGoal = v), again);
+    segmented($('#pNewSeg'), [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], s.newPerDay, (v) => (s.newPerDay = v), again);
   }
 
   // ——— Fehleranalyse: Schwachstellen nach Zeitform, Person, Sonderfall-Gruppe und Verb ———
@@ -1244,7 +1286,7 @@
     renderScore();
     if (!$('#view-practice').classList.contains('hidden') && current && !current.answered && S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
     if (!$('#view-practice').classList.contains('hidden') && !current) nextQuestion();
-    if (!$('#view-stats').classList.contains('hidden')) renderStats();
+    if (!$('#view-stats').classList.contains('hidden')) { if (!document.activeElement || !document.activeElement.closest('#view-stats input')) renderStats(); }
     else if (!$('#view-grammar').classList.contains('hidden') && grammarMode === 'verbs') renderVerbList();
   }
 
@@ -1380,10 +1422,58 @@
     const today = days[dayKey()] || 0;
     return `<span class="goal ${today >= goal ? 'reached' : ''}">🎯 ${Math.min(today, goal)}/${goal}</span><span class="streak">🔥 ${dayStreak(days, goal)}</span>`;
   }
+  // ——— Schmale Leiste oben im Tab „Üben“ ———
+  // Eine Zeile statt vier gestapelter Karten: Heute · Duell · Rückblick · Freunde. Tippen öffnet das Detail darunter.
+  function motivClose() { const w = $('#motiv'); if (w) { w.dataset.open = ''; motivSync(); } }
+  function motivSync() {
+    const w = $('#motiv');
+    if (!w) return;
+    const has = (id) => !!$(id) && $(id).children.length > 0;
+    const duel = $('#motivDuel .duel-banner:not(.done)');
+    const fl = $('#friendsLine');
+    const vis = { duel: has('#motivDuel'), week: has('#motivWeekly'), friends: !!fl && !fl.classList.contains('hidden') && !!fl.firstChild };
+    $('#chipDuel').classList.toggle('hidden', !vis.duel);
+    $('#chipDuel').classList.toggle('alert', !!duel);
+    $('#chipWeek').classList.toggle('hidden', !vis.week);
+    $('#chipFriends').classList.toggle('hidden', !vis.friends);
+    if (vis.friends) $('#chipFriendsN').textContent = fl.querySelectorAll('.avatar').length || '';
+    const open = w.dataset.open || '';
+    if (open && open !== 'today' && !vis[open]) w.dataset.open = '';
+    ['today', 'duel', 'week', 'friends'].forEach((k) => {
+      const b = $('#chip' + k[0].toUpperCase() + k.slice(1));
+      const on = (w.dataset.open || '') === k;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-expanded', on);
+    });
+  }
+  function motivWrap() {
+    let w = $('#motiv');
+    if (w) return w;
+    w = document.createElement('div');
+    w.id = 'motiv';
+    w.dataset.open = '';
+    w.innerHTML = `<div class="strip" id="strip">
+        <button class="strip-b grow" id="chipToday" aria-expanded="false"><span class="s-ic" aria-hidden="true">📅</span><span class="s-t" id="chipTodayTxt"><b>Today</b></span><span class="s-chev" aria-hidden="true">⌄</span></button>
+        <button class="strip-b hidden" id="chipDuel" aria-expanded="false" aria-label="Duels">⚔️<span class="s-lbl">Duel</span></button>
+        <button class="strip-b hidden" id="chipWeek" aria-expanded="false" aria-label="Last week">📊<span class="s-lbl">Recap</span></button>
+        <button class="strip-b hidden" id="chipFriends" aria-expanded="false" aria-label="Friends today">👥<span class="s-lbl" id="chipFriendsN"></span></button>
+      </div>
+      <div class="strip-panel" id="motivPanel"><div id="motivDuel"></div><div id="motivWeekly"></div><div id="motivToday"></div></div>`;
+    $('#view-practice').prepend(w);
+    const fl = document.createElement('div');
+    fl.className = 'friends-line hidden';
+    fl.id = 'friendsLine';
+    $('#motivPanel').appendChild(fl);
+    [['today', '#chipToday'], ['duel', '#chipDuel'], ['week', '#chipWeek'], ['friends', '#chipFriends']].forEach(([k, id]) =>
+      $(id).addEventListener('click', () => { w.dataset.open = w.dataset.open === k ? '' : k; motivSync(); }));
+    new MutationObserver(motivSync).observe($('#motivPanel'), { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+    return w;
+  }
+
   window.App = {
     get state() { return state; },
     S, $, esc, save, addActivity, goalHtml, startOfDay, inTime, t,
-    conj, dayKey, dayStreak, allStats, renderScore, nextQuestion, renderStats, syncNow, renderPracticeSeg,
+    conj, dayKey, dayStreak, allStats, renderScore, nextQuestion, renderStats, syncNow, renderPracticeSeg, openProfile, openSheet, motivWrap, motivClose,
     stripAccents,
     setTitle: (txt) => { $('#title').textContent = txt; },
     setBack: (on) => $('#backBtn').classList.toggle('hidden', !on),
@@ -1397,12 +1487,17 @@
   // Flagge des aktiven Kurses in der Kopfzeile; Tippen öffnet die Kurswahl
   $('#courseFlag').textContent = COURSE.flag;
   $('#courseFlag').title = COURSE.name;
-  $('#courseFlag').addEventListener('click', () => {
-    setTab('stats');
-    setTimeout(() => { const c = $('#courseSeg'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 50);
+  $('#courseFlag').addEventListener('click', () => openProfile('settings', '#courseCard'));
+
+  // iOS: Eingabefeld beim Fokussieren über die Tastatur scrollen
+  document.addEventListener('focusin', (e) => {
+    const el = e.target;
+    if (!el.matches || !el.matches('input:not([type=file]):not([type=checkbox]), textarea, select') || document.body.classList.contains('vfit')) return;
+    setTimeout(() => { try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (x) { /* egal */ } }, 320);
   });
 
   // ——— Start ———
+  motivWrap();
   I18N.apply();
   saveLocal();
   renderVerbFilter();

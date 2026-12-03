@@ -284,17 +284,7 @@
   }
 
   // ——— Banner im Tab Üben ———
-  function wrap() {
-    const v = $('#view-practice');
-    let w = $('#motiv');
-    if (!w) {
-      w = document.createElement('div');
-      w.id = 'motiv';
-      w.innerHTML = '<div id="motivDuel"></div><div id="motivWeekly"></div><div id="motivToday"></div>';
-      v.prepend(w);
-    }
-    return w;
-  }
+  const wrap = () => A.motivWrap();
   function renderBanner() {
     wrap();
     const el = $('#motivDuel');
@@ -306,7 +296,7 @@
     el.innerHTML = open.map((d) => `<div class="duel-banner"><span>⚔️ <b>${esc(tt('challenged', { name: display(d.challenger) }))}</b> ${flag(d.course)}</span>
         <button class="btn primary small" data-play="${esc(d.id)}">${esc(tt('play'))}</button></div>`).join('')
       + fresh.map((d) => { const w = winner(d), r = d.results; return `<div class="duel-banner done"><span>⚔️ ${esc(display(other(d)))}: <b>${r[me].score}:${r[other(d)].score}</b> · ${esc(w === 'draw' ? tt('itsDraw') : w === me ? tt('youWin') : tt('youLose', { name: display(w) }))}</span>
-        <button class="btn ghost small" data-seen="${esc(d.id)}">✕</button></div>`; }).join('');
+        <button class="btn ghost small" data-seen="${esc(d.id)}" aria-label="${esc(tt('close'))}">✕</button></div>`; }).join('');
     el.querySelectorAll('[data-play]').forEach((b) => b.addEventListener('click', () => play(duels.find((d) => d.id === b.dataset.play))));
     el.querySelectorAll('[data-seen]').forEach((b) => b.addEventListener('click', () => { store.set(SEEN_KEY, seen.concat(b.dataset.seen).slice(-60)); renderBanner(); }));
   }

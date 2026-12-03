@@ -37,3 +37,15 @@
 .ex-rv-ex small { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
 .ex-accents { display: flex; flex-wrap: wrap; gap: 6px; }
 .ex-accents button { flex: 1 0 40px; }
+
+/* Feinschliff */
+.ex-accents { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-bottom: 8px; }
+.ex-accents button { flex: none; min-width: 0; }
+@media (max-height: 700px) {
+  .ex-bigplay { width: 72px; height: 72px; font-size: 32px; }
+  .ex-slow { width: 48px; height: 48px; font-size: 22px; }
+  .ex-play { margin: 4px 0 8px; }
+  .ex-head { margin-bottom: 6px; }
+  .ex-sentence { font-size: 21px; margin: 4px 0; }
+  .ex-tr { margin-bottom: 8px; }
+}

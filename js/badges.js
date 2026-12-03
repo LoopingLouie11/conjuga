@@ -122,5 +122,9 @@
       .map((id) => `<span title="${esc(nm(id))}">${W[id][1]}</span>`).join('');
   }
 
-  window.Badges = { earnedIds, html, list, topEmojis, onDuels() { write(unionEarned()); rerender(); } };
+  // Die wichtigsten verdienten Abzeichen (Kopfkarte im Profil)
+  function top(n = 6) {
+    return list().filter((b) => b.earned).sort((a, b) => W[b.id][2] - W[a.id][2]).slice(0, n);
+  }
+  window.Badges = { earnedIds, html, list, top, topEmojis, onDuels() { write(unionEarned()); rerender(); } };
 })();

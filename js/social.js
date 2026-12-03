@@ -3,7 +3,7 @@
  * - Rangliste der Woche über alle Kurse, „heute geübt“-Zeile im Tab „Üben“
  * - Profil: Anzeigename, Profilbild (wird im Browser auf 160×160 JPEG verkleinert), Rangliste ein/aus
  * - Admin: Freunde einladen (Link teilen), neuen Code erzeugen, Zugang entfernen
- * Hängt sich über App (js/app.js) in den Tab „Statistik“ ein.
+ * Hängt sich über App (js/app.js) in den Tab „Profil“ (intern „stats“) ein: Kopfkarte, Reiter Friends und Settings.
  */
 (function () {
   'use strict';
@@ -19,6 +19,13 @@
       newCodeConfirm: 'Create a new code for “{name}”? The old link will stop working.',
       never: 'never', lastActive: 'last {when}', loadFail: 'Could not load: {msg}', todayLine: 'today',
       inviteText: 'Learn languages with me on Conjuga:',
+      guest: 'Guest', signInCta: 'Sign in to sync & join friends', signInHint: 'Your progress is saved on this device only.',
+      editName: 'Edit display name', namePh2: 'Your name', allBadges: 'All badges', noBadges: 'No badges yet – a 3-day streak is the first one.',
+      goalAria: 'Daily goal: {n} of {goal}', streakAria: '{n} day streak', course: 'Change course', loading: 'Loading …', retry: 'Try again',
+      ranking: 'This week', lastWeek: 'Last week', answers: 'answers', days: 'active days', words: 'new words', lessons: 'lessons', rank: 'Rank {n} of {total}',
+      weeklyEmpty: 'Practice this week – your recap shows up here next Monday.', friendsSignedOut: 'Sign in to see your friends, the weekly ranking and to challenge them to duels.',
+      signIn: 'Sign in', noFriends2: 'You are the only one here so far. Friends are invited by the admin and then show up here.', photoCard: 'Profile photo',
+      photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share',
     },
   };
   const tt = (k, v) => {
@@ -84,15 +91,101 @@
       el.classList.remove('hidden');
     } catch (e) { el.classList.add('hidden'); }
   }
-  $('#friendsLine')?.addEventListener('click', () => document.querySelector('.tabbar [data-tab="stats"]').click());
+  $('#friendsLine')?.addEventListener('click', () => A.openProfile('friends'));
 
-  // ——— Tab Statistik ———
-  function statsHtml() {
-    if (!Sync.load()) { me = null; friends = null; return ''; }
-    return `<div class="section-title">${esc(tt('friends'))}</div><div class="card friends-card" id="friendsCard"><p class="hint">…</p></div>
+  // ——— Tab Profil: Kopfkarte ———
+  function ring(n, goal) {
+    const r = 26, c = 2 * Math.PI * r, f = Math.min(1, n / goal);
+    return `<svg class="ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="${r}" class="ring-bg"/><circle cx="32" cy="32" r="${r}" class="ring-fg ${n >= goal ? 'full' : ''}" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 32 32)"/></svg>
+      <span class="ring-txt"><b>${Math.min(n, goal)}</b><small>/${goal}</small></span>`;
+  }
+  function headHtml() {
+    const cfg = Sync.load(), signed = !!cfg;
+    const p = signed && me ? me.profile : null;
+    const user = (me && me.user) || (cfg && cfg.user) || '';
+    const name = signed ? (p ? p.display : user) : tt('guest');
+    const goal = A.S().dailyGoal || 30, days = A.allStats().days || {};
+    const today = days[A.dayKey()] || 0, streak = A.dayStreak(days, goal);
+    const top = window.Badges ? window.Badges.top(6) : [];
+    return `<div class="ph-top">
+        <button class="avatar-btn big" id="avatarBtn" aria-label="${esc(signed ? tt('photo') : tt('signInCta'))}">${avatarHtml(user || 'guest', name, p && p.avatar, 64)}${signed ? '<span class="cam" aria-hidden="true">📷</span>' : ''}</button>
+        <div class="ph-info">
+          <button class="ph-name" id="nameBtn" aria-label="${esc(tt('editName'))}"><span>${esc(name)}</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
+          <div class="ph-meta"><button class="ph-chip" id="courseChip" aria-label="${esc(tt('course'))}">${COURSE.flag} ${esc(COURSE.name)}</button><span class="ph-chip static" aria-label="${esc(tt('streakAria', { n: streak }))}">🔥 ${streak}</span></div>
+        </div>
+        <div class="ring-wrap" role="img" aria-label="${esc(tt('goalAria', { n: Math.min(today, goal), goal }))}">${ring(today, goal)}</div>
+      </div>
+      ${signed ? '' : `<button class="btn primary block ph-cta" id="signInCta">${esc(tt('signInCta'))}</button>`}
+      <button class="ph-badges" id="badgesBtn" aria-label="${esc(tt('allBadges'))}">${top.length ? top.map((b) => `<span class="ph-b" title="${esc(b.name)}">${b.emoji}</span>`).join('') : `<span class="ph-nob">${esc(tt('noBadges'))}</span>`}<span class="ph-all">${esc(tt('allBadges'))} ›</span></button>
+      <input type="file" id="avatarFile" accept="image/*" hidden>`;
+  }
+  async function saveProfile(changes) {
+    me.profile = await Sync.request('profile', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(changes) });
+    friends = null;
+    refresh();
+  }
+  const toAccount = () => A.openProfile('settings', '#accountTitle');
+  function renderHead() {
+    const el = $('#profHead');
+    if (!el) return;
+    el.innerHTML = headHtml();
+    const signed = !!Sync.load();
+    $('#signInCta')?.addEventListener('click', toAccount);
+    $('#courseChip').addEventListener('click', () => A.openProfile('settings', '#courseCard'));
+    $('#badgesBtn').addEventListener('click', () => A.openProfile('overview', '#allBadges'));
+    $('#avatarBtn').addEventListener('click', () => (signed && me ? $('#avatarFile').click() : toAccount()));
+    $('#nameBtn').addEventListener('click', () => {
+      if (!signed || !me) { toAccount(); return; }
+      const btn = $('#nameBtn');
+      const inp = document.createElement('input');
+      inp.className = 'ph-name-input';
+      inp.maxLength = 40;
+      inp.value = me.profile.display;
+      inp.placeholder = tt('namePh2');
+      inp.setAttribute('aria-label', tt('editName'));
+      inp.setAttribute('enterkeyhint', 'done');
+      btn.replaceWith(inp);
+      inp.focus({ preventScroll: true });
+      inp.select();
+      let done = false;
+      const finish = (save) => {
+        if (done) return;
+        done = true;
+        const v = inp.value.trim();
+        if (save && v && v !== me.profile.display) saveProfile({ display: v }).catch((e) => { alert(tt('loadFail', { msg: e.message })); renderHead(); });
+        else renderHead();
+      };
+      inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); inp.blur(); } else if (e.key === 'Escape') { done = true; renderHead(); } });
+      inp.addEventListener('blur', () => finish(true));
+    });
+    $('#avatarFile').addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const blob = await resizeImage(file, 160);
+        me.profile = await Sync.request('avatar', { method: 'PUT', headers: { 'Content-Type': 'image/jpeg' }, body: blob });
+        friends = null;
+        refresh();
+      } catch (err) { alert(tt('loadFail', { msg: err.message })); }
+    });
+  }
+
+  // ——— Reiter „Friends“ ———
+  function friendsHtml() {
+    if (!Sync.load()) {
+      me = null; friends = null;
+      return `<div class="card empty-card"><div class="empty-ic">👥</div><p>${esc(tt('friendsSignedOut'))}</p>
+        <button class="btn primary" data-open-seg="settings" data-target="#accountTitle">${esc(tt('signIn'))}</button></div>`;
+    }
+    return `<div class="section-title first">${esc(tt('friends'))} · ${esc(tt('ranking'))}</div><div class="card friends-card" id="friendsCard"><p class="loading"><i class="spin"></i>${esc(tt('loading'))}</p></div>
       ${window.Duels ? window.Duels.statsHtml() : ''}
-      <div class="section-title">${esc(tt('profile'))}</div><div class="card profile-card" id="profileCard"></div>
+      <div class="section-title">${esc(tt('lastWeek'))}</div><div class="card weekly-info" id="friendsWeekly"></div>
       <div id="adminWrap"></div>`;
+  }
+  // ——— Reiter „Settings“: Profilfoto ———
+  function settingsHtml() {
+    if (!Sync.load()) return '';
+    return `<div class="section-title">${esc(tt('photoCard'))}</div><div class="card profile-card" id="profileCard"></div>`;
   }
 
   // Abzeichen der Freunde (Vereinigung über alle Kurse): Anzahl + die wichtigsten
@@ -108,7 +201,7 @@
     // alle Nutzer, auch ohne Aktivität; sortiert nach Woche, Serie, Name
     const rows = friends.map((f) => ({ f, ...figures(f.courses) }))
       .sort((a, b) => b.week - a.week || b.streak - a.streak || a.f.display.localeCompare(b.f.display));
-    if (rows.length <= 1) { el.innerHTML = `<p class="hint">${esc(tt('noFriends'))}</p>`; return; }
+    if (rows.length <= 1) { el.innerHTML = `<div class="empty-inline"><div class="empty-ic">👥</div><p>${esc(tt('noFriends2'))}</p></div>`; return; }
     el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th>${window.Duels ? '<th></th>' : ''}</tr>` +
       rows.map((r, i) => `<tr class="${r.f.me ? 'me' : ''}"><td class="rank">${i + 1}</td>
         <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}</small></span></td>
@@ -120,30 +213,9 @@
     const el = $('#profileCard');
     if (!el || !me) return;
     const p = me.profile;
-    el.innerHTML = `<div class="profile-row">
-        <button class="avatar-btn" id="avatarBtn" aria-label="${esc(tt('photo'))}">${avatarHtml(me.user, p.display, p.avatar, 64)}<span class="cam">📷</span></button>
-        <div class="profile-fields">
-          <label>${esc(tt('displayName'))}<input class="search" id="displayName" maxlength="40" value="${esc(p.display)}"></label>
-        </div></div>
-      ${p.avatar ? `<button class="btn ghost small" id="avatarRemove">${esc(tt('removePhoto'))}</button>` : ''}
-      <input type="file" id="avatarFile" accept="image/*" hidden>${window.Badges ? window.Badges.html() : ''}`;
-    const saveProfile = async (changes) => {
-      me.profile = await Sync.request('profile', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(changes) });
-      friends = null;
-      refresh();
-    };
-    $('#displayName').addEventListener('change', (e) => saveProfile({ display: e.target.value }));
-    $('#avatarBtn').addEventListener('click', () => $('#avatarFile').click());
-    $('#avatarFile').addEventListener('change', async (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      try {
-        const blob = await resizeImage(file, 160);
-        me.profile = await Sync.request('avatar', { method: 'PUT', headers: { 'Content-Type': 'image/jpeg' }, body: blob });
-        friends = null;
-        refresh();
-      } catch (err) { alert(tt('loadFail', { msg: err.message })); }
-    });
+    el.innerHTML = `<div class="profile-row">${avatarHtml(me.user, p.display, p.avatar, 52)}<p class="hint">${esc(tt('photoHint'))}</p></div>
+      <div class="sync-actions"><button class="btn" id="photoBtn">${esc(tt('photo'))}</button>${p.avatar ? `<button class="btn ghost danger-text" id="avatarRemove">${esc(tt('removePhoto'))}</button>` : ''}</div>`;
+    $('#photoBtn').addEventListener('click', () => $('#avatarFile').click());
     $('#avatarRemove')?.addEventListener('click', async () => {
       me.profile = await Sync.request('avatar', { method: 'DELETE' });
       friends = null;
@@ -218,21 +290,24 @@
   async function refresh() {
     try {
       await Promise.all([me ? null : loadMe(), loadFriends(true)]);
+      renderHead();
       renderFriends();
       if (window.Duels) window.Duels.bindStats();
+      if (window.Today && window.Today.fillWeekly) window.Today.fillWeekly($('#friendsWeekly'));
       renderProfile();
       renderAdmin().catch(() => {});
     } catch (e) {
       const el = $('#friendsCard');
-      if (el) el.innerHTML = `<p class="sync-err">${esc(tt('loadFail', { msg: e.message }))}</p>`;
+      if (el) el.innerHTML = `<p class="sync-err">${esc(tt('loadFail', { msg: e.message }))}</p><button class="btn small" id="friendsRetry">${esc(tt('retry'))}</button>`;
+      $('#friendsRetry')?.addEventListener('click', refresh);
     }
   }
 
   window.Social = {
-    statsHtml,
-    bindStats() { if (Sync.load()) refresh(); },
+    friendsHtml, settingsHtml, renderHead,
+    bindStats() { renderHead(); if (Sync.load()) refresh(); },
     refreshLine: renderFriendsLine,
-    loadFriends, avatarHtml,
+    loadFriends, avatarHtml, me: () => me,
   };
 
   // Beim Start und beim Zurückkehren die Zeile im Tab „Üben“ aktualisieren

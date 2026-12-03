@@ -24,3 +24,9 @@
 .vc-speak.speaking { background: var(--accent); animation: speakpulse 1s ease-in-out infinite; }
 @keyframes speakpulse { 50% { transform: scale(1.08); } }
 .vtoast span { line-height: 1.35; }
+
+/* Nach dem Prüfen bleibt „Next“ über der Tab-Leiste sichtbar, auch wenn die Konjugationstabelle lang ist */
+.quiz.answered .quiz-actions {
+  position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 8px);
+  background: var(--surface); padding-top: 8px; box-shadow: 0 -8px 8px -4px var(--surface);
+}
