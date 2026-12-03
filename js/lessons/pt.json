@@ -1,0 +1,4532 @@
+{
+ "lessons": [
+  {
+   "id": "articles-gender",
+   "icon": "🔤",
+   "level": "A1",
+   "title": {
+    "en": "Articles and gender"
+   },
+   "intro": {
+    "en": "<p>Every noun is masculine or feminine. Definite: <b>o / a</b> (the), plural <b>os / as</b>. Indefinite: <b>um / uma</b> (a), plural <b>uns / umas</b>.</p>\n<ul><li>Mostly <b>-o</b> = masculine, <b>-a</b> = feminine: <b>o livro</b>, <b>a casa</b>.</li><li>Exceptions: <b>o dia</b>, <b>o mapa</b>, <b>a mão</b>. Endings <b>-ção, -dade</b> are feminine: <b>a canção</b>, <b>a cidade</b>.</li></ul>\n<p>Examples: <b>O</b> cachorro é grande. Eu tenho <b>uma</b> irmã. <b>As</b> casas são bonitas.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ casa é grande.",
+     "options": [
+      "O",
+      "A",
+      "Um"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The house is big."
+     },
+     "explain": {
+      "en": "casa is feminine: a casa."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu moro em ___ cidade pequena.",
+     "options": [
+      "um",
+      "uma",
+      "o"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I live in a small city."
+     },
+     "explain": {
+      "en": "-dade nouns are feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ dia está lindo hoje.",
+     "answer": [
+      "O"
+     ],
+     "tr": {
+      "en": "The day is beautiful today."
+     },
+     "explain": {
+      "en": "dia is masculine despite the -a: o dia."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela comprou ___ mapa novo.",
+     "options": [
+      "uma",
+      "um",
+      "a"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She bought a new map."
+     },
+     "explain": {
+      "en": "mapa is masculine: um mapa."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eu tenho ___ irmã e dois irmãos.",
+     "answer": [
+      "uma"
+     ],
+     "tr": {
+      "en": "I have a sister and two brothers."
+     },
+     "explain": {
+      "en": "irmã is feminine, indefinite: uma."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ canção é muito bonita.",
+     "options": [
+      "O",
+      "Um",
+      "A"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "The song is very beautiful."
+     },
+     "explain": {
+      "en": "-ção nouns are feminine."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quero ___ café, por favor.",
+     "options": [
+      "um",
+      "uma",
+      "a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want a coffee, please."
+     },
+     "explain": {
+      "en": "café is masculine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela é ___ professora da escola.",
+     "answer": [
+      "a",
+      "uma"
+     ],
+     "tr": {
+      "en": "She is the/a teacher at the school."
+     },
+     "explain": {
+      "en": "Feminine singular article: a / uma."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eles têm ___ problemas.",
+     "options": [
+      "uns",
+      "umas",
+      "um"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They have some problems."
+     },
+     "explain": {
+      "en": "problema is masculine (-ma nouns): uns problemas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ mãos dela estão frias.",
+     "answer": [
+      "As"
+     ],
+     "tr": {
+      "en": "Her hands are cold."
+     },
+     "explain": {
+      "en": "mão is feminine: a mão, as mãos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Onde está ___ chave?",
+     "options": [
+      "o",
+      "a",
+      "um"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Where is the key?"
+     },
+     "explain": {
+      "en": "chave is feminine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "plurals",
+   "icon": "➕",
+   "level": "A1",
+   "title": {
+    "en": "Plural of nouns"
+   },
+   "intro": {
+    "en": "<p>Add <b>-s</b> after a vowel: <b>casa → casas</b>. After <b>r, z</b> add <b>-es</b>: <b>mulher → mulheres</b>, <b>luz → luzes</b>.</p>\n<ul><li><b>-ão</b>: usually <b>-ões</b> (<b>coração → corações</b>), sometimes <b>-ães</b> (<b>pão → pães</b>) or <b>-ãos</b> (<b>mão → mãos</b>).</li><li><b>-l</b> drops the l: <b>animal → animais</b>, <b>papel → papéis</b>, <b>hotel → hotéis</b>.</li><li><b>-m → -ns</b>: <b>homem → homens</b>.</li></ul>\n<p>Examples: dois <b>pães</b>, três <b>hotéis</b>, muitas <b>canções</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "plural of \"animal\" ___",
+     "options": [
+      "animals",
+      "animais",
+      "animales"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "animals"
+     },
+     "explain": {
+      "en": "-al becomes -ais."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"mulher\": as ___.",
+     "answer": [
+      "mulheres"
+     ],
+     "tr": {
+      "en": "the women"
+     },
+     "explain": {
+      "en": "After r add -es."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "plural of \"canção\" ___",
+     "options": [
+      "canções",
+      "cançãos",
+      "cançães"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "songs"
+     },
+     "explain": {
+      "en": "-ção → -ções."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"pão\": dois ___.",
+     "answer": [
+      "pães"
+     ],
+     "tr": {
+      "en": "two breads"
+     },
+     "explain": {
+      "en": "pão → pães."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "plural of \"hotel\" ___",
+     "options": [
+      "hoteis",
+      "hotéis",
+      "hoteles"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "hotels"
+     },
+     "explain": {
+      "en": "-el → -éis, with accent."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"homem\": os ___.",
+     "answer": [
+      "homens"
+     ],
+     "tr": {
+      "en": "the men"
+     },
+     "explain": {
+      "en": "-m → -ns."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "plural of \"mão\" ___",
+     "options": [
+      "mãos",
+      "mões",
+      "mães"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "hands"
+     },
+     "explain": {
+      "en": "Irregular: mãos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"luz\": as ___.",
+     "answer": [
+      "luzes"
+     ],
+     "tr": {
+      "en": "the lights"
+     },
+     "explain": {
+      "en": "-z → -zes."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu tenho três ___.",
+     "options": [
+      "papel",
+      "papéis",
+      "papeis"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have three papers."
+     },
+     "explain": {
+      "en": "papel → papéis."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"cidadão\": os ___.",
+     "answer": [
+      "cidadãos"
+     ],
+     "tr": {
+      "en": "the citizens"
+     },
+     "explain": {
+      "en": "cidadão → cidadãos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "plural of \"lição\" ___",
+     "options": [
+      "lições",
+      "liçãos",
+      "liçães"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "lessons"
+     },
+     "explain": {
+      "en": "-ção → -ções."
+     }
+    }
+   ]
+  },
+  {
+   "id": "contractions",
+   "icon": "🔗",
+   "level": "A1",
+   "title": {
+    "en": "Contractions: no, da, ao, pelo"
+   },
+   "intro": {
+    "en": "<p>Prepositions merge with articles. <b>de</b> + o/a = <b>do/da</b>; <b>em</b> + o/a = <b>no/na</b>; <b>a</b> + o/a = <b>ao/à</b>; <b>por</b> + o/a = <b>pelo/pela</b>.</p>\n<table><tr><th></th><th>o</th><th>a</th><th>os</th><th>as</th></tr><tr><td>de</td><td>do</td><td>da</td><td>dos</td><td>das</td></tr><tr><td>em</td><td>no</td><td>na</td><td>nos</td><td>nas</td></tr><tr><td>a</td><td>ao</td><td>à</td><td>aos</td><td>às</td></tr><tr><td>por</td><td>pelo</td><td>pela</td><td>pelos</td><td>pelas</td></tr></table>\n<p>Examples: Moro <b>no</b> Brasil. Sou <b>da</b> Bahia. Vou <b>ao</b> mercado.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu moro ___ Brasil.",
+     "options": [
+      "em o",
+      "no",
+      "na"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I live in Brazil."
+     },
+     "explain": {
+      "en": "em + o = no."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela é ___ Bahia.",
+     "options": [
+      "de a",
+      "do",
+      "da"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "She is from Bahia."
+     },
+     "explain": {
+      "en": "de + a = da."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nós vamos ___ mercado. (a + o)",
+     "answer": [
+      "ao"
+     ],
+     "tr": {
+      "en": "We go to the market."
+     },
+     "explain": {
+      "en": "a + o = ao."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vou ___ praia amanhã.",
+     "options": [
+      "à",
+      "ao",
+      "na"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am going to the beach tomorrow."
+     },
+     "explain": {
+      "en": "a + a = à (with accent)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "O livro está ___ mesa. (em + a)",
+     "answer": [
+      "na"
+     ],
+     "tr": {
+      "en": "The book is on the table."
+     },
+     "explain": {
+      "en": "em + a = na."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Passo ___ parque todo dia.",
+     "options": [
+      "pelo",
+      "pela",
+      "no"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I walk through the park every day."
+     },
+     "explain": {
+      "en": "por + o = pelo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Falamos ___ meninos.",
+     "options": [
+      "dos",
+      "de os",
+      "das"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We talk about the boys."
+     },
+     "explain": {
+      "en": "de + os = dos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela mora ___ Rio de Janeiro. (em)",
+     "answer": [
+      "no"
+     ],
+     "tr": {
+      "en": "She lives in Rio de Janeiro."
+     },
+     "explain": {
+      "en": "Place names with article: no Rio."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Gosto muito ___ música brasileira.",
+     "options": [
+      "de a",
+      "da",
+      "na"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I like Brazilian music very much."
+     },
+     "explain": {
+      "en": "gostar de + a = da."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eles chegaram ___ cinco horas. (a + as)",
+     "answer": [
+      "às"
+     ],
+     "tr": {
+      "en": "They arrived at five o'clock."
+     },
+     "explain": {
+      "en": "a + as = às."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A chave está ___ bolsa.",
+     "options": [
+      "dentro da",
+      "dentro de a",
+      "dentro na"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The key is inside the bag."
+     },
+     "explain": {
+      "en": "de + a = da."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Preciso ___ ajuda de vocês. (de + a)",
+     "answer": [
+      "da"
+     ],
+     "tr": {
+      "en": "I need your help."
+     },
+     "explain": {
+      "en": "precisar de + a = da."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "icon": "🎨",
+   "level": "A1",
+   "title": {
+    "en": "Adjective agreement"
+   },
+   "intro": {
+    "en": "<p>Adjectives agree in gender and number and usually come <b>after</b> the noun: <b>a casa branca</b>, <b>os livros novos</b>.</p>\n<ul><li>-o → -a: <b>bonito → bonita</b>. Ending in -e/-l/-r: same for both: <b>grande</b>, <b>azul</b>.</li><li>Nationalities in -ês: <b>português → portuguesa</b>; -or: <b>trabalhador → trabalhadora</b>.</li><li>Some change meaning before the noun: <b>um grande homem</b> (great) vs <b>um homem grande</b> (big).</li></ul>\n<p>Examples: Ela é <b>alta</b>. Os carros são <b>caros</b>. As ruas são <b>grandes</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "A casa é muito ___.",
+     "options": [
+      "bonito",
+      "bonita",
+      "bonitos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The house is very pretty."
+     },
+     "explain": {
+      "en": "Feminine singular."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Os livros são ___. (novo)",
+     "answer": [
+      "novos"
+     ],
+     "tr": {
+      "en": "The books are new."
+     },
+     "explain": {
+      "en": "Masculine plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela é ___.",
+     "options": [
+      "portuguesa",
+      "português",
+      "portugueses"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She is Portuguese."
+     },
+     "explain": {
+      "en": "-ês → -esa."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "As ruas são ___.",
+     "options": [
+      "grande",
+      "grandes",
+      "grandas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The streets are big."
+     },
+     "explain": {
+      "en": "grande is invariable in gender; add -s."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Minha mãe é muito ___. (trabalhador)",
+     "answer": [
+      "trabalhadora"
+     ],
+     "tr": {
+      "en": "My mother is very hard-working."
+     },
+     "explain": {
+      "en": "-or → -ora."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu comprei uma bolsa ___.",
+     "options": [
+      "vermelho",
+      "vermelha",
+      "vermelhos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I bought a red bag."
+     },
+     "explain": {
+      "en": "Agrees with bolsa."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Os carros ___ são caros. (azul)",
+     "answer": [
+      "azuis"
+     ],
+     "tr": {
+      "en": "The blue cars are expensive."
+     },
+     "explain": {
+      "en": "azul → azuis."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eles são alunos ___.",
+     "options": [
+      "inteligente",
+      "inteligentes",
+      "inteligentas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "They are intelligent students."
+     },
+     "explain": {
+      "en": "Add -s for the plural."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elas são muito ___. (simpático)",
+     "answer": [
+      "simpáticas"
+     ],
+     "tr": {
+      "en": "They are very nice."
+     },
+     "explain": {
+      "en": "Feminine plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tenho dois gatos ___.",
+     "options": [
+      "pretos",
+      "preto",
+      "pretas"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have two black cats."
+     },
+     "explain": {
+      "en": "Masculine plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Maria e João estão ___.",
+     "options": [
+      "cansado",
+      "cansada",
+      "cansados"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "Maria and João are tired."
+     },
+     "explain": {
+      "en": "Mixed group: masculine plural."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ser-estar-ficar",
+   "icon": "⚖️",
+   "level": "A1",
+   "title": {
+    "en": "Ser, estar and ficar"
+   },
+   "intro": {
+    "en": "<p><b>Ser</b>: identity, origin, profession, permanent traits, time. <b>Estar</b>: states, feelings, location of things, <b>estar + -ndo</b>. <b>Ficar</b>: location of fixed places (<b>fica</b>), and \"to become/stay\".</p>\n<ul><li>Eu <b>sou</b> brasileiro. Ela <b>é</b> médica. <b>São</b> três horas.</li><li>Estou cansado. O café <b>está</b> frio.</li><li>O banco <b>fica</b> na esquina.</li></ul>\n<p>Present: <b>sou, é, somos, são</b> / <b>estou, está, estamos, estão</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu ___ brasileiro.",
+     "options": [
+      "sou",
+      "estou",
+      "fico"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am Brazilian."
+     },
+     "explain": {
+      "en": "Nationality uses ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hoje eu ___ muito cansado.",
+     "options": [
+      "sou",
+      "estou",
+      "fica"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Today I am very tired."
+     },
+     "explain": {
+      "en": "Temporary state: estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "O museu ___ perto da praça. (ficar)",
+     "answer": [
+      "fica"
+     ],
+     "tr": {
+      "en": "The museum is near the square."
+     },
+     "explain": {
+      "en": "ficar for the location of buildings."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela ___ médica.",
+     "options": [
+      "é",
+      "está",
+      "fica"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She is a doctor."
+     },
+     "explain": {
+      "en": "Profession: ser."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A sopa ___ fria. (estar)",
+     "answer": [
+      "está"
+     ],
+     "tr": {
+      "en": "The soup is cold."
+     },
+     "explain": {
+      "en": "Temporary condition: estar."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Que horas ___?",
+     "options": [
+      "são",
+      "estão",
+      "ficam"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What time is it?"
+     },
+     "explain": {
+      "en": "Time uses ser: são três horas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nós ___ em casa agora.",
+     "options": [
+      "somos",
+      "estamos",
+      "ficamos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We are at home now."
+     },
+     "explain": {
+      "en": "Current location: estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Meus pais ___ de São Paulo. (ser)",
+     "answer": [
+      "são"
+     ],
+     "tr": {
+      "en": "My parents are from São Paulo."
+     },
+     "explain": {
+      "en": "Origin: ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ele ___ muito feliz com o resultado.",
+     "options": [
+      "é",
+      "fica",
+      "sendo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He is (gets) very happy with the result."
+     },
+     "explain": {
+      "en": "ficar = to become/get."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A festa ___ na sexta-feira. (ser)",
+     "answer": [
+      "é"
+     ],
+     "tr": {
+      "en": "The party is on Friday."
+     },
+     "explain": {
+      "en": "Events take place with ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Onde ___ o banheiro?",
+     "options": [
+      "é",
+      "fica",
+      "sou"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Where is the bathroom?"
+     },
+     "explain": {
+      "en": "Fixed location: ficar (or está)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "icon": "👜",
+   "level": "A1",
+   "title": {
+    "en": "Possessives: meu, seu, dele"
+   },
+   "intro": {
+    "en": "<p><b>meu/minha, teu/tua, nosso/nossa</b> agree with the thing possessed and usually take an article: <b>a minha casa</b>, <b>os meus amigos</b>.</p>\n<p><b>seu/sua</b> can mean your (você), his, her, their: ambiguous. Use <b>dele, dela, deles, delas</b> for clarity.</p>\n<ul><li><b>o carro dele</b> = his car; <b>o carro dela</b> = her car.</li><li>Brazilians say <b>seu</b> for \"your\" (você).</li></ul>\n<p>Examples: <b>Meu</b> irmão mora aqui. A casa <b>dela</b> é nova. <b>Nossas</b> filhas estudam.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ irmã é professora. (my)",
+     "options": [
+      "Meu",
+      "Minha",
+      "Meus"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My sister is a teacher."
+     },
+     "explain": {
+      "en": "irmã is feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Esta é a casa ___. (of them)",
+     "answer": [
+      "deles"
+     ],
+     "tr": {
+      "en": "This is their house."
+     },
+     "explain": {
+      "en": "dele/dela/deles/delas avoids ambiguity."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Onde estão ___ chaves? (our)",
+     "options": [
+      "nossos",
+      "nossas",
+      "nosso"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Where are our keys?"
+     },
+     "explain": {
+      "en": "Feminine plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "O carro ___ é azul. (of her)",
+     "options": [
+      "dele",
+      "dela",
+      "seus"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Her car is blue."
+     },
+     "explain": {
+      "en": "Owner is female: dela."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Você esqueceu ___ óculos? (your: seu)",
+     "answer": [
+      "seus",
+      "os seus"
+     ],
+     "tr": {
+      "en": "Did you forget your glasses?"
+     },
+     "explain": {
+      "en": "óculos is masculine plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Maria e ___ marido moram aqui. (her)",
+     "options": [
+      "seu",
+      "sua",
+      "o dele"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Maria and her husband live here."
+     },
+     "explain": {
+      "en": "seu marido: masculine singular."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Esses livros são ___. (mine: meu)",
+     "answer": [
+      "meus"
+     ],
+     "tr": {
+      "en": "These books are mine."
+     },
+     "explain": {
+      "en": "Agrees with livros."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A casa ___ é grande. (of him)",
+     "options": [
+      "dela",
+      "dele",
+      "nossa"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "His house is big."
+     },
+     "explain": {
+      "en": "Owner is male: dele."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu amo ___ avós. (my)",
+     "options": [
+      "meu",
+      "meus",
+      "minhas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I love my grandparents."
+     },
+     "explain": {
+      "en": "avós is masculine plural by default."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Os pais ___ chegaram. (of her)",
+     "answer": [
+      "dela"
+     ],
+     "tr": {
+      "en": "Her parents arrived."
+     },
+     "explain": {
+      "en": "Use dela for clarity."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vocês trouxeram ___ cachorro? (your pl.)",
+     "options": [
+      "o seu",
+      "a sua",
+      "os seus"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Did you bring your dog?"
+     },
+     "explain": {
+      "en": "Singular masculine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "demonstratives",
+   "icon": "👉",
+   "level": "A1",
+   "title": {
+    "en": "Demonstratives: este, esse, aquele"
+   },
+   "intro": {
+    "en": "<p>Three distances: <b>este</b> (near me), <b>esse</b> (near you / just mentioned), <b>aquele</b> (far from both). Each has feminine and plural forms: <b>esta, estes, estas</b>, etc. Neutral: <b>isto, isso, aquilo</b>.</p>\n<ul><li>In everyday Brazilian speech <b>esse/essa</b> often replaces este/esta.</li><li>Contractions: <b>neste, nesse, naquele; deste, desse, daquele</b>.</li></ul>\n<p>Examples: <b>Este</b> livro é meu. <b>Essa</b> bolsa é sua? <b>Aquilo</b> é um avião.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ livro aqui na minha mão é novo.",
+     "options": [
+      "Este",
+      "Aquele",
+      "Essa"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This book here in my hand is new."
+     },
+     "explain": {
+      "en": "Near the speaker: este."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Você gosta ___ casa ali no fim da rua?",
+     "options": [
+      "dessa",
+      "daquela",
+      "desta"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Do you like that house at the end of the street?"
+     },
+     "explain": {
+      "en": "Far away: aquela; de + aquela = daquela."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "O que é ___? (neutral, far away)",
+     "answer": [
+      "aquilo"
+     ],
+     "tr": {
+      "en": "What is that?"
+     },
+     "explain": {
+      "en": "Neutral far demonstrative: aquilo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Gosto muito ___ camisa que você está usando.",
+     "options": [
+      "desta",
+      "dessa",
+      "daquela"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I like the shirt you are wearing very much."
+     },
+     "explain": {
+      "en": "Near the listener: dessa."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ meninas ali são minhas primas.",
+     "answer": [
+      "Aquelas"
+     ],
+     "tr": {
+      "en": "Those girls over there are my cousins."
+     },
+     "explain": {
+      "en": "Far, feminine plural: aquelas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Isso ou ___? (here with me)",
+     "options": [
+      "aquilo",
+      "isto",
+      "esse"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This or that?"
+     },
+     "explain": {
+      "en": "isto = near me."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Moro ___ prédio aqui.",
+     "options": [
+      "neste",
+      "nesse",
+      "naquele"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I live in this building here."
+     },
+     "explain": {
+      "en": "em + este = neste."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vou comprar ___ sapatos aqui. (these)",
+     "answer": [
+      "estes"
+     ],
+     "tr": {
+      "en": "I am going to buy these shoes."
+     },
+     "explain": {
+      "en": "Masculine plural near me."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Em ___ época do ano faz muito calor. (now)",
+     "options": [
+      "aquela",
+      "esta",
+      "aquele"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "At this time of year it is very hot."
+     },
+     "explain": {
+      "en": "Present time: esta."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Não gostei ___ filme. (de + esse)",
+     "answer": [
+      "desse"
+     ],
+     "tr": {
+      "en": "I did not like that film."
+     },
+     "explain": {
+      "en": "de + esse = desse."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Naquele tempo, ___ cidade era pequena.",
+     "options": [
+      "esta",
+      "aquela",
+      "isto"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Back then that city was small."
+     },
+     "explain": {
+      "en": "Distant past: aquela."
+     }
+    }
+   ]
+  },
+  {
+   "id": "question-words",
+   "icon": "❓",
+   "level": "A1",
+   "title": {
+    "en": "Question words"
+   },
+   "intro": {
+    "en": "<p><b>quem</b> (who), <b>o que</b> (what), <b>qual/quais</b> (which), <b>quando</b>, <b>onde</b>, <b>como</b>, <b>por que</b> (why), <b>quanto/quanta</b> (how much), <b>quantos/quantas</b>.</p>\n<ul><li>Questions are formed with intonation or with <b>é que</b>: <b>Onde é que você mora?</b></li><li><b>Por que</b> (question) vs <b>porque</b> (because). <b>Por quê?</b> at the end of a sentence.</li><li>Prepositions go first: <b>De onde você é?</b> <b>Com quem você mora?</b></li></ul>\n<p>Examples: <b>Quanto</b> custa? <b>Qual</b> é o seu nome? <b>Quantos</b> anos você tem?</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ é o seu nome?",
+     "options": [
+      "Quem",
+      "Qual",
+      "Onde"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "What is your name?"
+     },
+     "explain": {
+      "en": "Qual for identification."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ você mora? (where)",
+     "answer": [
+      "Onde"
+     ],
+     "tr": {
+      "en": "Where do you live?"
+     },
+     "explain": {
+      "en": "onde = where."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ anos você tem?",
+     "options": [
+      "Quanto",
+      "Quantos",
+      "Quantas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "How old are you?"
+     },
+     "explain": {
+      "en": "Quantos anos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ você chegou tão tarde?",
+     "options": [
+      "Por que",
+      "Porque",
+      "Por quê"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Why did you arrive so late?"
+     },
+     "explain": {
+      "en": "Question: por que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eu não fui ___ estava doente. (because)",
+     "answer": [
+      "porque"
+     ],
+     "tr": {
+      "en": "I did not go because I was ill."
+     },
+     "explain": {
+      "en": "Answer: porque."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ custa este livro?",
+     "options": [
+      "Quanto",
+      "Quanta",
+      "Quantos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How much does this book cost?"
+     },
+     "explain": {
+      "en": "quanto, invariable with verbs."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ é ela? Minha irmã.",
+     "options": [
+      "Quem",
+      "O que",
+      "Quando"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Who is she? My sister."
+     },
+     "explain": {
+      "en": "quem for people."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ que você está fazendo? (what)",
+     "answer": [
+      "O"
+     ],
+     "tr": {
+      "en": "What are you doing?"
+     },
+     "explain": {
+      "en": "O que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ você é? Sou do Chile.",
+     "options": [
+      "De onde",
+      "Onde",
+      "Aonde"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Where are you from?"
+     },
+     "explain": {
+      "en": "Preposition + onde."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Com ___ você mora? (who)",
+     "answer": [
+      "quem"
+     ],
+     "tr": {
+      "en": "Who do you live with?"
+     },
+     "explain": {
+      "en": "com quem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ é a festa? Na sexta.",
+     "options": [
+      "Quando",
+      "Como",
+      "Quem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "When is the party? On Friday."
+     },
+     "explain": {
+      "en": "quando = when."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ você está? Estou bem.",
+     "options": [
+      "Como",
+      "Qual",
+      "Quem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How are you? I am fine."
+     },
+     "explain": {
+      "en": "como está?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gerund",
+   "icon": "🏃",
+   "level": "A1",
+   "title": {
+    "en": "Estar + gerúndio"
+   },
+   "intro": {
+    "en": "<p>Progressive: <b>estar + verb-ndo</b>: <b>Estou estudando</b> (I am studying). In Brazil it is used far more than in Portugal (<b>estar a estudar</b>).</p>\n<ul><li>-ar → <b>-ando</b>, -er → <b>-endo</b>, -ir → <b>-indo</b>: <b>falando, comendo, partindo</b>.</li><li>Irregular: <b>pôr → pondo</b>, <b>vir → vindo</b>, <b>ter → tendo</b>.</li><li>Also with <b>ficar, ir, continuar</b>: <b>Continuo trabalhando</b>.</li></ul>\n<p>Examples: Ela <b>está cozinhando</b>. Nós <b>estamos esperando</b>. Eu <b>estava dormindo</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu ___ estudando português.",
+     "options": [
+      "estou",
+      "sou",
+      "fico"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am studying Portuguese."
+     },
+     "explain": {
+      "en": "estar + -ndo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela está ___ agora. (cozinhar)",
+     "answer": [
+      "cozinhando"
+     ],
+     "tr": {
+      "en": "She is cooking now."
+     },
+     "explain": {
+      "en": "-ar → -ando."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nós estamos ___ o ônibus.",
+     "options": [
+      "esperando",
+      "esperar",
+      "esperado"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We are waiting for the bus."
+     },
+     "explain": {
+      "en": "esperando."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eles estão ___ muito. (comer)",
+     "answer": [
+      "comendo"
+     ],
+     "tr": {
+      "en": "They are eating a lot."
+     },
+     "explain": {
+      "en": "-er → -endo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "O que você está ___? (fazer)",
+     "options": [
+      "fazendo",
+      "fazer",
+      "fazido"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What are you doing?"
+     },
+     "explain": {
+      "en": "fazer → fazendo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A criança estava ___. (dormir)",
+     "answer": [
+      "dormindo"
+     ],
+     "tr": {
+      "en": "The child was sleeping."
+     },
+     "explain": {
+      "en": "-ir → -indo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Estou ___ uma carta. (escrever)",
+     "options": [
+      "escrevendo",
+      "escrevindo",
+      "escrevando"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am writing a letter."
+     },
+     "explain": {
+      "en": "escrever → escrevendo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Em Portugal diz-se \"estou a falar\". No Brasil: ___",
+     "options": [
+      "estou falando",
+      "estou falar",
+      "estou falado"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am speaking."
+     },
+     "explain": {
+      "en": "Brazilian form: gerund."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ele continua ___ no mesmo lugar. (morar)",
+     "answer": [
+      "morando"
+     ],
+     "tr": {
+      "en": "He keeps living in the same place."
+     },
+     "explain": {
+      "en": "continuar + gerund."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eles estão ___ em casa. (vir)",
+     "options": [
+      "vindo",
+      "vinhendo",
+      "vendo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They are coming home."
+     },
+     "explain": {
+      "en": "vir → vindo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Você está ___? (ouvir)",
+     "answer": [
+      "ouvindo"
+     ],
+     "tr": {
+      "en": "Are you listening?"
+     },
+     "explain": {
+      "en": "ouvir → ouvindo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "numbers-time",
+   "icon": "🔢",
+   "level": "A1",
+   "title": {
+    "en": "Numbers and time"
+   },
+   "intro": {
+    "en": "<p>1-10: <b>um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez</b>. 11-19: <b>onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove</b>. Tens: <b>vinte, trinta, quarenta, cinquenta</b>, ... <b>cem / cento</b>, <b>duzentos</b>.</p>\n<ul><li>1, 2 and hundreds agree in gender: <b>duas casas</b>, <b>duzentas pessoas</b>.</li><li>Time: <b>É uma hora</b> / <b>São duas horas</b>; <b>às três e meia</b> (at 3:30); <b>meio-dia</b>, <b>meia-noite</b>.</li><li>Telling time: <b>São dez para as cinco</b> (4:50); <b>cinco e quinze</b>.</li></ul>\n<p>Examples: <b>Duas</b> cervejas, por favor. A aula é <b>às oito</b>. <b>São</b> três e meia.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu tenho ___ irmãs.",
+     "options": [
+      "dois",
+      "duas",
+      "dous"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have two sisters."
+     },
+     "explain": {
+      "en": "duas for feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Que horas são? São ___ e meia. (3)",
+     "answer": [
+      "três"
+     ],
+     "tr": {
+      "en": "It is half past three."
+     },
+     "explain": {
+      "en": "três."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A aula começa ___ oito horas.",
+     "options": [
+      "às",
+      "as",
+      "nas"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The class starts at eight."
+     },
+     "explain": {
+      "en": "a + as = às."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "É ___ hora. (1:00)",
+     "answer": [
+      "uma"
+     ],
+     "tr": {
+      "en": "It is one o'clock."
+     },
+     "explain": {
+      "en": "É uma hora."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ pessoas vieram à festa. (200)",
+     "options": [
+      "Duzentos",
+      "Duzentas",
+      "Dois cem"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Two hundred people came to the party."
+     },
+     "explain": {
+      "en": "Agrees with pessoas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "cem pessoas / ___ e cinco pessoas (105)",
+     "options": [
+      "cem",
+      "cento",
+      "centos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "a hundred and five people"
+     },
+     "explain": {
+      "en": "Use cento before other numbers."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela tem ___ anos. (15: quinze)",
+     "answer": [
+      "quinze"
+     ],
+     "tr": {
+      "en": "She is fifteen years old."
+     },
+     "explain": {
+      "en": "quinze."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "4:50 = ___",
+     "options": [
+      "dez para as cinco",
+      "cinco para as quatro",
+      "dez e cinco"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "ten to five"
+     },
+     "explain": {
+      "en": "para + as."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A loja fecha ___ meia-noite.",
+     "options": [
+      "até a",
+      "até o",
+      "até um"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The shop closes until midnight (stays open until midnight)."
+     },
+     "explain": {
+      "en": "meia-noite is feminine: até a."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Moro no ___ andar. (third: terceiro)",
+     "answer": [
+      "terceiro"
+     ],
+     "tr": {
+      "en": "I live on the third floor."
+     },
+     "explain": {
+      "en": "terceiro."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "17 = ___",
+     "options": [
+      "dezessete",
+      "dez sete",
+      "dezasseis"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "seventeen"
+     },
+     "explain": {
+      "en": "Brazilian spelling dezessete."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eu tenho ___ filho. (2 children: dois filhos)",
+     "answer": [
+      "dois"
+     ],
+     "tr": {
+      "en": "I have two sons."
+     },
+     "explain": {
+      "en": "dois for masculine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "comparisons",
+   "icon": "⚖️",
+   "level": "A2",
+   "title": {
+    "en": "Comparisons and superlatives"
+   },
+   "intro": {
+    "en": "<p>More/less: <b>mais/menos + adjective + (do) que</b>. Equal: <b>tão + adjective + quanto/como</b>, <b>tanto(s)/tanta(s) + noun + quanto</b>.</p>\n<ul><li>Irregular: <b>bom → melhor</b>, <b>mau → pior</b>, <b>grande → maior</b>, <b>pequeno → menor</b>.</li><li>Before a number use <b>de</b>: <b>mais de dez pessoas</b>.</li><li>Never <b>mais bom</b> or <b>mais melhor</b>.</li></ul>\n<p>Examples: Ana é <b>mais alta do que</b> Luís. Hoje está <b>melhor</b> que ontem. Ele tem <b>tantos</b> livros <b>quanto</b> eu.</p>\n<p><b>Superlatives:</b> <b>o/a mais + adjective + de</b>: <b>a mais bonita da turma</b>. Absolute: <b>-íssimo</b>: <b>belo → belíssimo</b>, <b>rico → riquíssimo</b>, <b>feliz → felicíssimo</b>, <b>fácil → facílimo</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ana é ___ alta do que Luís.",
+     "options": [
+      "mais",
+      "muito",
+      "tão"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Ana is taller than Luís."
+     },
+     "explain": {
+      "en": "mais … do que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Minha casa é ___ grande quanto a sua. (equal)",
+     "answer": [
+      "tão"
+     ],
+     "tr": {
+      "en": "My house is as big as yours."
+     },
+     "explain": {
+      "en": "tão … quanto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Este restaurante é ___ do que aquele.",
+     "options": [
+      "mais bom",
+      "melhor",
+      "mais melhor"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This restaurant is better than that one."
+     },
+     "explain": {
+      "en": "bom → melhor."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Havia mais ___ cem pessoas na festa.",
+     "answer": [
+      "de"
+     ],
+     "tr": {
+      "en": "There were more than a hundred people at the party."
+     },
+     "explain": {
+      "en": "Before numbers: mais de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ele tem ___ amigos quanto eu.",
+     "options": [
+      "tanto",
+      "tantos",
+      "tantas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He has as many friends as I do."
+     },
+     "explain": {
+      "en": "tanto agrees with amigos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A situação ficou ___ do que antes.",
+     "options": [
+      "pior",
+      "mais mau",
+      "mais ruim"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The situation got worse than before."
+     },
+     "explain": {
+      "en": "mau/ruim → pior."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Meu irmão é ___ velho do que eu. (less)",
+     "answer": [
+      "menos"
+     ],
+     "tr": {
+      "en": "My brother is less old (younger) than me."
+     },
+     "explain": {
+      "en": "menos … do que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela fala português ___ rápido como eu.",
+     "options": [
+      "tão",
+      "tanto",
+      "mais"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She speaks Portuguese as fast as I do."
+     },
+     "explain": {
+      "en": "tão + adverb + como."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Este é o ___ filme que já vi. (best)",
+     "answer": [
+      "melhor"
+     ],
+     "tr": {
+      "en": "This is the best film I have ever seen."
+     },
+     "explain": {
+      "en": "bom → melhor."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "O hotel era ___.",
+     "options": [
+      "carissimo",
+      "caríssimo",
+      "caríssima"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The hotel was very expensive."
+     },
+     "explain": {
+      "en": "caro → caríssimo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "rico → ___",
+     "options": [
+      "ricíssimo",
+      "riquíssimo",
+      "ricosíssimo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "very rich"
+     },
+     "explain": {
+      "en": "-co → -quíssimo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Que dia ___! (very happy: feliz)",
+     "options": [
+      "felicíssimo",
+      "felizíssimo",
+      "mais feliz"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What a very happy day!"
+     },
+     "explain": {
+      "en": "-z → -císsimo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "prepositions",
+   "icon": "📍",
+   "level": "A2",
+   "title": {
+    "en": "Prepositions: em, de, para, por, a"
+   },
+   "intro": {
+    "en": "<p><b>em</b> = in/on/at (place, no motion): <b>Estou em casa</b>. <b>para</b> or <b>a</b> = to (motion): <b>Vou para casa / ao mercado</b>. In Brazil <b>para</b> is the everyday choice; <b>a</b> is more formal.</p>\n<ul><li><b>de</b> = of/from: <b>Sou de Recife</b>. <b>por</b> = through, by, because of, per: <b>Passo pelo centro</b>, <b>obrigado por tudo</b>.</li><li><b>para</b> = purpose/recipient/deadline: <b>um presente para você</b>, <b>para amanhã</b>.</li></ul>\n<p>Examples: Moro <b>em</b> Salvador. Chego <b>de</b> ônibus. Isto é <b>para</b> ela.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu moro ___ São Paulo.",
+     "options": [
+      "em",
+      "para",
+      "por"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I live in São Paulo."
+     },
+     "explain": {
+      "en": "Location: em."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Amanhã vou ___ Rio de Janeiro.",
+     "options": [
+      "em o",
+      "para o",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Tomorrow I am going to Rio de Janeiro."
+     },
+     "explain": {
+      "en": "Motion: para + o."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Obrigado ___ tudo.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "Thank you for everything."
+     },
+     "explain": {
+      "en": "obrigado por."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Este presente é ___ você.",
+     "options": [
+      "de",
+      "para",
+      "por"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This gift is for you."
+     },
+     "explain": {
+      "en": "Recipient: para."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela chegou ___ ônibus. (by)",
+     "answer": [
+      "de"
+     ],
+     "tr": {
+      "en": "She arrived by bus."
+     },
+     "explain": {
+      "en": "Transport: de ônibus, de carro (but a pé)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Pagamos ___ cartão.",
+     "options": [
+      "no",
+      "com o",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We paid by card."
+     },
+     "explain": {
+      "en": "pagar com o cartão (also: no cartão)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Estou pensando ___ você.",
+     "options": [
+      "em",
+      "de",
+      "por"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am thinking about you."
+     },
+     "explain": {
+      "en": "pensar em."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Preciso terminar o trabalho ___ sexta. (deadline)",
+     "answer": [
+      "para"
+     ],
+     "tr": {
+      "en": "I need to finish the work by Friday."
+     },
+     "explain": {
+      "en": "Deadline: para."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vamos passear ___ parque.",
+     "options": [
+      "pelo",
+      "ao",
+      "para"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Let us stroll through the park."
+     },
+     "explain": {
+      "en": "por + o = pelo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ele sonha ___ viajar pelo mundo.",
+     "answer": [
+      "em"
+     ],
+     "tr": {
+      "en": "He dreams of traveling the world."
+     },
+     "explain": {
+      "en": "sonhar em + infinitive (sonhar com + noun)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu gosto ___ chocolate.",
+     "options": [
+      "de",
+      "em",
+      "com"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I like chocolate."
+     },
+     "explain": {
+      "en": "gostar de."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A reunião é ___ 10h. (a + as)",
+     "answer": [
+      "às"
+     ],
+     "tr": {
+      "en": "The meeting is at 10."
+     },
+     "explain": {
+      "en": "a + as = às for clock times."
+     }
+    }
+   ]
+  },
+  {
+   "id": "object-pronouns",
+   "icon": "👥",
+   "level": "A2",
+   "title": {
+    "en": "Object pronouns and placement"
+   },
+   "intro": {
+    "en": "<p>Direct: <b>me, te, o/a, nos, os/as</b>. Indirect: <b>me, te, lhe, nos, lhes</b>. In Brazilian Portuguese the pronoun usually goes <b>before the verb</b>: <b>Eu te amo</b>, <b>Ele me viu</b>.</p>\n<ul><li>Colloquially, people say <b>vi ele</b>, <b>chamei ela</b> instead of <b>o vi</b>, <b>a chamei</b>. Fine in speech, avoid in formal writing.</li><li>Never start a sentence with a clitic in formal writing: <b>Diga-me</b> (formal) vs <b>Me diga</b> (everyday).</li><li>With -r infinitives: <b>fazer + o = fazê-lo</b>; colloquially <b>vou fazer isso</b>.</li></ul>\n<p>Examples: Você <b>me</b> ajuda? Eu <b>a</b> conheço. Ela <b>lhe</b> deu um livro.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu ___ amo. (you)",
+     "options": [
+      "te",
+      "tu",
+      "lhe"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I love you."
+     },
+     "explain": {
+      "en": "Direct object: te."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ele ___ viu na rua. (me)",
+     "answer": [
+      "me"
+     ],
+     "tr": {
+      "en": "He saw me in the street."
+     },
+     "explain": {
+      "en": "me goes before the verb."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu conheço Maria. Eu ___ conheço há anos.",
+     "options": [
+      "a",
+      "lhe",
+      "ela"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I know Maria. I have known her for years."
+     },
+     "explain": {
+      "en": "Formal direct object: a."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ontem eu ___ ele no cinema. (colloquial)",
+     "options": [
+      "vi",
+      "vi-o",
+      "o vi"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday I saw him at the cinema."
+     },
+     "explain": {
+      "en": "\"vi ele\" is typical in speech; vi-o is formal."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela ___ deu um presente. (to me)",
+     "answer": [
+      "me"
+     ],
+     "tr": {
+      "en": "She gave me a gift."
+     },
+     "explain": {
+      "en": "Indirect object me."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Você pode ___ ajudar? (me)",
+     "options": [
+      "me",
+      "mim",
+      "eu"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Can you help me?"
+     },
+     "explain": {
+      "en": "me before the infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Escrevi uma carta para a Ana. Eu ___ escrevi uma carta.",
+     "options": [
+      "lhe",
+      "a",
+      "ela"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I wrote Ana a letter."
+     },
+     "explain": {
+      "en": "Indirect object (to her): lhe."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Os livros? Eu ___ comprei ontem. (them)",
+     "answer": [
+      "os"
+     ],
+     "tr": {
+      "en": "The books? I bought them yesterday."
+     },
+     "explain": {
+      "en": "os for masculine plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Posso ___ perguntar uma coisa? (you, fam.)",
+     "options": [
+      "te",
+      "tu",
+      "ti"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "May I ask you something?"
+     },
+     "explain": {
+      "en": "te as the indirect pronoun."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela ___ viu e sorriu. (us)",
+     "answer": [
+      "nos"
+     ],
+     "tr": {
+      "en": "She saw us and smiled."
+     },
+     "explain": {
+      "en": "nos = us."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não ___ conheço. (him, formal)",
+     "options": [
+      "o",
+      "lhe",
+      "ele"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not know him."
+     },
+     "explain": {
+      "en": "Direct object masculine: o."
+     }
+    }
+   ]
+  },
+  {
+   "id": "reflexives",
+   "icon": "🪞",
+   "level": "A2",
+   "title": {
+    "en": "Reflexive verbs"
+   },
+   "intro": {
+    "en": "<p>Reflexive verbs use <b>me, te, se, nos</b> before the verb: <b>eu me levanto, você se levanta, nós nos levantamos</b>. The pronoun <b>se</b> is used for você/ele/ela/eles.</p>\n<ul><li>Common: <b>levantar-se, sentar-se, chamar-se, lembrar-se, vestir-se, divertir-se</b>. <b>Acordar</b> is not reflexive in Brazil.</li><li>Brazilians often drop the pronoun: <b>Eu lembro</b> (= eu me lembro).</li></ul>\n<p>Examples: Eu <b>me chamo</b> Ana. Eles <b>se divertem</b>. Nós <b>nos vemos</b> amanhã.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu ___ chamo Pedro.",
+     "options": [
+      "me",
+      "se",
+      "te"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My name is Pedro."
+     },
+     "explain": {
+      "en": "eu → me."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela ___ levanta às sete.",
+     "answer": [
+      "se"
+     ],
+     "tr": {
+      "en": "She gets up at seven."
+     },
+     "explain": {
+      "en": "ela → se."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nós ___ divertimos muito na festa.",
+     "options": [
+      "nos",
+      "se",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We had a lot of fun at the party."
+     },
+     "explain": {
+      "en": "nós → nos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Você ___ lembra dele?",
+     "options": [
+      "se",
+      "te",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you remember him?"
+     },
+     "explain": {
+      "en": "você takes the third-person se."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eles ___ casaram no ano passado.",
+     "answer": [
+      "se"
+     ],
+     "tr": {
+      "en": "They got married last year."
+     },
+     "explain": {
+      "en": "casar-se."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu ___ sento aqui, tá?",
+     "options": [
+      "me",
+      "se",
+      "nos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I will sit here, ok?"
+     },
+     "explain": {
+      "en": "sentar-se."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu ___ vestes rápido. (tu)",
+     "answer": [
+      "te"
+     ],
+     "tr": {
+      "en": "You get dressed quickly."
+     },
+     "explain": {
+      "en": "tu → te."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vamos ___ encontrar às oito.",
+     "options": [
+      "nos",
+      "se",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Let us meet at eight."
+     },
+     "explain": {
+      "en": "Vamos nos encontrar."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ele não ___ importa com isso.",
+     "options": [
+      "se",
+      "me",
+      "te"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He does not care about that."
+     },
+     "explain": {
+      "en": "importar-se com."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "As crianças ___ divertem no parque.",
+     "answer": [
+      "se"
+     ],
+     "tr": {
+      "en": "The children have fun in the park."
+     },
+     "explain": {
+      "en": "eles/elas → se."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu ___ esqueci das chaves.",
+     "options": [
+      "me",
+      "se",
+      "nos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I forgot the keys."
+     },
+     "explain": {
+      "en": "esquecer-se de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "voce-agente",
+   "icon": "🗣️",
+   "level": "A2",
+   "title": {
+    "en": "Você, tu and a gente"
+   },
+   "intro": {
+    "en": "<p>In Brazil <b>você</b> (3rd person verb) is the standard \"you\". <b>Tu</b> is used in parts of the South and North-East, often with 3rd person verb: <b>tu vai</b>. Plural: <b>vocês</b> (never vós).</p>\n<ul><li><b>a gente</b> = we (colloquial), with 3rd person singular verb: <b>a gente vai</b> = <b>nós vamos</b>.</li><li>Formal address: <b>o senhor / a senhora</b>.</li></ul>\n<p>Examples: <b>Você</b> mora aqui? <b>A gente</b> se vê amanhã. <b>Vocês</b> querem café?</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Você ___ de onde?",
+     "options": [
+      "é",
+      "és",
+      "sou"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Where are you from?"
+     },
+     "explain": {
+      "en": "você takes é."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A gente ___ cedo. (chegar)",
+     "answer": [
+      "chega"
+     ],
+     "tr": {
+      "en": "We arrive early."
+     },
+     "explain": {
+      "en": "a gente + 3rd person singular."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vocês ___ café?",
+     "options": [
+      "quer",
+      "querem",
+      "queremos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Do you want coffee?"
+     },
+     "explain": {
+      "en": "vocês takes 3rd plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A gente ___ ao cinema ontem.",
+     "options": [
+      "fomos",
+      "foi",
+      "foram"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We went to the cinema yesterday."
+     },
+     "explain": {
+      "en": "a gente foi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Você ___ falar inglês? (poder)",
+     "answer": [
+      "pode"
+     ],
+     "tr": {
+      "en": "Can you speak English?"
+     },
+     "explain": {
+      "en": "você pode."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Senhor, o senhor ___ água?",
+     "options": [
+      "quer",
+      "queres",
+      "quero"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Would you like water, sir?"
+     },
+     "explain": {
+      "en": "o senhor takes 3rd person."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A gente ___ muito feliz aqui. (estar)",
+     "answer": [
+      "está"
+     ],
+     "tr": {
+      "en": "We are very happy here."
+     },
+     "explain": {
+      "en": "a gente está."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Which is the everyday Brazilian way to say \"we go\"? ___",
+     "options": [
+      "nós vamos",
+      "a gente vai",
+      "a gente vamos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We go"
+     },
+     "explain": {
+      "en": "a gente vai is the everyday form."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Você e eu ___ amigos.",
+     "options": [
+      "somos",
+      "são",
+      "é"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "You and I are friends."
+     },
+     "explain": {
+      "en": "\"você e eu\" = nós: somos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vocês ___ de onde? (ser)",
+     "answer": [
+      "são"
+     ],
+     "tr": {
+      "en": "Where are you (pl.) from?"
+     },
+     "explain": {
+      "en": "vocês são."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Para um professor, você diz: ___",
+     "options": [
+      "Tu és professor?",
+      "O senhor é professor?",
+      "Vós sois professor?"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Are you a teacher?"
+     },
+     "explain": {
+      "en": "Formal: o senhor/a senhora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "icon": "🚫",
+   "level": "A2",
+   "title": {
+    "en": "Negation"
+   },
+   "intro": {
+    "en": "<p>Put <b>não</b> before the verb: <b>Eu não sei</b>. With other negatives, double negation is normal: <b>Não vi ninguém</b>, <b>Não quero nada</b>.</p>\n<ul><li><b>nunca, jamais</b> (never), <b>ninguém</b> (nobody), <b>nada</b> (nothing), <b>nenhum/nenhuma</b> (no, none), <b>nem</b> (nor/not even).</li><li>If the negative word comes before the verb, drop <b>não</b>: <b>Ninguém sabe</b>, <b>Nunca vou lá</b>.</li><li>Colloquial tag: <b>Eu sei não</b>.</li></ul>\n<p>Examples: <b>Não</b> tenho tempo. Ela <b>nunca</b> chega cedo. <b>Não</b> conheço <b>ninguém</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Eu ___ falo alemão.",
+     "options": [
+      "não",
+      "nada",
+      "nunca não"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not speak German."
+     },
+     "explain": {
+      "en": "não before the verb."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela ___ chega cedo. (never)",
+     "answer": [
+      "nunca"
+     ],
+     "tr": {
+      "en": "She never arrives early."
+     },
+     "explain": {
+      "en": "nunca without não before the verb."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não vi ___ na rua.",
+     "options": [
+      "ninguém",
+      "alguém",
+      "nenhum"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I did not see anyone in the street."
+     },
+     "explain": {
+      "en": "Double negation: não … ninguém."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ sabe a resposta.",
+     "options": [
+      "Ninguém",
+      "Não ninguém",
+      "Alguém não"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Nobody knows the answer."
+     },
+     "explain": {
+      "en": "No não when ninguém comes first."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Não quero ___. (nothing)",
+     "answer": [
+      "nada"
+     ],
+     "tr": {
+      "en": "I do not want anything."
+     },
+     "explain": {
+      "en": "não … nada."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não tenho ___ dúvida.",
+     "options": [
+      "nenhuma",
+      "alguma",
+      "nada"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have no doubt."
+     },
+     "explain": {
+      "en": "nenhuma agrees with dúvida."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela não come carne ___ peixe. (nor)",
+     "answer": [
+      "nem"
+     ],
+     "tr": {
+      "en": "She eats neither meat nor fish."
+     },
+     "explain": {
+      "en": "não … nem … nem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu ___ vou lá.",
+     "options": [
+      "nunca",
+      "não nunca",
+      "nada"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I never go there."
+     },
+     "explain": {
+      "en": "nunca before the verb: no não."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não gosto de café. E eu ___.",
+     "options": [
+      "também",
+      "também não",
+      "sempre"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I do not like coffee. Me neither."
+     },
+     "explain": {
+      "en": "também não = neither."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ele não fez ___ de errado. (nothing)",
+     "answer": [
+      "nada"
+     ],
+     "tr": {
+      "en": "He did nothing wrong."
+     },
+     "explain": {
+      "en": "nada de errado."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Você não vai? ___, não vou.",
+     "options": [
+      "Não",
+      "Sim",
+      "Nada"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "You are not going? No, I am not."
+     },
+     "explain": {
+      "en": "Answer with não."
+     }
+    }
+   ]
+  },
+  {
+   "id": "preterite-imperfect",
+   "icon": "⏳",
+   "level": "A2",
+   "title": {
+    "en": "Pretérito perfeito vs. imperfeito"
+   },
+   "intro": {
+    "en": "<p><b>Perfeito</b> (falei, comi, parti): a completed action or event. <b>Imperfeito</b> (falava, comia, partia): habit, description, ongoing action in the past.</p>\n<ul><li>Irregular perfeito: <b>fui</b> (ser/ir), <b>fiz, tive, estive, pude, disse</b>. Imperfeito irregulars: <b>era, ia, tinha, pôs → punha, vinha</b>.</li><li>Typical: <b>Quando eu era criança, brincava</b> na rua. <b>Ontem</b> choveu o dia todo.</li><li>Brazilians often use the perfeito simples, not the compound (<b>tenho falado</b> = repeated/continuing).</li></ul>\n<p>Examples: Ontem <b>fui</b> ao cinema. Eu <b>morava</b> em Recife. Eu <b>dormia</b> quando você <b>ligou</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ontem eu ___ ao cinema.",
+     "options": [
+      "ia",
+      "fui",
+      "vou"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Yesterday I went to the cinema."
+     },
+     "explain": {
+      "en": "Completed event: fui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quando eu era criança, eu ___ muito futebol.",
+     "options": [
+      "joguei",
+      "jogava",
+      "jogo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "When I was a child, I played a lot of football."
+     },
+     "explain": {
+      "en": "Habit: imperfeito."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela ___ o jantar às oito ontem. (fazer)",
+     "answer": [
+      "fez"
+     ],
+     "tr": {
+      "en": "She made dinner at eight yesterday."
+     },
+     "explain": {
+      "en": "fazer → fiz, fez."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu ___ quando o telefone tocou.",
+     "options": [
+      "dormi",
+      "dormia",
+      "durmo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I was sleeping when the phone rang."
+     },
+     "explain": {
+      "en": "Ongoing action interrupted."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quando eu era criança, nós ___ em Salvador. (morar)",
+     "answer": [
+      "morávamos"
+     ],
+     "tr": {
+      "en": "When I was a child, we lived in Salvador."
+     },
+     "explain": {
+      "en": "Background description: imperfeito."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "O céu ___ azul e o sol brilhava.",
+     "options": [
+      "foi",
+      "era",
+      "esteve"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The sky was blue and the sun was shining."
+     },
+     "explain": {
+      "en": "Description: era."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ontem eles ___ cedo. (chegar)",
+     "answer": [
+      "chegaram"
+     ],
+     "tr": {
+      "en": "Yesterday they arrived early."
+     },
+     "explain": {
+      "en": "chegaram."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "De repente, a luz ___.",
+     "options": [
+      "apagava",
+      "apagou",
+      "apagaria"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Suddenly the light went out."
+     },
+     "explain": {
+      "en": "Sudden event: perfeito."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quando eu era jovem, eu ___ de manhã. (correr)",
+     "answer": [
+      "corria"
+     ],
+     "tr": {
+      "en": "When I was young, I ran in the morning."
+     },
+     "explain": {
+      "en": "Habit: corria."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu não ___ ir à festa porque estava doente.",
+     "options": [
+      "pude",
+      "podia",
+      "posso"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I could not go to the party because I was ill."
+     },
+     "explain": {
+      "en": "pude: could and did not."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela ___ a verdade e todos ficaram surpresos.",
+     "options": [
+      "disse",
+      "dizia",
+      "diz"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She told the truth and everyone was surprised."
+     },
+     "explain": {
+      "en": "disse is a one-time event."
+     }
+    }
+   ]
+  },
+  {
+   "id": "future-ir",
+   "icon": "🔮",
+   "level": "A2",
+   "title": {
+    "en": "Future: ir + infinitive and futuro simples"
+   },
+   "intro": {
+    "en": "<p>Everyday future: <b>ir + infinitive</b>: <b>vou viajar</b>, <b>vai chover</b>. The simple future (<b>falarei, comerei</b>) appears mostly in writing and formal speech.</p>\n<table><tr><th>ir</th><th>simple future of \"falar\"</th></tr><tr><td>vou, vai, vamos, vão</td><td>falarei, falará, falaremos, falarão</td></tr></table>\n<ul><li>Irregular futures: <b>farei, direi, trarei</b>.</li><li>Present tense also used for the near future: <b>Amanhã eu trabalho</b>.</li></ul>\n<p>Examples: Amanhã <b>vou estudar</b>. Eles <b>vão chegar</b> tarde. Ela <b>fará</b> o trabalho.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Amanhã eu ___ viajar.",
+     "options": [
+      "vou",
+      "fui",
+      "ia"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Tomorrow I am going to travel."
+     },
+     "explain": {
+      "en": "vou + infinitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Hoje à noite nós ___ jantar fora. (ir)",
+     "answer": [
+      "vamos"
+     ],
+     "tr": {
+      "en": "Tonight we are going to dine out."
+     },
+     "explain": {
+      "en": "nós vamos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vai ___ amanhã?",
+     "options": [
+      "chove",
+      "chover",
+      "choveu"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Is it going to rain tomorrow?"
+     },
+     "explain": {
+      "en": "vai + infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eles ___ chegar tarde.",
+     "options": [
+      "vão",
+      "vamos",
+      "vai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They are going to arrive late."
+     },
+     "explain": {
+      "en": "eles vão."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Futuro simples: eu ___ amanhã. (falar)",
+     "answer": [
+      "falarei"
+     ],
+     "tr": {
+      "en": "I will speak tomorrow."
+     },
+     "explain": {
+      "en": "falar + ei."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela ___ o trabalho até sexta. (fazer, simple future)",
+     "options": [
+      "fazerá",
+      "fará",
+      "fazerei"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She will do the work by Friday."
+     },
+     "explain": {
+      "en": "fazer → farei, fará."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Você ___ me ajudar? (ir, colloquial: you are going to)",
+     "answer": [
+      "vai"
+     ],
+     "tr": {
+      "en": "Are you going to help me?"
+     },
+     "explain": {
+      "en": "você vai."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Na próxima semana, nós ___ mais.",
+     "options": [
+      "estudaremos",
+      "estudamos",
+      "estudam"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Next week we will study more."
+     },
+     "explain": {
+      "en": "estudar + emos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eu ___ pagar a conta. (ir)",
+     "answer": [
+      "vou"
+     ],
+     "tr": {
+      "en": "I am going to pay the bill."
+     },
+     "explain": {
+      "en": "vou + infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "O que você ___ fazer no fim de semana?",
+     "options": [
+      "vai",
+      "vou",
+      "vamos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What are you going to do at the weekend?"
+     },
+     "explain": {
+      "en": "você vai."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eles ___ o que aconteceu. (dizer, future)",
+     "options": [
+      "dizerão",
+      "dirão",
+      "dirá"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "They will say what happened."
+     },
+     "explain": {
+      "en": "dizer → direi, dirá, dirão."
+     }
+    }
+   ]
+  },
+  {
+   "id": "imperative",
+   "icon": "📣",
+   "level": "A2",
+   "title": {
+    "en": "The imperative"
+   },
+   "intro": {
+    "en": "<p>In Brazil the imperative is usually the <b>subjunctive</b> form for você: <b>fale, coma, abra</b>. Negative uses the same: <b>não fale</b>. Plural: <b>falem</b>. The tu form (<b>fala, come</b>) appears in some regions.</p>\n<table><tr><th>-ar</th><th>-er</th><th>-ir</th></tr><tr><td>fale</td><td>coma</td><td>abra</td></tr></table>\n<ul><li>Irregulars: <b>seja, vá, venha, faça, diga, ponha, saia</b>.</li><li>Pronoun before the verb in speech: <b>Me ajuda!</b> <b>Me diga</b>.</li><li>Let's: <b>vamos + infinitive</b> or <b>vamos comer!</b></li></ul>\n<p>Examples: <b>Abra</b> a porta. <b>Não fale</b> alto. <b>Venha</b> cá.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ a porta, por favor. (abrir, você)",
+     "options": [
+      "Abra",
+      "Abre",
+      "Abrir"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Open the door, please."
+     },
+     "explain": {
+      "en": "você: subjunctive stem."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Não ___ tão alto! (falar, você)",
+     "answer": [
+      "fale"
+     ],
+     "tr": {
+      "en": "Do not speak so loudly!"
+     },
+     "explain": {
+      "en": "Negative: não + subj."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ aqui, por favor! (vir, você)",
+     "options": [
+      "Vem",
+      "Venha",
+      "Vir"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Come here, please!"
+     },
+     "explain": {
+      "en": "vir → venha."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ a verdade! (dizer, você)",
+     "answer": [
+      "Diga"
+     ],
+     "tr": {
+      "en": "Tell the truth!"
+     },
+     "explain": {
+      "en": "dizer → diga."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ calma! (ter)",
+     "options": [
+      "Tenha",
+      "Seja",
+      "Esteja"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Stay calm!"
+     },
+     "explain": {
+      "en": "ter calma → tenha."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Não ___ medo! (ter, você)",
+     "answer": [
+      "tenha"
+     ],
+     "tr": {
+      "en": "Do not be afraid!"
+     },
+     "explain": {
+      "en": "ter → tenha."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ comer! (let us eat)",
+     "options": [
+      "Vamos",
+      "Vão",
+      "Vai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Let us eat!"
+     },
+     "explain": {
+      "en": "Vamos + infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Meninos, ___ o dever de casa! (fazer, vocês)",
+     "options": [
+      "façam",
+      "faça",
+      "fazem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Boys, do your homework!"
+     },
+     "explain": {
+      "en": "vocês: façam."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ para casa agora! (ir, você)",
+     "answer": [
+      "Vá"
+     ],
+     "tr": {
+      "en": "Go home now!"
+     },
+     "explain": {
+      "en": "ir → vá."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ atenção, por favor. (prestar, você)",
+     "options": [
+      "Presta",
+      "Preste",
+      "Prestar"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Pay attention, please."
+     },
+     "explain": {
+      "en": "prestar → preste."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não ___ isso! (fazer, você)",
+     "options": [
+      "faça",
+      "faz",
+      "fazer"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do not do that!"
+     },
+     "explain": {
+      "en": "Negative imperative: subjunctive."
+     }
+    }
+   ]
+  },
+  {
+   "id": "subjunctive-present",
+   "icon": "🎭",
+   "level": "B1",
+   "title": {
+    "en": "Present subjunctive: triggers"
+   },
+   "intro": {
+    "en": "<p>Formed from the 1st person present, drop <b>-o</b> and swap vowel: <b>-ar → -e</b>, <b>-er/-ir → -a</b>: <b>falo → fale</b>, <b>como → coma</b>, <b>faço → faça</b>.</p>\n<p>Triggers: wishes, doubt, emotion, necessity, with a change of subject: <b>quero que, espero que, duvido que, é possível que, talvez, para que, embora</b>.</p>\n<ul><li>Irregular: <b>ser → seja, estar → esteja, ir → vá, ter → tenha, saber → saiba, querer → queira</b>.</li><li>Certainty uses the indicative: <b>Acho que ela vem</b>, but <b>Não acho que ela venha</b>.</li></ul>\n<p>Examples: Quero que você <b>venha</b>. Talvez ele <b>saiba</b>. Embora <b>chova</b>, vamos sair.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Quero que você ___ à festa.",
+     "options": [
+      "vem",
+      "venha",
+      "vir"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I want you to come to the party."
+     },
+     "explain": {
+      "en": "quero que + subjunctive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Espero que ela ___ bem. (estar)",
+     "answer": [
+      "esteja"
+     ],
+     "tr": {
+      "en": "I hope she is well."
+     },
+     "explain": {
+      "en": "estar → esteja."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Talvez ele ___ a resposta.",
+     "options": [
+      "sabe",
+      "saiba",
+      "soube"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Maybe he knows the answer."
+     },
+     "explain": {
+      "en": "talvez + subjunctive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Acho que ela ___ amanhã.",
+     "options": [
+      "venha",
+      "vem",
+      "viesse"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I think she is coming tomorrow."
+     },
+     "explain": {
+      "en": "achar que + indicative."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "É importante que nós ___ cedo. (chegar)",
+     "answer": [
+      "cheguemos"
+     ],
+     "tr": {
+      "en": "It is important that we arrive early."
+     },
+     "explain": {
+      "en": "chegar → cheguemos (gu)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não acho que ele ___ certo.",
+     "options": [
+      "está",
+      "esteja",
+      "estava"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I do not think he is right."
+     },
+     "explain": {
+      "en": "Negated opinion: subjunctive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Duvido que eles ___ a verdade. (dizer)",
+     "answer": [
+      "digam"
+     ],
+     "tr": {
+      "en": "I doubt that they tell the truth."
+     },
+     "explain": {
+      "en": "dizer → digam."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vou ligar para que você ___ tudo.",
+     "options": [
+      "saiba",
+      "sabe",
+      "sabia"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I will call so that you know everything."
+     },
+     "explain": {
+      "en": "para que + subjunctive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Embora ___ cansado, ele trabalha.",
+     "options": [
+      "esteja",
+      "está",
+      "estará"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Although he is tired, he works."
+     },
+     "explain": {
+      "en": "embora + subjunctive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sinto muito que você ___ doente. (estar)",
+     "answer": [
+      "esteja"
+     ],
+     "tr": {
+      "en": "I am sorry you are ill."
+     },
+     "explain": {
+      "en": "emotion: subjunctive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu quero que ela ___ feliz.",
+     "options": [
+      "seja",
+      "é",
+      "era"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want her to be happy."
+     },
+     "explain": {
+      "en": "ser → seja."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Preciso que você me ___. (ajudar)",
+     "answer": [
+      "ajude"
+     ],
+     "tr": {
+      "en": "I need you to help me."
+     },
+     "explain": {
+      "en": "-ar → -e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "subjunctive-future",
+   "icon": "🔄",
+   "level": "B1",
+   "title": {
+    "en": "Future subjunctive: quando, se"
+   },
+   "intro": {
+    "en": "<p>Future subjunctive: <b>quando, se, assim que, logo que, enquanto</b> + a future meaning. Form: <b>3rd plural preterite</b> minus <b>-ram</b>: <b>falaram → falar</b>, <b>fizeram → fizer</b>, <b>foram → for</b>, <b>tiveram → tiver</b>.</p>\n<table><tr><th>falar</th><th>fazer</th><th>ser/ir</th></tr><tr><td>falar</td><td>fizer</td><td>for</td></tr></table>\n<ul><li>Regular verbs look like the infinitive; <b>nós</b>: falarmos; <b>eles</b>: falarem.</li><li>Past meaning uses indicative: <b>Quando cheguei, ele saiu</b>.</li></ul>\n<p>Examples: <b>Quando eu chegar</b>, ligo. <b>Se você quiser</b>, vamos. <b>Quando for</b> a Lisboa, visito o museu.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Quando eu ___ em casa, eu te ligo.",
+     "options": [
+      "chego",
+      "chegar",
+      "chegarei"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "When I get home, I will call you."
+     },
+     "explain": {
+      "en": "Future quando: future subjunctive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se você ___ , podemos ir. (querer)",
+     "answer": [
+      "quiser"
+     ],
+     "tr": {
+      "en": "If you want, we can go."
+     },
+     "explain": {
+      "en": "querer → quiser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quando ele ___ , diga que liguei. (vir)",
+     "options": [
+      "vier",
+      "vem",
+      "vinha"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "When he comes, tell him I called."
+     },
+     "explain": {
+      "en": "vir → vier."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Assim que eles ___ , começamos. (chegar)",
+     "answer": [
+      "chegarem"
+     ],
+     "tr": {
+      "en": "As soon as they arrive, we start."
+     },
+     "explain": {
+      "en": "chegarem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se eu ___ tempo, eu ajudo. (ter)",
+     "options": [
+      "tenho",
+      "tiver",
+      "tive"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If I have time, I will help."
+     },
+     "explain": {
+      "en": "ter → tiver."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quando eu ___ pequeno, morava no interior.",
+     "options": [
+      "for",
+      "era",
+      "fosse"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "When I was little, I lived in the countryside."
+     },
+     "explain": {
+      "en": "Past: imperfeito indicative."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quando você ___ ao Brasil, visite Salvador. (ir)",
+     "answer": [
+      "for"
+     ],
+     "tr": {
+      "en": "When you go to Brazil, visit Salvador."
+     },
+     "explain": {
+      "en": "ir → for."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se vocês ___ fome, comam algo.",
+     "options": [
+      "tiverem",
+      "têm",
+      "tinham"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If you are hungry, eat something."
+     },
+     "explain": {
+      "en": "tiverem."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quando nós ___ , vamos jantar. (poder)",
+     "answer": [
+      "pudermos"
+     ],
+     "tr": {
+      "en": "When we can, we will dine."
+     },
+     "explain": {
+      "en": "poder → pudermos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Enquanto você ___ aqui, pode usar o carro.",
+     "options": [
+      "estiver",
+      "está",
+      "estar"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "While you are here, you can use the car."
+     },
+     "explain": {
+      "en": "estar → estiver."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se eu ___ a resposta, te aviso. (saber)",
+     "answer": [
+      "souber"
+     ],
+     "tr": {
+      "en": "If I know the answer, I will let you know."
+     },
+     "explain": {
+      "en": "saber → souber."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Faça o que ___ melhor. (achar, você)",
+     "options": [
+      "achar",
+      "acha",
+      "achasse"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do what you think best."
+     },
+     "explain": {
+      "en": "Future subj. after relative."
+     }
+    }
+   ]
+  },
+  {
+   "id": "relatives",
+   "icon": "🔗",
+   "level": "B1",
+   "title": {
+    "en": "Relative pronouns: que, quem, onde, o que"
+   },
+   "intro": {
+    "en": "<p><b>que</b> = who/which/that (people and things): <b>o livro que li</b>. <b>quem</b> after a preposition (people): <b>a pessoa com quem falei</b>. <b>onde</b> = where: <b>a cidade onde moro</b>. <b>o que</b> = what / which (whole clause): <b>Ele chegou, o que me surpreendeu</b>.</p>\n<ul><li><b>cujo/cuja</b> = whose (formal): <b>o homem cuja filha</b>...; in speech: <b>o homem que a filha dele...</b></li><li><b>o qual / a qual</b> after prepositions (formal).</li></ul>\n<p>Examples: O filme <b>que</b> vimos foi ótimo. A amiga <b>com quem</b> viajei mora aqui. É isso <b>o que</b> eu queria.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "O livro ___ comprei é ótimo.",
+     "options": [
+      "que",
+      "quem",
+      "onde"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book I bought is great."
+     },
+     "explain": {
+      "en": "que for things."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A pessoa com ___ falei é gentil.",
+     "answer": [
+      "quem"
+     ],
+     "tr": {
+      "en": "The person I talked with is kind."
+     },
+     "explain": {
+      "en": "Preposition + quem for people."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A cidade ___ nasci é pequena.",
+     "options": [
+      "onde",
+      "quem",
+      "o que"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The city where I was born is small."
+     },
+     "explain": {
+      "en": "onde for places."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Não sei ___ você quer.",
+     "options": [
+      "o que",
+      "que",
+      "quem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not know what you want."
+     },
+     "explain": {
+      "en": "o que = what."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A casa em ___ moro é velha. (que)",
+     "answer": [
+      "que"
+     ],
+     "tr": {
+      "en": "The house I live in is old."
+     },
+     "explain": {
+      "en": "em que = onde."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ele passou no exame, ___ me deixou feliz.",
+     "options": [
+      "o que",
+      "que",
+      "quem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He passed the exam, which made me happy."
+     },
+     "explain": {
+      "en": "o que refers to the whole clause."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "O homem ___ filha é médica mora aqui. (whose)",
+     "options": [
+      "cuja",
+      "cujo",
+      "que a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The man whose daughter is a doctor lives here."
+     },
+     "explain": {
+      "en": "cuja agrees with filha."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Esta é a amiga de ___ falei. (quem)",
+     "answer": [
+      "quem"
+     ],
+     "tr": {
+      "en": "This is the friend I spoke of."
+     },
+     "explain": {
+      "en": "falar de quem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tudo ___ ele disse é verdade.",
+     "options": [
+      "que",
+      "o que",
+      "quem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Everything he said is true."
+     },
+     "explain": {
+      "en": "tudo que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "O restaurante ___ jantamos ontem fecha cedo. (onde)",
+     "answer": [
+      "onde"
+     ],
+     "tr": {
+      "en": "The restaurant where we dined yesterday closes early."
+     },
+     "explain": {
+      "en": "onde = in which."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Foi ela ___ me ajudou.",
+     "options": [
+      "que",
+      "onde",
+      "quem de"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It was she who helped me."
+     },
+     "explain": {
+      "en": "É ... que structure."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adverbs-mente",
+   "icon": "⚡",
+   "level": "B1",
+   "title": {
+    "en": "Adverbs in -mente"
+   },
+   "intro": {
+    "en": "<p>Add <b>-mente</b> to the <b>feminine singular</b> adjective: <b>rápido → rapidamente</b>, <b>claro → claramente</b>, <b>feliz → felizmente</b>.</p>\n<ul><li>Accents of the adjective drop: <b>fácil → facilmente</b>, <b>útil → utilmente</b>, <b>possível → possivelmente</b>; but <b>rápida → rapidamente</b>.</li><li>With two adverbs in a row, only the last takes -mente: <b>lenta e cuidadosamente</b>.</li><li>Informally, adjectives work as adverbs: <b>falar baixo</b>, <b>trabalhar duro</b>.</li></ul>\n<p>Examples: Ela fala <b>claramente</b>. <b>Infelizmente</b>, não posso. Ele chegou <b>rapidamente</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "rápido → ___",
+     "options": [
+      "rápidomente",
+      "rapidamente",
+      "rápidamente"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "quickly"
+     },
+     "explain": {
+      "en": "Feminine form + mente; accent drops."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "feliz → ___",
+     "answer": [
+      "felizmente"
+     ],
+     "tr": {
+      "en": "fortunately"
+     },
+     "explain": {
+      "en": "feliz is invariable."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ele fala ___.",
+     "options": [
+      "claramente",
+      "claro mente",
+      "clarado"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He speaks clearly."
+     },
+     "explain": {
+      "en": "clara + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "fácil → ___",
+     "answer": [
+      "facilmente"
+     ],
+     "tr": {
+      "en": "easily"
+     },
+     "explain": {
+      "en": "fácil + mente; accent dropped."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___, não posso ir.",
+     "options": [
+      "Infelizmente",
+      "Infelizamente",
+      "Infeliz"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Unfortunately, I cannot go."
+     },
+     "explain": {
+      "en": "infeliz + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ela trabalha ___ . (cuidadoso)",
+     "answer": [
+      "cuidadosamente"
+     ],
+     "tr": {
+      "en": "She works carefully."
+     },
+     "explain": {
+      "en": "cuidadosa + mente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ele dirige ___ e com cuidado.",
+     "options": [
+      "lenta",
+      "lentamente"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He drives slowly and carefully."
+     },
+     "explain": {
+      "en": "lenta + mente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela dançou ___ .",
+     "options": [
+      "graciosamente",
+      "graciosomente",
+      "graciosa"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She danced gracefully."
+     },
+     "explain": {
+      "en": "graciosa + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eles chegaram ___ . (final)",
+     "answer": [
+      "finalmente"
+     ],
+     "tr": {
+      "en": "They finally arrived."
+     },
+     "explain": {
+      "en": "final + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "possível → ___",
+     "answer": [
+      "possivelmente"
+     ],
+     "tr": {
+      "en": "possibly"
+     },
+     "explain": {
+      "en": "Accent dropped."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Fale ___ , por favor. (informal, adjective as adverb)",
+     "options": [
+      "baixo",
+      "baixamente",
+      "baixa"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Speak softly, please."
+     },
+     "explain": {
+      "en": "Informal: baixo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "personal-infinitive",
+   "icon": "♾️",
+   "level": "B2",
+   "title": {
+    "en": "Personal infinitive"
+   },
+   "intro": {
+    "en": "<p>Portuguese has an infinitive that conjugates: <b>falar, falares, falar, falarmos, falarem</b>. It marks a different subject from the main verb.</p>\n<ul><li>Typical: <b>É importante eles chegarem cedo</b>. <b>Antes de sairmos</b>, ... <b>Para vocês entenderem</b>.</li><li>After prepositions: <b>sem, para, antes de, depois de, ao</b>.</li><li>Same subject: use the normal infinitive: <b>Quero sair</b>.</li></ul>\n<p>Examples: <b>Ao chegarmos</b>, ligamos. Eles saíram <b>sem eu perceber</b>. É difícil <b>vocês entenderem</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Antes de ___ , lavamos as mãos.",
+     "options": [
+      "comermos",
+      "comer",
+      "comemos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Before eating, we wash our hands."
+     },
+     "explain": {
+      "en": "Personal infinitive for nós."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "É importante eles ___ cedo. (chegar)",
+     "answer": [
+      "chegarem"
+     ],
+     "tr": {
+      "en": "It is important for them to arrive early."
+     },
+     "explain": {
+      "en": "eles → chegarem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sem ___ , ele saiu.",
+     "options": [
+      "perceber",
+      "percebermos",
+      "percebemos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Without noticing, he left."
+     },
+     "explain": {
+      "en": "Same subject: plain infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ela pediu para nós ___ .",
+     "options": [
+      "esperar",
+      "esperarmos",
+      "esperamos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She asked us to wait."
+     },
+     "explain": {
+      "en": "nós → esperarmos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Para vocês ___ melhor, vou repetir. (entender)",
+     "answer": [
+      "entenderem"
+     ],
+     "tr": {
+      "en": "So that you understand better, I will repeat."
+     },
+     "explain": {
+      "en": "vocês → entenderem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ao ___ em casa, liguei para ela.",
+     "options": [
+      "chegar",
+      "chegares",
+      "chegarem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "On arriving home, I called her."
+     },
+     "explain": {
+      "en": "Same subject: plain infinitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "É difícil eles ___ isso. (aceitar)",
+     "answer": [
+      "aceitarem"
+     ],
+     "tr": {
+      "en": "It is hard for them to accept this."
+     },
+     "explain": {
+      "en": "eles → aceitarem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Depois de ___ , descansamos.",
+     "options": [
+      "trabalhar",
+      "trabalharmos",
+      "trabalhamos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "After working, we rested."
+     },
+     "explain": {
+      "en": "nós → trabalharmos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quero ___ isso hoje.",
+     "options": [
+      "fazer",
+      "fazermos",
+      "fazem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want to do this today."
+     },
+     "explain": {
+      "en": "Same subject: fazer."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Foi bom vocês ___ . (vir)",
+     "answer": [
+      "virem"
+     ],
+     "tr": {
+      "en": "It was good that you came."
+     },
+     "explain": {
+      "en": "vir → virem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eles foram embora sem nós ___ .",
+     "options": [
+      "sabermos",
+      "saber",
+      "sabemos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They left without us knowing."
+     },
+     "explain": {
+      "en": "Different subject: sabermos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "conditionals",
+   "icon": "🧩",
+   "level": "B2",
+   "title": {
+    "en": "Conditional sentences"
+   },
+   "intro": {
+    "en": "<p>Three types:</p>\n<ul><li>Real: <b>se + present</b> → present/future: <b>Se chove, fico em casa.</b></li><li>Future possible: <b>se + future subjunctive</b> → future/present: <b>Se eu tiver tempo, vou.</b></li><li>Unreal: <b>se + imperfect subjunctive</b> → conditional: <b>Se eu tivesse dinheiro, viajaria.</b></li></ul>\n<p>Past unreal: <b>se + mais-que-perfeito subjunctive (tivesse + participle)</b> → <b>teria + participle</b>. Colloquially the conditional is often replaced by imperfeito: <b>Se eu tivesse, eu ia</b>.</p>\n<p>Examples: <b>Se eu fosse</b> você, ficaria. <b>Se tivéssemos saído</b>, teríamos chegado.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Se eu ___ rico, viajaria o mundo.",
+     "options": [
+      "sou",
+      "for",
+      "fosse"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "If I were rich, I would travel the world."
+     },
+     "explain": {
+      "en": "Unreal: imperfeito do subjuntivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se eu tiver tempo, eu ___ . (ir)",
+     "answer": [
+      "vou"
+     ],
+     "tr": {
+      "en": "If I have time, I will go."
+     },
+     "explain": {
+      "en": "Future possible: vou."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se ela ___ aqui, nos ajudaria.",
+     "options": [
+      "estivesse",
+      "estiver",
+      "está"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If she were here, she would help us."
+     },
+     "explain": {
+      "en": "estar → estivesse."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se eu ___ você, ficaria em casa. (ser)",
+     "answer": [
+      "fosse"
+     ],
+     "tr": {
+      "en": "If I were you, I would stay home."
+     },
+     "explain": {
+      "en": "ser → fosse."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se tivéssemos saído cedo, nós ___ chegado.",
+     "options": [
+      "teríamos",
+      "tínhamos",
+      "temos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If we had left early, we would have arrived."
+     },
+     "explain": {
+      "en": "teria + participle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se chover amanhã, nós ___ em casa.",
+     "options": [
+      "ficaríamos",
+      "ficamos",
+      "ficássemos"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If it rains tomorrow, we will stay home."
+     },
+     "explain": {
+      "en": "Possible: present."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se eu tivesse dinheiro, eu ___ um carro. (comprar, conditional)",
+     "answer": [
+      "compraria"
+     ],
+     "tr": {
+      "en": "If I had money, I would buy a car."
+     },
+     "explain": {
+      "en": "comprar + ia."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se você me ___ antes, eu teria ajudado.",
+     "options": [
+      "avisasse",
+      "avisar",
+      "avisa"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If you had told me before, I would have helped."
+     },
+     "explain": {
+      "en": "Past unreal: avisasse/tivesse avisado."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se elas ___ aqui, ficaríamos felizes. (estar)",
+     "answer": [
+      "estivessem"
+     ],
+     "tr": {
+      "en": "If they were here, we would be happy."
+     },
+     "explain": {
+      "en": "estivessem."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se ele ___ , eu falaria com ele.",
+     "options": [
+      "viesse",
+      "vier",
+      "vem"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If he came, I would talk to him."
+     },
+     "explain": {
+      "en": "vir → viesse."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Eu ___ se soubesse a resposta.",
+     "options": [
+      "diria",
+      "digo",
+      "disser"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I would say if I knew the answer."
+     },
+     "explain": {
+      "en": "dizer → diria."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se fosse possível, eu ___ morar lá. (querer, cond.)",
+     "answer": [
+      "queria",
+      "quereria"
+     ],
+     "tr": {
+      "en": "If it were possible, I would like to live there."
+     },
+     "explain": {
+      "en": "queria is the usual form."
+     }
+    }
+   ]
+  }
+ ]
+}

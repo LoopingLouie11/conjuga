@@ -74,7 +74,7 @@
     if (mergedCache) return mergedCache;
     const others = Object.values(state.others).filter((d) => d && d.stats && d.updated >= state.resetAt);
     if (!others.length) return (mergedCache = state.stats);
-    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {} };
+    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {}, lessons: {} };
     for (const s of [state.stats, ...others.map((d) => d.stats)]) {
       m.total.r += s.total?.r || 0;
       m.total.w += s.total?.w || 0;
@@ -82,6 +82,13 @@
       for (const [k, b] of Object.entries(s.byTense || {})) {
         const t = m.byTense[k] || (m.byTense[k] = { r: 0, w: 0 });
         t.r += b.r || 0; t.w += b.w || 0;
+      }
+      for (const [id, l] of Object.entries(s.lessons || {})) {
+        const x = m.lessons[id];
+        if (!x) { m.lessons[id] = { ...l }; continue; }
+        x.best = Math.max(x.best || 0, l.best || 0);
+        x.done = !!(x.done || l.done);
+        x.t = Math.max(x.t || 0, l.t || 0);
       }
       for (const [d, n] of Object.entries(s.days || {})) m.days[d] = (m.days[d] || 0) + n;
       for (const [k, it] of Object.entries(s.items || {})) {
@@ -146,12 +153,14 @@
     if (tab === 'verbs') renderVerbList();
     if (tab === 'stats') renderStats();
     if (tab === 'grammar') renderGrammar();
+    if (tab === 'lessons' && window.Lessons) window.Lessons.render();
     if (tab === 'vocab' && window.Vocab) window.Vocab.show();
     if (tab === 'practice') { renderFocusBanner(); if (!current) nextQuestion(); }
   }
   document.querySelectorAll('.tabbar button').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
   const scrollPos = {};
   $('#backBtn').addEventListener('click', () => {
+    if (currentTab === 'lessons' && window.Lessons && window.Lessons.back()) return;
     setTab(detailFrom);
     window.scrollTo(0, scrollPos[detailFrom] || 0);
   });
@@ -1365,6 +1374,8 @@
     S, $, esc, save, addActivity, goalHtml, startOfDay, inTime, t,
     conj, dayKey, dayStreak, allStats, renderScore, nextQuestion, renderStats, syncNow, renderPracticeSeg,
     stripAccents,
+    setTitle: (txt) => { $('#title').textContent = txt; },
+    setBack: (on) => $('#backBtn').classList.toggle('hidden', !on),
     strip: stripAccents,
     hasVerb: (inf) => !!DB[inf],
     openVerb: (inf, from) => openDetail(inf, from),

@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="css/practice.css">
   <link rel="stylesheet" href="css/exercises.css">
   <link rel="stylesheet" href="css/social.css">
+  <link rel="stylesheet" href="css/lessons.css">
 </head>
 <body>
   <header class="topbar">
@@ -96,6 +97,9 @@
       <div id="grammarBody"></div>
     </section>
 
+    <!-- LEKTIONEN -->
+    <section class="view hidden" id="view-lessons"></section>
+
     <!-- STATISTIK -->
     <section class="view hidden" id="view-stats"></section>
   </main>
@@ -116,6 +120,10 @@
     <button data-tab="grammar">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 15h7M14 19h5"/></svg>
       <span data-i18n="tab.grammar">Grammatik</span>
+    </button>
+    <button data-tab="lessons">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg>
+      <span data-i18n="tab.lessons">Lektionen</span>
     </button>
     <button data-tab="stats">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
@@ -161,6 +169,7 @@
   <script src="js/app.js"></script>
   <script src="js/vocab.js"></script>
   <script src="js/exercises.js"></script>
+  <script src="js/lessons.js"></script>
   <script src="js/social.js"></script>
 </body>
 </html>

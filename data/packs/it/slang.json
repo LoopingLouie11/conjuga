@@ -1,0 +1,366 @@
+[
+ {
+  "w": "figo",
+  "en": "cool",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Quella moto è davvero figa!",
+  "exEn": "That motorbike is really cool!",
+  "note": "Very informal. Feminine 'figa' is also used; avoid in formal speech."
+ },
+ {
+  "w": "Boh.",
+  "en": "Dunno. / Who knows.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dove sono le chiavi? Boh.",
+  "exEn": "Where are the keys? Dunno.",
+  "note": "Very informal, spoken filler for 'I have no idea'."
+ },
+ {
+  "w": "Che palle!",
+  "en": "What a pain!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho perso di nuovo il treno. Che palle!",
+  "exEn": "I missed the train again. What a pain!",
+  "note": "Informal and mildly vulgar (lit. 'what balls'). Avoid with strangers."
+ },
+ {
+  "w": "non è mica male",
+  "en": "it's not bad at all",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il ristorante? Non è mica male.",
+  "exEn": "The restaurant? It's not bad at all.",
+  "note": "Colloquial. 'mica' here intensifies a negative."
+ },
+ {
+  "w": "una figata",
+  "en": "a blast / something awesome",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "La festa è stata una figata!",
+  "exEn": "The party was awesome!",
+  "note": "Very informal slang."
+ },
+ {
+  "w": "scazzato",
+  "en": "pissed off, fed up",
+  "pos": "adj",
+  "lvl": "B2",
+  "ex": "Oggi sono un po' scazzato.",
+  "exEn": "I'm a bit pissed off today.",
+  "note": "Very informal, regional-to-national slang."
+ },
+ {
+  "w": "essere in fissa",
+  "en": "to be obsessed with",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Sono in fissa con quella serie tv.",
+  "exEn": "I'm obsessed with that TV series.",
+  "note": "Informal."
+ },
+ {
+  "w": "fare il figo",
+  "en": "to show off",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Smettila di fare il figo davanti a tutti!",
+  "exEn": "Stop showing off in front of everyone!",
+  "note": "Informal, slightly teasing."
+ },
+ {
+  "w": "beccare",
+  "en": "to catch (someone doing something)",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Ti ho beccato a mangiare il dolce!",
+  "exEn": "I caught you eating the cake!",
+  "note": "Informal."
+ },
+ {
+  "w": "pazzesco",
+  "en": "crazy, insane, incredible",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il caldo di oggi è pazzesco.",
+  "exEn": "The heat today is insane.",
+  "note": "Common colloquial intensifier, used positively or negatively."
+ },
+ {
+  "w": "fregare",
+  "en": "to con, to rip off, to steal",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Mi hanno fregato il telefono al mercato.",
+  "exEn": "They nicked my phone at the market.",
+  "note": "Informal; also means 'to fool someone'."
+ },
+ {
+  "w": "un casino",
+  "en": "a mess, a huge amount",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "Qui c'è un casino!",
+  "exEn": "What a mess in here!",
+  "note": "Very informal. Also means 'loads of' (un casino di gente)."
+ },
+ {
+  "w": "una sbronza",
+  "en": "a drunk, a binge",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Ieri sera ho preso una sbronza.",
+  "exEn": "Last night I got really drunk.",
+  "note": "Informal."
+ },
+ {
+  "w": "tipo",
+  "en": "like, kind of",
+  "pos": "adv",
+  "lvl": "A2",
+  "ex": "È tipo un film horror, ma ridicolo.",
+  "exEn": "It's kind of a horror film, but ridiculous.",
+  "note": "Very common filler, especially among young speakers."
+ },
+ {
+  "w": "un sacco di",
+  "en": "loads of, a lot of",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ho un sacco di lavoro oggi.",
+  "exEn": "I have loads of work today.",
+  "note": "Informal but neutral enough for everyday speech."
+ },
+ {
+  "w": "Ammazza!",
+  "en": "Wow! / No way!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ammazza, che bella moto!",
+  "exEn": "Wow, what a nice motorbike!",
+  "note": "Informal exclamation of surprise (lit. 'kill!')."
+ },
+ {
+  "w": "Non me ne frega niente.",
+  "en": "I don't give a damn.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il loro parere? Non me ne frega niente.",
+  "exEn": "Their opinion? I don't give a damn.",
+  "note": "Vulgar-ish and rude. Avoid in polite company."
+ },
+ {
+  "w": "Che schifo!",
+  "en": "How disgusting!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Hai mangiato le cozze crude? Che schifo!",
+  "exEn": "You ate raw mussels? How disgusting!",
+  "note": "Common informal exclamation."
+ },
+ {
+  "w": "Ci sta.",
+  "en": "Sounds good. / Works for me.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vieni al cinema stasera? Ci sta!",
+  "exEn": "Coming to the cinema tonight? Sounds good!",
+  "note": "Very colloquial."
+ },
+ {
+  "w": "Lascia perdere.",
+  "en": "Forget it.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Non importa, lascia perdere.",
+  "exEn": "It doesn't matter, forget it.",
+  "note": "Informal, common."
+ },
+ {
+  "w": "Sei un mito!",
+  "en": "You're a legend!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Grazie per l'aiuto: sei un mito!",
+  "exEn": "Thanks for the help: you're a legend!",
+  "note": "Informal and friendly."
+ },
+ {
+  "w": "Non c'entra niente.",
+  "en": "That's got nothing to do with it.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quella domanda non c'entra niente.",
+  "exEn": "That question has nothing to do with it.",
+  "note": "Informal."
+ },
+ {
+  "w": "rompere le scatole",
+  "en": "to annoy, to bug",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi rompi le scatole con questa storia!",
+  "exEn": "You're bugging me with this story!",
+  "note": "Informal (lit. 'to break the boxes')."
+ },
+ {
+  "w": "Non ci capisco un tubo.",
+  "en": "I don't understand a thing.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Questo manuale? Non ci capisco un tubo.",
+  "exEn": "This manual? I don't understand a thing.",
+  "note": "Very informal (lit. 'I don't understand a pipe')."
+ },
+ {
+  "w": "mollare",
+  "en": "to give up, to quit",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Non mollare, ce la fai!",
+  "exEn": "Don't give up, you can do it!",
+  "note": "Informal."
+ },
+ {
+  "w": "Figurati!",
+  "en": "Don't mention it! / No way!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Grazie del passaggio! Figurati!",
+  "exEn": "Thanks for the lift! Don't mention it!",
+  "note": "Common informal reply to thanks; can also mean 'no way'."
+ },
+ {
+  "w": "Cavolo!",
+  "en": "Damn! / Wow!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Cavolo, è già tardi!",
+  "exEn": "Damn, it's already late!",
+  "note": "Mild, informal exclamation."
+ },
+ {
+  "w": "Mi sono sbattuto.",
+  "en": "I went to a lot of trouble.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ho preparato tutto io: mi sono sbattuto parecchio.",
+  "exEn": "I prepared everything myself: I went to a lot of trouble.",
+  "note": "Informal; 'sbattersi' (to make an effort) is colloquial."
+ },
+ {
+  "w": "Me ne sbatto.",
+  "en": "I couldn't care less.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il giudizio della gente? Me ne sbatto.",
+  "exEn": "People's judgement? I couldn't care less.",
+  "note": "Vulgar-ish and very informal. Avoid in polite company."
+ },
+ {
+  "w": "Ci mancava solo questa!",
+  "en": "That's all we needed!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Adesso piove pure? Ci mancava solo questa!",
+  "exEn": "Now it's raining too? That's all we needed!",
+  "note": "Informal exclamation of frustration."
+ },
+ {
+  "w": "Tutto a posto?",
+  "en": "Everything alright?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ciao, tutto a posto?",
+  "exEn": "Hi, everything alright?",
+  "note": "Casual greeting."
+ },
+ {
+  "w": "Ho la testa tra le nuvole.",
+  "en": "My head is in the clouds.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusa, oggi ho la testa tra le nuvole.",
+  "exEn": "Sorry, my head's in the clouds today.",
+  "note": "Common and slightly informal."
+ },
+ {
+  "w": "Mi sono rotto.",
+  "en": "I'm fed up.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Mi sono rotto di aspettare!",
+  "exEn": "I'm fed up with waiting!",
+  "note": "Very informal, colloquial."
+ },
+ {
+  "w": "Ci siamo capiti?",
+  "en": "Are we clear?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Niente ritardi, ci siamo capiti?",
+  "exEn": "No more lateness, are we clear?",
+  "note": "Informal, a bit firm."
+ },
+ {
+  "w": "Non è che...",
+  "en": "It's not that...",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Non è che non voglio, ma sono stanco.",
+  "exEn": "It's not that I don't want to, but I'm tired.",
+  "note": "Common softening phrase."
+ },
+ {
+  "w": "sclerare",
+  "en": "to freak out",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Quando ha visto il conto, ha sclerato.",
+  "exEn": "When he saw the bill, he freaked out.",
+  "note": "Very informal slang."
+ },
+ {
+  "w": "una cavolata",
+  "en": "a stupid thing, nonsense",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Non dire cavolate!",
+  "exEn": "Don't talk nonsense!",
+  "note": "Mild, informal. From 'cavolo'."
+ },
+ {
+  "w": "Ma va'!",
+  "en": "No way! / Come off it!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Hai vinto alla lotteria? Ma va'!",
+  "exEn": "You won the lottery? No way!",
+  "note": "Informal; short for 'ma va'!' (lit. 'but go on!')."
+ },
+ {
+  "w": "essere su di giri",
+  "en": "to be hyped, over the moon",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Domani c'è il concerto: sono su di giri!",
+  "exEn": "The concert is tomorrow: I'm so hyped!",
+  "note": "Informal."
+ },
+ {
+  "w": "alla grande",
+  "en": "great, really well",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Come va l'esame? Alla grande!",
+  "exEn": "How did the exam go? Great!",
+  "note": "Very common informal expression."
+ }
+]

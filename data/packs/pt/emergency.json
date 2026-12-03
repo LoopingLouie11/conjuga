@@ -1,0 +1,341 @@
+[
+ {
+  "w": "Socorro!",
+  "en": "Help!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Socorro! Alguém me ajuda!",
+  "exEn": "Help! Someone help me!",
+  "icon": "🆘"
+ },
+ {
+  "w": "Chame a polícia!",
+  "en": "Call the police!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Chame a polícia, rápido!",
+  "exEn": "Call the police, quickly!"
+ },
+ {
+  "w": "Chame uma ambulância!",
+  "en": "Call an ambulance!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Por favor, chame uma ambulância!",
+  "exEn": "Please, call an ambulance!"
+ },
+ {
+  "w": "Eu preciso de um médico.",
+  "en": "I need a doctor.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Por favor, eu preciso de um médico.",
+  "exEn": "Please, I need a doctor."
+ },
+ {
+  "w": "Estou passando mal.",
+  "en": "I feel really unwell.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Common Brazilian expression for feeling ill or faint.",
+  "ex": "Desculpa, estou passando mal.",
+  "exEn": "Sorry, I feel really unwell."
+ },
+ {
+  "w": "Estou com muita dor.",
+  "en": "I'm in a lot of pain.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Estou com muita dor na barriga.",
+  "exEn": "I'm in a lot of pain in my stomach."
+ },
+ {
+  "w": "Eu me machuquei.",
+  "en": "I hurt myself.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Caí da escada e me machuquei.",
+  "exEn": "I fell off the stairs and hurt myself."
+ },
+ {
+  "w": "Fui assaltado.",
+  "en": "I've been mugged.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Say 'Fui assaltada' if you are a woman. 'Assalto' is the common word for robbery.",
+  "ex": "Desculpa, fui assaltado na praia.",
+  "exEn": "Sorry, I've been mugged on the beach."
+ },
+ {
+  "w": "Perdi meu passaporte.",
+  "en": "I lost my passport.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Perdi meu passaporte no ônibus.",
+  "exEn": "I lost my passport on the bus."
+ },
+ {
+  "w": "Roubaram meu celular.",
+  "en": "My phone was stolen.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Roubaram meu celular na rua.",
+  "exEn": "My phone was stolen in the street."
+ },
+ {
+  "w": "Onde fica a delegacia mais próxima?",
+  "en": "Where is the nearest police station?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Delegacia' is a police station.",
+  "ex": "Onde fica a delegacia mais próxima?",
+  "exEn": "Where is the nearest police station?"
+ },
+ {
+  "w": "Eu sou alérgico a penicilina.",
+  "en": "I'm allergic to penicillin.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Say 'alérgica' if you are a woman.",
+  "ex": "Atenção: eu sou alérgico a penicilina.",
+  "exEn": "Attention: I'm allergic to penicillin."
+ },
+ {
+  "w": "Estou sangrando.",
+  "en": "I'm bleeding.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Me ajuda, estou sangrando muito.",
+  "exEn": "Help me, I'm bleeding a lot."
+ },
+ {
+  "w": "Tenho febre.",
+  "en": "I have a fever.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Acordei com febre e dor de cabeça.",
+  "exEn": "I woke up with a fever and a headache."
+ },
+ {
+  "w": "Não consigo respirar.",
+  "en": "I can't breathe.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Não consigo respirar, me ajuda!",
+  "exEn": "I can't breathe, help me!"
+ },
+ {
+  "w": "Me ajuda, por favor!",
+  "en": "Please help me!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Me ajuda, por favor! Ele caiu no chão.",
+  "exEn": "Please help me! He fell to the ground."
+ },
+ {
+  "w": "Tem um incêndio!",
+  "en": "There's a fire!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Atenção, tem um incêndio no prédio!",
+  "exEn": "Attention, there's a fire in the building!"
+ },
+ {
+  "w": "Liga para o 190!",
+  "en": "Call 190!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "190 is the police emergency number in Brazil. 'Liga' is informal for 'ligue'.",
+  "ex": "Liga para o 190 agora!",
+  "exEn": "Call 190 now!"
+ },
+ {
+  "w": "Chame o 192!",
+  "en": "Call 192!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "192 is the ambulance (SAMU) emergency number in Brazil.",
+  "ex": "Chame o 192, ele precisa de ambulância.",
+  "exEn": "Call 192, he needs an ambulance."
+ },
+ {
+  "w": "Eu preciso ir ao hospital.",
+  "en": "I need to go to the hospital.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Eu preciso ir ao hospital agora.",
+  "exEn": "I need to go to the hospital now."
+ },
+ {
+  "w": "Onde fica a farmácia 24 horas?",
+  "en": "Where is the 24-hour pharmacy?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Desculpa, onde fica a farmácia 24 horas?",
+  "exEn": "Sorry, where is the 24-hour pharmacy?"
+ },
+ {
+  "w": "Meu filho está doente.",
+  "en": "My son is sick.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Say 'minha filha' for a daughter.",
+  "ex": "Meu filho está doente, ele não para de chorar.",
+  "exEn": "My son is sick, he won't stop crying."
+ },
+ {
+  "w": "Não encontro meu filho!",
+  "en": "I can't find my son!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Não encontro meu filho! Ele estava aqui.",
+  "exEn": "I can't find my son! He was here."
+ },
+ {
+  "w": "Tem um homem ferido.",
+  "en": "There's an injured man.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tem um homem ferido na esquina.",
+  "exEn": "There's an injured man on the corner."
+ },
+ {
+  "w": "Fique calmo.",
+  "en": "Stay calm.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Say 'Fique calma' to a woman.",
+  "ex": "Fique calmo, a ajuda já está chegando.",
+  "exEn": "Stay calm, help is on the way."
+ },
+ {
+  "w": "Não se mexa.",
+  "en": "Don't move.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Não se mexa, a ambulância vem já.",
+  "exEn": "Don't move, the ambulance is coming right away."
+ },
+ {
+  "w": "Tenha calma.",
+  "en": "Take it easy, keep calm.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Tenha calma, vai ficar tudo bem.",
+  "exEn": "Keep calm, everything will be fine."
+ },
+ {
+  "w": "o acidente",
+  "en": "accident",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "A2",
+  "ex": "Houve um acidente na avenida.",
+  "exEn": "There was an accident on the avenue."
+ },
+ {
+  "w": "o bombeiro",
+  "en": "firefighter",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "A2",
+  "note": "In Brazil, the fire service is the 'Corpo de Bombeiros', reached by 193.",
+  "ex": "Os bombeiros chegaram rápido.",
+  "exEn": "The firefighters arrived quickly."
+ },
+ {
+  "w": "a emergência",
+  "en": "emergency",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "A2",
+  "ex": "Isso é uma emergência, chame alguém!",
+  "exEn": "This is an emergency, call someone!"
+ },
+ {
+  "w": "a receita médica",
+  "en": "prescription",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "O remédio precisa de receita médica.",
+  "exEn": "The medicine needs a prescription."
+ },
+ {
+  "w": "Estou sozinho.",
+  "en": "I'm on my own.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Say 'sozinha' if you are a woman.",
+  "ex": "Estou sozinho aqui, por favor, me ajuda.",
+  "exEn": "I'm on my own here, please help me."
+ },
+ {
+  "w": "Pode me emprestar seu celular?",
+  "en": "Can I borrow your phone?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Desculpa, pode me emprestar seu celular? Preciso ligar.",
+  "exEn": "Sorry, can I borrow your phone? I need to make a call."
+ },
+ {
+  "w": "Pode me ajudar?",
+  "en": "Can you help me?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Pode me ajudar? Estou sem dinheiro e sem celular.",
+  "exEn": "Can you help me? I have no money and no phone."
+ },
+ {
+  "w": "Eu não consigo andar.",
+  "en": "I can't walk.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Caí e não consigo andar.",
+  "exEn": "I fell and I can't walk."
+ },
+ {
+  "w": "Estou com tontura.",
+  "en": "I feel dizzy.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Levantei e estou com tontura.",
+  "exEn": "I stood up and I feel dizzy."
+ },
+ {
+  "w": "Ela está inconsciente.",
+  "en": "She is unconscious.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ela caiu e está inconsciente.",
+  "exEn": "She fell and is unconscious."
+ },
+ {
+  "w": "o socorro",
+  "en": "help, rescue",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O socorro chegou em dez minutos.",
+  "exEn": "Help arrived in ten minutes."
+ },
+ {
+  "w": "a seguradora",
+  "en": "insurance company",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Vou ligar para a seguradora do carro.",
+  "exEn": "I'll call the car insurance company."
+ },
+ {
+  "w": "o boletim de ocorrência",
+  "en": "police report",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "Preciso fazer um boletim de ocorrência.",
+  "exEn": "I need to file a police report.",
+  "note": "You need a police report to report a theft in Brazil."
+ }
+]

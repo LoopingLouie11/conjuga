@@ -1,0 +1,338 @@
+[
+ {
+  "w": "A conta, por favor.",
+  "en": "The bill, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Moço, a conta, por favor.",
+  "exEn": "Excuse me, the bill, please.",
+  "icon": "🧾"
+ },
+ {
+  "w": "Eu queria o cardápio, por favor.",
+  "en": "Could I see the menu, please?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Boa noite! Eu queria o cardápio, por favor.",
+  "exEn": "Good evening! Could I see the menu, please?"
+ },
+ {
+  "w": "Qual é o prato do dia?",
+  "en": "What's the dish of the day?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Qual é o prato do dia hoje?",
+  "exEn": "What's the dish of the day today?"
+ },
+ {
+  "w": "Sou vegetariano.",
+  "en": "I'm vegetarian.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Say 'Sou vegetariana' if you are a woman.",
+  "ex": "Sou vegetariano, tem algo sem carne?",
+  "exEn": "I'm vegetarian, is there anything without meat?"
+ },
+ {
+  "w": "Tem alguma opção sem glúten?",
+  "en": "Is there anything gluten-free?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tem alguma opção sem glúten?",
+  "exEn": "Is there anything gluten-free?"
+ },
+ {
+  "w": "Sem cebola, por favor.",
+  "en": "No onion, please.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quero o frango, sem cebola, por favor.",
+  "exEn": "I'd like the chicken, no onion, please."
+ },
+ {
+  "w": "Pode trazer mais guardanapos?",
+  "en": "Could you bring more napkins?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Pode trazer mais guardanapos, por favor?",
+  "exEn": "Could you bring more napkins, please?"
+ },
+ {
+  "w": "Está delicioso!",
+  "en": "It's delicious!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Nossa, está delicioso!",
+  "exEn": "Wow, it's delicious!"
+ },
+ {
+  "w": "Estou satisfeito.",
+  "en": "I'm full.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Say 'satisfeita' if you are a woman.",
+  "ex": "Obrigado, estou satisfeito.",
+  "exEn": "Thanks, I'm full."
+ },
+ {
+  "w": "Vou querer um suco de laranja.",
+  "en": "I'll have an orange juice.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Vou querer um suco de laranja, sem açúcar.",
+  "exEn": "I'll have an orange juice, without sugar."
+ },
+ {
+  "w": "Uma água com gás, por favor.",
+  "en": "A sparkling water, please.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "In Brazil, sparkling water is 'água com gás'; still is 'água sem gás'.",
+  "ex": "Uma água com gás, por favor, com gelo.",
+  "exEn": "A sparkling water, please, with ice."
+ },
+ {
+  "w": "Pode trazer a conta junto?",
+  "en": "Can you bring the bill together?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Junto' means together, so you ask for everything on one bill.",
+  "ex": "Pode trazer a conta junto, por favor?",
+  "exEn": "Can you bring everything on one bill, please?"
+ },
+ {
+  "w": "Vamos dividir a conta?",
+  "en": "Shall we split the bill?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vamos dividir a conta igualmente?",
+  "exEn": "Shall we split the bill equally?"
+ },
+ {
+  "w": "Pode ser ao ponto?",
+  "en": "Can it be medium?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Used for steak: 'ao ponto' is medium, 'mal passado' rare, 'bem passado' well done.",
+  "ex": "Quero a carne ao ponto, por favor.",
+  "exEn": "I'd like the meat medium, please."
+ },
+ {
+  "w": "Bem passado, por favor.",
+  "en": "Well done, please.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "O bife, bem passado, por favor.",
+  "exEn": "The steak, well done, please."
+ },
+ {
+  "w": "Pode fazer sem pimenta?",
+  "en": "Can you make it without chilli?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode fazer sem pimenta, por favor?",
+  "exEn": "Can you make it without chilli, please?"
+ },
+ {
+  "w": "Está muito salgado.",
+  "en": "It's too salty.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Desculpa, a sopa está muito salgada.",
+  "exEn": "Sorry, the soup is too salty."
+ },
+ {
+  "w": "A comida está fria.",
+  "en": "The food is cold.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Desculpa, a comida está fria. Pode esquentar?",
+  "exEn": "Sorry, the food is cold. Could you heat it up?"
+ },
+ {
+  "w": "Quero uma porção de batata frita.",
+  "en": "I'd like an order of chips.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quero uma porção de batata frita para dividir.",
+  "exEn": "I'd like an order of chips to share."
+ },
+ {
+  "w": "Aceita Pix?",
+  "en": "Do you take Pix?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Pix is Brazil's instant bank transfer. Very common.",
+  "ex": "Aceita Pix ou só cartão?",
+  "exEn": "Do you take Pix or only card?"
+ },
+ {
+  "w": "Pode trazer a maquininha?",
+  "en": "Can you bring the card machine?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Waiters bring the card machine to your table in Brazil.",
+  "ex": "Pode trazer a maquininha, por favor?",
+  "exEn": "Can you bring the card machine, please?"
+ },
+ {
+  "w": "Tem couvert?",
+  "en": "Is there a cover charge?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Some restaurants charge 'couvert' for bread and snacks brought to the table.",
+  "ex": "Tem couvert? Não pedi pão.",
+  "exEn": "Is there a cover charge? I didn't order bread."
+ },
+ {
+  "w": "Pode trazer um garfo limpo?",
+  "en": "Could you bring a clean fork?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode trazer um garfo limpo, por favor?",
+  "exEn": "Could you bring a clean fork, please?"
+ },
+ {
+  "w": "Qual é o tamanho da porção?",
+  "en": "How big is the portion?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Qual é o tamanho da porção? Serve duas pessoas?",
+  "exEn": "How big is the portion? Does it serve two people?"
+ },
+ {
+  "w": "A gorjeta está incluída?",
+  "en": "Is the tip included?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "A gorjeta está incluída na conta?",
+  "exEn": "Is the tip included in the bill?"
+ },
+ {
+  "w": "Quero uma cerveja bem gelada.",
+  "en": "I'd like a really cold beer.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quero uma cerveja bem gelada, por favor.",
+  "exEn": "I'd like a really cold beer, please."
+ },
+ {
+  "w": "Vamos pedir outra rodada?",
+  "en": "Shall we order another round?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vamos pedir outra rodada? Eu pago a próxima.",
+  "exEn": "Shall we order another round? I'll pay for the next one."
+ },
+ {
+  "w": "Está uma delícia!",
+  "en": "It's yummy!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal. Brazilians use 'uma delícia' a lot.",
+  "ex": "Esse pão de queijo está uma delícia!",
+  "exEn": "This cheese bread is yummy!"
+ },
+ {
+  "w": "Quero pedir para viagem.",
+  "en": "I'd like to get it to take away.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Para viagem' is takeaway food.",
+  "ex": "Quero pedir a pizza para viagem.",
+  "exEn": "I'd like to get the pizza to take away."
+ },
+ {
+  "w": "o talher",
+  "en": "piece of cutlery",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Caiu um talher no chão.",
+  "exEn": "A piece of cutlery fell on the floor."
+ },
+ {
+  "w": "o couvert",
+  "en": "bread and snack cover charge",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O couvert é cobrado por pessoa.",
+  "exEn": "The cover charge is per person."
+ },
+ {
+  "w": "a maquininha",
+  "en": "card machine",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A maquininha não aceita cartão estrangeiro.",
+  "exEn": "The card machine doesn't accept foreign cards."
+ },
+ {
+  "w": "Pode trazer o cardápio de bebidas?",
+  "en": "Could you bring the drinks menu?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode trazer o cardápio de bebidas, por favor?",
+  "exEn": "Could you bring the drinks menu, please?"
+ },
+ {
+  "w": "Eu não como carne de porco.",
+  "en": "I don't eat pork.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Eu não como carne de porco, obrigado.",
+  "exEn": "I don't eat pork, thanks."
+ },
+ {
+  "w": "Está tudo ótimo, obrigado.",
+  "en": "Everything's great, thanks.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Está tudo ótimo, obrigado.",
+  "exEn": "Everything's great, thanks."
+ },
+ {
+  "w": "Tem prato para criança?",
+  "en": "Do you have a children's dish?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tem prato para criança? Meu filho tem seis anos.",
+  "exEn": "Do you have a children's dish? My son is six."
+ },
+ {
+  "w": "Pode esquentar, por favor?",
+  "en": "Could you heat it up, please?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "A sopa esfriou. Pode esquentar, por favor?",
+  "exEn": "The soup has gone cold. Could you heat it up, please?"
+ },
+ {
+  "w": "a mesa para dois",
+  "en": "table for two",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "A1",
+  "ex": "Uma mesa para dois, por favor.",
+  "exEn": "A table for two, please."
+ },
+ {
+  "w": "o prato principal",
+  "en": "main course",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O prato principal vem com arroz e feijão.",
+  "exEn": "The main course comes with rice and beans."
+ },
+ {
+  "w": "Qual é o prato mais pedido aqui?",
+  "en": "What's the most popular dish here?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Qual é o prato mais pedido aqui?",
+  "exEn": "What's the most popular dish here?"
+ }
+]

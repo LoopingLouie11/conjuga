@@ -1,0 +1,5165 @@
+{
+ "lessons": [
+  {
+   "id": "articles-gender",
+   "icon": "🏷️",
+   "level": "A1",
+   "title": {
+    "en": "Articles & gender",
+    "de": "Artikel & Genus"
+   },
+   "intro": {
+    "en": "<p>Every noun is masculine or feminine. Definite: <b>el</b> / <b>la</b>; indefinite: <b>un</b> / <b>una</b>. Nouns in <b>-o</b> are usually masculine, in <b>-a</b> feminine. Exceptions: <b>el día</b>, <b>el mapa</b>, <b>la mano</b>; nouns in -ción/-dad are feminine.</p><ul><li><b>el</b> libro, <b>la</b> casa</li><li><b>una</b> ciudad, <b>un</b> problema</li></ul><p>Feminine nouns starting with stressed a-: <b>el agua</b>, but <b>las aguas</b>.</p>",
+    "de": "<p>Jedes Nomen ist maskulin oder feminin. Bestimmt: <b>el</b> / <b>la</b>; unbestimmt: <b>un</b> / <b>una</b>. Nomen auf <b>-o</b> sind meist maskulin, auf <b>-a</b> feminin. Ausnahmen: <b>el día</b>, <b>el mapa</b>, <b>la mano</b>; Nomen auf -ción/-dad sind feminin.</p><ul><li><b>el</b> libro, <b>la</b> casa</li><li><b>una</b> ciudad, <b>un</b> problema</li></ul><p>Feminine Nomen mit betontem a- am Anfang: <b>el agua</b>, aber <b>las aguas</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ casa de mi abuela es muy grande.",
+     "options": [
+      "El",
+      "La",
+      "Un"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My grandmother's house is very big.",
+      "de": "Das Haus meiner Großmutter ist sehr groß."
+     },
+     "explain": {
+      "en": "casa is feminine.",
+      "de": "casa ist feminin."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Necesito ___ mapa de la ciudad.",
+     "options": [
+      "una",
+      "la",
+      "un"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "I need a map of the city.",
+      "de": "Ich brauche eine Stadtkarte."
+     },
+     "explain": {
+      "en": "mapa is masculine despite -a.",
+      "de": "mapa ist maskulin trotz -a."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Hoy es ___ día muy bonito.",
+     "answer": [
+      "un"
+     ],
+     "tr": {
+      "en": "Today is a very nice day.",
+      "de": "Heute ist ein sehr schöner Tag."
+     },
+     "explain": {
+      "en": "día is masculine.",
+      "de": "día ist maskulin."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ canción es muy famosa.",
+     "options": [
+      "El",
+      "La",
+      "Lo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The song is very famous.",
+      "de": "Das Lied ist sehr berühmt."
+     },
+     "explain": {
+      "en": "Nouns in -ción are feminine.",
+      "de": "Nomen auf -ción sind feminin."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Me duele ___ mano derecha.",
+     "answer": [
+      "la"
+     ],
+     "tr": {
+      "en": "My right hand hurts.",
+      "de": "Meine rechte Hand tut weh."
+     },
+     "explain": {
+      "en": "mano is feminine.",
+      "de": "mano ist feminin."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tengo ___ problema con el ordenador.",
+     "options": [
+      "una",
+      "un",
+      "la"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have a problem with the computer.",
+      "de": "Ich habe ein Problem mit dem Computer."
+     },
+     "explain": {
+      "en": "Nouns in -ma from Greek are masculine.",
+      "de": "Nomen auf -ma (griechisch) sind maskulin."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quiero ___ vaso de agua, por favor.",
+     "answer": [
+      "un"
+     ],
+     "tr": {
+      "en": "I would like a glass of water, please.",
+      "de": "Ich möchte bitte ein Glas Wasser."
+     },
+     "explain": {
+      "en": "vaso is masculine.",
+      "de": "vaso ist maskulin."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ agua está muy fría.",
+     "options": [
+      "El",
+      "La",
+      "Las"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The water is very cold.",
+      "de": "Das Wasser ist sehr kalt."
+     },
+     "explain": {
+      "en": "agua takes el before the noun, but the adjective stays feminine: fría.",
+      "de": "agua steht mit el, das Adjektiv bleibt aber feminin: fría."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vivo en ___ ciudad pequeña.",
+     "answer": [
+      "una"
+     ],
+     "tr": {
+      "en": "I live in a small city.",
+      "de": "Ich wohne in einer kleinen Stadt."
+     },
+     "explain": {
+      "en": "Nouns in -dad are feminine.",
+      "de": "Nomen auf -dad sind feminin."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi hermano trabaja en ___ hospital.",
+     "options": [
+      "la",
+      "el",
+      "una"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My brother works in the hospital.",
+      "de": "Mein Bruder arbeitet im Krankenhaus."
+     },
+     "explain": {
+      "en": "hospital is masculine.",
+      "de": "hospital ist maskulin."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ella es ___ médica de este centro.",
+     "answer": [
+      "la",
+      "una"
+     ],
+     "tr": {
+      "en": "She is the doctor of this centre.",
+      "de": "Sie ist die Ärztin dieses Zentrums."
+     },
+     "explain": {
+      "en": "Feminine: la médica / una médica.",
+      "de": "Feminin: la médica / una médica."
+     }
+    }
+   ]
+  },
+  {
+   "id": "plural",
+   "icon": "👥",
+   "level": "A1",
+   "title": {
+    "en": "Plural",
+    "de": "Plural"
+   },
+   "intro": {
+    "en": "<p>Vowel at the end: add <b>-s</b> (casa → casas). Consonant: add <b>-es</b> (ciudad → ciudades). Ending <b>-z</b> → <b>-ces</b> (lápiz → lápices). Articles: el/la → <b>los/las</b>, un/una → <b>unos/unas</b>.</p><ul><li>el libro → <b>los libros</b></li><li>la canción → <b>las canciones</b> (accent drops)</li><li>el lunes → <b>los lunes</b> (unchanged)</li></ul>",
+    "de": "<p>Endet das Wort auf Vokal: <b>-s</b> (casa → casas). Auf Konsonant: <b>-es</b> (ciudad → ciudades). Endung <b>-z</b> → <b>-ces</b> (lápiz → lápices). Artikel: el/la → <b>los/las</b>, un/una → <b>unos/unas</b>.</p><ul><li>el libro → <b>los libros</b></li><li>la canción → <b>las canciones</b> (Akzent fällt weg)</li><li>el lunes → <b>los lunes</b> (unverändert)</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "la ciudad → ___ (plural)",
+     "options": [
+      "las ciudads",
+      "las ciudades",
+      "los ciudades"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "the cities",
+      "de": "die Städte"
+     },
+     "explain": {
+      "en": "Consonant + -es.",
+      "de": "Konsonant + -es."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "un lápiz → dos ___",
+     "answer": [
+      "lápices"
+     ],
+     "tr": {
+      "en": "one pencil → two pencils",
+      "de": "ein Bleistift → zwei Bleistifte"
+     },
+     "explain": {
+      "en": "z becomes c before -es.",
+      "de": "z wird vor -es zu c."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "la canción → ___ (plural)",
+     "options": [
+      "las canciones",
+      "las canciónes",
+      "las cancions"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "the songs",
+      "de": "die Lieder"
+     },
+     "explain": {
+      "en": "The written accent is no longer needed.",
+      "de": "Der Akzent ist nicht mehr nötig."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Compro ___ libros para el curso. (some)",
+     "answer": [
+      "unos"
+     ],
+     "tr": {
+      "en": "I buy some books for the course.",
+      "de": "Ich kaufe einige Bücher für den Kurs."
+     },
+     "explain": {
+      "en": "unos = some (masc. pl.).",
+      "de": "unos = einige (m. Pl.)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "el lunes → ___ (plural)",
+     "options": [
+      "los lunes",
+      "los luneses",
+      "las lunes"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "on Mondays",
+      "de": "montags"
+     },
+     "explain": {
+      "en": "Words ending in unstressed -s do not change.",
+      "de": "Wörter auf unbetontes -s bleiben gleich."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Las ___ de la casa están abiertas. (la ventana)",
+     "answer": [
+      "ventanas"
+     ],
+     "tr": {
+      "en": "The windows of the house are open.",
+      "de": "Die Fenster des Hauses sind offen."
+     },
+     "explain": {
+      "en": "Vowel + -s.",
+      "de": "Vokal + -s."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "el inglés → ___ (plural)",
+     "options": [
+      "los ingleses",
+      "los inglés",
+      "los inglees"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "the Englishmen",
+      "de": "die Engländer"
+     },
+     "explain": {
+      "en": "Stressed final -és: add -es, drop the accent.",
+      "de": "Betontes -és: -es anhängen, Akzent entfällt."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mis ___ viven en Madrid. (el hermano — siblings, mixed)",
+     "answer": [
+      "hermanos"
+     ],
+     "tr": {
+      "en": "My brothers/siblings live in Madrid.",
+      "de": "Meine Geschwister wohnen in Madrid."
+     },
+     "explain": {
+      "en": "Mixed group = masculine plural.",
+      "de": "Gemischte Gruppe = maskuline Mehrzahl."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ días son largos en verano.",
+     "options": [
+      "Los",
+      "Las",
+      "Unos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The days are long in summer.",
+      "de": "Im Sommer sind die Tage lang."
+     },
+     "explain": {
+      "en": "día is masculine.",
+      "de": "día ist maskulin."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Hay muchos ___ en la plaza. (el árbol)",
+     "answer": [
+      "árboles"
+     ],
+     "tr": {
+      "en": "There are many trees in the square.",
+      "de": "Auf dem Platz stehen viele Bäume."
+     },
+     "explain": {
+      "en": "The accent stays on árbol-es.",
+      "de": "Der Akzent bleibt: árboles."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "el joven → ___ (plural)",
+     "options": [
+      "los jovenes",
+      "los jóvenes",
+      "los joven"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "the young people",
+      "de": "die Jugendlichen"
+     },
+     "explain": {
+      "en": "An accent is added to keep the stress.",
+      "de": "Ein Akzent erhält die Betonung."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "icon": "🎨",
+   "level": "A1",
+   "title": {
+    "en": "Adjective agreement",
+    "de": "Adjektivangleichung"
+   },
+   "intro": {
+    "en": "<p>Adjectives agree in gender and number and usually follow the noun. -o adjectives have 4 forms (alto, alta, altos, altas); -e and consonant adjectives have 2 (grande, grandes; fácil, fáciles). Nationalities ending in consonant add -a for feminine: <b>español → española</b>.</p><ul><li>una casa <b>blanca</b></li><li>unos libros <b>interesantes</b></li><li>Apocope: <b>un buen</b> día, <b>una gran</b> idea</li></ul>",
+    "de": "<p>Adjektive stimmen in Genus und Zahl überein und stehen meist nach dem Nomen. Adjektive auf -o haben 4 Formen (alto, alta, altos, altas); auf -e und Konsonant 2 (grande, grandes; fácil, fáciles). Nationalitäten auf Konsonant hängen im Feminin -a an: <b>español → española</b>.</p><ul><li>una casa <b>blanca</b></li><li>unos libros <b>interesantes</b></li><li>Verkürzung: <b>un buen</b> día, <b>una gran</b> idea</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Mi madre es muy ___.",
+     "options": [
+      "alto",
+      "alta",
+      "altas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My mother is very tall.",
+      "de": "Meine Mutter ist sehr groß."
+     },
+     "explain": {
+      "en": "Feminine singular.",
+      "de": "Feminin Singular."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Las camisas son ___. (rojo)",
+     "answer": [
+      "rojas"
+     ],
+     "tr": {
+      "en": "The shirts are red.",
+      "de": "Die Hemden sind rot."
+     },
+     "explain": {
+      "en": "Feminine plural.",
+      "de": "Feminin Plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ellos son muy ___.",
+     "options": [
+      "inteligente",
+      "inteligentes",
+      "inteligenta"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "They are very intelligent.",
+      "de": "Sie sind sehr intelligent."
+     },
+     "explain": {
+      "en": "-e adjectives: only number changes.",
+      "de": "Adjektive auf -e: nur die Zahl ändert sich."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "María es ___. (español)",
+     "answer": [
+      "española"
+     ],
+     "tr": {
+      "en": "María is Spanish.",
+      "de": "María ist Spanierin."
+     },
+     "explain": {
+      "en": "Add -a, the accent disappears.",
+      "de": "-a anhängen, der Akzent entfällt."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Es un ___ amigo.",
+     "options": [
+      "bueno",
+      "buen",
+      "buena"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He is a good friend.",
+      "de": "Er ist ein guter Freund."
+     },
+     "explain": {
+      "en": "bueno shortens to buen before masculine singular nouns.",
+      "de": "bueno wird vor m. Sg. zu buen."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tengo una ___ idea. (grande)",
+     "answer": [
+      "gran"
+     ],
+     "tr": {
+      "en": "I have a great idea.",
+      "de": "Ich habe eine großartige Idee."
+     },
+     "explain": {
+      "en": "grande → gran before a singular noun.",
+      "de": "grande → gran vor Singular-Nomen."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Los exámenes son ___.",
+     "options": [
+      "difícil",
+      "difíciles",
+      "difícils"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The exams are difficult.",
+      "de": "Die Prüfungen sind schwierig."
+     },
+     "explain": {
+      "en": "Consonant → -es.",
+      "de": "Konsonant → -es."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Compré dos casas ___. (nuevo)",
+     "answer": [
+      "nuevas"
+     ],
+     "tr": {
+      "en": "I bought two new houses.",
+      "de": "Ich habe zwei neue Häuser gekauft."
+     },
+     "explain": {
+      "en": "Feminine plural.",
+      "de": "Feminin Plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mis amigos son ___.",
+     "options": [
+      "alemán",
+      "alemanes",
+      "alemanas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My friends are German.",
+      "de": "Meine Freunde sind Deutsche."
+     },
+     "explain": {
+      "en": "Masculine plural: alemanes.",
+      "de": "Maskulin Plural: alemanes."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Es ___ mujer muy simpática. (un/una)",
+     "answer": [
+      "una"
+     ],
+     "tr": {
+      "en": "She is a very nice woman.",
+      "de": "Sie ist eine sehr nette Frau."
+     },
+     "explain": {
+      "en": "Article agrees with mujer.",
+      "de": "Artikel passt zu mujer."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Es el ___ día del año.",
+     "options": [
+      "primero",
+      "primer",
+      "primera"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It is the first day of the year.",
+      "de": "Es ist der erste Tag des Jahres."
+     },
+     "explain": {
+      "en": "primero → primer before masculine singular.",
+      "de": "primero → primer vor m. Sg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ser-estar",
+   "icon": "⚡",
+   "level": "A1",
+   "title": {
+    "en": "Ser vs. estar",
+    "de": "Ser vs. estar"
+   },
+   "intro": {
+    "en": "<p><b>Ser</b>: identity, origin, profession, characteristics, time, material. <b>Estar</b>: location, temporary states, feelings, ongoing actions (estar + gerundio).</p><ul><li>Ella <b>es</b> médica. Soy de Cádiz.</li><li>El café <b>está</b> frío. <b>Estoy</b> cansado.</li></ul><p>Some adjectives change meaning: <b>ser aburrido</b> (boring) / <b>estar aburrido</b> (bored); <b>ser listo</b> (clever) / <b>estar listo</b> (ready).</p>",
+    "de": "<p><b>Ser</b>: Identität, Herkunft, Beruf, Eigenschaften, Uhrzeit, Material. <b>Estar</b>: Ort, vorübergehende Zustände, Gefühle, laufende Handlungen (estar + gerundio).</p><ul><li>Ella <b>es</b> médica. Soy de Cádiz.</li><li>El café <b>está</b> frío. <b>Estoy</b> cansado.</li></ul><p>Einige Adjektive ändern die Bedeutung: <b>ser aburrido</b> (langweilig) / <b>estar aburrido</b> (gelangweilt); <b>ser listo</b> (clever) / <b>estar listo</b> (bereit).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Mi padre ___ ingeniero.",
+     "options": [
+      "es",
+      "está",
+      "hay"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My father is an engineer.",
+      "de": "Mein Vater ist Ingenieur."
+     },
+     "explain": {
+      "en": "Profession → ser.",
+      "de": "Beruf → ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hoy ___ muy cansada.",
+     "options": [
+      "soy",
+      "estoy",
+      "es"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Today I am very tired.",
+      "de": "Heute bin ich sehr müde."
+     },
+     "explain": {
+      "en": "Temporary state → estar.",
+      "de": "Vorübergehender Zustand → estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "La reunión ___ a las tres. (ser)",
+     "answer": [
+      "es"
+     ],
+     "tr": {
+      "en": "The meeting is at three.",
+      "de": "Das Treffen ist um drei."
+     },
+     "explain": {
+      "en": "Time of an event → ser.",
+      "de": "Zeit eines Ereignisses → ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Madrid ___ en el centro de España.",
+     "options": [
+      "es",
+      "está",
+      "son"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Madrid is in the centre of Spain.",
+      "de": "Madrid liegt im Zentrum Spaniens."
+     },
+     "explain": {
+      "en": "Location → estar.",
+      "de": "Lage → estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mis padres ___ de Sevilla. (ser)",
+     "answer": [
+      "son"
+     ],
+     "tr": {
+      "en": "My parents are from Seville.",
+      "de": "Meine Eltern kommen aus Sevilla."
+     },
+     "explain": {
+      "en": "Origin → ser.",
+      "de": "Herkunft → ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "La sopa ___ muy caliente.",
+     "options": [
+      "es",
+      "está",
+      "hay"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The soup is very hot.",
+      "de": "Die Suppe ist sehr heiß."
+     },
+     "explain": {
+      "en": "State at this moment → estar.",
+      "de": "Zustand im Moment → estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Esta mesa ___ de madera. (ser)",
+     "answer": [
+      "es"
+     ],
+     "tr": {
+      "en": "This table is made of wood.",
+      "de": "Dieser Tisch ist aus Holz."
+     },
+     "explain": {
+      "en": "Material → ser.",
+      "de": "Material → ser."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ese chico ___ muy aburrido; nadie quiere hablar con él.",
+     "options": [
+      "es",
+      "está",
+      "tiene"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "That boy is very boring.",
+      "de": "Dieser Junge ist sehr langweilig."
+     },
+     "explain": {
+      "en": "ser aburrido = boring.",
+      "de": "ser aburrido = langweilig."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ya ___ lista para salir. (estar, yo)",
+     "answer": [
+      "estoy"
+     ],
+     "tr": {
+      "en": "I am ready to go out now.",
+      "de": "Ich bin jetzt bereit zum Ausgehen."
+     },
+     "explain": {
+      "en": "estar listo = ready.",
+      "de": "estar listo = bereit."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ahora ___ estudiando español.",
+     "options": [
+      "soy",
+      "estoy",
+      "es"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am studying Spanish now.",
+      "de": "Ich lerne gerade Spanisch."
+     },
+     "explain": {
+      "en": "Progressive = estar + gerundio.",
+      "de": "Verlaufsform = estar + gerundio."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Qué hora ___? (ser)",
+     "answer": [
+      "es"
+     ],
+     "tr": {
+      "en": "What time is it?",
+      "de": "Wie spät ist es?"
+     },
+     "explain": {
+      "en": "Time → ser.",
+      "de": "Uhrzeit → ser."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Los niños ___ en el parque. (estar)",
+     "answer": [
+      "están"
+     ],
+     "tr": {
+      "en": "The children are in the park.",
+      "de": "Die Kinder sind im Park."
+     },
+     "explain": {
+      "en": "Location → estar.",
+      "de": "Ort → estar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "hay-estar",
+   "icon": "📍",
+   "level": "A1",
+   "title": {
+    "en": "Hay vs. estar",
+    "de": "Hay vs. estar"
+   },
+   "intro": {
+    "en": "<p><b>Hay</b> introduces something new or indefinite (un/una/unos, muchos, no… ningún). <b>Estar</b> locates something known (el/la/mi, names).</p><ul><li><b>Hay</b> un banco cerca de aquí.</li><li>El banco <b>está</b> en la calle Mayor.</li><li>No <b>hay</b> leche. / ¿Dónde <b>están</b> mis llaves?</li></ul><p>Hay never changes in the plural: <b>hay</b> dos libros.</p>",
+    "de": "<p><b>Hay</b> führt etwas Neues oder Unbestimmtes ein (un/una/unos, muchos, no… ningún). <b>Estar</b> verortet etwas Bekanntes (el/la/mi, Namen).</p><ul><li><b>Hay</b> un banco cerca de aquí.</li><li>El banco <b>está</b> en la calle Mayor.</li><li>No <b>hay</b> leche. / ¿Dónde <b>están</b> mis llaves?</li></ul><p>Hay bleibt im Plural unverändert: <b>hay</b> dos libros.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "En mi barrio ___ una farmacia.",
+     "options": [
+      "hay",
+      "está",
+      "es"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "There is a pharmacy in my neighbourhood.",
+      "de": "In meinem Viertel gibt es eine Apotheke."
+     },
+     "explain": {
+      "en": "Indefinite → hay.",
+      "de": "Unbestimmt → hay."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "La farmacia ___ al lado del banco.",
+     "options": [
+      "hay",
+      "está",
+      "son"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The pharmacy is next to the bank.",
+      "de": "Die Apotheke ist neben der Bank."
+     },
+     "explain": {
+      "en": "Definite subject → estar.",
+      "de": "Bestimmtes Subjekt → estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Dónde ___ mis gafas? (estar)",
+     "answer": [
+      "están"
+     ],
+     "tr": {
+      "en": "Where are my glasses?",
+      "de": "Wo ist meine Brille?"
+     },
+     "explain": {
+      "en": "Plural definite → están.",
+      "de": "Bestimmt, Plural → están."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "En la nevera ___ tres huevos.",
+     "answer": [
+      "hay"
+     ],
+     "tr": {
+      "en": "There are three eggs in the fridge.",
+      "de": "Im Kühlschrank sind drei Eier."
+     },
+     "explain": {
+      "en": "hay for plural indefinite.",
+      "de": "hay für unbestimmten Plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "No ___ ningún problema.",
+     "options": [
+      "hay",
+      "está",
+      "tiene"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "There is no problem.",
+      "de": "Es gibt kein Problem."
+     },
+     "explain": {
+      "en": "Negative indefinite → hay.",
+      "de": "Verneintes Unbestimmtes → hay."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mis padres ___ en casa.",
+     "options": [
+      "hay",
+      "están",
+      "es"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My parents are at home.",
+      "de": "Meine Eltern sind zu Hause."
+     },
+     "explain": {
+      "en": "Possessive = definite → estar.",
+      "de": "Possessiv = bestimmt → estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "En el aula ___ muchos estudiantes.",
+     "answer": [
+      "hay"
+     ],
+     "tr": {
+      "en": "There are many students in the classroom.",
+      "de": "Im Klassenzimmer sind viele Studenten."
+     },
+     "explain": {
+      "en": "muchos → hay.",
+      "de": "muchos → hay."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El museo ___ en el centro. (estar)",
+     "answer": [
+      "está"
+     ],
+     "tr": {
+      "en": "The museum is in the centre.",
+      "de": "Das Museum ist im Zentrum."
+     },
+     "explain": {
+      "en": "Known place → estar.",
+      "de": "Bekannter Ort → estar."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ un supermercado por aquí?",
+     "options": [
+      "Está",
+      "Hay",
+      "Es"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Is there a supermarket around here?",
+      "de": "Gibt es hier einen Supermarkt?"
+     },
+     "explain": {
+      "en": "Asking about existence → hay.",
+      "de": "Frage nach Existenz → hay."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Dónde ___ el supermercado?",
+     "options": [
+      "hay",
+      "está",
+      "son"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Where is the supermarket?",
+      "de": "Wo ist der Supermarkt?"
+     },
+     "explain": {
+      "en": "Asking about a known place → estar.",
+      "de": "Frage nach bekanntem Ort → estar."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Hoy no ___ clase. (hay)",
+     "answer": [
+      "hay"
+     ],
+     "tr": {
+      "en": "There is no class today.",
+      "de": "Heute gibt es keinen Unterricht."
+     },
+     "explain": {
+      "en": "Existence/event → hay.",
+      "de": "Existenz/Ereignis → hay."
+     }
+    }
+   ]
+  },
+  {
+   "id": "possessives-demonstratives",
+   "icon": "👆",
+   "level": "A1",
+   "title": {
+    "en": "Possessives & demonstratives",
+    "de": "Possessiva & Demonstrativa"
+   },
+   "intro": {
+    "en": "<p>Before the noun: <b>mi, tu, su, nuestro/a, vuestro/a, su</b> (+ -s in plural). After the noun / alone: <b>mío, tuyo, suyo…</b> (el libro es <b>mío</b>). Demonstratives: <b>este</b> (here), <b>ese</b> (near you), <b>aquel</b> (far); feminine -a, plural -os/-as.</p><ul><li><b>Mis</b> amigos y <b>nuestra</b> casa.</li><li><b>Esta</b> camisa, <b>esos</b> zapatos, <b>aquella</b> casa.</li></ul><p>Neuter <b>esto, eso, aquello</b> refer to ideas or unknown things.</p>",
+    "de": "<p>Vor dem Nomen: <b>mi, tu, su, nuestro/a, vuestro/a, su</b> (+ -s im Plural). Nachgestellt / allein: <b>mío, tuyo, suyo…</b> (el libro es <b>mío</b>). Demonstrativa: <b>este</b> (hier), <b>ese</b> (bei dir), <b>aquel</b> (weit weg); feminin -a, Plural -os/-as.</p><ul><li><b>Mis</b> amigos y <b>nuestra</b> casa.</li><li><b>Esta</b> camisa, <b>esos</b> zapatos, <b>aquella</b> casa.</li></ul><p>Neutrum <b>esto, eso, aquello</b> für Ideen oder unbekannte Dinge.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ hermanas viven en Bilbao. (my)",
+     "options": [
+      "Mi",
+      "Mis",
+      "Mías"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My sisters live in Bilbao.",
+      "de": "Meine Schwestern wohnen in Bilbao."
+     },
+     "explain": {
+      "en": "Plural noun → mis.",
+      "de": "Plural → mis."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Esta es ___ casa. (our)",
+     "answer": [
+      "nuestra"
+     ],
+     "tr": {
+      "en": "This is our house.",
+      "de": "Das ist unser Haus."
+     },
+     "explain": {
+      "en": "Agrees with casa.",
+      "de": "Passt zu casa."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Es tu libro? – Sí, es ___.",
+     "options": [
+      "mi",
+      "mío",
+      "me"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Is it your book? – Yes, it is mine.",
+      "de": "Ist das dein Buch? – Ja, es ist meins."
+     },
+     "explain": {
+      "en": "Stand-alone possessive: mío.",
+      "de": "Alleinstehend: mío."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ libro de aquí es muy bueno.",
+     "options": [
+      "Este",
+      "Esa",
+      "Aquel"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This book here is very good.",
+      "de": "Dieses Buch hier ist sehr gut."
+     },
+     "explain": {
+      "en": "este = near me.",
+      "de": "este = nah bei mir."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Ves ___ montañas de allí? (far away, aquel)",
+     "answer": [
+      "aquellas"
+     ],
+     "tr": {
+      "en": "Do you see those mountains over there?",
+      "de": "Siehst du die Berge dort drüben?"
+     },
+     "explain": {
+      "en": "aquellas = far from both.",
+      "de": "aquellas = weit weg von beiden."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Juan y ___ amigos llegan hoy. (his)",
+     "options": [
+      "sus",
+      "su",
+      "suyos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Juan and his friends arrive today.",
+      "de": "Juan und seine Freunde kommen heute an."
+     },
+     "explain": {
+      "en": "su → sus before plural.",
+      "de": "su → sus vor Plural."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Qué es ___? (neuter, near you)",
+     "answer": [
+      "eso"
+     ],
+     "tr": {
+      "en": "What is that?",
+      "de": "Was ist das?"
+     },
+     "explain": {
+      "en": "Neuter forms for unknown things.",
+      "de": "Neutrum für Unbekanntes."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vosotros tenéis ___ llaves aquí.",
+     "options": [
+      "vuestras",
+      "vuestros",
+      "sus"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "You have your keys here.",
+      "de": "Ihr habt eure Schlüssel hier."
+     },
+     "explain": {
+      "en": "llaves is feminine plural.",
+      "de": "llaves ist feminin Plural."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Me gustan ___ zapatos que llevas. (those, ese)",
+     "answer": [
+      "esos"
+     ],
+     "tr": {
+      "en": "I like those shoes you are wearing.",
+      "de": "Mir gefallen die Schuhe, die du trägst."
+     },
+     "explain": {
+      "en": "ese → esos.",
+      "de": "ese → esos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Un amigo ___ vive en Roma. (of mine)",
+     "options": [
+      "mi",
+      "mío",
+      "mía"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "A friend of mine lives in Rome.",
+      "de": "Ein Freund von mir wohnt in Rom."
+     },
+     "explain": {
+      "en": "After un/una: noun + mío.",
+      "de": "Nach un/una: Nomen + mío."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Perdona, ¿es ___ el paraguas? (yours, tú)",
+     "answer": [
+      "tuyo"
+     ],
+     "tr": {
+      "en": "Sorry, is the umbrella yours?",
+      "de": "Entschuldige, ist der Regenschirm deiner?"
+     },
+     "explain": {
+      "en": "tuyo agrees with paraguas.",
+      "de": "tuyo passt zu paraguas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ chica de ahí es mi prima. (that, near you)",
+     "answer": [
+      "esa",
+      "Esa"
+     ],
+     "tr": {
+      "en": "That girl there is my cousin.",
+      "de": "Das Mädchen dort ist meine Cousine."
+     },
+     "explain": {
+      "en": "ese/esa for things near the listener.",
+      "de": "ese/esa für Dinge beim Zuhörer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "numbers-time",
+   "icon": "🕒",
+   "level": "A1",
+   "title": {
+    "en": "Numbers & time",
+    "de": "Zahlen & Uhrzeit"
+   },
+   "intro": {
+    "en": "<p>1–15: uno, dos, tres… quince; 16–29: dieciséis… veintiuno; then <b>treinta y uno</b>. 100 = <b>cien</b> (ciento before more), 200 = <b>doscientos</b>, 500 = <b>quinientos</b>, 1000 = <b>mil</b>. Hundreds agree: <b>doscientas</b> casas. Time: <b>Es la una</b> / <b>Son las dos</b> / <b>y media</b> / <b>y cuarto</b> / <b>menos cuarto</b>. At: <b>a las</b> tres.</p><ul><li>Son las <b>cinco y media</b>.</li><li>La clase es <b>a las ocho</b>.</li></ul>",
+    "de": "<p>1–15: uno, dos, tres… quince; 16–29: dieciséis… veintiuno; dann <b>treinta y uno</b>. 100 = <b>cien</b> (ciento vor weiteren Zahlen), 200 = <b>doscientos</b>, 500 = <b>quinientos</b>, 1000 = <b>mil</b>. Hunderter passen sich an: <b>doscientas</b> casas. Uhrzeit: <b>Es la una</b> / <b>Son las dos</b> / <b>y media</b> / <b>y cuarto</b> / <b>menos cuarto</b>. Um: <b>a las</b> tres.</p><ul><li>Son las <b>cinco y media</b>.</li><li>La clase es <b>a las ocho</b>.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "15 = ___",
+     "options": [
+      "quince",
+      "cincuenta",
+      "quinse"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "fifteen",
+      "de": "fünfzehn"
+     },
+     "explain": {
+      "en": "quince = 15, quinientos = 500.",
+      "de": "quince = 15, quinientos = 500."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "21 = ___",
+     "answer": [
+      "veintiuno",
+      "veintiún"
+     ],
+     "tr": {
+      "en": "twenty-one",
+      "de": "einundzwanzig"
+     },
+     "explain": {
+      "en": "Written as one word.",
+      "de": "Wird zusammengeschrieben."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "3:15 = ___",
+     "options": [
+      "Son las tres y cuarto",
+      "Es las tres y cuarto",
+      "Son las tres menos cuarto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is a quarter past three.",
+      "de": "Es ist Viertel nach drei."
+     },
+     "explain": {
+      "en": "y cuarto = quarter past.",
+      "de": "y cuarto = Viertel nach."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Es ___ una de la tarde. (1:00)",
+     "answer": [
+      "la"
+     ],
+     "tr": {
+      "en": "It is one in the afternoon.",
+      "de": "Es ist ein Uhr nachmittags."
+     },
+     "explain": {
+      "en": "Singular \"una\" → es la una.",
+      "de": "Singular → es la una."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "El tren sale ___ las nueve.",
+     "options": [
+      "en",
+      "a",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The train leaves at nine.",
+      "de": "Der Zug fährt um neun ab."
+     },
+     "explain": {
+      "en": "a las + hour for \"at\".",
+      "de": "a las + Uhrzeit für \"um\"."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "500 = ___",
+     "answer": [
+      "quinientos"
+     ],
+     "tr": {
+      "en": "five hundred",
+      "de": "fünfhundert"
+     },
+     "explain": {
+      "en": "Irregular: not cinco-cientos.",
+      "de": "Unregelmäßig."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hay ___ personas en la sala. (200, fem.)",
+     "options": [
+      "doscientos",
+      "doscientas",
+      "docientas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "There are 200 people in the room.",
+      "de": "Im Saal sind 200 Personen."
+     },
+     "explain": {
+      "en": "Hundreds agree with feminine nouns.",
+      "de": "Hunderter passen sich an."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Son las ocho ___ cuarto. (7:45)",
+     "answer": [
+      "menos"
+     ],
+     "tr": {
+      "en": "It is a quarter to eight.",
+      "de": "Es ist Viertel vor acht."
+     },
+     "explain": {
+      "en": "menos cuarto = quarter to.",
+      "de": "menos cuarto = Viertel vor."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "100 = ___ euros",
+     "options": [
+      "ciento euros",
+      "cien euros",
+      "cientos euros"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "100 euros",
+      "de": "100 Euro"
+     },
+     "explain": {
+      "en": "cien before nouns, ciento before more numbers.",
+      "de": "cien vor Nomen, ciento vor weiteren Zahlen."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "1998 = mil novecientos noventa y ___",
+     "answer": [
+      "ocho"
+     ],
+     "tr": {
+      "en": "1998",
+      "de": "1998"
+     },
+     "explain": {
+      "en": "Years are read as full numbers.",
+      "de": "Jahreszahlen werden voll gelesen."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Son las doce y ___. (12:30)",
+     "options": [
+      "media",
+      "medio",
+      "mitad"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is half past twelve.",
+      "de": "Es ist halb eins."
+     },
+     "explain": {
+      "en": "y media.",
+      "de": "y media."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El primero, el segundo, el ___ (3rd)",
+     "answer": [
+      "tercero"
+     ],
+     "tr": {
+      "en": "first, second, third",
+      "de": "erster, zweiter, dritter"
+     },
+     "explain": {
+      "en": "tercero → tercer before masculine nouns.",
+      "de": "tercero → tercer vor m. Nomen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "question-words",
+   "icon": "❓",
+   "level": "A1",
+   "title": {
+    "en": "Question words",
+    "de": "Fragewörter"
+   },
+   "intro": {
+    "en": "<p>All question words carry an accent: <b>qué</b> (what), <b>quién/quiénes</b> (who), <b>dónde</b> (where), <b>cuándo</b> (when), <b>cómo</b> (how), <b>por qué</b> (why) / <b>porque</b> (because), <b>cuánto/a/os/as</b> (how much), <b>cuál/cuáles</b> (which), <b>adónde</b> (where to). Questions have ¿ ? and the verb often precedes the subject.</p><ul><li>¿<b>Dónde</b> vives?</li><li>¿<b>Cuántos</b> años tienes? – ¿<b>Cuál</b> es tu nombre?</li></ul>",
+    "de": "<p>Alle Fragewörter tragen einen Akzent: <b>qué</b> (was), <b>quién/quiénes</b> (wer), <b>dónde</b> (wo), <b>cuándo</b> (wann), <b>cómo</b> (wie), <b>por qué</b> (warum) / <b>porque</b> (weil), <b>cuánto/a/os/as</b> (wie viel), <b>cuál/cuáles</b> (welche/r), <b>adónde</b> (wohin). Fragen haben ¿ ? und das Verb steht oft vor dem Subjekt.</p><ul><li>¿<b>Dónde</b> vives?</li><li>¿<b>Cuántos</b> años tienes? – ¿<b>Cuál</b> es tu nombre?</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "¿___ vives? – En Granada.",
+     "options": [
+      "Cuándo",
+      "Dónde",
+      "Quién"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Where do you live? – In Granada.",
+      "de": "Wo wohnst du? – In Granada."
+     },
+     "explain": {
+      "en": "Place → dónde.",
+      "de": "Ort → dónde."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ cuesta este libro? – Diez euros.",
+     "options": [
+      "Cuánto",
+      "Cuántos",
+      "Cómo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How much does this book cost?",
+      "de": "Wie viel kostet dieses Buch?"
+     },
+     "explain": {
+      "en": "Singular masculine → cuánto.",
+      "de": "Singular → cuánto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿___ es tu cumpleaños? – El 5 de mayo.",
+     "answer": [
+      "Cuándo"
+     ],
+     "tr": {
+      "en": "When is your birthday?",
+      "de": "Wann hast du Geburtstag?"
+     },
+     "explain": {
+      "en": "Time → cuándo.",
+      "de": "Zeit → cuándo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ estudias español? – Porque quiero viajar.",
+     "options": [
+      "Por qué",
+      "Porque",
+      "Qué"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Why do you study Spanish?",
+      "de": "Warum lernst du Spanisch?"
+     },
+     "explain": {
+      "en": "Question: por qué (two words, accent).",
+      "de": "Frage: por qué (zwei Wörter, Akzent)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿___ personas vienen a la fiesta? (cuánto)",
+     "answer": [
+      "Cuántas"
+     ],
+     "tr": {
+      "en": "How many people come to the party?",
+      "de": "Wie viele Personen kommen zur Feier?"
+     },
+     "explain": {
+      "en": "Agrees with personas.",
+      "de": "Passt zu personas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ es esa chica? – Es mi hermana.",
+     "options": [
+      "Qué",
+      "Quién",
+      "Dónde"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Who is that girl?",
+      "de": "Wer ist das Mädchen?"
+     },
+     "explain": {
+      "en": "Person → quién.",
+      "de": "Person → quién."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿___ vas de vacaciones? – A Italia.",
+     "answer": [
+      "Adónde",
+      "A dónde"
+     ],
+     "tr": {
+      "en": "Where are you going on holiday?",
+      "de": "Wohin fährst du in den Urlaub?"
+     },
+     "explain": {
+      "en": "Direction → adónde.",
+      "de": "Richtung → adónde."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ de estos dos libros prefieres?",
+     "options": [
+      "Qué",
+      "Cuál",
+      "Cómo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Which of these two books do you prefer?",
+      "de": "Welches dieser zwei Bücher bevorzugst du?"
+     },
+     "explain": {
+      "en": "Choice among a set → cuál.",
+      "de": "Auswahl aus einer Menge → cuál."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿___ estás? – Muy bien, gracias.",
+     "answer": [
+      "Cómo"
+     ],
+     "tr": {
+      "en": "How are you?",
+      "de": "Wie geht es dir?"
+     },
+     "explain": {
+      "en": "Manner → cómo.",
+      "de": "Art und Weise → cómo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ haces los fines de semana?",
+     "options": [
+      "Qué",
+      "Quién",
+      "Cuál"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What do you do at weekends?",
+      "de": "Was machst du am Wochenende?"
+     },
+     "explain": {
+      "en": "Qué + verb.",
+      "de": "Qué + Verb."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿De ___ es este bolso? – Es de Marta. (quién)",
+     "answer": [
+      "quién"
+     ],
+     "tr": {
+      "en": "Whose is this bag?",
+      "de": "Wem gehört diese Tasche?"
+     },
+     "explain": {
+      "en": "de quién = whose.",
+      "de": "de quién = wessen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "reflexive",
+   "icon": "🪞",
+   "level": "A2",
+   "title": {
+    "en": "Reflexive verbs",
+    "de": "Reflexive Verben"
+   },
+   "intro": {
+    "en": "<p>Reflexive verbs use <b>me, te, se, nos, os, se</b> before the conjugated verb: <b>levantarse</b> → me levanto, te levantas, se levanta… With infinitive/gerund the pronoun can attach: <b>quiero levantarme</b> / <b>me quiero levantar</b>. Many daily routines: despertarse, ducharse, acostarse, vestirse, llamarse. Some verbs change meaning: <b>dormir</b> (sleep) / <b>dormirse</b> (fall asleep); <b>ir</b> / <b>irse</b> (leave).</p><ul><li>Me <b>levanto</b> a las siete.</li><li>Nos <b>vamos</b> ya. – Voy a <b>ducharme</b>.</li></ul>",
+    "de": "<p>Reflexive Verben benutzen <b>me, te, se, nos, os, se</b> vor dem konjugierten Verb: <b>levantarse</b> → me levanto, te levantas, se levanta… Beim Infinitiv/Gerundium kann das Pronomen angehängt werden: <b>quiero levantarme</b> / <b>me quiero levantar</b>. Viele Alltagsverben: despertarse, ducharse, acostarse, vestirse, llamarse. Manche ändern die Bedeutung: <b>dormir</b> (schlafen) / <b>dormirse</b> (einschlafen); <b>ir</b> / <b>irse</b> (weggehen).</p><ul><li>Me <b>levanto</b> a las siete.</li><li>Nos <b>vamos</b> ya. – Voy a <b>ducharme</b>.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Yo ___ llamo Pablo.",
+     "options": [
+      "me",
+      "te",
+      "se"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My name is Pablo.",
+      "de": "Ich heiße Pablo."
+     },
+     "explain": {
+      "en": "yo → me.",
+      "de": "yo → me."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ella ___ levanta temprano.",
+     "answer": [
+      "se"
+     ],
+     "tr": {
+      "en": "She gets up early.",
+      "de": "Sie steht früh auf."
+     },
+     "explain": {
+      "en": "ella → se.",
+      "de": "ella → se."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nosotros ___ acostamos a las once.",
+     "options": [
+      "nos",
+      "os",
+      "se"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We go to bed at eleven.",
+      "de": "Wir gehen um elf ins Bett."
+     },
+     "explain": {
+      "en": "nosotros → nos.",
+      "de": "nosotros → nos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿A qué hora ___ despiertas? (tú)",
+     "answer": [
+      "te"
+     ],
+     "tr": {
+      "en": "What time do you wake up?",
+      "de": "Um wie viel Uhr wachst du auf?"
+     },
+     "explain": {
+      "en": "tú → te.",
+      "de": "tú → te."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Voy a ___ ahora mismo.",
+     "options": [
+      "ducharme",
+      "me duchar",
+      "duchar"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am going to take a shower right now.",
+      "de": "Ich dusche mich gleich."
+     },
+     "explain": {
+      "en": "Pronoun attached to the infinitive.",
+      "de": "Pronomen am Infinitiv."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Los niños ___ visten solos. (ellos)",
+     "answer": [
+      "se"
+     ],
+     "tr": {
+      "en": "The children dress themselves.",
+      "de": "Die Kinder ziehen sich allein an."
+     },
+     "explain": {
+      "en": "ellos → se.",
+      "de": "ellos → se."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi abuelo ___ en el sofá viendo la tele.",
+     "options": [
+      "durmió",
+      "se durmió",
+      "dormió"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My grandfather fell asleep on the sofa.",
+      "de": "Mein Opa ist auf dem Sofa eingeschlafen."
+     },
+     "explain": {
+      "en": "dormirse = fall asleep.",
+      "de": "dormirse = einschlafen."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Estoy ___ para la fiesta. (peinarse, gerundio)",
+     "answer": [
+      "peinándome"
+     ],
+     "tr": {
+      "en": "I am combing my hair for the party.",
+      "de": "Ich kämme mich für die Party."
+     },
+     "explain": {
+      "en": "Pronoun attached to gerund, accent added.",
+      "de": "Pronomen am Gerundium, Akzent."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vosotros ___ laváis las manos.",
+     "options": [
+      "me",
+      "se",
+      "os"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "You wash your hands.",
+      "de": "Ihr wascht euch die Hände."
+     },
+     "explain": {
+      "en": "vosotros → os.",
+      "de": "vosotros → os."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Es tarde, ___ vamos. (nosotros)",
+     "answer": [
+      "nos"
+     ],
+     "tr": {
+      "en": "It is late, we are leaving.",
+      "de": "Es ist spät, wir gehen."
+     },
+     "explain": {
+      "en": "irse = to leave.",
+      "de": "irse = weggehen."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ayer me ___ el pelo.",
+     "options": [
+      "lavé",
+      "lavo",
+      "lavó"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday I washed my hair.",
+      "de": "Gestern habe ich mir die Haare gewaschen."
+     },
+     "explain": {
+      "en": "Body parts take the article, not a possessive.",
+      "de": "Körperteile mit Artikel, nicht Possessiv."
+     }
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "icon": "🚫",
+   "level": "A2",
+   "title": {
+    "en": "Negation",
+    "de": "Verneinung"
+   },
+   "intro": {
+    "en": "<p>Put <b>no</b> before the verb. Negative words: <b>nada, nadie, nunca/jamás, ningún/ninguna, tampoco</b>. After the verb, a double negative is required: <b>No</b> veo a <b>nadie</b>. Before the verb, no <i>no</i>: <b>Nadie</b> viene. Personal <b>a</b> stays: no conozco <b>a</b> nadie.</p><ul><li><b>No</b> tengo <b>nada</b>.</li><li><b>Nunca</b> bebo café. = <b>No</b> bebo café <b>nunca</b>.</li><li>Yo <b>tampoco</b> lo sé.</li></ul>",
+    "de": "<p><b>No</b> steht vor dem Verb. Negativwörter: <b>nada, nadie, nunca/jamás, ningún/ninguna, tampoco</b>. Stehen sie nach dem Verb, ist die doppelte Verneinung Pflicht: <b>No</b> veo a <b>nadie</b>. Vor dem Verb entfällt <i>no</i>: <b>Nadie</b> viene. Das persönliche <b>a</b> bleibt: no conozco <b>a</b> nadie.</p><ul><li><b>No</b> tengo <b>nada</b>.</li><li><b>Nunca</b> bebo café. = <b>No</b> bebo café <b>nunca</b>.</li><li>Yo <b>tampoco</b> lo sé.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "No tengo ___ en la mochila.",
+     "options": [
+      "algo",
+      "nada",
+      "nadie"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have nothing in my backpack.",
+      "de": "Ich habe nichts im Rucksack."
+     },
+     "explain": {
+      "en": "Thing → nada.",
+      "de": "Sache → nada."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "No conozco a ___ en esta ciudad.",
+     "answer": [
+      "nadie"
+     ],
+     "tr": {
+      "en": "I do not know anybody in this city.",
+      "de": "Ich kenne niemanden in dieser Stadt."
+     },
+     "explain": {
+      "en": "Person → nadie.",
+      "de": "Person → nadie."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ viene a mi fiesta.",
+     "options": [
+      "No nadie",
+      "Nadie",
+      "Nada"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Nobody is coming to my party.",
+      "de": "Niemand kommt zu meiner Party."
+     },
+     "explain": {
+      "en": "Before the verb: no \"no\".",
+      "de": "Vor dem Verb: kein \"no\"."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "No voy ___ al gimnasio. (never)",
+     "answer": [
+      "nunca",
+      "jamás"
+     ],
+     "tr": {
+      "en": "I never go to the gym.",
+      "de": "Ich gehe nie ins Fitnessstudio."
+     },
+     "explain": {
+      "en": "Double negation after the verb.",
+      "de": "Doppelte Verneinung nach dem Verb."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "– No me gusta el pescado. – A mí ___.",
+     "options": [
+      "también",
+      "tampoco",
+      "nunca"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "– I do not like fish. – Me neither.",
+      "de": "– Ich mag keinen Fisch. – Ich auch nicht."
+     },
+     "explain": {
+      "en": "tampoco = neither.",
+      "de": "tampoco = auch nicht."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "No hay ___ problema. (none)",
+     "answer": [
+      "ningún"
+     ],
+     "tr": {
+      "en": "There is no problem.",
+      "de": "Es gibt kein Problem."
+     },
+     "explain": {
+      "en": "ninguno → ningún before masculine noun.",
+      "de": "ninguno → ningún vor m. Nomen."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ella ___ me llama.",
+     "options": [
+      "nunca",
+      "no nunca",
+      "nada"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She never calls me.",
+      "de": "Sie ruft mich nie an."
+     },
+     "explain": {
+      "en": "Negative before verb: no \"no\".",
+      "de": "Negativwort vor dem Verb: kein \"no\"."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Quieres algo? – No, no quiero ___.",
+     "answer": [
+      "nada"
+     ],
+     "tr": {
+      "en": "Do you want something? – No, nothing.",
+      "de": "Willst du etwas? – Nein, nichts."
+     },
+     "explain": {
+      "en": "algo ↔ nada.",
+      "de": "algo ↔ nada."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "No he visto ___ película de ese director.",
+     "options": [
+      "alguna",
+      "ninguna",
+      "nada"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have not seen any film by that director.",
+      "de": "Ich habe keinen Film dieses Regisseurs gesehen."
+     },
+     "explain": {
+      "en": "ninguna agrees with película.",
+      "de": "ninguna passt zu película."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi hermano ___ estudia ni trabaja. (neither … nor)",
+     "answer": [
+      "no"
+     ],
+     "tr": {
+      "en": "My brother neither studies nor works.",
+      "de": "Mein Bruder studiert weder, noch arbeitet er."
+     },
+     "explain": {
+      "en": "no … ni … ni.",
+      "de": "no … ni … ni."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Has estado ___ en México?",
+     "options": [
+      "alguna vez",
+      "nunca vez",
+      "ninguna vez"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Have you ever been to Mexico?",
+      "de": "Warst du schon einmal in Mexiko?"
+     },
+     "explain": {
+      "en": "alguna vez = ever.",
+      "de": "alguna vez = jemals."
+     }
+    }
+   ]
+  },
+  {
+   "id": "prepositions-a-en-de",
+   "icon": "🧭",
+   "level": "A2",
+   "title": {
+    "en": "Prepositions a / en / de",
+    "de": "Präpositionen a / en / de"
+   },
+   "intro": {
+    "en": "<p><b>a</b>: direction, indirect object, time (<b>a las ocho</b>), personal a (<b>veo a Ana</b>). <b>en</b>: location, means of transport (<b>en tren</b>), months/years. <b>de</b>: origin, possession, material (<b>de madera</b>). Contractions: <b>a + el = al</b>, <b>de + el = del</b>.</p><ul><li>Voy <b>a</b> la playa. – Estoy <b>en</b> la playa.</li><li>Es <b>de</b> Lima. – El coche <b>del</b> vecino.</li></ul><p>Movement → <b>a</b>, position → <b>en</b>.</p>",
+    "de": "<p><b>a</b>: Richtung, indirektes Objekt, Zeit (<b>a las ocho</b>), persönliches a (<b>veo a Ana</b>). <b>en</b>: Ort, Verkehrsmittel (<b>en tren</b>), Monate/Jahre. <b>de</b>: Herkunft, Besitz, Material (<b>de madera</b>). Verschmelzung: <b>a + el = al</b>, <b>de + el = del</b>.</p><ul><li>Voy <b>a</b> la playa. – Estoy <b>en</b> la playa.</li><li>Es <b>de</b> Lima. – El coche <b>del</b> vecino.</li></ul><p>Bewegung → <b>a</b>, Position → <b>en</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Mañana voy ___ cine.",
+     "options": [
+      "al",
+      "en el",
+      "del"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Tomorrow I am going to the cinema.",
+      "de": "Morgen gehe ich ins Kino."
+     },
+     "explain": {
+      "en": "a + el = al.",
+      "de": "a + el = al."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vivo ___ Barcelona desde 2020.",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "I have lived in Barcelona since 2020.",
+      "de": "Ich wohne seit 2020 in Barcelona."
+     },
+     "explain": {
+      "en": "Location → en.",
+      "de": "Ort → en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vengo ___ trabajo en autobús.",
+     "options": [
+      "a",
+      "del",
+      "de"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "I come from work by bus.",
+      "de": "Ich komme mit dem Bus von der Arbeit."
+     },
+     "explain": {
+      "en": "de = from; no article here.",
+      "de": "de = von; hier ohne Artikel."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Veo ___ tu hermana todos los días.",
+     "answer": [
+      "a"
+     ],
+     "tr": {
+      "en": "I see your sister every day.",
+      "de": "Ich sehe deine Schwester jeden Tag."
+     },
+     "explain": {
+      "en": "Personal a before a specific person.",
+      "de": "Persönliches a vor bestimmter Person."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Viajamos ___ tren a Valencia.",
+     "options": [
+      "en",
+      "por",
+      "con"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We travel to Valencia by train.",
+      "de": "Wir fahren mit dem Zug nach Valencia."
+     },
+     "explain": {
+      "en": "Transport → en.",
+      "de": "Verkehrsmittel → en."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El libro ___ profesor está en la mesa. (del)",
+     "answer": [
+      "del"
+     ],
+     "tr": {
+      "en": "The professor's book is on the table.",
+      "de": "Das Buch des Professors liegt auf dem Tisch."
+     },
+     "explain": {
+      "en": "de + el = del.",
+      "de": "de + el = del."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "La clase empieza ___ las nueve.",
+     "options": [
+      "en",
+      "a",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Class starts at nine.",
+      "de": "Der Unterricht beginnt um neun."
+     },
+     "explain": {
+      "en": "Clock time → a las.",
+      "de": "Uhrzeit → a las."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Este anillo es ___ oro.",
+     "answer": [
+      "de"
+     ],
+     "tr": {
+      "en": "This ring is made of gold.",
+      "de": "Dieser Ring ist aus Gold."
+     },
+     "explain": {
+      "en": "Material → de.",
+      "de": "Material → de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nací ___ 1995.",
+     "options": [
+      "en",
+      "a",
+      "de"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I was born in 1995.",
+      "de": "Ich wurde 1995 geboren."
+     },
+     "explain": {
+      "en": "Years → en.",
+      "de": "Jahre → en."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Llegamos ___ aeropuerto a las seis.",
+     "answer": [
+      "al"
+     ],
+     "tr": {
+      "en": "We arrive at the airport at six.",
+      "de": "Wir kommen um sechs am Flughafen an."
+     },
+     "explain": {
+      "en": "llegar a + el = al.",
+      "de": "llegar a + el = al."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Busco ___ mi gato.",
+     "options": [
+      "—",
+      "a",
+      "en"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am looking for my cat.",
+      "de": "Ich suche meine Katze."
+     },
+     "explain": {
+      "en": "Personal a also for pets we care about.",
+      "de": "Persönliches a auch bei geliebten Haustieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gustar",
+   "icon": "❤️",
+   "level": "A2",
+   "title": {
+    "en": "Gustar-type verbs",
+    "de": "Verben wie gustar"
+   },
+   "intro": {
+    "en": "<p>The verb agrees with the <b>thing</b> liked; the person is an indirect object: <b>me, te, le, nos, os, les</b>. <b>Me gusta</b> el té / <b>Me gustan</b> los gatos / <b>Me gusta</b> bailar. Same pattern: <b>encantar, interesar, importar, doler, parecer, faltar, molestar</b>. Emphasis: <b>A mí</b> me gusta; <b>A Ana</b> le gusta.</p><ul><li><b>Me encantan</b> las películas.</li><li>¿<b>Te</b> duele la cabeza? – <b>A nosotros no nos</b> importa.</li></ul>",
+    "de": "<p>Das Verb richtet sich nach der <b>Sache</b>, die gefällt; die Person ist indirektes Objekt: <b>me, te, le, nos, os, les</b>. <b>Me gusta</b> el té / <b>Me gustan</b> los gatos / <b>Me gusta</b> bailar. Gleiches Muster: <b>encantar, interesar, importar, doler, parecer, faltar, molestar</b>. Betonung: <b>A mí</b> me gusta; <b>A Ana</b> le gusta.</p><ul><li><b>Me encantan</b> las películas.</li><li>¿<b>Te</b> duele la cabeza? – <b>A nosotros no nos</b> importa.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Me ___ los libros de misterio.",
+     "options": [
+      "gusta",
+      "gustan",
+      "gusto"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I like mystery books.",
+      "de": "Ich mag Krimis."
+     },
+     "explain": {
+      "en": "Plural subject → gustan.",
+      "de": "Plural → gustan."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A Pedro ___ gusta correr.",
+     "answer": [
+      "le"
+     ],
+     "tr": {
+      "en": "Pedro likes running.",
+      "de": "Pedro läuft gern."
+     },
+     "explain": {
+      "en": "él → le.",
+      "de": "er → le."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A nosotros ___ encanta el mar.",
+     "options": [
+      "me",
+      "nos",
+      "os"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We love the sea.",
+      "de": "Wir lieben das Meer."
+     },
+     "explain": {
+      "en": "nosotros → nos.",
+      "de": "nosotros → nos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Te ___ la cabeza? (doler)",
+     "answer": [
+      "duele"
+     ],
+     "tr": {
+      "en": "Does your head hurt?",
+      "de": "Tut dir der Kopf weh?"
+     },
+     "explain": {
+      "en": "Singular subject: cabeza.",
+      "de": "Singular: cabeza."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A mis padres ___ interesa la política.",
+     "options": [
+      "le",
+      "les",
+      "se"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My parents are interested in politics.",
+      "de": "Meine Eltern interessieren sich für Politik."
+     },
+     "explain": {
+      "en": "plural recipient → les.",
+      "de": "Plural → les."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A mí no ___ importa el precio.",
+     "answer": [
+      "me"
+     ],
+     "tr": {
+      "en": "The price does not matter to me.",
+      "de": "Der Preis ist mir egal."
+     },
+     "explain": {
+      "en": "yo → me.",
+      "de": "ich → me."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Me ___ bailar y cantar.",
+     "options": [
+      "gustan",
+      "gusta",
+      "gusto"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I like dancing and singing.",
+      "de": "Ich tanze und singe gern."
+     },
+     "explain": {
+      "en": "Infinitives → singular gusta.",
+      "de": "Infinitive → gusta."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A ellas ___ encantan los museos.",
+     "answer": [
+      "les"
+     ],
+     "tr": {
+      "en": "They love museums.",
+      "de": "Sie lieben Museen."
+     },
+     "explain": {
+      "en": "ellas → les.",
+      "de": "ellas → les."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Me ___ dos euros para el café.",
+     "options": [
+      "falta",
+      "faltan",
+      "faltas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am missing two euros for the coffee.",
+      "de": "Mir fehlen zwei Euro für den Kaffee."
+     },
+     "explain": {
+      "en": "Plural subject: dos euros.",
+      "de": "Plural: dos euros."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Qué te ___ de la película? (parecer)",
+     "answer": [
+      "parece"
+     ],
+     "tr": {
+      "en": "What do you think of the film?",
+      "de": "Wie findest du den Film?"
+     },
+     "explain": {
+      "en": "Singular: la película.",
+      "de": "Singular."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "– Me gusta el fútbol. – A mí ___.",
+     "options": [
+      "también",
+      "tampoco",
+      "además"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "– I like football. – Me too.",
+      "de": "– Ich mag Fußball. – Ich auch."
+     },
+     "explain": {
+      "en": "Agreement with positive → también.",
+      "de": "Zustimmung → también."
+     }
+    }
+   ]
+  },
+  {
+   "id": "comparisons",
+   "icon": "⚖️",
+   "level": "A2",
+   "title": {
+    "en": "Comparisons",
+    "de": "Vergleiche"
+   },
+   "intro": {
+    "en": "<p><b>más/menos + adj. + que</b>, <b>tan + adj. + como</b>, <b>tanto/a/os/as + noun + como</b>. Irregular: <b>mejor</b> (better), <b>peor</b> (worse), <b>mayor</b> (older), <b>menor</b> (younger). With numbers: <b>más de</b> diez. Not <i>más bueno</i>!</p><ul><li>Ana es <b>más alta que</b> Luis.</li><li>Tengo <b>tantos libros como</b> tú.</li><li>Este vino es <b>mejor que</b> aquel.</li></ul>",
+    "de": "<p><b>más/menos + Adj. + que</b>, <b>tan + Adj. + como</b>, <b>tanto/a/os/as + Nomen + como</b>. Unregelmäßig: <b>mejor</b> (besser), <b>peor</b> (schlechter), <b>mayor</b> (älter), <b>menor</b> (jünger). Mit Zahlen: <b>más de</b> diez. Nicht <i>más bueno</i>!</p><ul><li>Ana es <b>más alta que</b> Luis.</li><li>Tengo <b>tantos libros como</b> tú.</li><li>Este vino es <b>mejor que</b> aquel.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ana es ___ alta que Luis.",
+     "options": [
+      "más",
+      "muy",
+      "tan"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Ana is taller than Luis.",
+      "de": "Ana ist größer als Luis."
+     },
+     "explain": {
+      "en": "más … que.",
+      "de": "más … que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi casa es tan grande ___ la tuya.",
+     "answer": [
+      "como"
+     ],
+     "tr": {
+      "en": "My house is as big as yours.",
+      "de": "Mein Haus ist so groß wie deins."
+     },
+     "explain": {
+      "en": "tan … como.",
+      "de": "tan … como."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Esta pizza es ___ que la otra.",
+     "options": [
+      "más buena",
+      "mejor",
+      "más mejor"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This pizza is better than the other one.",
+      "de": "Diese Pizza ist besser als die andere."
+     },
+     "explain": {
+      "en": "bueno → mejor.",
+      "de": "bueno → mejor."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tengo tantos amigos ___ tú.",
+     "answer": [
+      "como"
+     ],
+     "tr": {
+      "en": "I have as many friends as you.",
+      "de": "Ich habe so viele Freunde wie du."
+     },
+     "explain": {
+      "en": "tanto … como.",
+      "de": "tanto … como."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi hermano es dos años ___ que yo.",
+     "options": [
+      "más viejo",
+      "mayor",
+      "más grande"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My brother is two years older than me.",
+      "de": "Mein Bruder ist zwei Jahre älter als ich."
+     },
+     "explain": {
+      "en": "Age: mayor.",
+      "de": "Alter: mayor."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Hoy hace ___ frío que ayer. (más)",
+     "answer": [
+      "más"
+     ],
+     "tr": {
+      "en": "It is colder today than yesterday.",
+      "de": "Heute ist es kälter als gestern."
+     },
+     "explain": {
+      "en": "más … que.",
+      "de": "más … que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Cuesta ___ de cien euros.",
+     "options": [
+      "más que",
+      "más de",
+      "más como"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It costs more than a hundred euros.",
+      "de": "Es kostet mehr als hundert Euro."
+     },
+     "explain": {
+      "en": "Numbers → más de.",
+      "de": "Zahlen → más de."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Este coche es ___ que el mío. (peor)",
+     "answer": [
+      "peor"
+     ],
+     "tr": {
+      "en": "This car is worse than mine.",
+      "de": "Dieses Auto ist schlechter als meins."
+     },
+     "explain": {
+      "en": "malo → peor.",
+      "de": "malo → peor."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Leo ___ libros que tú.",
+     "options": [
+      "más",
+      "tan",
+      "tanto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I read more books than you.",
+      "de": "Ich lese mehr Bücher als du."
+     },
+     "explain": {
+      "en": "más + noun + que.",
+      "de": "más + Nomen + que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "No tengo ___ dinero como mi hermano. (tanto)",
+     "answer": [
+      "tanto"
+     ],
+     "tr": {
+      "en": "I do not have as much money as my brother.",
+      "de": "Ich habe nicht so viel Geld wie mein Bruder."
+     },
+     "explain": {
+      "en": "tanto + singular noun.",
+      "de": "tanto + Singular."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi hermana pequeña es ___ que yo.",
+     "options": [
+      "menor",
+      "más menor",
+      "mayor"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My little sister is younger than me.",
+      "de": "Meine kleine Schwester ist jünger als ich."
+     },
+     "explain": {
+      "en": "menor = younger.",
+      "de": "menor = jünger."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ella corre ___ rápido que yo. (menos)",
+     "answer": [
+      "menos"
+     ],
+     "tr": {
+      "en": "She runs less fast than I do.",
+      "de": "Sie läuft weniger schnell als ich."
+     },
+     "explain": {
+      "en": "menos … que.",
+      "de": "menos … que."
+     }
+    }
+   ]
+  },
+  {
+   "id": "superlatives-adverbs",
+   "icon": "🏆",
+   "level": "A2",
+   "title": {
+    "en": "Superlatives, -ísimo & adverbs in -mente",
+    "de": "Superlativ, -ísimo & Adverbien auf -mente"
+   },
+   "intro": {
+    "en": "<p>Relative superlative: <b>el/la más + adj. + de</b>: <b>la más</b> alta <b>de</b> la clase. Absolute: <b>-ísimo</b>: <b>carísimo</b>, <b>buenísimo</b>, <b>riquísimo</b> (rico → riquísimo), <b>facilísimo</b>. Also <b>muy</b> + adj. Adverbs: feminine adjective + <b>-mente</b>: <b>lenta → lentamente</b>, <b>fácil → fácilmente</b>. Two adverbs in a row: only the last takes -mente: <b>lenta y claramente</b>.</p><ul><li>Es <b>el más caro</b> del mercado.</li><li>La comida estaba <b>buenísima</b>.</li><li>Habla <b>rápidamente</b>.</li></ul>",
+    "de": "<p>Relativer Superlativ: <b>el/la más + Adj. + de</b>: <b>la más</b> alta <b>de</b> la clase. Absolut: <b>-ísimo</b>: <b>carísimo</b>, <b>buenísimo</b>, <b>riquísimo</b> (rico → riquísimo), <b>facilísimo</b>. Auch <b>muy</b> + Adj. Adverbien: feminines Adjektiv + <b>-mente</b>: <b>lenta → lentamente</b>, <b>fácil → fácilmente</b>. Bei zwei Adverbien nur das letzte mit -mente: <b>lenta y claramente</b>.</p><ul><li>Es <b>el más caro</b> del mercado.</li><li>La comida estaba <b>buenísima</b>.</li><li>Habla <b>rápidamente</b>.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Es la ciudad ___ bonita de España.",
+     "options": [
+      "más",
+      "la más",
+      "muy"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is the prettiest city in Spain.",
+      "de": "Es die schönste Stadt Spaniens."
+     },
+     "explain": {
+      "en": "Noun + article already: la ciudad más bonita.",
+      "de": "Nomen mit Artikel: la ciudad más bonita."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Marta es la más lista ___ la clase.",
+     "answer": [
+      "de"
+     ],
+     "tr": {
+      "en": "Marta is the smartest in the class.",
+      "de": "Marta ist die Klügste der Klasse."
+     },
+     "explain": {
+      "en": "Superlative + de.",
+      "de": "Superlativ + de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Este hotel es ___. (very expensive)",
+     "options": [
+      "carísimo",
+      "caríssimo",
+      "muycaro"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This hotel is extremely expensive.",
+      "de": "Dieses Hotel ist extrem teuer."
+     },
+     "explain": {
+      "en": "-ísimo replaces the final vowel: caro → carísimo.",
+      "de": "caro → carísimo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "La paella estaba ___. (rico, -ísimo)",
+     "answer": [
+      "riquísima"
+     ],
+     "tr": {
+      "en": "The paella was delicious.",
+      "de": "Die Paella war köstlich."
+     },
+     "explain": {
+      "en": "c → qu before -ísimo; agrees with paella.",
+      "de": "c → qu; passt zu paella."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "rápido → ___ (adverb)",
+     "options": [
+      "rápidamente",
+      "rápidomente",
+      "rápidamento"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "quickly",
+      "de": "schnell"
+     },
+     "explain": {
+      "en": "Feminine form + mente.",
+      "de": "Feminine Form + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Habla clara y ___. (tranquilo)",
+     "answer": [
+      "tranquilamente"
+     ],
+     "tr": {
+      "en": "He speaks clearly and calmly.",
+      "de": "Er spricht klar und ruhig."
+     },
+     "explain": {
+      "en": "Only the last adverb takes -mente.",
+      "de": "Nur das letzte Adverb bekommt -mente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Es el libro ___ interesante que he leído.",
+     "options": [
+      "más",
+      "mejor",
+      "muy"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is the most interesting book I have read.",
+      "de": "Es ist das interessanteste Buch, das ich gelesen habe."
+     },
+     "explain": {
+      "en": "más + adj.",
+      "de": "más + Adj."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El examen fue ___. (fácil, -ísimo)",
+     "answer": [
+      "facilísimo"
+     ],
+     "tr": {
+      "en": "The exam was very easy.",
+      "de": "Die Prüfung war sehr leicht."
+     },
+     "explain": {
+      "en": "fácil → facilísimo (accent moves).",
+      "de": "Akzent wandert weg."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "fácil → ___ (adverb)",
+     "options": [
+      "fácilmente",
+      "facilmente",
+      "fácilamente"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "easily",
+      "de": "leicht"
+     },
+     "explain": {
+      "en": "Accent is kept in -mente adverbs.",
+      "de": "Der Akzent bleibt bei -mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Es el ___ jugador del equipo. (bueno → best)",
+     "answer": [
+      "mejor"
+     ],
+     "tr": {
+      "en": "He is the best player of the team.",
+      "de": "Er ist der beste Spieler der Mannschaft."
+     },
+     "explain": {
+      "en": "mejor.",
+      "de": "mejor."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Lo hizo ___. (obvio)",
+     "options": [
+      "obviamente",
+      "obvia mente",
+      "obviomente"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He obviously did it.",
+      "de": "Er hat es offensichtlich getan."
+     },
+     "explain": {
+      "en": "obvia + mente.",
+      "de": "obvia + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Estas flores son ___. (bonito, -ísimo)",
+     "answer": [
+      "bonitísimas"
+     ],
+     "tr": {
+      "en": "These flowers are gorgeous.",
+      "de": "Diese Blumen sind wunderschön."
+     },
+     "explain": {
+      "en": "Drop final vowel: bonit-ísimas.",
+      "de": "Endvokal fällt weg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "direct-object",
+   "icon": "🎯",
+   "level": "A2",
+   "title": {
+    "en": "Direct object pronouns",
+    "de": "Direkte Objektpronomen"
+   },
+   "intro": {
+    "en": "<p><b>me, te, lo/la, nos, os, los/las</b> replace the direct object and go before the conjugated verb (or attach to infinitive/gerund). In Spain <b>le</b> is also accepted for a male person: <b>le veo</b> (leísmo). The personal <b>a</b> disappears when replaced.</p><ul><li>¿Ves <b>la película</b>? – Sí, <b>la</b> veo.</li><li>Quiero <b>comprarlo</b> / <b>Lo</b> quiero comprar.</li><li>No <b>nos</b> conoces.</li></ul>",
+    "de": "<p><b>me, te, lo/la, nos, os, los/las</b> ersetzen das direkte Objekt und stehen vor dem konjugierten Verb (oder hängen am Infinitiv/Gerundium). In Spanien ist für männliche Personen auch <b>le</b> üblich: <b>le veo</b> (leísmo). Das persönliche <b>a</b> entfällt beim Ersatz.</p><ul><li>¿Ves <b>la película</b>? – Sí, <b>la</b> veo.</li><li>Quiero <b>comprarlo</b> / <b>Lo</b> quiero comprar.</li><li>No <b>nos</b> conoces.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "¿Compras el pan? – Sí, ___ compro.",
+     "options": [
+      "lo",
+      "la",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you buy the bread? – Yes, I buy it.",
+      "de": "Kaufst du das Brot? – Ja, ich kaufe es."
+     },
+     "explain": {
+      "en": "pan is masculine → lo.",
+      "de": "pan ist maskulin → lo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Ves a María? – Sí, ___ veo.",
+     "answer": [
+      "la"
+     ],
+     "tr": {
+      "en": "Do you see María? – Yes, I see her.",
+      "de": "Siehst du María? – Ja, ich sehe sie."
+     },
+     "explain": {
+      "en": "Feminine person → la.",
+      "de": "Weibliche Person → la."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quiero ___ ahora.",
+     "options": [
+      "verlo",
+      "lo ver",
+      "verle a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want to see it now.",
+      "de": "Ich will es jetzt sehen."
+     },
+     "explain": {
+      "en": "Pronoun attached to the infinitive.",
+      "de": "Pronomen am Infinitiv angehängt."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Tienes las llaves? – No, no ___ tengo.",
+     "answer": [
+      "las"
+     ],
+     "tr": {
+      "en": "Do you have the keys? – No, I do not have them.",
+      "de": "Hast du die Schlüssel? – Nein, ich habe sie nicht."
+     },
+     "explain": {
+      "en": "llaves is feminine plural → las.",
+      "de": "llaves ist feminin Plural → las."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mis padres ___ llaman cada domingo. (a mí)",
+     "options": [
+      "me",
+      "mí",
+      "yo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My parents call me every Sunday.",
+      "de": "Meine Eltern rufen mich jeden Sonntag an."
+     },
+     "explain": {
+      "en": "First person object → me.",
+      "de": "1. Person Objekt → me."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Estoy leyendo el libro. → Estoy ___ . (leer + lo)",
+     "answer": [
+      "leyéndolo"
+     ],
+     "tr": {
+      "en": "I am reading it.",
+      "de": "Ich lese es gerade."
+     },
+     "explain": {
+      "en": "Gerund + lo; accent added.",
+      "de": "Gerundium + lo; Akzent."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Conoces a mis amigos? – Sí, ___ conozco.",
+     "options": [
+      "los",
+      "las",
+      "les"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you know my friends? – Yes, I know them.",
+      "de": "Kennst du meine Freunde? – Ja, ich kenne sie."
+     },
+     "explain": {
+      "en": "Masculine plural → los.",
+      "de": "Maskulin Plural → los."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Te ___ mañana. (ver, yo)",
+     "answer": [
+      "veo"
+     ],
+     "tr": {
+      "en": "I will see you tomorrow.",
+      "de": "Ich sehe dich morgen."
+     },
+     "explain": {
+      "en": "Present for near future.",
+      "de": "Präsens für nahe Zukunft."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nosotros ___ esperamos en la estación. (a ti)",
+     "options": [
+      "te",
+      "os",
+      "lo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We wait for you at the station.",
+      "de": "Wir warten am Bahnhof auf dich."
+     },
+     "explain": {
+      "en": "tú → te.",
+      "de": "tú → te."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Dónde están las gafas? – ___ he dejado en la mesa.",
+     "answer": [
+      "Las"
+     ],
+     "tr": {
+      "en": "Where are the glasses? – I left them on the table.",
+      "de": "Wo ist die Brille? – Ich habe sie auf dem Tisch gelassen."
+     },
+     "explain": {
+      "en": "Pronoun goes before haber.",
+      "de": "Das Pronomen steht vor haber."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ya ___ he dicho mil veces. (la verdad)",
+     "options": [
+      "la",
+      "lo",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have told you the truth a thousand times.",
+      "de": "Ich habe es dir schon tausendmal gesagt."
+     },
+     "explain": {
+      "en": "verdad is feminine → la.",
+      "de": "verdad ist feminin → la."
+     }
+    }
+   ]
+  },
+  {
+   "id": "indirect-object",
+   "icon": "🎁",
+   "level": "A2",
+   "title": {
+    "en": "Indirect object pronouns",
+    "de": "Indirekte Objektpronomen"
+   },
+   "intro": {
+    "en": "<p><b>me, te, le, nos, os, les</b> answer \"to/for whom?\". Often doubled with <b>a + noun</b>: <b>Le</b> doy el libro <b>a Ana</b>. Typical verbs: dar, decir, escribir, regalar, enviar, preguntar, explicar, pedir.</p><ul><li><b>Te</b> escribo una carta.</li><li><b>Les</b> digo la verdad <b>a mis padres</b>.</li><li>Voy a <b>darle</b> un regalo.</li></ul>",
+    "de": "<p><b>me, te, le, nos, os, les</b> beantworten \"wem?\". Oft verdoppelt mit <b>a + Nomen</b>: <b>Le</b> doy el libro <b>a Ana</b>. Typische Verben: dar, decir, escribir, regalar, enviar, preguntar, explicar, pedir.</p><ul><li><b>Te</b> escribo una carta.</li><li><b>Les</b> digo la verdad <b>a mis padres</b>.</li><li>Voy a <b>darle</b> un regalo.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ doy un regalo a mi madre.",
+     "options": [
+      "La",
+      "Le",
+      "Les"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I give my mother a present.",
+      "de": "Ich schenke meiner Mutter ein Geschenk."
+     },
+     "explain": {
+      "en": "Indirect, singular → le.",
+      "de": "Indirekt, Singular → le."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A nosotros ___ explica la lección el profesor.",
+     "answer": [
+      "nos"
+     ],
+     "tr": {
+      "en": "The teacher explains the lesson to us.",
+      "de": "Der Lehrer erklärt uns die Lektion."
+     },
+     "explain": {
+      "en": "nosotros → nos.",
+      "de": "nosotros → nos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿___ escribes a tus abuelos?",
+     "options": [
+      "Los",
+      "Les",
+      "Se"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Do you write to your grandparents?",
+      "de": "Schreibst du deinen Großeltern?"
+     },
+     "explain": {
+      "en": "Plural recipient → les.",
+      "de": "Plural → les."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voy a ___ un mensaje. (enviar + a ti)",
+     "answer": [
+      "enviarte"
+     ],
+     "tr": {
+      "en": "I am going to send you a message.",
+      "de": "Ich werde dir eine Nachricht schicken."
+     },
+     "explain": {
+      "en": "Attached to the infinitive.",
+      "de": "Am Infinitiv angehängt."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi jefe ___ pidió un favor.",
+     "options": [
+      "me",
+      "lo",
+      "mí"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My boss asked me for a favour.",
+      "de": "Mein Chef hat mich um einen Gefallen gebeten."
+     },
+     "explain": {
+      "en": "pedir algo a alguien: indirect.",
+      "de": "pedir algo a alguien: indirekt."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿___ preguntaste la hora a ella?",
+     "answer": [
+      "Le"
+     ],
+     "tr": {
+      "en": "Did you ask her the time?",
+      "de": "Hast du sie nach der Uhrzeit gefragt?"
+     },
+     "explain": {
+      "en": "le + a ella.",
+      "de": "le + a ella."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A vosotros ___ regalamos estas flores.",
+     "options": [
+      "os",
+      "les",
+      "nos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We give you these flowers.",
+      "de": "Wir schenken euch diese Blumen."
+     },
+     "explain": {
+      "en": "vosotros → os.",
+      "de": "vosotros → os."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El camarero ___ trae la cuenta a nosotros.",
+     "answer": [
+      "nos"
+     ],
+     "tr": {
+      "en": "The waiter brings us the bill.",
+      "de": "Der Kellner bringt uns die Rechnung."
+     },
+     "explain": {
+      "en": "nosotros → nos.",
+      "de": "nosotros → nos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A Carlos no ___ gusta el café.",
+     "options": [
+      "le",
+      "lo",
+      "les"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Carlos does not like coffee.",
+      "de": "Carlos mag keinen Kaffee."
+     },
+     "explain": {
+      "en": "él → le.",
+      "de": "er → le."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dime lo que ___ pasa. (a ti)",
+     "answer": [
+      "te"
+     ],
+     "tr": {
+      "en": "Tell me what is happening to you.",
+      "de": "Sag mir, was mit dir los ist."
+     },
+     "explain": {
+      "en": "tú → te.",
+      "de": "tú → te."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Qué ___ dijiste a ellos?",
+     "options": [
+      "les",
+      "los",
+      "se"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What did you tell them?",
+      "de": "Was hast du ihnen gesagt?"
+     },
+     "explain": {
+      "en": "Plural → les.",
+      "de": "Plural → les."
+     }
+    }
+   ]
+  },
+  {
+   "id": "double-pronouns",
+   "icon": "🔗",
+   "level": "B1",
+   "title": {
+    "en": "Double pronouns (se lo)",
+    "de": "Doppelte Pronomen (se lo)"
+   },
+   "intro": {
+    "en": "<p>Order: <b>indirect + direct</b> (me lo, te la, nos los). With <b>le/les + lo/la/los/las</b>, le/les becomes <b>se</b>: <i>le lo</i> → <b>se lo</b>. With an infinitive or gerund both attach and an accent is added: <b>dárselo</b>, <b>dándomelo</b>.</p><ul><li>¿El libro? <b>Se lo</b> doy a Ana.</li><li>Quiero <b>dártelo</b>. / <b>Me lo</b> compró.</li></ul>",
+    "de": "<p>Reihenfolge: <b>indirekt + direkt</b> (me lo, te la, nos los). Bei <b>le/les + lo/la/los/las</b> wird le/les zu <b>se</b>: <i>le lo</i> → <b>se lo</b>. Bei Infinitiv oder Gerundium werden beide angehängt und ein Akzent gesetzt: <b>dárselo</b>, <b>dándomelo</b>.</p><ul><li>¿El libro? <b>Se lo</b> doy a Ana.</li><li>Quiero <b>dártelo</b>. / <b>Me lo</b> compró.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "¿Le das el libro a Ana? – Sí, ___ doy.",
+     "options": [
+      "le lo",
+      "se lo",
+      "lo se"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Do you give Ana the book? – Yes, I give it to her.",
+      "de": "Gibst du Ana das Buch? – Ja, ich gebe es ihr."
+     },
+     "explain": {
+      "en": "le + lo → se lo.",
+      "de": "le + lo → se lo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Me traes la cuenta? – Ahora ___ traigo.",
+     "answer": [
+      "te la"
+     ],
+     "tr": {
+      "en": "Will you bring me the bill? – I will bring it to you now.",
+      "de": "Bringst du mir die Rechnung? – Ich bringe sie dir gleich."
+     },
+     "explain": {
+      "en": "te + la.",
+      "de": "te + la."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tengo que ___ la verdad (a él).",
+     "options": [
+      "decírselo",
+      "decírsela",
+      "decirlesla"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have to tell him the truth.",
+      "de": "Ich muss ihm die Wahrheit sagen."
+     },
+     "explain": {
+      "en": "le + la → se la, attached to the infinitive.",
+      "de": "le + la → se la, am Infinitiv angehängt."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mis padres me ___ regalaron. (el reloj)",
+     "answer": [
+      "lo"
+     ],
+     "tr": {
+      "en": "My parents gave it to me. (the watch)",
+      "de": "Meine Eltern haben ihn mir geschenkt."
+     },
+     "explain": {
+      "en": "me lo regalaron.",
+      "de": "me lo regalaron."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Nos puedes enviar las fotos? – Claro, ___ envío hoy.",
+     "options": [
+      "se las",
+      "nos las",
+      "os las"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Can you send us the photos? – Of course, I will send them to you today.",
+      "de": "Kannst du uns die Fotos schicken? – Klar, ich schicke sie euch heute."
+     },
+     "explain": {
+      "en": "nos las: indirect before direct.",
+      "de": "nos las: indirekt vor direkt."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El regalo es para mi hermano. Voy a ___ hoy. (dar + se lo)",
+     "answer": [
+      "dárselo",
+      "darselo"
+     ],
+     "tr": {
+      "en": "I am going to give it to him today.",
+      "de": "Ich werde es ihm heute geben."
+     },
+     "explain": {
+      "en": "Both pronouns attach; accent on a.",
+      "de": "Beide Pronomen angehängt; Akzent auf a."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Los regalos? ___ dimos a los niños ayer.",
+     "options": [
+      "Les los",
+      "Se los",
+      "Los se"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The presents? We gave them to the children yesterday.",
+      "de": "Die Geschenke? Wir haben sie gestern den Kindern gegeben."
+     },
+     "explain": {
+      "en": "les + los → se los.",
+      "de": "les + los → se los."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dame el café. → Dá___ . (me + lo)",
+     "answer": [
+      "melo"
+     ],
+     "tr": {
+      "en": "Give me the coffee. → Give it to me.",
+      "de": "Gib mir den Kaffee. → Gib ihn mir."
+     },
+     "explain": {
+      "en": "dámelo.",
+      "de": "dámelo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le escribí una carta. → ___ escribí.",
+     "options": [
+      "Se la",
+      "Le la",
+      "La le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I wrote him a letter. → I wrote it to him.",
+      "de": "Ich schrieb ihm einen Brief. → Ich schrieb ihn ihm."
+     },
+     "explain": {
+      "en": "se la.",
+      "de": "se la."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si necesitas mi coche, ___ presto. (a ti + el coche)",
+     "answer": [
+      "te lo"
+     ],
+     "tr": {
+      "en": "If you need my car, I will lend it to you.",
+      "de": "Wenn du mein Auto brauchst, leihe ich es dir."
+     },
+     "explain": {
+      "en": "te lo.",
+      "de": "te lo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quiero ___ a mi madre. (el regalo)",
+     "options": [
+      "dárselo",
+      "dársela",
+      "darlese"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want to give it to my mother.",
+      "de": "Ich will es meiner Mutter geben."
+     },
+     "explain": {
+      "en": "el regalo is masculine → lo.",
+      "de": "el regalo ist maskulin → lo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "por-para",
+   "icon": "🔀",
+   "level": "B1",
+   "title": {
+    "en": "Por vs. para",
+    "de": "Por vs. para"
+   },
+   "intro": {
+    "en": "<p><b>Para</b>: purpose, goal, recipient, deadline, destination, opinion. <b>Por</b>: cause, exchange, duration, \"through/along\", agent, per. </p><ul><li>Estudio <b>para</b> aprender. Un regalo <b>para</b> ti. Salgo <b>para</b> Madrid.</li><li>Gracias <b>por</b> tu ayuda. Paseo <b>por</b> el parque. Pago 5 euros <b>por</b> el libro.</li><li>Lo hago <b>por</b> ti (on your behalf/for your sake).</li></ul>",
+    "de": "<p><b>Para</b>: Zweck, Ziel, Empfänger, Frist, Reiseziel, Meinung. <b>Por</b>: Grund, Tausch, Dauer, „durch/entlang\", Urheber, pro.</p><ul><li>Estudio <b>para</b> aprender. Un regalo <b>para</b> ti. Salgo <b>para</b> Madrid.</li><li>Gracias <b>por</b> tu ayuda. Paseo <b>por</b> el parque. Pago 5 euros <b>por</b> el libro.</li><li>Lo hago <b>por</b> ti (dir zuliebe).</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Este regalo es ___ ti.",
+     "options": [
+      "por",
+      "para",
+      "a"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This present is for you.",
+      "de": "Dieses Geschenk ist für dich."
+     },
+     "explain": {
+      "en": "Recipient → para.",
+      "de": "Empfänger → para."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Gracias ___ tu ayuda.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "Thanks for your help.",
+      "de": "Danke für deine Hilfe."
+     },
+     "explain": {
+      "en": "Reason for thanks → por.",
+      "de": "Grund für Dank → por."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Estudio español ___ trabajar en Madrid.",
+     "options": [
+      "por",
+      "para",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I study Spanish in order to work in Madrid.",
+      "de": "Ich lerne Spanisch, um in Madrid zu arbeiten."
+     },
+     "explain": {
+      "en": "Purpose → para + inf.",
+      "de": "Zweck → para + Inf."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vivimos aquí ___ tres años.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "We lived here for three years.",
+      "de": "Wir wohnen hier seit drei Jahren."
+     },
+     "explain": {
+      "en": "Duration → por (often omitted).",
+      "de": "Dauer → por."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "El tren ___ Sevilla sale a las diez.",
+     "options": [
+      "por",
+      "para",
+      "a"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The train to Seville leaves at ten.",
+      "de": "Der Zug nach Sevilla fährt um zehn."
+     },
+     "explain": {
+      "en": "Destination → para.",
+      "de": "Reiseziel → para."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Paseamos ___ la playa todas las tardes.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "We walk along the beach every afternoon.",
+      "de": "Wir gehen jeden Nachmittag am Strand spazieren."
+     },
+     "explain": {
+      "en": "Movement through/along → por.",
+      "de": "Bewegung entlang → por."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Necesito el informe ___ el lunes.",
+     "options": [
+      "por",
+      "para",
+      "en"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I need the report by Monday.",
+      "de": "Ich brauche den Bericht bis Montag."
+     },
+     "explain": {
+      "en": "Deadline → para.",
+      "de": "Frist → para."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Pagué veinte euros ___ la camiseta.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "I paid twenty euros for the T-shirt.",
+      "de": "Ich habe zwanzig Euro für das T-Shirt bezahlt."
+     },
+     "explain": {
+      "en": "Exchange → por.",
+      "de": "Tausch → por."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ mí, esta película es aburrida.",
+     "options": [
+      "Por",
+      "Para",
+      "De"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "In my opinion, this film is boring.",
+      "de": "Meiner Meinung nach ist der Film langweilig."
+     },
+     "explain": {
+      "en": "Opinion → para mí.",
+      "de": "Meinung → para mí."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Llegamos tarde ___ el tráfico.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "We arrived late because of the traffic.",
+      "de": "Wir kamen wegen des Verkehrs zu spät."
+     },
+     "explain": {
+      "en": "Cause → por.",
+      "de": "Grund → por."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Es muy alto ___ su edad.",
+     "options": [
+      "por",
+      "para",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He is very tall for his age.",
+      "de": "Er ist sehr groß für sein Alter."
+     },
+     "explain": {
+      "en": "Comparison against standard → para.",
+      "de": "Vergleich mit einem Maßstab → para."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Te llamo ___ teléfono esta noche.",
+     "answer": [
+      "por"
+     ],
+     "tr": {
+      "en": "I will call you by phone tonight.",
+      "de": "Ich rufe dich heute Abend an."
+     },
+     "explain": {
+      "en": "Means → por.",
+      "de": "Mittel → por."
+     }
+    }
+   ]
+  },
+  {
+   "id": "perfecto-indefinido",
+   "icon": "⏳",
+   "level": "B1",
+   "title": {
+    "en": "Pretérito perfecto vs. indefinido",
+    "de": "Perfecto vs. Indefinido"
+   },
+   "intro": {
+    "en": "<p><b>Perfecto</b> (he/has/ha/hemos/habéis/han + participio): past linked to the present – today, this week, this year, <b>ya, todavía no, alguna vez</b>. <b>Indefinido</b>: finished time – ayer, el año pasado, en 2019, hace dos días.</p><ul><li>Hoy <b>he comido</b> paella. / Ayer <b>comí</b> paella.</li><li>¿<b>Has estado</b> alguna vez en Perú? / <b>Estuve</b> allí en 2018.</li></ul><p>Participles: -ado / -ido; irregular: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto.</p>",
+    "de": "<p><b>Perfecto</b> (he/has/ha/hemos/habéis/han + Partizip): Vergangenes mit Bezug zur Gegenwart – heute, diese Woche, dieses Jahr, <b>ya, todavía no, alguna vez</b>. <b>Indefinido</b>: abgeschlossene Zeit – ayer, el año pasado, en 2019, hace dos días.</p><ul><li>Hoy <b>he comido</b> paella. / Ayer <b>comí</b> paella.</li><li>¿<b>Has estado</b> alguna vez en Perú? / <b>Estuve</b> allí en 2018.</li></ul><p>Partizipien: -ado / -ido; unregelmäßig: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Esta mañana ___ café con mi hermano.",
+     "options": [
+      "tomé",
+      "he tomado",
+      "tomaba"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This morning I had coffee with my brother.",
+      "de": "Heute Morgen habe ich Kaffee mit meinem Bruder getrunken."
+     },
+     "explain": {
+      "en": "Today (unfinished period) → perfecto.",
+      "de": "Heute (unabgeschlossen) → Perfecto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "El año pasado ___ a Italia.",
+     "options": [
+      "he viajado",
+      "viajé",
+      "viajaba"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Last year I travelled to Italy.",
+      "de": "Letztes Jahr bin ich nach Italien gereist."
+     },
+     "explain": {
+      "en": "Finished period → indefinido.",
+      "de": "Abgeschlossen → Indefinido."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Ya ___ la tarea? (hacer, tú, perfecto)",
+     "answer": [
+      "has hecho"
+     ],
+     "tr": {
+      "en": "Have you done your homework yet?",
+      "de": "Hast du schon die Hausaufgaben gemacht?"
+     },
+     "explain": {
+      "en": "hecho = irregular.",
+      "de": "hecho = unregelmäßig."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ayer ___ al cine. (ir, nosotros)",
+     "answer": [
+      "fuimos"
+     ],
+     "tr": {
+      "en": "Yesterday we went to the cinema.",
+      "de": "Gestern sind wir ins Kino gegangen."
+     },
+     "explain": {
+      "en": "ir → fuimos.",
+      "de": "ir → fuimos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Todavía no ___ la película.",
+     "options": [
+      "vi",
+      "he visto",
+      "veía"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have not seen the film yet.",
+      "de": "Ich habe den Film noch nicht gesehen."
+     },
+     "explain": {
+      "en": "todavía no → perfecto.",
+      "de": "todavía no → Perfecto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hace dos días ___ mucho.",
+     "options": [
+      "ha llovido",
+      "llovió",
+      "llueve"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Two days ago it rained a lot.",
+      "de": "Vor zwei Tagen hat es viel geregnet."
+     },
+     "explain": {
+      "en": "hace + time → indefinido.",
+      "de": "hace + Zeit → Indefinido."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Este año ___ muchos libros. (leer, yo, perfecto)",
+     "answer": [
+      "he leído"
+     ],
+     "tr": {
+      "en": "This year I have read many books.",
+      "de": "Dieses Jahr habe ich viele Bücher gelesen."
+     },
+     "explain": {
+      "en": "Unfinished period → perfecto.",
+      "de": "Unabgeschlossen → Perfecto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "En 2015 mis padres ___ una casa. (comprar)",
+     "answer": [
+      "compraron"
+     ],
+     "tr": {
+      "en": "In 2015 my parents bought a house.",
+      "de": "2015 kauften meine Eltern ein Haus."
+     },
+     "explain": {
+      "en": "Specific year → indefinido.",
+      "de": "Konkretes Jahr → Indefinido."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Alguna vez ___ paella?",
+     "options": [
+      "probaste",
+      "has probado",
+      "probabas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Have you ever tried paella?",
+      "de": "Hast du schon mal Paella probiert?"
+     },
+     "explain": {
+      "en": "alguna vez → perfecto.",
+      "de": "alguna vez → Perfecto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Anoche ___ muy tarde.",
+     "options": [
+      "me he acostado",
+      "me acosté",
+      "me acostaba"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Last night I went to bed very late.",
+      "de": "Gestern Nacht bin ich sehr spät ins Bett gegangen."
+     },
+     "explain": {
+      "en": "anoche → indefinido.",
+      "de": "anoche → Indefinido."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi hermano ha ___ la ventana. (romper)",
+     "answer": [
+      "roto"
+     ],
+     "tr": {
+      "en": "My brother has broken the window.",
+      "de": "Mein Bruder hat das Fenster zerbrochen."
+     },
+     "explain": {
+      "en": "Irregular participle.",
+      "de": "Unregelmäßiges Partizip."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "El lunes ___ a la playa. (nosotros, ir)",
+     "answer": [
+      "fuimos"
+     ],
+     "tr": {
+      "en": "On Monday we went to the beach.",
+      "de": "Am Montag gingen wir an den Strand."
+     },
+     "explain": {
+      "en": "Finished day → indefinido.",
+      "de": "Abgeschlossener Tag → Indefinido."
+     }
+    }
+   ]
+  },
+  {
+   "id": "indefinido-imperfecto",
+   "icon": "🎞️",
+   "level": "B1",
+   "title": {
+    "en": "Indefinido vs. imperfecto",
+    "de": "Indefinido vs. Imperfecto"
+   },
+   "intro": {
+    "en": "<p><b>Indefinido</b>: completed actions, events, sequence (<b>llegué, vi, compré</b>). <b>Imperfecto</b>: background, descriptions, habits, ongoing actions (<b>era, hacía, vivía</b>). Imperfecto: -aba / -ía; irregular only <b>ser</b> (era), <b>ir</b> (iba), <b>ver</b> (veía). Typical imperfecto words: siempre, cada día, mientras, de niño.</p><ul><li>Cuando <b>era</b> niño, <b>jugaba</b> al fútbol.</li><li><b>Llovía</b> cuando <b>salí</b>.</li></ul>",
+    "de": "<p><b>Indefinido</b>: abgeschlossene Handlungen, Ereignisse, Abfolge (<b>llegué, vi, compré</b>). <b>Imperfecto</b>: Hintergrund, Beschreibungen, Gewohnheiten, laufende Handlungen (<b>era, hacía, vivía</b>). Imperfecto: -aba / -ía; unregelmäßig nur <b>ser</b> (era), <b>ir</b> (iba), <b>ver</b> (veía). Typische Signalwörter: siempre, cada día, mientras, de niño.</p><ul><li>Cuando <b>era</b> niño, <b>jugaba</b> al fútbol.</li><li><b>Llovía</b> cuando <b>salí</b>.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "De niño, ___ en el pueblo.",
+     "options": [
+      "viví",
+      "vivía",
+      "he vivido"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "As a child I lived in the village.",
+      "de": "Als Kind wohnte ich im Dorf."
+     },
+     "explain": {
+      "en": "Habitual/background → imperfecto.",
+      "de": "Gewohnheit/Hintergrund → Imperfecto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ayer ___ a Carmen en el mercado.",
+     "options": [
+      "veía",
+      "vi",
+      "veo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Yesterday I saw Carmen at the market.",
+      "de": "Gestern sah ich Carmen auf dem Markt."
+     },
+     "explain": {
+      "en": "Single event → indefinido.",
+      "de": "Einzelereignis → Indefinido."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mientras yo ___ , él dormía. (estudiar)",
+     "answer": [
+      "estudiaba"
+     ],
+     "tr": {
+      "en": "While I was studying, he was sleeping.",
+      "de": "Während ich lernte, schlief er."
+     },
+     "explain": {
+      "en": "Simultaneous background → imperfecto.",
+      "de": "Gleichzeitiger Hintergrund → Imperfecto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Cuando sonó el teléfono, yo ___ la cena. (preparar)",
+     "answer": [
+      "preparaba"
+     ],
+     "tr": {
+      "en": "When the phone rang, I was preparing dinner.",
+      "de": "Als das Telefon klingelte, bereitete ich das Abendessen vor."
+     },
+     "explain": {
+      "en": "Interrupted action → imperfecto.",
+      "de": "Unterbrochene Handlung → Imperfecto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hacía sol y ___ mucha gente en la playa.",
+     "options": [
+      "hubo",
+      "había",
+      "ha habido"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It was sunny and there were lots of people on the beach.",
+      "de": "Es war sonnig und es waren viele Leute am Strand."
+     },
+     "explain": {
+      "en": "Description → había.",
+      "de": "Beschreibung → había."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "De repente, la luz ___.",
+     "options": [
+      "se apagaba",
+      "se apagó",
+      "se apagaría"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Suddenly the light went out.",
+      "de": "Plötzlich ging das Licht aus."
+     },
+     "explain": {
+      "en": "de repente → indefinido.",
+      "de": "de repente → Indefinido."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Todos los veranos ___ a la playa. (ir, nosotros)",
+     "answer": [
+      "íbamos"
+     ],
+     "tr": {
+      "en": "Every summer we used to go to the beach.",
+      "de": "Jeden Sommer fuhren wir an den Strand."
+     },
+     "explain": {
+      "en": "Habit → imperfecto; ir → iba.",
+      "de": "Gewohnheit → Imperfecto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ayer ___ tres horas. (yo, estudiar)",
+     "answer": [
+      "estudié"
+     ],
+     "tr": {
+      "en": "Yesterday I studied for three hours.",
+      "de": "Gestern habe ich drei Stunden gelernt."
+     },
+     "explain": {
+      "en": "Finished, specified duration → indefinido.",
+      "de": "Abgeschlossen → Indefinido."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi abuela ___ muy simpática.",
+     "options": [
+      "fue",
+      "era",
+      "ha sido"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My grandmother was very nice.",
+      "de": "Meine Großmutter war sehr nett."
+     },
+     "explain": {
+      "en": "Description of a person → era.",
+      "de": "Personenbeschreibung → era."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "El sábado ___ una fiesta en casa de Luis.",
+     "options": [
+      "había",
+      "hubo",
+      "habían"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "On Saturday there was a party at Luis's house.",
+      "de": "Am Samstag gab es eine Party bei Luis."
+     },
+     "explain": {
+      "en": "Event → hubo.",
+      "de": "Ereignis → hubo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Primero ___ la puerta y después entré. (abrir, yo)",
+     "answer": [
+      "abrí"
+     ],
+     "tr": {
+      "en": "First I opened the door and then I went in.",
+      "de": "Zuerst öffnete ich die Tür und dann trat ich ein."
+     },
+     "explain": {
+      "en": "Sequence → indefinido.",
+      "de": "Abfolge → Indefinido."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Eran las ocho y ___ frío. (hacer)",
+     "answer": [
+      "hacía"
+     ],
+     "tr": {
+      "en": "It was eight o'clock and it was cold.",
+      "de": "Es war acht Uhr und es war kalt."
+     },
+     "explain": {
+      "en": "Weather background → hacía.",
+      "de": "Wetter als Hintergrund."
+     }
+    }
+   ]
+  },
+  {
+   "id": "future-ir-a",
+   "icon": "🔮",
+   "level": "A2",
+   "title": {
+    "en": "Ir a + infinitive & future",
+    "de": "Ir a + Infinitiv & Futur"
+   },
+   "intro": {
+    "en": "<p><b>Ir a + infinitive</b>: near plans: <b>voy a viajar</b>. <b>Futuro simple</b>: infinitive + <b>-é, -ás, -á, -emos, -éis, -án</b>: hablaré. Irregular stems: <b>tendr-, podr-, har-, dir-, sabr-, vendr-, querr-, habr-, pondr-, saldr-</b>. Future also expresses probability: <b>Serán las diez</b> (it's probably ten).</p><ul><li>Mañana <b>voy a estudiar</b>.</li><li>El año que viene <b>viajaré</b> a Chile.</li></ul>",
+    "de": "<p><b>Ir a + Infinitiv</b>: nahe Pläne: <b>voy a viajar</b>. <b>Futuro simple</b>: Infinitiv + <b>-é, -ás, -á, -emos, -éis, -án</b>: hablaré. Unregelmäßige Stämme: <b>tendr-, podr-, har-, dir-, sabr-, vendr-, querr-, habr-, pondr-, saldr-</b>. Das Futur drückt auch Vermutung aus: <b>Serán las diez</b> (es ist wohl zehn).</p><ul><li>Mañana <b>voy a estudiar</b>.</li><li>El año que viene <b>viajaré</b> a Chile.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Esta tarde ___ ver una película.",
+     "options": [
+      "voy a",
+      "iré",
+      "voy"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This afternoon I am going to watch a film.",
+      "de": "Heute Nachmittag werde ich einen Film ansehen."
+     },
+     "explain": {
+      "en": "ir a + infinitive.",
+      "de": "ir a + Infinitiv."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mañana nosotros ___ a visitar a los abuelos.",
+     "answer": [
+      "vamos"
+     ],
+     "tr": {
+      "en": "Tomorrow we are going to visit our grandparents.",
+      "de": "Morgen besuchen wir die Großeltern."
+     },
+     "explain": {
+      "en": "vamos a + inf.",
+      "de": "vamos a + Inf."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "El próximo año ___ en Berlín.",
+     "options": [
+      "viviré",
+      "vivo a",
+      "vivía"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Next year I will live in Berlin.",
+      "de": "Nächstes Jahr werde ich in Berlin wohnen."
+     },
+     "explain": {
+      "en": "Future simple.",
+      "de": "Futur."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mañana ___ calor. (hacer)",
+     "answer": [
+      "hará"
+     ],
+     "tr": {
+      "en": "It will be hot tomorrow.",
+      "de": "Morgen wird es heiß sein."
+     },
+     "explain": {
+      "en": "Irregular stem har-.",
+      "de": "Unregelmäßiger Stamm har-."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ella ___ venir a la fiesta. (will be able to)",
+     "options": [
+      "podrá",
+      "poderá",
+      "puede"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She will be able to come to the party.",
+      "de": "Sie wird zur Party kommen können."
+     },
+     "explain": {
+      "en": "Irregular stem podr-.",
+      "de": "Stamm podr-."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Qué ___ vosotros este fin de semana? (hacer, ir a)",
+     "answer": [
+      "vais a hacer"
+     ],
+     "tr": {
+      "en": "What are you going to do this weekend?",
+      "de": "Was macht ihr dieses Wochenende?"
+     },
+     "explain": {
+      "en": "vais a + hacer.",
+      "de": "vais a + hacer."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "No sé dónde está Pablo. ___ en casa.",
+     "options": [
+      "Estará",
+      "Estaba",
+      "Estuvo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not know where Pablo is. He is probably at home.",
+      "de": "Ich weiß nicht, wo Pablo ist. Er ist wohl zu Hause."
+     },
+     "explain": {
+      "en": "Future of probability.",
+      "de": "Futur der Vermutung."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si llueve, nos ___ en casa. (quedar)",
+     "answer": [
+      "quedaremos"
+     ],
+     "tr": {
+      "en": "If it rains, we will stay at home.",
+      "de": "Wenn es regnet, bleiben wir zu Hause."
+     },
+     "explain": {
+      "en": "Future after si + presente.",
+      "de": "Futur nach si + Präsens."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "El jueves ___ la reunión.",
+     "options": [
+      "tendremos",
+      "tendramos",
+      "tenderemos"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "On Thursday we will have the meeting.",
+      "de": "Am Donnerstag haben wir das Meeting."
+     },
+     "explain": {
+      "en": "tener → tendr-.",
+      "de": "tener → tendr-."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Te ___ mañana por teléfono. (llamar, yo)",
+     "answer": [
+      "llamaré"
+     ],
+     "tr": {
+      "en": "I will call you by phone tomorrow.",
+      "de": "Ich rufe dich morgen an."
+     },
+     "explain": {
+      "en": "Future: llamar + é.",
+      "de": "Futur: llamar + é."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Dentro de una hora ___ a casa.",
+     "options": [
+      "saldré",
+      "saliré",
+      "salgaré"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "In an hour I will leave home.",
+      "de": "In einer Stunde gehe ich aus dem Haus."
+     },
+     "explain": {
+      "en": "salir → saldr-.",
+      "de": "salir → saldr-."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ellos ___ la verdad algún día. (saber)",
+     "answer": [
+      "sabrán"
+     ],
+     "tr": {
+      "en": "They will know the truth someday.",
+      "de": "Sie werden eines Tages die Wahrheit wissen."
+     },
+     "explain": {
+      "en": "saber → sabr-.",
+      "de": "saber → sabr-."
+     }
+    }
+   ]
+  },
+  {
+   "id": "imperative",
+   "icon": "📣",
+   "level": "B1",
+   "title": {
+    "en": "Imperative with pronouns",
+    "de": "Imperativ mit Pronomen"
+   },
+   "intro": {
+    "en": "<p>Affirmative tú: 3rd person singular (<b>habla, come, escribe</b>); irregular: <b>di, haz, ve, pon, sal, ten, ven, sé</b>. Affirmative: pronouns <b>attach</b> (<b>dímelo, siéntate</b>, accent!). Negative: subjunctive form + pronouns before the verb (<b>no me lo digas, no te sientes</b>). Usted: <b>hable, coma</b>; vosotros: <b>hablad</b> (reflexive: <b>sentaos</b>).</p><ul><li><b>Cómpralo.</b> – <b>No lo compres.</b></li><li><b>Dímelo</b> ahora. – <b>No me lo digas.</b></li></ul>",
+    "de": "<p>Bejahend tú: 3. Person Singular (<b>habla, come, escribe</b>); unregelmäßig: <b>di, haz, ve, pon, sal, ten, ven, sé</b>. Bejahend werden Pronomen <b>angehängt</b> (<b>dímelo, siéntate</b>, Akzent!). Verneint: Subjuntivo-Form, Pronomen davor (<b>no me lo digas, no te sientes</b>). Usted: <b>hable, coma</b>; vosotros: <b>hablad</b> (reflexiv: <b>sentaos</b>).</p><ul><li><b>Cómpralo.</b> – <b>No lo compres.</b></li><li><b>Dímelo</b> ahora. – <b>No me lo digas.</b></li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "(tú, hablar) ___ más despacio, por favor.",
+     "options": [
+      "Habla",
+      "Hablas",
+      "Hables"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Speak more slowly, please.",
+      "de": "Sprich bitte langsamer."
+     },
+     "explain": {
+      "en": "Affirmative tú = 3rd person.",
+      "de": "Bejahend tú = 3. Person."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "(tú, no comer) No ___ tanto.",
+     "options": [
+      "comes",
+      "comas",
+      "come"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Do not eat so much.",
+      "de": "Iss nicht so viel."
+     },
+     "explain": {
+      "en": "Negative → subjunctive.",
+      "de": "Verneint → Subjuntivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "(tú, hacer) ___ los deberes ahora.",
+     "answer": [
+      "Haz"
+     ],
+     "tr": {
+      "en": "Do your homework now.",
+      "de": "Mach jetzt deine Hausaufgaben."
+     },
+     "explain": {
+      "en": "Irregular: haz.",
+      "de": "Unregelmäßig: haz."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "(tú, decir + me + lo) ___",
+     "answer": [
+      "Dímelo",
+      "Dimelo"
+     ],
+     "tr": {
+      "en": "Tell it to me.",
+      "de": "Sag es mir."
+     },
+     "explain": {
+      "en": "Pronouns attach, accent added.",
+      "de": "Pronomen angehängt, Akzent."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "(tú, sentarse) ___ aquí.",
+     "options": [
+      "Siéntate",
+      "Te sientas",
+      "Sienta"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Sit down here.",
+      "de": "Setz dich hierher."
+     },
+     "explain": {
+      "en": "Reflexive attached.",
+      "de": "Reflexiv angehängt."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "(tú, no levantarse) No ___ tan temprano.",
+     "options": [
+      "te levantes",
+      "levántate",
+      "te levantas"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do not get up so early.",
+      "de": "Steh nicht so früh auf."
+     },
+     "explain": {
+      "en": "Negative: pronoun before the verb.",
+      "de": "Verneint: Pronomen davor."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "(usted, abrir) ___ la puerta, por favor.",
+     "answer": [
+      "Abra"
+     ],
+     "tr": {
+      "en": "Open the door, please.",
+      "de": "Öffnen Sie bitte die Tür."
+     },
+     "explain": {
+      "en": "usted → -a ending for -ir.",
+      "de": "usted → -a bei -ir."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "(tú, venir) ___ a mi casa mañana.",
+     "options": [
+      "Viene",
+      "Ven",
+      "Vengas"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Come to my house tomorrow.",
+      "de": "Komm morgen zu mir."
+     },
+     "explain": {
+      "en": "Irregular: ven.",
+      "de": "Unregelmäßig: ven."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "(vosotros, comer) ___ antes de salir.",
+     "answer": [
+      "Comed"
+     ],
+     "tr": {
+      "en": "Eat before going out.",
+      "de": "Esst, bevor ihr geht."
+     },
+     "explain": {
+      "en": "vosotros: -ar → -ad, -er → -ed, -ir → -id.",
+      "de": "vosotros: Infinitiv-r → d."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿El libro? ___ aquí, es tuyo. (tú, tomar + lo)",
+     "options": [
+      "Tómalo",
+      "Lo toma",
+      "Tómale"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book? Take it, it is yours.",
+      "de": "Das Buch? Nimm es, es gehört dir."
+     },
+     "explain": {
+      "en": "Attached pronoun, accent.",
+      "de": "Angehängt, Akzent."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "(tú, no decir + me + lo) No me lo ___.",
+     "answer": [
+      "digas"
+     ],
+     "tr": {
+      "en": "Do not tell it to me.",
+      "de": "Sag es mir nicht."
+     },
+     "explain": {
+      "en": "decir → digas.",
+      "de": "decir → digas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "(tú, ir) ___ al médico hoy.",
+     "options": [
+      "Ve",
+      "Vas",
+      "Ir"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Go to the doctor today.",
+      "de": "Geh heute zum Arzt."
+     },
+     "explain": {
+      "en": "Irregular: ve.",
+      "de": "Unregelmäßig: ve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "subjunctive",
+   "icon": "💭",
+   "level": "B1",
+   "title": {
+    "en": "Present subjunctive: triggers",
+    "de": "Presente de subjuntivo"
+   },
+   "intro": {
+    "en": "<p>Form: take yo-form present, drop -o, swap vowel: <b>-ar → -e</b> (hable), <b>-er/-ir → -a</b> (coma, viva). Irregular: <b>sea, vaya, esté, sepa, haya, dé</b>. Used after: <b>querer que</b>, <b>esperar que</b>, <b>ojalá</b>, <b>es importante que</b>, <b>dudar que</b>, <b>para que</b>, <b>cuando</b> (future), <b>no creo que</b>. Different subjects needed: <b>quiero que vengas</b>; same subject → infinitive: <b>quiero venir</b>.</p><ul><li><b>Quiero que</b> me <b>ayudes</b>.</li><li><b>Ojalá</b> haga buen tiempo.</li><li>Te llamo <b>cuando llegue</b>.</li></ul>",
+    "de": "<p>Bildung: yo-Form Präsens, -o weg, Vokal tauschen: <b>-ar → -e</b> (hable), <b>-er/-ir → -a</b> (coma, viva). Unregelmäßig: <b>sea, vaya, esté, sepa, haya, dé</b>. Nach: <b>querer que</b>, <b>esperar que</b>, <b>ojalá</b>, <b>es importante que</b>, <b>dudar que</b>, <b>para que</b>, <b>cuando</b> (Zukunft), <b>no creo que</b>. Unterschiedliche Subjekte nötig: <b>quiero que vengas</b>; gleiches Subjekt → Infinitiv: <b>quiero venir</b>.</p><ul><li><b>Quiero que</b> me <b>ayudes</b>.</li><li><b>Ojalá</b> haga buen tiempo.</li><li>Te llamo <b>cuando llegue</b>.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Quiero que tú ___ conmigo.",
+     "options": [
+      "vienes",
+      "vengas",
+      "vendrás"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I want you to come with me.",
+      "de": "Ich will, dass du mit mir kommst."
+     },
+     "explain": {
+      "en": "querer que + subjunctive.",
+      "de": "querer que + Subjuntivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ojalá ___ buen tiempo mañana. (hacer)",
+     "answer": [
+      "haga"
+     ],
+     "tr": {
+      "en": "Hopefully the weather will be nice tomorrow.",
+      "de": "Hoffentlich ist das Wetter morgen schön."
+     },
+     "explain": {
+      "en": "ojalá + subjunctive.",
+      "de": "ojalá + Subjuntivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Espero que ___ bien el examen.",
+     "options": [
+      "sales",
+      "salga",
+      "salgas"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "I hope you do well in the exam.",
+      "de": "Ich hoffe, du schneidest bei der Prüfung gut ab."
+     },
+     "explain": {
+      "en": "tú → salgas.",
+      "de": "tú → salgas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Es importante que ellos ___ la verdad. (saber)",
+     "answer": [
+      "sepan"
+     ],
+     "tr": {
+      "en": "It is important that they know the truth.",
+      "de": "Es ist wichtig, dass sie die Wahrheit kennen."
+     },
+     "explain": {
+      "en": "saber → sepa.",
+      "de": "saber → sepa."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quiero ___ a Madrid. (same subject)",
+     "options": [
+      "que viajar",
+      "viajar",
+      "que viaje"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I want to travel to Madrid.",
+      "de": "Ich will nach Madrid reisen."
+     },
+     "explain": {
+      "en": "Same subject → infinitive.",
+      "de": "Gleiches Subjekt → Infinitiv."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Te llamo cuando ___ a casa. (llegar, yo)",
+     "answer": [
+      "llegue"
+     ],
+     "tr": {
+      "en": "I will call you when I get home.",
+      "de": "Ich rufe dich an, wenn ich zu Hause bin."
+     },
+     "explain": {
+      "en": "cuando + future meaning → subjunctive.",
+      "de": "cuando + Zukunft → Subjuntivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi madre quiere que (yo) ___ más verdura.",
+     "options": [
+      "como",
+      "coma",
+      "comer"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My mother wants me to eat more vegetables.",
+      "de": "Meine Mutter will, dass ich mehr Gemüse esse."
+     },
+     "explain": {
+      "en": "comer → coma.",
+      "de": "comer → coma."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "No creo que ___ lloviendo. (estar)",
+     "answer": [
+      "esté"
+     ],
+     "tr": {
+      "en": "I do not think it is raining.",
+      "de": "Ich glaube nicht, dass es regnet."
+     },
+     "explain": {
+      "en": "no creer que + subjunctive.",
+      "de": "no creer que + Subjuntivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Te doy el dinero para que ___ un regalo.",
+     "options": [
+      "compras",
+      "compres",
+      "comprar"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I give you the money so that you can buy a present.",
+      "de": "Ich gebe dir das Geld, damit du ein Geschenk kaufst."
+     },
+     "explain": {
+      "en": "para que + subjunctive.",
+      "de": "para que + Subjuntivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ojalá (nosotros) ___ ganar el partido. (poder)",
+     "answer": [
+      "podamos"
+     ],
+     "tr": {
+      "en": "Hopefully we can win the match.",
+      "de": "Hoffentlich können wir das Spiel gewinnen."
+     },
+     "explain": {
+      "en": "poder → podamos.",
+      "de": "poder → podamos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Dudo que él ___ la respuesta.",
+     "options": [
+      "sabe",
+      "sepa",
+      "sabrá"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I doubt that he knows the answer.",
+      "de": "Ich bezweifle, dass er die Antwort weiß."
+     },
+     "explain": {
+      "en": "dudar que + subjunctive.",
+      "de": "dudar que + Subjuntivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quiero que vosotros ___ pronto. (volver)",
+     "answer": [
+      "volváis"
+     ],
+     "tr": {
+      "en": "I want you to come back soon.",
+      "de": "Ich will, dass ihr bald zurückkommt."
+     },
+     "explain": {
+      "en": "vosotros → -áis.",
+      "de": "vosotros → -áis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "conditionals",
+   "icon": "🌗",
+   "level": "B2",
+   "title": {
+    "en": "Conditional sentences",
+    "de": "Bedingungssätze"
+   },
+   "intro": {
+    "en": "<p><b>Real</b>: si + presente → presente/futuro/imperativo: <b>Si llueve, me quedaré</b>. <b>Unreal</b>: si + <b>imperfecto de subjuntivo</b> → <b>condicional</b>: <b>Si tuviera dinero, viajaría</b>. Imperfect subjunctive: 3rd person plural indefinido, drop -ron, add <b>-ra</b>: <b>tuvieron → tuviera, fuera, hiciera</b>. Never <i>si + condicional</i>. Past unreal: si + <b>hubiera + participio</b> → <b>habría + participio</b>.</p><ul><li>Si <b>estudias</b>, <b>aprobarás</b>.</li><li>Si <b>fuera</b> rico, <b>compraría</b> una isla.</li><li>Si <b>hubiera ido</b>, <b>habría visto</b> a Ana.</li></ul>",
+    "de": "<p><b>Real</b>: si + Präsens → Präsens/Futur/Imperativ: <b>Si llueve, me quedaré</b>. <b>Irreal</b>: si + <b>Imperfecto de subjuntivo</b> → <b>Condicional</b>: <b>Si tuviera dinero, viajaría</b>. Imperfecto de subjuntivo: 3. Person Plural Indefinido, -ron weg, <b>-ra</b> dran: <b>tuvieron → tuviera, fuera, hiciera</b>. Nie <i>si + Condicional</i>. Irreal der Vergangenheit: si + <b>hubiera + Partizip</b> → <b>habría + Partizip</b>.</p><ul><li>Si <b>estudias</b>, <b>aprobarás</b>.</li><li>Si <b>fuera</b> rico, <b>compraría</b> una isla.</li><li>Si <b>hubiera ido</b>, <b>habría visto</b> a Ana.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Si ___ mañana, no iremos a la playa.",
+     "options": [
+      "llueve",
+      "lloviera",
+      "lloverá"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If it rains tomorrow, we will not go to the beach.",
+      "de": "Wenn es morgen regnet, gehen wir nicht an den Strand."
+     },
+     "explain": {
+      "en": "si + presente.",
+      "de": "si + Präsens."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si tuviera más tiempo, ___ más.",
+     "options": [
+      "leeré",
+      "leería",
+      "leo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If I had more time, I would read more.",
+      "de": "Wenn ich mehr Zeit hätte, würde ich mehr lesen."
+     },
+     "explain": {
+      "en": "Unreal → condicional.",
+      "de": "Irreal → Condicional."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si ___ rico, compraría una casa. (ser, yo)",
+     "answer": [
+      "fuera",
+      "fuese"
+     ],
+     "tr": {
+      "en": "If I were rich, I would buy a house.",
+      "de": "Wenn ich reich wäre, würde ich ein Haus kaufen."
+     },
+     "explain": {
+      "en": "ser → fuera.",
+      "de": "ser → fuera."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si él ___ más, aprobaría.",
+     "options": [
+      "estudiara",
+      "estudiaría",
+      "estudia"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If he studied more, he would pass.",
+      "de": "Wenn er mehr lernen würde, würde er bestehen."
+     },
+     "explain": {
+      "en": "si + imperfecto de subj.",
+      "de": "si + Imperfecto de subj."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si pudiera, ___ contigo. (ir)",
+     "answer": [
+      "iría"
+     ],
+     "tr": {
+      "en": "If I could, I would go with you.",
+      "de": "Wenn ich könnte, würde ich mit dir gehen."
+     },
+     "explain": {
+      "en": "Condicional of ir.",
+      "de": "Condicional von ir."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si ___ el dinero, te lo daría.",
+     "options": [
+      "tengo",
+      "tuviera",
+      "tendría"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If I had the money, I would give it to you.",
+      "de": "Wenn ich das Geld hätte, würde ich es dir geben."
+     },
+     "explain": {
+      "en": "tener → tuviera.",
+      "de": "tener → tuviera."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si ___ más temprano, habríamos llegado a tiempo. (salir, nosotros)",
+     "answer": [
+      "hubiéramos salido",
+      "hubiésemos salido"
+     ],
+     "tr": {
+      "en": "If we had left earlier, we would have arrived on time.",
+      "de": "Wenn wir früher losgegangen wären, wären wir pünktlich gewesen."
+     },
+     "explain": {
+      "en": "hubiera + participio.",
+      "de": "hubiera + Partizip."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si me ___ , acepto el trabajo.",
+     "options": [
+      "ofrecen",
+      "ofrecieran",
+      "ofrecerán"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If they offer me it, I accept the job.",
+      "de": "Wenn sie es mir anbieten, nehme ich die Stelle an."
+     },
+     "explain": {
+      "en": "Real condition → presente.",
+      "de": "Reale Bedingung → Präsens."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "¿Qué harías si ___ en la lotería? (ganar, tú)",
+     "answer": [
+      "ganaras",
+      "ganases"
+     ],
+     "tr": {
+      "en": "What would you do if you won the lottery?",
+      "de": "Was würdest du tun, wenn du im Lotto gewinnen würdest?"
+     },
+     "explain": {
+      "en": "ganar → ganaras.",
+      "de": "ganar → ganaras."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si hubiera sabido la verdad, no ___.",
+     "options": [
+      "vendría",
+      "habría venido",
+      "vine"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If I had known the truth, I would not have come.",
+      "de": "Hätte ich die Wahrheit gewusst, wäre ich nicht gekommen."
+     },
+     "explain": {
+      "en": "habría + participio.",
+      "de": "habría + Partizip."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si vienes a Sevilla, te ___ la ciudad. (enseñar, yo)",
+     "answer": [
+      "enseñaré"
+     ],
+     "tr": {
+      "en": "If you come to Seville, I will show you the city.",
+      "de": "Wenn du nach Sevilla kommst, zeige ich dir die Stadt."
+     },
+     "explain": {
+      "en": "si + presente → futuro.",
+      "de": "si + Präsens → Futur."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si yo ___ tú, hablaría con él. (ser)",
+     "answer": [
+      "fuera",
+      "fuese"
+     ],
+     "tr": {
+      "en": "If I were you, I would talk to him.",
+      "de": "An deiner Stelle würde ich mit ihm sprechen."
+     },
+     "explain": {
+      "en": "Advice: si yo fuera tú.",
+      "de": "Rat: si yo fuera tú."
+     }
+    }
+   ]
+  },
+  {
+   "id": "relatives",
+   "icon": "🧩",
+   "level": "B2",
+   "title": {
+    "en": "Relative pronouns",
+    "de": "Relativpronomen"
+   },
+   "intro": {
+    "en": "<p><b>que</b>: the default (people/things). <b>quien/quienes</b>: people after a preposition or in commas: <b>la chica con quien hablo</b>. <b>donde</b>: place. <b>lo que</b>: what / which (whole idea, no noun). <b>el cual / el que</b> after prepositions: <b>la casa en la que vivo</b>. <b>cuyo</b> = whose.</p><ul><li>El libro <b>que</b> leo es bueno.</li><li>Eso es <b>lo que</b> quiero.</li><li>La ciudad <b>donde</b> nací es pequeña.</li></ul>",
+    "de": "<p><b>que</b>: Standard (Personen/Sachen). <b>quien/quienes</b>: Personen nach Präposition oder in Kommas: <b>la chica con quien hablo</b>. <b>donde</b>: Ort. <b>lo que</b>: was (ganze Aussage, kein Nomen). <b>el cual / el que</b> nach Präposition: <b>la casa en la que vivo</b>. <b>cuyo</b> = dessen/deren.</p><ul><li>El libro <b>que</b> leo es bueno.</li><li>Eso es <b>lo que</b> quiero.</li><li>La ciudad <b>donde</b> nací es pequeña.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "El chico ___ vive al lado es médico.",
+     "options": [
+      "que",
+      "lo que",
+      "donde"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The boy who lives next door is a doctor.",
+      "de": "Der Junge, der nebenan wohnt, ist Arzt."
+     },
+     "explain": {
+      "en": "que.",
+      "de": "que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "No entiendo ___ dices.",
+     "options": [
+      "que",
+      "lo que",
+      "quien"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I do not understand what you say.",
+      "de": "Ich verstehe nicht, was du sagst."
+     },
+     "explain": {
+      "en": "No noun → lo que.",
+      "de": "Kein Nomen → lo que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "La ciudad ___ nací es muy pequeña.",
+     "answer": [
+      "donde",
+      "en la que"
+     ],
+     "tr": {
+      "en": "The city where I was born is very small.",
+      "de": "Die Stadt, in der ich geboren wurde, ist sehr klein."
+     },
+     "explain": {
+      "en": "Place → donde.",
+      "de": "Ort → donde."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Esa es la chica con ___ trabajo.",
+     "options": [
+      "que",
+      "quien",
+      "lo que"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "That is the girl I work with.",
+      "de": "Das ist das Mädchen, mit dem ich arbeite."
+     },
+     "explain": {
+      "en": "Person after preposition → quien.",
+      "de": "Person nach Präposition → quien."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Todo ___ necesitas está en la mesa.",
+     "answer": [
+      "lo que"
+     ],
+     "tr": {
+      "en": "Everything you need is on the table.",
+      "de": "Alles, was du brauchst, liegt auf dem Tisch."
+     },
+     "explain": {
+      "en": "todo lo que.",
+      "de": "todo lo que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "La casa en ___ vivo es antigua.",
+     "options": [
+      "que",
+      "la que",
+      "lo que"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The house I live in is old.",
+      "de": "Das Haus, in dem ich wohne, ist alt."
+     },
+     "explain": {
+      "en": "prep + article + que.",
+      "de": "Präp. + Artikel + que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi amigo, ___ vive en Berlín, viene mañana.",
+     "answer": [
+      "que",
+      "quien"
+     ],
+     "tr": {
+      "en": "My friend, who lives in Berlin, is coming tomorrow.",
+      "de": "Mein Freund, der in Berlin wohnt, kommt morgen."
+     },
+     "explain": {
+      "en": "Both que and quien are possible.",
+      "de": "Beide sind möglich."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Los libros ___ compré ayer son caros.",
+     "options": [
+      "que",
+      "quienes",
+      "donde"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The books I bought yesterday are expensive.",
+      "de": "Die Bücher, die ich gestern gekauft habe, sind teuer."
+     },
+     "explain": {
+      "en": "que.",
+      "de": "que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Es el hombre ___ coche es rojo. (whose)",
+     "answer": [
+      "cuyo"
+     ],
+     "tr": {
+      "en": "He is the man whose car is red.",
+      "de": "Das ist der Mann, dessen Auto rot ist."
+     },
+     "explain": {
+      "en": "cuyo agrees with coche.",
+      "de": "cuyo passt zu coche."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "¿Sabes ___ pasó?",
+     "options": [
+      "qué",
+      "que",
+      "lo que"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you know what happened?",
+      "de": "Weißt du, was passiert ist?"
+     },
+     "explain": {
+      "en": "Indirect question → qué (with accent).",
+      "de": "Indirekte Frage → qué."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Los estudiantes a ___ ayudé aprobaron. (quien)",
+     "answer": [
+      "quienes"
+     ],
+     "tr": {
+      "en": "The students I helped passed.",
+      "de": "Die Studenten, denen ich geholfen habe, haben bestanden."
+     },
+     "explain": {
+      "en": "quienes plural.",
+      "de": "quienes Plural."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Lo ___ más me gusta es viajar.",
+     "answer": [
+      "que"
+     ],
+     "tr": {
+      "en": "What I like most is travelling.",
+      "de": "Was ich am liebsten mag, ist reisen."
+     },
+     "explain": {
+      "en": "lo que más.",
+      "de": "lo que más."
+     }
+    }
+   ]
+  }
+ ]
+}

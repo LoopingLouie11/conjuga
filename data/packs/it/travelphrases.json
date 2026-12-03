@@ -1,0 +1,324 @@
+[
+ {
+  "w": "Vorrei prenotare una camera per due notti.",
+  "en": "I'd like to book a room for two nights.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vorrei prenotare una camera doppia per tre notti.",
+  "exEn": "I'd like to book a double room for three nights."
+ },
+ {
+  "w": "Avete una camera libera?",
+  "en": "Do you have a room free?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, avete una camera libera per stasera?",
+  "exEn": "Excuse me, do you have a room free tonight?"
+ },
+ {
+  "w": "A che ora è il check-out?",
+  "en": "What time is check-out?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "A che ora è il check-out domani?",
+  "exEn": "What time is check-out tomorrow?"
+ },
+ {
+  "w": "Dov'è la fermata dell'autobus?",
+  "en": "Where is the bus stop?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, dov'è la fermata dell'autobus per il centro?",
+  "exEn": "Excuse me, where is the bus stop for the centre?"
+ },
+ {
+  "w": "Quanto costa un biglietto per il centro?",
+  "en": "How much is a ticket to the centre?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Quanto costa un biglietto per Roma?",
+  "exEn": "How much is a ticket to Rome?"
+ },
+ {
+  "w": "Devo cambiare treno?",
+  "en": "Do I have to change trains?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Devo cambiare treno a Bologna?",
+  "exEn": "Do I have to change trains in Bologna?"
+ },
+ {
+  "w": "Il treno è in ritardo.",
+  "en": "The train is late.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Il treno per Firenze è in ritardo di dieci minuti.",
+  "exEn": "The train to Florence is ten minutes late."
+ },
+ {
+  "w": "Questo posto è libero?",
+  "en": "Is this seat free?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, questo posto è libero?",
+  "exEn": "Excuse me, is this seat free?"
+ },
+ {
+  "w": "Ho perso il treno.",
+  "en": "I missed the train.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi scusi, ho perso il treno delle sette.",
+  "exEn": "Excuse me, I missed the seven o'clock train."
+ },
+ {
+  "w": "Dove posso noleggiare una macchina?",
+  "en": "Where can I rent a car?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Dove posso noleggiare una bicicletta?",
+  "exEn": "Where can I rent a bicycle?"
+ },
+ {
+  "w": "Vorrei fare il pieno, per favore.",
+  "en": "Fill it up, please.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vorrei fare il pieno con la benzina verde.",
+  "exEn": "I'd like to fill it up with unleaded petrol."
+ },
+ {
+  "w": "Ha una mappa della città?",
+  "en": "Do you have a map of the city?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, ha una mappa della città?",
+  "exEn": "Excuse me, do you have a map of the city?"
+ },
+ {
+  "w": "Il mio aereo parte alle otto.",
+  "en": "My flight leaves at eight.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il mio aereo parte alle otto di mattina.",
+  "exEn": "My flight leaves at eight in the morning."
+ },
+ {
+  "w": "Può ripetere, per favore?",
+  "en": "Can you repeat that, please?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, non capisco. Può ripetere, per favore?",
+  "exEn": "Sorry, I don't understand. Can you repeat that, please?"
+ },
+ {
+  "w": "Dove si trova l'uscita?",
+  "en": "Where is the exit?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Dove si trova l'uscita di sicurezza?",
+  "exEn": "Where is the emergency exit?"
+ },
+ {
+  "w": "Abbiamo perso il volo.",
+  "en": "We missed the flight.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Abbiamo perso il volo per Londra.",
+  "exEn": "We missed the flight to London."
+ },
+ {
+  "w": "Vorrei cambiare il mio posto.",
+  "en": "I'd like to change my seat.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vorrei cambiare il mio posto, se possibile.",
+  "exEn": "I'd like to change my seat, if possible."
+ },
+ {
+  "w": "Il volo è stato cancellato.",
+  "en": "The flight has been cancelled.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi dispiace, il volo per Napoli è stato cancellato.",
+  "exEn": "I'm sorry, the flight to Naples has been cancelled."
+ },
+ {
+  "w": "Mi può consigliare un albergo economico?",
+  "en": "Can you recommend a cheap hotel?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi può consigliare un albergo economico vicino alla stazione?",
+  "exEn": "Can you recommend a cheap hotel near the station?"
+ },
+ {
+  "w": "È possibile pagare con la carta?",
+  "en": "Can I pay by card?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, è possibile pagare con la carta?",
+  "exEn": "Excuse me, can I pay by card?"
+ },
+ {
+  "w": "Quanto tempo ci vuole per arrivare in centro?",
+  "en": "How long does it take to get downtown?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quanto tempo ci vuole per arrivare in centro a piedi?",
+  "exEn": "How long does it take to walk downtown?"
+ },
+ {
+  "w": "Il bagaglio è troppo pesante.",
+  "en": "The luggage is too heavy.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi dispiace, il bagaglio è troppo pesante.",
+  "exEn": "I'm sorry, the luggage is too heavy."
+ },
+ {
+  "w": "Ho smarrito la valigia.",
+  "en": "I've lost my suitcase.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho smarrito la valigia all'aeroporto.",
+  "exEn": "I've lost my suitcase at the airport."
+ },
+ {
+  "w": "Ci vediamo alla stazione.",
+  "en": "See you at the station.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Ci vediamo alla stazione alle nove.",
+  "exEn": "See you at the station at nine."
+ },
+ {
+  "w": "Dov'è il binario tre?",
+  "en": "Where is platform three?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, dov'è il binario tre?",
+  "exEn": "Excuse me, where is platform three?"
+ },
+ {
+  "w": "Qual è la strada più veloce?",
+  "en": "Which is the fastest way?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Qual è la strada più veloce per il museo?",
+  "exEn": "Which is the fastest way to the museum?"
+ },
+ {
+  "w": "Sono in vacanza.",
+  "en": "I'm on holiday.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Siamo in vacanza fino a domenica.",
+  "exEn": "We're on holiday until Sunday."
+ },
+ {
+  "w": "Vorrei fare una gita in barca.",
+  "en": "I'd like to go on a boat trip.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Domani vorrei fare una gita in barca sul lago.",
+  "exEn": "Tomorrow I'd like to go on a boat trip on the lake."
+ },
+ {
+  "w": "la chiave della camera",
+  "en": "room key",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "A1",
+  "ex": "Ho dimenticato la chiave della camera.",
+  "exEn": "I forgot my room key."
+ },
+ {
+  "w": "il biglietto d'andata e ritorno",
+  "en": "return ticket",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "A2",
+  "ex": "Vorrei un biglietto d'andata e ritorno per Pisa.",
+  "exEn": "I'd like a return ticket to Pisa."
+ },
+ {
+  "w": "Il treno parte dal binario otto.",
+  "en": "The train leaves from platform eight.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il treno per Venezia parte dal binario otto.",
+  "exEn": "The train to Venice leaves from platform eight."
+ },
+ {
+  "w": "Mi scusi, mi sa indicare la strada?",
+  "en": "Excuse me, could you show me the way?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi scusi, mi sa indicare la strada per il Duomo?",
+  "exEn": "Excuse me, could you show me the way to the cathedral?"
+ },
+ {
+  "w": "Il treno non si ferma qui.",
+  "en": "The train doesn't stop here.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Attenzione: il treno non si ferma qui.",
+  "exEn": "Attention: the train doesn't stop here."
+ },
+ {
+  "w": "Posso prendere un taxi qui?",
+  "en": "Can I get a taxi here?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, posso prendere un taxi qui davanti?",
+  "exEn": "Excuse me, can I get a taxi from here, in front?"
+ },
+ {
+  "w": "Ci fermiamo per una notte.",
+  "en": "We're staying for one night.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ci fermiamo per una notte soltanto.",
+  "exEn": "We're only staying for one night."
+ },
+ {
+  "w": "Vorrei affittare un appartamento.",
+  "en": "I'd like to rent an apartment.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vorremmo affittare un appartamento per una settimana.",
+  "exEn": "We'd like to rent an apartment for a week."
+ },
+ {
+  "w": "Il check-in è già aperto?",
+  "en": "Is check-in already open?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, il check-in è già aperto?",
+  "exEn": "Excuse me, is check-in already open?"
+ },
+ {
+  "w": "Vorrei un posto vicino al finestrino.",
+  "en": "I'd like a window seat.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vorrei un posto vicino al finestrino, per favore.",
+  "exEn": "I'd like a window seat, please."
+ },
+ {
+  "w": "Il treno è pieno.",
+  "en": "The train is full.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi dispiace, il treno è pieno: prendiamo il prossimo.",
+  "exEn": "I'm sorry, the train is full: let's take the next one."
+ },
+ {
+  "w": "Siamo arrivati in ritardo all'hotel.",
+  "en": "We arrived late at the hotel.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ci scusi, siamo arrivati in ritardo all'hotel.",
+  "exEn": "Sorry, we arrived late at the hotel."
+ }
+]

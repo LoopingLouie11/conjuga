@@ -1,0 +1,323 @@
+[
+ {
+  "w": "Devo fare la spesa.",
+  "en": "I need to do the shopping.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Stasera devo fare la spesa al supermercato.",
+  "exEn": "Tonight I have to do the grocery shopping."
+ },
+ {
+  "w": "Lavo i piatti.",
+  "en": "I wash the dishes.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Dopo cena lavo i piatti.",
+  "exEn": "After dinner I wash the dishes."
+ },
+ {
+  "w": "Metto in ordine la camera.",
+  "en": "I tidy up the room.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il sabato metto in ordine la camera.",
+  "exEn": "On Saturdays I tidy up my room."
+ },
+ {
+  "w": "Passo l'aspirapolvere.",
+  "en": "I vacuum.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il sabato passo l'aspirapolvere in salotto.",
+  "exEn": "On Saturdays I vacuum the living room."
+ },
+ {
+  "w": "Butto la spazzatura.",
+  "en": "I take out the rubbish.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Butto la spazzatura prima di uscire.",
+  "exEn": "I take out the rubbish before going out."
+ },
+ {
+  "w": "Differenziamo i rifiuti.",
+  "en": "We separate the waste.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Da noi si differenziano i rifiuti: carta, plastica e vetro.",
+  "exEn": "Here we separate the waste: paper, plastic and glass."
+ },
+ {
+  "w": "Faccio il bucato.",
+  "en": "I do the laundry.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Oggi faccio il bucato.",
+  "exEn": "Today I'm doing the laundry."
+ },
+ {
+  "w": "Stendo i panni.",
+  "en": "I hang out the washing.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Stendo i panni in terrazza.",
+  "exEn": "I'm hanging the washing out on the terrace."
+ },
+ {
+  "w": "Mi dai una mano?",
+  "en": "Can you give me a hand?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Mi dai una mano con le valigie?",
+  "exEn": "Can you give me a hand with the suitcases?"
+ },
+ {
+  "w": "Abbiamo finito le uova.",
+  "en": "We've run out of eggs.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Compra il latte: abbiamo finito le uova.",
+  "exEn": "Buy some milk: we've run out of eggs."
+ },
+ {
+  "w": "Il frigo è vuoto.",
+  "en": "The fridge is empty.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Il frigo è vuoto: andiamo a fare la spesa.",
+  "exEn": "The fridge is empty: let's go shopping."
+ },
+ {
+  "w": "Il rubinetto perde.",
+  "en": "The tap is leaking.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Il rubinetto della cucina perde.",
+  "exEn": "The kitchen tap is leaking."
+ },
+ {
+  "w": "Bisogna chiamare l'idraulico.",
+  "en": "We need to call the plumber.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Il bagno è allagato: bisogna chiamare l'idraulico.",
+  "exEn": "The bathroom is flooded: we need to call the plumber."
+ },
+ {
+  "w": "La lavatrice non funziona.",
+  "en": "The washing machine doesn't work.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "La lavatrice non funziona da stamattina.",
+  "exEn": "The washing machine hasn't worked since this morning."
+ },
+ {
+  "w": "Ho dimenticato le chiavi.",
+  "en": "I forgot my keys.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Ho dimenticato le chiavi in ufficio.",
+  "exEn": "I forgot my keys at the office."
+ },
+ {
+  "w": "Devo pagare la bolletta.",
+  "en": "I have to pay the bill.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Devo pagare la bolletta della luce entro venerdì.",
+  "exEn": "I have to pay the electricity bill by Friday."
+ },
+ {
+  "w": "Mettiamo in ordine il garage.",
+  "en": "Let's tidy up the garage.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Sabato mettiamo in ordine il garage.",
+  "exEn": "On Saturday let's tidy up the garage."
+ },
+ {
+  "w": "Accendi la luce, per favore.",
+  "en": "Turn on the light, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Accendi la luce, per favore: non vedo niente.",
+  "exEn": "Turn on the light, please: I can't see anything."
+ },
+ {
+  "w": "Spegni il fornello.",
+  "en": "Turn off the hob.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Spegni il fornello prima di uscire!",
+  "exEn": "Turn off the hob before you leave!"
+ },
+ {
+  "w": "Chiudi la finestra.",
+  "en": "Close the window.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Chiudi la finestra, fa freddo.",
+  "exEn": "Close the window, it's cold."
+ },
+ {
+  "w": "C'è troppo rumore.",
+  "en": "It's too noisy.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Non riesco a studiare: c'è troppo rumore.",
+  "exEn": "I can't study: it's too noisy."
+ },
+ {
+  "w": "Fa freddo in casa.",
+  "en": "It's cold in the house.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Fa freddo in casa stamattina.",
+  "exEn": "It's cold in the house this morning."
+ },
+ {
+  "w": "Il riscaldamento è acceso?",
+  "en": "Is the heating on?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il riscaldamento è acceso o no?",
+  "exEn": "Is the heating on or not?"
+ },
+ {
+  "w": "Ho pulito il bagno.",
+  "en": "I cleaned the bathroom.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ho pulito il bagno e la cucina.",
+  "exEn": "I cleaned the bathroom and the kitchen."
+ },
+ {
+  "w": "Il pavimento è sporco.",
+  "en": "The floor is dirty.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Il pavimento è sporco: devo lavarlo.",
+  "exEn": "The floor is dirty: I have to wash it."
+ },
+ {
+  "w": "Lavo i vetri.",
+  "en": "I clean the windows.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Oggi lavo i vetri del salotto.",
+  "exEn": "Today I'm cleaning the living room windows."
+ },
+ {
+  "w": "Sistemo la cucina.",
+  "en": "I'm tidying the kitchen.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Adesso sistemo la cucina e poi usciamo.",
+  "exEn": "Now I'll tidy the kitchen and then we'll go out."
+ },
+ {
+  "w": "Hai visto il telecomando?",
+  "en": "Have you seen the remote?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Hai visto il telecomando? Non lo trovo.",
+  "exEn": "Have you seen the remote? I can't find it."
+ },
+ {
+  "w": "Ci vuole una scopa.",
+  "en": "We need a broom.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Per pulire qui ci vuole una scopa.",
+  "exEn": "To clean here we need a broom."
+ },
+ {
+  "w": "Cambiamo le lenzuola.",
+  "en": "Let's change the sheets.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Oggi cambiamo le lenzuola del letto.",
+  "exEn": "Today let's change the bed sheets."
+ },
+ {
+  "w": "Scusa, dov'è l'interruttore?",
+  "en": "Sorry, where's the switch?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusa, dov'è l'interruttore della luce?",
+  "exEn": "Sorry, where's the light switch?"
+ },
+ {
+  "w": "Devo pagare l'affitto.",
+  "en": "I have to pay the rent.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Venerdì devo pagare l'affitto.",
+  "exEn": "On Friday I have to pay the rent."
+ },
+ {
+  "w": "Il vicino fa troppo rumore.",
+  "en": "The neighbour is too noisy.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Il vicino fa troppo rumore la sera.",
+  "exEn": "The neighbour is too noisy in the evenings."
+ },
+ {
+  "w": "il detersivo",
+  "en": "laundry detergent",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "A2",
+  "ex": "Abbiamo finito il detersivo.",
+  "exEn": "We've run out of detergent."
+ },
+ {
+  "w": "Il bagno è allagato.",
+  "en": "The bathroom is flooded.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Attenzione: il bagno è allagato!",
+  "exEn": "Warning: the bathroom is flooded!"
+ },
+ {
+  "w": "Le piante devono essere annaffiate.",
+  "en": "The plants need watering.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Non dimenticare: le piante devono essere annaffiate.",
+  "exEn": "Don't forget: the plants need watering."
+ },
+ {
+  "w": "Ho bisogno di un cacciavite.",
+  "en": "I need a screwdriver.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Per montare lo scaffale ho bisogno di un cacciavite.",
+  "exEn": "To put up the shelf I need a screwdriver."
+ },
+ {
+  "w": "Facciamo le pulizie di primavera.",
+  "en": "Let's do the spring cleaning.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Questo fine settimana facciamo le pulizie di primavera.",
+  "exEn": "This weekend we're doing the spring cleaning."
+ },
+ {
+  "w": "Il gas è finito.",
+  "en": "We've run out of gas.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non posso cucinare: il gas è finito.",
+  "exEn": "I can't cook: we've run out of gas."
+ },
+ {
+  "w": "Mettilo in lavastoviglie.",
+  "en": "Put it in the dishwasher.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Questi bicchieri mettili in lavastoviglie.",
+  "exEn": "Put these glasses in the dishwasher."
+ }
+]

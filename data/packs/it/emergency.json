@@ -1,0 +1,325 @@
+[
+ {
+  "w": "Aiuto!",
+  "en": "Help!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Aiuto, c'è un incendio!",
+  "exEn": "Help, there's a fire!"
+ },
+ {
+  "w": "Chiami un'ambulanza!",
+  "en": "Call an ambulance!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Presto, chiami un'ambulanza!",
+  "exEn": "Quick, call an ambulance!"
+ },
+ {
+  "w": "Chiami la polizia!",
+  "en": "Call the police!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Qualcuno chiami la polizia!",
+  "exEn": "Somebody call the police!"
+ },
+ {
+  "w": "Chiamate i vigili del fuoco!",
+  "en": "Call the fire brigade!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Chiamate i vigili del fuoco, subito!",
+  "exEn": "Call the fire brigade, right now!"
+ },
+ {
+  "w": "Ho bisogno di un medico.",
+  "en": "I need a doctor.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Mio padre sta male: ho bisogno di un medico.",
+  "exEn": "My father is ill: I need a doctor."
+ },
+ {
+  "w": "Mi sono fatto male.",
+  "en": "I've hurt myself.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Sono caduto e mi sono fatto male al braccio.",
+  "exEn": "I fell and hurt my arm."
+ },
+ {
+  "w": "Non riesco a respirare.",
+  "en": "I can't breathe.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Aiuto, non riesco a respirare!",
+  "exEn": "Help, I can't breathe!"
+ },
+ {
+  "w": "Mi gira la testa.",
+  "en": "I feel dizzy.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi gira la testa, devo sedermi.",
+  "exEn": "I feel dizzy, I need to sit down."
+ },
+ {
+  "w": "Ho perso il portafoglio.",
+  "en": "I've lost my wallet.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Mi scusi, ho perso il portafoglio.",
+  "exEn": "Excuse me, I've lost my wallet."
+ },
+ {
+  "w": "Mi hanno rubato il passaporto.",
+  "en": "My passport has been stolen.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi hanno rubato il passaporto in metro.",
+  "exEn": "My passport was stolen on the metro."
+ },
+ {
+  "w": "È un'emergenza.",
+  "en": "It's an emergency.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi ascolti: è un'emergenza!",
+  "exEn": "Listen to me: it's an emergency!"
+ },
+ {
+  "w": "C'è stato un incidente.",
+  "en": "There's been an accident.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Venite subito: c'è stato un incidente.",
+  "exEn": "Come quickly: there's been an accident."
+ },
+ {
+  "w": "Dov'è l'ospedale più vicino?",
+  "en": "Where is the nearest hospital?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, dov'è l'ospedale più vicino?",
+  "exEn": "Excuse me, where is the nearest hospital?"
+ },
+ {
+  "w": "Mi sono perso.",
+  "en": "I'm lost.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, mi sono perso. Dov'è la stazione?",
+  "exEn": "Excuse me, I'm lost. Where is the station?"
+ },
+ {
+  "w": "Sono allergico alla penicillina.",
+  "en": "I'm allergic to penicillin.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Attenzione: sono allergico alla penicillina.",
+  "exEn": "Please note: I'm allergic to penicillin."
+ },
+ {
+  "w": "Ho la febbre alta.",
+  "en": "I have a high fever.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ho la febbre alta da due giorni.",
+  "exEn": "I've had a high fever for two days."
+ },
+ {
+  "w": "Mi fa male la schiena.",
+  "en": "My back hurts.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi fa male la schiena da ieri.",
+  "exEn": "My back has hurt since yesterday."
+ },
+ {
+  "w": "Ho la nausea.",
+  "en": "I feel sick.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ho la nausea e non sto bene.",
+  "exEn": "I feel sick and I'm not well."
+ },
+ {
+  "w": "Non si muova, per favore.",
+  "en": "Please don't move.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Stia calmo e non si muova, per favore.",
+  "exEn": "Stay calm and don't move, please."
+ },
+ {
+  "w": "Chiamo subito aiuto.",
+  "en": "I'll call for help right away.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Stia tranquillo: chiamo subito aiuto.",
+  "exEn": "Stay calm: I'll call for help right away."
+ },
+ {
+  "w": "Si sente bene?",
+  "en": "Are you alright?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "È caduto: si sente bene?",
+  "exEn": "You fell: are you alright?"
+ },
+ {
+  "w": "Mi può aiutare?",
+  "en": "Can you help me?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, mi può aiutare?",
+  "exEn": "Excuse me, can you help me?"
+ },
+ {
+  "w": "Al fuoco!",
+  "en": "Fire!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Al fuoco! Usciamo!",
+  "exEn": "Fire! Let's get out!"
+ },
+ {
+  "w": "Dov'è il pronto soccorso?",
+  "en": "Where is the emergency room?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusi, dov'è il pronto soccorso?",
+  "exEn": "Excuse me, where is the emergency room?"
+ },
+ {
+  "w": "Sto per svenire.",
+  "en": "I'm about to faint.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi siedo: sto per svenire.",
+  "exEn": "I'm sitting down: I'm about to faint."
+ },
+ {
+  "w": "Mi serve il mio inalatore.",
+  "en": "I need my inhaler.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi serve il mio inalatore, è nella borsa!",
+  "exEn": "I need my inhaler, it's in my bag!"
+ },
+ {
+  "w": "Il mio amico è svenuto.",
+  "en": "My friend has fainted.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Aiuto! Il mio amico è svenuto.",
+  "exEn": "Help! My friend has fainted."
+ },
+ {
+  "w": "Mi serve un interprete.",
+  "en": "I need an interpreter.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non parlo italiano: mi serve un interprete.",
+  "exEn": "I don't speak Italian: I need an interpreter."
+ },
+ {
+  "w": "Chiami il 112.",
+  "en": "Call 112.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Per le emergenze chiami il 112.",
+  "exEn": "For emergencies, call 112."
+ },
+ {
+  "w": "Esca dall'edificio.",
+  "en": "Leave the building.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Per favore, esca dall'edificio subito.",
+  "exEn": "Please leave the building immediately."
+ },
+ {
+  "w": "Ho perso mio figlio.",
+  "en": "I've lost my son.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ho perso mio figlio nella folla!",
+  "exEn": "I've lost my son in the crowd!"
+ },
+ {
+  "w": "l'incidente",
+  "en": "accident",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "A2",
+  "ex": "Ieri c'è stato un incidente stradale.",
+  "exEn": "Yesterday there was a road accident."
+ },
+ {
+  "w": "l'uscita di emergenza",
+  "en": "emergency exit",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "A2",
+  "ex": "L'uscita di emergenza è a destra.",
+  "exEn": "The emergency exit is on the right."
+ },
+ {
+  "w": "Ho bisogno di aiuto subito.",
+  "en": "I need help right now.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Per favore, ho bisogno di aiuto subito.",
+  "exEn": "Please, I need help right now."
+ },
+ {
+  "w": "Mi scusi, c'è una perdita di gas.",
+  "en": "Excuse me, there's a gas leak.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Mi scusi, c'è una perdita di gas in cucina.",
+  "exEn": "Excuse me, there's a gas leak in the kitchen."
+ },
+ {
+  "w": "Chiudete la porta!",
+  "en": "Close the door!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Chiudete la porta, presto!",
+  "exEn": "Close the door, quickly!"
+ },
+ {
+  "w": "Mi fa male il petto.",
+  "en": "My chest hurts.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi fa male il petto e ho difficoltà a respirare.",
+  "exEn": "My chest hurts and I'm having trouble breathing."
+ },
+ {
+  "w": "Ho una ferita al ginocchio.",
+  "en": "I have a cut on my knee.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Sono caduto e ho una ferita al ginocchio.",
+  "exEn": "I fell and I have a cut on my knee."
+ },
+ {
+  "w": "Il bambino non respira bene.",
+  "en": "The child isn't breathing properly.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Aiuto, il bambino non respira bene!",
+  "exEn": "Help, the child isn't breathing properly!"
+ },
+ {
+  "w": "il medicinale",
+  "en": "medicine",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Devo prendere questo medicinale ogni giorno.",
+  "exEn": "I have to take this medicine every day."
+ }
+]

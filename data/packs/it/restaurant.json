@@ -1,0 +1,326 @@
+[
+ {
+  "w": "Il conto, per favore.",
+  "en": "The bill, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, il conto, per favore.",
+  "exEn": "Excuse me, the bill, please.",
+  "icon": "🧾"
+ },
+ {
+  "w": "Un tavolo per due, per favore.",
+  "en": "A table for two, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Buonasera, un tavolo per due, per favore.",
+  "exEn": "Good evening, a table for two, please."
+ },
+ {
+  "w": "Cosa ci consiglia?",
+  "en": "What do you recommend?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Cosa ci consiglia oggi?",
+  "exEn": "What do you recommend today?"
+ },
+ {
+  "w": "Sono vegetariano.",
+  "en": "I'm vegetarian.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Mi scusi, sono vegetariano: c'è qualcosa senza carne?",
+  "exEn": "Excuse me, I'm vegetarian: is there anything without meat?"
+ },
+ {
+  "w": "Non mangio carne di maiale.",
+  "en": "I don't eat pork.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Non mangio carne di maiale, grazie.",
+  "exEn": "I don't eat pork, thanks."
+ },
+ {
+  "w": "Ho un'allergia alle noci.",
+  "en": "I'm allergic to nuts.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Attenzione: ho un'allergia alle noci.",
+  "exEn": "Please note: I'm allergic to nuts."
+ },
+ {
+  "w": "Mi porta il menù, per favore?",
+  "en": "Could you bring the menu, please?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, mi porta il menù, per favore?",
+  "exEn": "Excuse me, could you bring the menu, please?"
+ },
+ {
+  "w": "Cosa c'è come dolce?",
+  "en": "What's for dessert?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Cosa c'è come dolce oggi?",
+  "exEn": "What's for dessert today?"
+ },
+ {
+  "w": "Per me, la pizza margherita, grazie.",
+  "en": "For me, the margherita pizza, thanks.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Per me, la pizza margherita, grazie.",
+  "exEn": "For me, the margherita pizza, thanks."
+ },
+ {
+  "w": "Ancora un po' d'acqua, per favore.",
+  "en": "Some more water, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Ancora un po' d'acqua, per favore.",
+  "exEn": "Some more water, please."
+ },
+ {
+  "w": "Il cibo è squisito.",
+  "en": "The food is delicious.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il cibo è squisito, complimenti allo chef!",
+  "exEn": "The food is delicious, compliments to the chef!"
+ },
+ {
+  "w": "Può portarmi un altro bicchiere?",
+  "en": "Can you bring me another glass?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, può portarmi un altro bicchiere?",
+  "exEn": "Excuse me, can you bring me another glass?"
+ },
+ {
+  "w": "Siamo pronti per ordinare.",
+  "en": "We're ready to order.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, siamo pronti per ordinare.",
+  "exEn": "Excuse me, we're ready to order."
+ },
+ {
+  "w": "Posso pagare con la carta?",
+  "en": "Can I pay by card?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Posso pagare con la carta?",
+  "exEn": "Can I pay by card?"
+ },
+ {
+  "w": "Il servizio è incluso?",
+  "en": "Is service included?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Il servizio è incluso nel conto?",
+  "exEn": "Is service included in the bill?"
+ },
+ {
+  "w": "Vorrei prenotare per stasera alle otto.",
+  "en": "I'd like to book for tonight at eight.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vorrei prenotare per stasera alle otto, per quattro persone.",
+  "exEn": "I'd like to book for tonight at eight, for four people."
+ },
+ {
+  "w": "Tenga pure il resto.",
+  "en": "Keep the change.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tenga pure il resto, grazie.",
+  "exEn": "Keep the change, thank you."
+ },
+ {
+  "w": "Ci porta due caffè, per favore?",
+  "en": "Could you bring us two coffees, please?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ci porta due caffè, per favore?",
+  "exEn": "Could you bring us two coffees, please?"
+ },
+ {
+  "w": "Questo piatto è freddo.",
+  "en": "This dish is cold.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, questo piatto è freddo.",
+  "exEn": "Excuse me, this dish is cold."
+ },
+ {
+  "w": "Posso assaggiare?",
+  "en": "May I taste it?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Posso assaggiare il vino?",
+  "exEn": "May I taste the wine?"
+ },
+ {
+  "w": "Qual è il piatto del giorno?",
+  "en": "What is the dish of the day?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, qual è il piatto del giorno?",
+  "exEn": "Excuse me, what is the dish of the day?"
+ },
+ {
+  "w": "il menù fisso",
+  "en": "set menu",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Oggi c'è il menù fisso a dodici euro.",
+  "exEn": "Today there's a set menu for twelve euros."
+ },
+ {
+  "w": "il coperto",
+  "en": "cover charge",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il coperto costa due euro a persona.",
+  "exEn": "The cover charge is two euros per person."
+ },
+ {
+  "w": "Un po' di sale e pepe, per favore.",
+  "en": "Salt and pepper, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Un po' di sale e pepe, per favore.",
+  "exEn": "Salt and pepper, please."
+ },
+ {
+  "w": "Questo non è quello che ho ordinato.",
+  "en": "This isn't what I ordered.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi scusi, questo non è quello che ho ordinato.",
+  "exEn": "Excuse me, this isn't what I ordered."
+ },
+ {
+  "w": "Per me niente dolce, grazie.",
+  "en": "Nothing for dessert for me, thanks.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Per me niente dolce, grazie: sono pieno.",
+  "exEn": "Nothing for dessert for me, thanks: I'm full."
+ },
+ {
+  "w": "Siamo in quattro.",
+  "en": "There are four of us.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Un tavolo, per favore: siamo in quattro.",
+  "exEn": "A table, please: there are four of us."
+ },
+ {
+  "w": "Ha un tavolo vicino alla finestra?",
+  "en": "Do you have a table by the window?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusi, ha un tavolo vicino alla finestra?",
+  "exEn": "Excuse me, do you have a table by the window?"
+ },
+ {
+  "w": "È troppo piccante.",
+  "en": "It's too spicy.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il curry è troppo piccante per me.",
+  "exEn": "The curry is too spicy for me."
+ },
+ {
+  "w": "Cin cin!",
+  "en": "Cheers!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Alla salute! Cin cin!",
+  "exEn": "To your health! Cheers!"
+ },
+ {
+  "w": "La bistecca la vorrei al sangue.",
+  "en": "I'd like the steak rare.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "La bistecca la vorrei al sangue, per favore.",
+  "exEn": "I'd like the steak rare, please."
+ },
+ {
+  "w": "Il vino della casa, per favore.",
+  "en": "The house wine, please.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il vino della casa, per favore: rosso.",
+  "exEn": "The house wine, please: red."
+ },
+ {
+  "w": "Scusi, dov'è il bagno?",
+  "en": "Excuse me, where is the restroom?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, dov'è il bagno?",
+  "exEn": "Excuse me, where is the restroom?"
+ },
+ {
+  "w": "Il primo",
+  "en": "first course",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Come primo prendo una zuppa.",
+  "exEn": "For the first course I'll have a soup."
+ },
+ {
+  "w": "Ci porta il conto separato?",
+  "en": "Could you bring separate bills?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ci porta il conto separato, per favore?",
+  "exEn": "Could you bring separate bills, please?"
+ },
+ {
+  "w": "Il pane è fresco.",
+  "en": "The bread is fresh.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il pane è fresco e molto buono.",
+  "exEn": "The bread is fresh and very good."
+ },
+ {
+  "w": "Il dolce è stato fantastico.",
+  "en": "The dessert was fantastic.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Il dolce era fantastico, complimenti!",
+  "exEn": "The dessert was fantastic, well done!"
+ },
+ {
+  "w": "Ci dia la lista dei vini.",
+  "en": "Give us the wine list.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusi, ci dia la lista dei vini, per favore.",
+  "exEn": "Excuse me, give us the wine list, please."
+ },
+ {
+  "w": "Il menù è in inglese?",
+  "en": "Is the menu in English?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, il menù è anche in inglese?",
+  "exEn": "Excuse me, is the menu also in English?"
+ },
+ {
+  "w": "Mi porta un coltello pulito?",
+  "en": "Could you bring me a clean knife?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi porta un coltello pulito, per favore?",
+  "exEn": "Could you bring me a clean knife, please?"
+ }
+]

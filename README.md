@@ -18,7 +18,10 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
   (Tab „Statistik“; Rangliste lässt sich abschalten).
 - **Lückensätze**: Verbform im Beispielsatz ergänzen · **Hören**: Wort oder Satz anhören und aufschreiben.
 - **Fehleranalyse** (Tab „Statistik“): Schwachstellen nach Zeitform, Person, Sonderfall und Verb, mit „Üben ›“.
-- **Zusatzpakete** (Vokabeln → Kategorien): 8 Themenpakete à 40 Wörter (A2–B2) je Sprache, nach Belieben hinzufügbar.
+- **Zusatzpakete** (Vokabeln → Kategorien): 16 Pakete à 40 Wörter/Sätze je Sprache (Themen, Redewendungen,
+  Reisesätze, Restaurant, Einkaufen, Smalltalk, Notfälle, Alltag, Umgangssprache), nach Belieben hinzufügbar.
+- **Lektionen** (eigener Tab): 25 Grammatik-Lektionen je Sprache (A1–B2) mit Erklärung und Übungen; abgeschlossen ab 80 %.
+  Inhalte in `js/lessons/<kurs>.json` (Format: [docs/lessons.md](docs/lessons.md), Prüfen: `node tools/check-lessons.mjs`).
   Quellen in `data/packs/<kurs>/`, Paketliste `data/packs/packs.json` → `node tools/build-packs.mjs`.
 
 ## Vokabeln

@@ -1,0 +1,334 @@
+[
+ {
+  "w": "Tem em outro tamanho?",
+  "en": "Do you have it in another size?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Tem em outro tamanho? Este ficou pequeno.",
+  "exEn": "Do you have it in another size? This one is too small."
+ },
+ {
+  "w": "Posso experimentar?",
+  "en": "Can I try it on?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Posso experimentar esta calça?",
+  "exEn": "Can I try these trousers on?"
+ },
+ {
+  "w": "Onde fica o provador?",
+  "en": "Where is the fitting room?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Desculpa, onde fica o provador?",
+  "exEn": "Sorry, where is the fitting room?"
+ },
+ {
+  "w": "Vou levar este.",
+  "en": "I'll take this one.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ótimo, vou levar este.",
+  "exEn": "Great, I'll take this one."
+ },
+ {
+  "w": "Só estou olhando, obrigado.",
+  "en": "I'm just looking, thanks.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Não precisa, obrigado. Só estou olhando.",
+  "exEn": "No need, thanks. I'm just looking."
+ },
+ {
+  "w": "Tem desconto à vista?",
+  "en": "Is there a discount for paying cash?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'À vista' also covers Pix or cash payment, often with a discount.",
+  "ex": "Tem desconto à vista ou no Pix?",
+  "exEn": "Is there a discount for cash or Pix?"
+ },
+ {
+  "w": "Pode parcelar em dez vezes?",
+  "en": "Can I pay in ten instalments?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Brazilians often split purchases into 'parcelas' on the card.",
+  "ex": "Pode parcelar em dez vezes sem juros?",
+  "exEn": "Can I pay in ten instalments with no interest?"
+ },
+ {
+  "w": "Tem nota fiscal?",
+  "en": "Can I get a receipt for tax?",
+  "pos": "phrase",
+  "lvl": "B2",
+  "note": "'Nota fiscal' is an official tax receipt, often needed for returns.",
+  "ex": "Pode emitir a nota fiscal, por favor?",
+  "exEn": "Can you issue the tax receipt, please?"
+ },
+ {
+  "w": "Você tem em estoque?",
+  "en": "Do you have it in stock?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Você tem em estoque o modelo azul?",
+  "exEn": "Do you have the blue model in stock?"
+ },
+ {
+  "w": "Isso está em promoção?",
+  "en": "Is this on offer?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Isso está em promoção ou é o preço normal?",
+  "exEn": "Is this on offer or is it the regular price?"
+ },
+ {
+  "w": "Está com defeito.",
+  "en": "It's faulty.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Comprei ontem, mas está com defeito.",
+  "exEn": "I bought it yesterday, but it's faulty."
+ },
+ {
+  "w": "Quero trocar esta camiseta.",
+  "en": "I want to exchange this T-shirt.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quero trocar esta camiseta por outra maior.",
+  "exEn": "I want to exchange this T-shirt for a bigger one."
+ },
+ {
+  "w": "Posso devolver?",
+  "en": "Can I return it?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Não gostei. Posso devolver?",
+  "exEn": "I didn't like it. Can I return it?"
+ },
+ {
+  "w": "Pode embrulhar para presente?",
+  "en": "Can you gift-wrap it?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Pode embrulhar para presente, por favor?",
+  "exEn": "Can you gift-wrap it, please?"
+ },
+ {
+  "w": "Precisa de sacola?",
+  "en": "Do you need a bag?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Plastic bags often cost extra in Brazilian shops.",
+  "ex": "Precisa de sacola? Custa um real.",
+  "exEn": "Do you need a bag? It costs one real."
+ },
+ {
+  "w": "Pode me dar o troco?",
+  "en": "Can I have my change?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode me dar o troco, por favor?",
+  "exEn": "Can I have my change, please?"
+ },
+ {
+  "w": "Está muito caro.",
+  "en": "It's too expensive.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Gostei, mas está muito caro.",
+  "exEn": "I like it, but it's too expensive."
+ },
+ {
+  "w": "Tem mais barato?",
+  "en": "Do you have something cheaper?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Tem mais barato? Só tenho cem reais.",
+  "exEn": "Do you have something cheaper? I only have a hundred reais."
+ },
+ {
+  "w": "Este é o último que tem?",
+  "en": "Is this the last one you have?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Este é o último que tem nesse tamanho?",
+  "exEn": "Is this the last one you have in this size?"
+ },
+ {
+  "w": "Qual é o seu tamanho?",
+  "en": "What size are you?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Qual é o seu tamanho? Tenho M e G.",
+  "exEn": "What size are you? I have M and L."
+ },
+ {
+  "w": "Qual é a política de troca?",
+  "en": "What's your exchange policy?",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Qual é a política de troca da loja?",
+  "exEn": "What's the shop's exchange policy?"
+ },
+ {
+  "w": "Não cabe em mim.",
+  "en": "It doesn't fit me.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal. You can also say 'Não serviu em mim'.",
+  "ex": "Esse vestido não cabe em mim.",
+  "exEn": "This dress doesn't fit me."
+ },
+ {
+  "w": "Ficou apertado.",
+  "en": "It's too tight.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "A calça ficou apertada na cintura.",
+  "exEn": "The trousers are too tight at the waist."
+ },
+ {
+  "w": "Ficou folgado.",
+  "en": "It's too loose.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "A jaqueta ficou folgada nos ombros.",
+  "exEn": "The jacket is too loose at the shoulders."
+ },
+ {
+  "w": "Isso é de marca?",
+  "en": "Is that a designer brand?",
+  "pos": "phrase",
+  "lvl": "B2",
+  "note": "'De marca' means branded, as opposed to a cheaper or generic item.",
+  "ex": "Esse tênis é de marca?",
+  "exEn": "Are those trainers a designer brand?"
+ },
+ {
+  "w": "Tem frete grátis?",
+  "en": "Is shipping free?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tem frete grátis para o Rio?",
+  "exEn": "Is shipping free to Rio?"
+ },
+ {
+  "w": "Quanto tempo leva a entrega?",
+  "en": "How long does delivery take?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quanto tempo leva a entrega para São Paulo?",
+  "exEn": "How long does delivery take to São Paulo?"
+ },
+ {
+  "w": "o frete",
+  "en": "shipping cost",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O frete custa quinze reais.",
+  "exEn": "The shipping costs fifteen reais."
+ },
+ {
+  "w": "a entrega",
+  "en": "delivery",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A entrega chega na quinta-feira.",
+  "exEn": "The delivery arrives on Thursday.",
+  "icon": "📦"
+ },
+ {
+  "w": "o estoque",
+  "en": "stock",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O estoque desse modelo acabou.",
+  "exEn": "This model is out of stock."
+ },
+ {
+  "w": "a parcela",
+  "en": "instalment",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A parcela do celular é de cem reais por mês.",
+  "exEn": "The phone instalment is a hundred reais a month."
+ },
+ {
+  "w": "É de boa qualidade.",
+  "en": "It's good quality.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "O tecido é fino, mas é de boa qualidade.",
+  "exEn": "The fabric is thin, but it's good quality."
+ },
+ {
+  "w": "Vou pensar.",
+  "en": "I'll think about it.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Obrigado, vou pensar e volto depois.",
+  "exEn": "Thanks, I'll think about it and come back later."
+ },
+ {
+  "w": "a etiqueta",
+  "en": "price tag",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A etiqueta diz quarenta reais.",
+  "exEn": "The price tag says forty reais."
+ },
+ {
+  "w": "Quanto fica no total?",
+  "en": "How much is it altogether?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quanto fica no total?",
+  "exEn": "How much is it altogether?"
+ },
+ {
+  "w": "Pode embalar, por favor?",
+  "en": "Could you wrap it, please?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Pode embalar, por favor? Vou dar de presente.",
+  "exEn": "Could you wrap it, please? I'm giving it as a gift."
+ },
+ {
+  "w": "Tem desconto para estudante?",
+  "en": "Is there a student discount?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tem desconto para estudante?",
+  "exEn": "Is there a student discount?"
+ },
+ {
+  "w": "Pode me mostrar outro modelo?",
+  "en": "Can you show me another model?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Pode me mostrar outro modelo, por favor?",
+  "exEn": "Can you show me another model, please?"
+ },
+ {
+  "w": "Tem outra cor?",
+  "en": "Do you have another colour?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Tem outra cor? Prefiro azul.",
+  "exEn": "Do you have another colour? I prefer blue."
+ },
+ {
+  "w": "Pode fazer um desconto para mim?",
+  "en": "Can you give me a discount?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Levo duas peças. Pode fazer um desconto para mim?",
+  "exEn": "I'll take two pieces. Can you give me a discount?"
+ }
+]

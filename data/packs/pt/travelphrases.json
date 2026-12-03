@@ -1,0 +1,325 @@
+[
+ {
+  "w": "Quanto custa a passagem para o Recife?",
+  "en": "How much is the ticket to Recife?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Quanto custa a passagem para o Recife?",
+  "exEn": "How much is the ticket to Recife?"
+ },
+ {
+  "w": "Eu queria um quarto para duas pessoas.",
+  "en": "I'd like a room for two people.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Boa noite! Eu queria um quarto para duas pessoas.",
+  "exEn": "Good evening! I'd like a room for two people."
+ },
+ {
+  "w": "Vocês têm quarto livre esta noite?",
+  "en": "Do you have a free room tonight?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vocês têm quarto livre esta noite?",
+  "exEn": "Do you have a free room tonight?"
+ },
+ {
+  "w": "Qual é a senha do Wi-Fi?",
+  "en": "What's the Wi-Fi password?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Qual é a senha do Wi-Fi?",
+  "exEn": "What's the Wi-Fi password?"
+ },
+ {
+  "w": "A que horas sai o próximo ônibus?",
+  "en": "What time does the next bus leave?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Com licença, a que horas sai o próximo ônibus?",
+  "exEn": "Excuse me, what time does the next bus leave?"
+ },
+ {
+  "w": "Pode me indicar o caminho para a praia?",
+  "en": "Can you point me the way to the beach?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode me indicar o caminho para a praia?",
+  "exEn": "Can you point me the way to the beach?"
+ },
+ {
+  "w": "Estou perdido.",
+  "en": "I'm lost.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Desculpa, estou perdido. Onde estou?",
+  "exEn": "Sorry, I'm lost. Where am I?"
+ },
+ {
+  "w": "Pode chamar um táxi, por favor?",
+  "en": "Can you call a taxi, please?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Pode chamar um táxi, por favor?",
+  "exEn": "Can you call a taxi, please?"
+ },
+ {
+  "w": "Pode parar aqui, por favor.",
+  "en": "Can you stop here, please?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Pode parar aqui, por favor. Obrigado.",
+  "exEn": "Can you stop here, please? Thanks."
+ },
+ {
+  "w": "Quanto fica a corrida?",
+  "en": "How much is the fare?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Corrida' is a taxi ride in Brazil.",
+  "ex": "Quanto fica a corrida até o aeroporto?",
+  "exEn": "How much is the fare to the airport?"
+ },
+ {
+  "w": "Quero fazer o check-in.",
+  "en": "I'd like to check in.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Bom dia! Quero fazer o check-in.",
+  "exEn": "Good morning! I'd like to check in."
+ },
+ {
+  "w": "Preciso de um lugar na janela.",
+  "en": "I need a window seat.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Preciso de um lugar na janela, se possível.",
+  "exEn": "I need a window seat, if possible."
+ },
+ {
+  "w": "Eu perdi o voo.",
+  "en": "I missed my flight.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Cheguei tarde e perdi o voo.",
+  "exEn": "I arrived late and missed my flight."
+ },
+ {
+  "w": "Meu voo foi cancelado.",
+  "en": "My flight was cancelled.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Meu voo foi cancelado. O que eu faço agora?",
+  "exEn": "My flight was cancelled. What do I do now?"
+ },
+ {
+  "w": "Onde fica o portão de embarque?",
+  "en": "Where is the boarding gate?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Onde fica o portão de embarque do voo 302?",
+  "exEn": "Where is the boarding gate for flight 302?"
+ },
+ {
+  "w": "Pode me dar um mapa da cidade?",
+  "en": "Can you give me a city map?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode me dar um mapa da cidade, por favor?",
+  "exEn": "Can you give me a city map, please?"
+ },
+ {
+  "w": "Tem alguma coisa para fazer aqui perto?",
+  "en": "Is there anything to do nearby?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tem alguma coisa para fazer aqui perto?",
+  "exEn": "Is there anything to do nearby?"
+ },
+ {
+  "w": "Aceitam cartão de crédito?",
+  "en": "Do you accept credit cards?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Aceitam cartão de crédito?",
+  "exEn": "Do you accept credit cards?"
+ },
+ {
+  "w": "Eu gostaria de alugar um carro.",
+  "en": "I'd like to rent a car.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Eu gostaria de alugar um carro por três dias.",
+  "exEn": "I'd like to rent a car for three days."
+ },
+ {
+  "w": "A diária inclui café da manhã?",
+  "en": "Does the daily rate include breakfast?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "A diária inclui café da manhã?",
+  "exEn": "Does the daily rate include breakfast?"
+ },
+ {
+  "w": "Pode guardar minha mala até a noite?",
+  "en": "Can you keep my bag until tonight?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Pode guardar minha mala até a noite? Volto às oito.",
+  "exEn": "Can you keep my bag until tonight? I'll be back at eight."
+ },
+ {
+  "w": "A que horas começa o café da manhã?",
+  "en": "What time does breakfast start?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "A que horas começa o café da manhã?",
+  "exEn": "What time does breakfast start?"
+ },
+ {
+  "w": "A que horas fecha o museu?",
+  "en": "What time does the museum close?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "A que horas fecha o museu hoje?",
+  "exEn": "What time does the museum close today?"
+ },
+ {
+  "w": "Tem entrada grátis?",
+  "en": "Is entry free?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Tem entrada grátis aos domingos?",
+  "exEn": "Is entry free on Sundays?"
+ },
+ {
+  "w": "Quanto custa o ingresso?",
+  "en": "How much is the ticket?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quanto custa o ingresso para o show?",
+  "exEn": "How much is the ticket for the show?"
+ },
+ {
+  "w": "Eu quero fazer um passeio de barco.",
+  "en": "I want to go on a boat trip.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Eu quero fazer um passeio de barco pela baía.",
+  "exEn": "I want to go on a boat trip around the bay."
+ },
+ {
+  "w": "Este lugar é seguro para caminhar?",
+  "en": "Is it safe to walk around here?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Este lugar é seguro para caminhar à noite?",
+  "exEn": "Is it safe to walk around here at night?"
+ },
+ {
+  "w": "Pode tirar uma foto da gente?",
+  "en": "Can you take a photo of us?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pode tirar uma foto da gente, por favor?",
+  "exEn": "Can you take a photo of us, please?"
+ },
+ {
+  "w": "Onde fica o banheiro mais próximo?",
+  "en": "Where is the nearest toilet?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Desculpa, onde fica o banheiro mais próximo?",
+  "exEn": "Sorry, where is the nearest toilet?"
+ },
+ {
+  "w": "Eu não entendi. Pode repetir?",
+  "en": "I didn't understand. Can you repeat that?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Eu não entendi. Pode repetir, por favor?",
+  "exEn": "I didn't understand. Can you repeat that, please?"
+ },
+ {
+  "w": "Você fala inglês?",
+  "en": "Do you speak English?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Desculpa, você fala inglês?",
+  "exEn": "Sorry, do you speak English?"
+ },
+ {
+  "w": "Mais devagar, por favor.",
+  "en": "Slower, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Mais devagar, por favor. Estou aprendendo português.",
+  "exEn": "Slower, please. I'm learning Portuguese."
+ },
+ {
+  "w": "Eu quero trocar dinheiro.",
+  "en": "I'd like to exchange money.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Eu quero trocar dinheiro. Qual é a taxa de hoje?",
+  "exEn": "I'd like to exchange money. What's today's rate?"
+ },
+ {
+  "w": "Você sabe onde tem uma farmácia aberta?",
+  "en": "Do you know where there's an open pharmacy?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Você sabe onde tem uma farmácia aberta agora?",
+  "exEn": "Do you know where there's an open pharmacy right now?"
+ },
+ {
+  "w": "Qual é o melhor jeito de chegar à praia?",
+  "en": "What's the best way to get to the beach?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Qual é o melhor jeito de chegar à praia?",
+  "exEn": "What's the best way to get to the beach?"
+ },
+ {
+  "w": "O ônibus demora muito?",
+  "en": "Does the bus take long?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "O ônibus demora muito até o centro?",
+  "exEn": "Does the bus take long to the city centre?"
+ },
+ {
+  "w": "Minha mala está pesada demais.",
+  "en": "My suitcase is too heavy.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Minha mala está pesada demais para carregar.",
+  "exEn": "My suitcase is too heavy to carry."
+ },
+ {
+  "w": "o pedágio",
+  "en": "toll",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Tem pedágio nessa estrada?",
+  "exEn": "Is there a toll on this road?",
+  "icon": "🛣️"
+ },
+ {
+  "w": "Este ônibus vai para o centro?",
+  "en": "Does this bus go to the city centre?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Desculpa, este ônibus vai para o centro?",
+  "exEn": "Sorry, does this bus go to the city centre?"
+ },
+ {
+  "w": "Quero ir para este endereço.",
+  "en": "I want to go to this address.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Motorista, quero ir para este endereço.",
+  "exEn": "Driver, I want to go to this address."
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "w": "Posso provarlo?",
+  "en": "Can I try it on?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Posso provarlo? Dov'è il camerino?",
+  "exEn": "Can I try it on? Where is the fitting room?"
+ },
+ {
+  "w": "Dov'è il camerino?",
+  "en": "Where is the fitting room?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Scusi, dov'è il camerino?",
+  "exEn": "Excuse me, where is the fitting room?"
+ },
+ {
+  "w": "Ce l'avete in una taglia più grande?",
+  "en": "Do you have it in a larger size?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ce l'avete in una taglia più grande?",
+  "exEn": "Do you have it in a larger size?"
+ },
+ {
+  "w": "Ce l'avete in un altro colore?",
+  "en": "Do you have it in another colour?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ce l'avete in un altro colore, magari blu?",
+  "exEn": "Do you have it in another colour, maybe blue?"
+ },
+ {
+  "w": "È troppo caro.",
+  "en": "It's too expensive.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Mi dispiace, è troppo caro per me.",
+  "exEn": "I'm sorry, it's too expensive for me."
+ },
+ {
+  "w": "Fa uno sconto?",
+  "en": "Will you give a discount?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Fa uno sconto se pago in contanti?",
+  "exEn": "Will you give a discount if I pay cash?"
+ },
+ {
+  "w": "Pago in contanti.",
+  "en": "I'll pay cash.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Pago in contanti, grazie.",
+  "exEn": "I'll pay cash, thanks."
+ },
+ {
+  "w": "Accettate le carte di credito?",
+  "en": "Do you accept credit cards?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, accettate le carte di credito?",
+  "exEn": "Excuse me, do you accept credit cards?"
+ },
+ {
+  "w": "Mi fa lo scontrino?",
+  "en": "Can I have the receipt?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi fa lo scontrino, per favore?",
+  "exEn": "Can I have the receipt, please?"
+ },
+ {
+  "w": "Posso restituirlo?",
+  "en": "Can I return it?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Se non va bene, posso restituirlo?",
+  "exEn": "If it doesn't fit, can I return it?"
+ },
+ {
+  "w": "Sto solo guardando, grazie.",
+  "en": "I'm just looking, thanks.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "No, grazie, sto solo guardando.",
+  "exEn": "No, thanks, I'm just looking."
+ },
+ {
+  "w": "Quanto costa al chilo?",
+  "en": "How much is it per kilo?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quanto costano le mele al chilo?",
+  "exEn": "How much are the apples per kilo?"
+ },
+ {
+  "w": "È in saldo?",
+  "en": "Is it on sale?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Questa borsa è in saldo?",
+  "exEn": "Is this bag on sale?"
+ },
+ {
+  "w": "Mi può fare un pacchetto regalo?",
+  "en": "Can you gift-wrap it?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi può fare un pacchetto regalo, per favore?",
+  "exEn": "Can you gift-wrap it, please?"
+ },
+ {
+  "w": "Ha una borsa più grande?",
+  "en": "Do you have a bigger bag?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, ha una borsa più grande?",
+  "exEn": "Excuse me, do you have a bigger bag?"
+ },
+ {
+  "w": "Il resto, per favore.",
+  "en": "My change, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Ecco venti euro. Il resto, per favore.",
+  "exEn": "Here's twenty euros. My change, please."
+ },
+ {
+  "w": "Mi dispiace, è finito.",
+  "en": "Sorry, it's sold out.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi dispiace, la taglia quaranta è finita.",
+  "exEn": "I'm sorry, size forty is sold out."
+ },
+ {
+  "w": "Torno più tardi.",
+  "en": "I'll come back later.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Adesso non lo compro: torno più tardi.",
+  "exEn": "I won't buy it now: I'll come back later."
+ },
+ {
+  "w": "Vorrei un chilo di pere.",
+  "en": "I'd like a kilo of pears.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vorrei un chilo di pere, per favore.",
+  "exEn": "I'd like a kilo of pears, please."
+ },
+ {
+  "w": "Basta così, grazie.",
+  "en": "That's all, thanks.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Per oggi basta così, grazie.",
+  "exEn": "That's all for today, thanks."
+ },
+ {
+  "w": "Lo prendo.",
+  "en": "I'll take it.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Va bene, lo prendo.",
+  "exEn": "Alright, I'll take it."
+ },
+ {
+  "w": "Mi sta bene?",
+  "en": "Does it suit me?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Questo maglione mi sta bene?",
+  "exEn": "Does this jumper suit me?"
+ },
+ {
+  "w": "Mi va stretto.",
+  "en": "It's too tight on me.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Questa maglia mi va stretta.",
+  "exEn": "This top is too tight on me."
+ },
+ {
+  "w": "Mi va largo.",
+  "en": "It's too loose on me.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "I pantaloni mi vanno larghi.",
+  "exEn": "The trousers are too loose on me."
+ },
+ {
+  "w": "Ha una taglia più piccola?",
+  "en": "Do you have a smaller size?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, ha una taglia più piccola?",
+  "exEn": "Excuse me, do you have a smaller size?"
+ },
+ {
+  "w": "Posso pagare con il bancomat?",
+  "en": "Can I pay by debit card?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Posso pagare con il bancomat?",
+  "exEn": "Can I pay by debit card?"
+ },
+ {
+  "w": "Vorrei un sacchetto, per favore.",
+  "en": "A bag, please.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Vuole un sacchetto? Costa dieci centesimi.",
+  "exEn": "Do you want a bag? It costs ten cents."
+ },
+ {
+  "w": "Il prezzo è sull'etichetta.",
+  "en": "The price is on the label.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Il prezzo è scritto sull'etichetta.",
+  "exEn": "The price is written on the label."
+ },
+ {
+  "w": "Vorrei cambiare questa maglietta.",
+  "en": "I'd like to exchange this T-shirt.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vorrei cambiare questa maglietta con una taglia più piccola.",
+  "exEn": "I'd like to exchange this T-shirt for a smaller size."
+ },
+ {
+  "w": "Mi può consigliare qualcosa?",
+  "en": "Can you recommend something?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Cerco un regalo: mi può consigliare qualcosa?",
+  "exEn": "I'm looking for a gift: can you recommend something?"
+ },
+ {
+  "w": "Non ho spiccioli.",
+  "en": "I don't have any small change.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi dispiace, non ho spiccioli.",
+  "exEn": "I'm sorry, I don't have any small change."
+ },
+ {
+  "w": "la commessa",
+  "en": "shop assistant",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "A1",
+  "ex": "La commessa è molto gentile.",
+  "exEn": "The shop assistant is very friendly."
+ },
+ {
+  "w": "un paio di scarpe",
+  "en": "a pair of shoes",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "A1",
+  "ex": "Cerco un paio di scarpe nere.",
+  "exEn": "I'm looking for a pair of black shoes."
+ },
+ {
+  "w": "Cerco un regalo per mia madre.",
+  "en": "I'm looking for a gift for my mother.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Cerco un regalo per mia madre.",
+  "exEn": "I'm looking for a gift for my mother."
+ },
+ {
+  "w": "Lo cambio con un altro modello.",
+  "en": "I'll swap it for another model.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Se è difettoso, lo cambio con un altro modello.",
+  "exEn": "If it's faulty, I'll swap it for another model."
+ },
+ {
+  "w": "Sono in saldo fino a domenica.",
+  "en": "They're on sale until Sunday.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "I saldi sono in corso fino a domenica.",
+  "exEn": "The sales are on until Sunday."
+ },
+ {
+  "w": "Vorrei restituire questo.",
+  "en": "I'd like to return this.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusi, vorrei restituire questo.",
+  "exEn": "Excuse me, I'd like to return this."
+ },
+ {
+  "w": "Quanto mi fa in tutto?",
+  "en": "How much is it all together?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quanto mi fa in tutto, per favore?",
+  "exEn": "How much is it all together, please?"
+ },
+ {
+  "w": "Vorrei comprare un regalo.",
+  "en": "I'd like to buy a present.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vorrei comprare un regalo per il compleanno di Anna.",
+  "exEn": "I'd like to buy a present for Anna's birthday."
+ },
+ {
+  "w": "Ha un'altra qualità?",
+  "en": "Do you have another quality?",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "È un po' caro: ha un'altra qualità?",
+  "exEn": "It's a bit expensive: do you have another quality?"
+ }
+]

@@ -1,0 +1,363 @@
+[
+ {
+  "w": "Beleza?",
+  "en": "All good? / Cool?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "Very informal, used everywhere in Brazil as a greeting and as 'OK'.",
+  "ex": "Beleza? Te vejo amanhã.",
+  "exEn": "All good? See you tomorrow.",
+  "icon": "😎"
+ },
+ {
+  "w": "Valeu!",
+  "en": "Thanks!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "Informal for 'obrigado'.",
+  "ex": "Valeu pela carona!",
+  "exEn": "Thanks for the lift!"
+ },
+ {
+  "w": "Tudo joia?",
+  "en": "All cool?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "Informal, friendly greeting. Common in Rio.",
+  "ex": "Oi, tudo joia?",
+  "exEn": "Hi, all cool?"
+ },
+ {
+  "w": "Legal!",
+  "en": "Cool! / Nice!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "Informal. Used all over Brazil.",
+  "ex": "Vamos ao show amanhã? Legal!",
+  "exEn": "Shall we go to the gig tomorrow? Cool!"
+ },
+ {
+  "w": "Massa!",
+  "en": "Cool! / Awesome!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal, mostly in São Paulo and the South.",
+  "ex": "Ganhamos o jogo! Massa!",
+  "exEn": "We won the game! Awesome!"
+ },
+ {
+  "w": "Show!",
+  "en": "Great! / Sounds good!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal. Used to agree to a plan.",
+  "ex": "Te encontro às sete? Show!",
+  "exEn": "I'll meet you at seven? Sounds good!"
+ },
+ {
+  "w": "Cara, que legal!",
+  "en": "Dude, that's cool!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "'Cara' (lit. face) is informal for 'mate' or 'dude'. Used across Brazil.",
+  "ex": "Cara, que legal o seu carro novo!",
+  "exEn": "Dude, your new car is cool!"
+ },
+ {
+  "w": "Mano, você viu isso?",
+  "en": "Mate, did you see that?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "'Mano' is very informal, common in Rio and São Paulo. Don't use with strangers.",
+  "ex": "Mano, você viu isso? Que loucura!",
+  "exEn": "Mate, did you see that? What madness!"
+ },
+ {
+  "w": "Tá bom pra você?",
+  "en": "Does that work for you?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "'Tá' is the informal 'está'.",
+  "ex": "Eu te pego às oito. Tá bom pra você?",
+  "exEn": "I'll pick you up at eight. Does that work for you?"
+ },
+ {
+  "w": "Dá um pulo lá em casa.",
+  "en": "Pop round to my place.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Dar um pulo' is informal for dropping by for a short visit.",
+  "ex": "Dá um pulo lá em casa depois do almoço.",
+  "exEn": "Pop round to my place after lunch."
+ },
+ {
+  "w": "Pô!",
+  "en": "Damn! / Oh no!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal exclamation of annoyance or surprise.",
+  "ex": "Pô, perdi o ônibus de novo!",
+  "exEn": "Damn, I missed the bus again!"
+ },
+ {
+  "w": "Nossa!",
+  "en": "Wow! / Oh my!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "note": "Very common, neutral to informal exclamation of surprise.",
+  "ex": "Nossa, que calor!",
+  "exEn": "Wow, what heat!"
+ },
+ {
+  "w": "Que bagulho é esse?",
+  "en": "What on earth is that thing?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Bagulho' is slang for a thing or a junk object. Informal.",
+  "ex": "Que bagulho é esse na sua mão?",
+  "exEn": "What on earth is that thing in your hand?"
+ },
+ {
+  "w": "Tô morrendo de fome.",
+  "en": "I'm starving.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "'Tô' is informal for 'estou'.",
+  "ex": "Vamos almoçar? Tô morrendo de fome.",
+  "exEn": "Shall we have lunch? I'm starving."
+ },
+ {
+  "w": "Cansei!",
+  "en": "I'm done with it!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. Used when you've had enough of something.",
+  "ex": "Cansei desse trânsito todo!",
+  "exEn": "I'm done with all this traffic!"
+ },
+ {
+  "w": "Que cara de pau!",
+  "en": "What nerve!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Cara de pau' means shameless. Informal and a bit judgemental.",
+  "ex": "Ele furou a fila e ainda reclamou. Que cara de pau!",
+  "exEn": "He jumped the queue and then complained. What nerve!"
+ },
+ {
+  "w": "Ele é um cara gente boa.",
+  "en": "He's a really nice guy.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Gente boa' is informal for a good, kind person.",
+  "ex": "O meu vizinho é um cara gente boa.",
+  "exEn": "My neighbour is a really nice guy."
+ },
+ {
+  "w": "Tá doido?",
+  "en": "Are you crazy?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. Can also be affectionate among friends.",
+  "ex": "Você vai pular de paraquedas? Tá doido?",
+  "exEn": "You're going to skydive? Are you crazy?"
+ },
+ {
+  "w": "Tô nem aí.",
+  "en": "I couldn't care less.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Very informal. 'Nem aí' means 'don't care at all'.",
+  "ex": "Ele falou mal de mim, mas tô nem aí.",
+  "exEn": "He said bad things about me, but I couldn't care less."
+ },
+ {
+  "w": "Dei uma mancada.",
+  "en": "I messed up.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "'Mancada' is informal for a blunder.",
+  "ex": "Dei uma mancada e esqueci o nome dela.",
+  "exEn": "I messed up and forgot her name."
+ },
+ {
+  "w": "Vou ficar de boa.",
+  "en": "I'm going to chill out.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. 'Ficar de boa' means to relax.",
+  "ex": "Hoje vou ficar de boa em casa.",
+  "exEn": "Today I'm just going to chill at home."
+ },
+ {
+  "w": "Relaxa!",
+  "en": "Chill! / Relax!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal. Short for 'relaxa' (relax).",
+  "ex": "Relaxa, a gente chega a tempo.",
+  "exEn": "Chill, we'll get there on time."
+ },
+ {
+  "w": "Foi mal.",
+  "en": "Sorry, my bad.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal apology, less formal than 'desculpa'.",
+  "ex": "Foi mal, eu cheguei atrasado.",
+  "exEn": "Sorry, I arrived late."
+ },
+ {
+  "w": "Tô ferrado.",
+  "en": "I'm screwed.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal and a bit vulgar. Used among friends.",
+  "ex": "Esqueci a prova em casa. Tô ferrado!",
+  "exEn": "I left the exam at home. I'm screwed!"
+ },
+ {
+  "w": "Que chato!",
+  "en": "How annoying!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Neutral to informal. 'Chato' means annoying or boring.",
+  "ex": "Que chato, a chuva estragou o passeio.",
+  "exEn": "How annoying, the rain spoiled the trip."
+ },
+ {
+  "w": "Bora?",
+  "en": "Shall we go?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal for 'vamos' (let's go). Very common.",
+  "ex": "Bora? O filme começa às oito.",
+  "exEn": "Shall we go? The film starts at eight."
+ },
+ {
+  "w": "Bora lá!",
+  "en": "Let's go!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal. Enthusiastic.",
+  "ex": "Vamos à praia? Bora lá!",
+  "exEn": "Shall we go to the beach? Let's go!"
+ },
+ {
+  "w": "Tá de brincadeira?",
+  "en": "You're kidding?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. Used when you don't believe something.",
+  "ex": "Cancelaram o show? Tá de brincadeira?",
+  "exEn": "They cancelled the gig? You're kidding?"
+ },
+ {
+  "w": "Pode crer!",
+  "en": "Totally! / You bet!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal, emphatic agreement. Common in Rio and the Northeast.",
+  "ex": "Você vem na festa? Pode crer!",
+  "exEn": "You're coming to the party? You bet!"
+ },
+ {
+  "w": "Tranquilo!",
+  "en": "No problem!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal. Also means 'calm'.",
+  "ex": "Você pode me ajudar amanhã? Tranquilo!",
+  "exEn": "Can you help me tomorrow? No problem!"
+ },
+ {
+  "w": "Falou!",
+  "en": "See you! / Cheers!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal goodbye or agreement.",
+  "ex": "Tudo certo, então. Falou!",
+  "exEn": "Alright then. See you!"
+ },
+ {
+  "w": "Fala aí!",
+  "en": "What's up?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "note": "Informal greeting, like 'hey' or 'what's up'.",
+  "ex": "Fala aí, cara! Tudo bem?",
+  "exEn": "What's up, mate! All good?"
+ },
+ {
+  "w": "Qual é a parada?",
+  "en": "What's the story? / What's going on?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Very informal. 'Parada' is slang for thing or situation.",
+  "ex": "Qual é a parada? Você está diferente hoje.",
+  "exEn": "What's going on? You're different today."
+ },
+ {
+  "w": "Deu ruim.",
+  "en": "It went wrong.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. 'Deu ruim' means something went badly.",
+  "ex": "O evento estava ótimo, mas a chuva deu ruim.",
+  "exEn": "The event was great, but the rain ruined it."
+ },
+ {
+  "w": "Fiquei de cara.",
+  "en": "I was stunned.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "note": "Informal. 'Ficar de cara' means to be surprised or shocked.",
+  "ex": "Fiquei de cara quando vi o preço.",
+  "exEn": "I was stunned when I saw the price."
+ },
+ {
+  "w": "Ele é mó gato.",
+  "en": "He's really hot.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Very informal. 'Mó' is slang for 'muito' and 'gato' means good-looking.",
+  "ex": "Esse ator é mó gato!",
+  "exEn": "That actor is really hot!"
+ },
+ {
+  "w": "É uma roubada.",
+  "en": "It's a bad deal / a bad idea.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. 'Roubada' means a bad or costly situation.",
+  "ex": "Esse hotel é caro e sujo. É uma roubada.",
+  "exEn": "That hotel is expensive and dirty. It's a bad deal."
+ },
+ {
+  "w": "Tô na correria.",
+  "en": "I'm rushed off my feet.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "Informal. 'Correria' means a hectic rush.",
+  "ex": "Não consigo ligar, tô na correria hoje.",
+  "exEn": "I can't call, I'm rushed off my feet today."
+ },
+ {
+  "w": "Pega leve!",
+  "en": "Take it easy!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Pega leve, eu ainda estou aprendendo.",
+  "exEn": "Take it easy, I'm still learning.",
+  "note": "Informal. Can mean \"don't be too hard on me\"."
+ },
+ {
+  "w": "Tipo assim...",
+  "en": "Like... / sort of...",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Tipo assim, eu não gostei muito.",
+  "exEn": "Like, I didn't really like it.",
+  "note": "Very common filler, like \"like\" in English."
+ }
+]

@@ -1,0 +1,363 @@
+[
+ {
+  "w": "In bocca al lupo!",
+  "en": "Good luck!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Domani hai l'esame? In bocca al lupo!",
+  "exEn": "You have an exam tomorrow? Good luck!",
+  "note": "Literally 'into the wolf's mouth!'. The usual reply is 'Crepi il lupo!' ('may the wolf die')."
+ },
+ {
+  "w": "Non vedo l'ora.",
+  "en": "I can't wait.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il weekend è finalmente qui: non vedo l'ora!",
+  "exEn": "The weekend is finally here: I can't wait!",
+  "note": "Literally 'I don't see the hour'. Used for looking forward to something."
+ },
+ {
+  "w": "Costare un occhio della testa",
+  "en": "to cost an arm and a leg",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quel ristorante costa un occhio della testa.",
+  "exEn": "That restaurant costs an arm and a leg.",
+  "note": "Literally 'to cost an eye from the head'."
+ },
+ {
+  "w": "Essere al verde",
+  "en": "to be broke",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non posso uscire: sono al verde fino a venerdì.",
+  "exEn": "I can't go out: I'm broke until Friday.",
+  "note": "Literally 'to be at the green'. Informal."
+ },
+ {
+  "w": "Avere le mani in pasta",
+  "en": "to have a hand in something",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ha le mani in pasta in tutti i progetti.",
+  "exEn": "He has a hand in every project.",
+  "note": "Literally 'to have one's hands in the dough'."
+ },
+ {
+  "w": "Avere la testa tra le nuvole",
+  "en": "to have one's head in the clouds",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusa, avevo la testa tra le nuvole.",
+  "exEn": "Sorry, I was miles away.",
+  "note": "Literally 'to have one's head among the clouds'."
+ },
+ {
+  "w": "Non sta né in cielo né in terra",
+  "en": "it makes no sense at all",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "La tua storia non sta né in cielo né in terra.",
+  "exEn": "Your story makes no sense at all.",
+  "note": "Literally 'it is neither in heaven nor on earth'."
+ },
+ {
+  "w": "Piove sul bagnato",
+  "en": "when it rains, it pours",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ho perso il lavoro e poi anche l'auto: piove sul bagnato!",
+  "exEn": "I lost my job and then my car too: when it rains, it pours!",
+  "note": "Literally 'it rains on the wet'."
+ },
+ {
+  "w": "Essere un pezzo di pane",
+  "en": "to be a sweetheart",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mia nonna è un pezzo di pane.",
+  "exEn": "My grandmother is a sweetheart.",
+  "note": "Literally 'to be a piece of bread'."
+ },
+ {
+  "w": "Avere una fame da lupi",
+  "en": "to be starving",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ho una fame da lupi! Andiamo a mangiare?",
+  "exEn": "I'm starving! Shall we go and eat?",
+  "note": "Literally 'to have a wolf's hunger'."
+ },
+ {
+  "w": "Salvare capra e cavoli",
+  "en": "to keep everyone happy",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Con questa soluzione salviamo capra e cavoli.",
+  "exEn": "With this solution we keep everyone happy.",
+  "note": "Literally 'to save the goat and the cabbages'."
+ },
+ {
+  "w": "Tagliare la corda",
+  "en": "to take off, to make a run for it",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Appena ha visto la polizia, ha tagliato la corda.",
+  "exEn": "As soon as he saw the police, he took off.",
+  "note": "Literally 'to cut the rope'."
+ },
+ {
+  "w": "Fare il passo più lungo della gamba",
+  "en": "to bite off more than one can chew",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Con tutti questi impegni hai fatto il passo più lungo della gamba.",
+  "exEn": "With all these commitments you've bitten off more than you can chew.",
+  "note": "Literally 'to take a step longer than your leg'."
+ },
+ {
+  "w": "Essere al settimo cielo",
+  "en": "to be over the moon",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quando ha saputo di aver vinto, era al settimo cielo.",
+  "exEn": "When she found out she had won, she was over the moon.",
+  "note": "Literally 'to be in the seventh heaven'."
+ },
+ {
+  "w": "Non avere peli sulla lingua",
+  "en": "to not mince words",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il direttore non ha peli sulla lingua.",
+  "exEn": "The boss doesn't mince words.",
+  "note": "Literally 'to have no hair on the tongue'."
+ },
+ {
+  "w": "Mettere il carro davanti ai buoi",
+  "en": "to put the cart before the horse",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Hai firmato il contratto prima di leggerlo: hai messo il carro davanti ai buoi!",
+  "exEn": "You signed the contract before reading it: you put the cart before the horse!",
+  "note": "Literally 'to put the cart in front of the oxen'."
+ },
+ {
+  "w": "Acqua in bocca!",
+  "en": "Mum's the word!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non dire niente a nessuno: acqua in bocca!",
+  "exEn": "Don't tell anyone: mum's the word!",
+  "note": "Literally 'water in the mouth!'."
+ },
+ {
+  "w": "Fare orecchie da mercante",
+  "en": "to turn a deaf ear",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ho chiesto aiuto, ma lui ha fatto orecchie da mercante.",
+  "exEn": "I asked for help, but he turned a deaf ear.",
+  "note": "Literally 'to make merchant's ears'."
+ },
+ {
+  "w": "Avere la coda di paglia",
+  "en": "to have a guilty conscience",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Si arrabbia sempre quando parliamo di soldi: ha la coda di paglia.",
+  "exEn": "He always gets angry when we talk about money: he has a guilty conscience.",
+  "note": "Literally 'to have a straw tail'."
+ },
+ {
+  "w": "Chi dorme non piglia pesci",
+  "en": "the early bird catches the worm",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Alzati presto: chi dorme non piglia pesci!",
+  "exEn": "Get up early: the early bird catches the worm!",
+  "note": "Literally 'who sleeps doesn't catch fish'."
+ },
+ {
+  "w": "Prendere due piccioni con una fava",
+  "en": "to kill two birds with one stone",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Facendo la spesa in centro prendo due piccioni con una fava.",
+  "exEn": "By shopping downtown I'll kill two birds with one stone.",
+  "note": "Literally 'to take two pigeons with one bean'."
+ },
+ {
+  "w": "Andare a gonfie vele",
+  "en": "to go swimmingly",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il progetto va a gonfie vele.",
+  "exEn": "The project is going swimmingly.",
+  "note": "Literally 'to go with swollen sails'."
+ },
+ {
+  "w": "Non ci piove",
+  "en": "there's no doubt about it",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Lui è il migliore, non ci piove.",
+  "exEn": "He's the best, no doubt about it.",
+  "note": "Literally 'it doesn't rain here'."
+ },
+ {
+  "w": "Tutto fa brodo",
+  "en": "every little bit helps",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Anche un piccolo aiuto va bene: tutto fa brodo.",
+  "exEn": "Even a small help is fine: every little bit helps.",
+  "note": "Literally 'everything makes broth'."
+ },
+ {
+  "w": "Cascare dalle nuvole",
+  "en": "to be flabbergasted",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Quando ho sentito la notizia sono cascato dalle nuvole.",
+  "exEn": "When I heard the news I was flabbergasted.",
+  "note": "Literally 'to fall from the clouds'."
+ },
+ {
+  "w": "Essere una spina nel fianco",
+  "en": "to be a thorn in one's side",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Quel collega è una spina nel fianco.",
+  "exEn": "That colleague is a thorn in my side.",
+  "note": "Literally 'a thorn in the flank'."
+ },
+ {
+  "w": "Tenere il piede in due scarpe",
+  "en": "to play both sides",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Non puoi tenere il piede in due scarpe: scegli!",
+  "exEn": "You can't play both sides: choose!",
+  "note": "Literally 'to keep one foot in two shoes'."
+ },
+ {
+  "w": "Fare una figuraccia",
+  "en": "to make a fool of oneself",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho sbagliato la parola davanti a tutti: che figuraccia!",
+  "exEn": "I got the word wrong in front of everyone: what an embarrassment!",
+  "note": "Literally 'to make an ugly figure'."
+ },
+ {
+  "w": "Avere un diavolo per capello",
+  "en": "to be in a foul mood",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Oggi è di pessimo umore, ha un diavolo per capello.",
+  "exEn": "She's in a foul mood today.",
+  "note": "Literally 'to have a devil for a hair'."
+ },
+ {
+  "w": "Non è tutto oro quel che luccica",
+  "en": "all that glitters is not gold",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il lavoro sembra perfetto, ma non è tutto oro quel che luccica.",
+  "exEn": "The job seems perfect, but all that glitters is not gold.",
+  "note": "Proverb."
+ },
+ {
+  "w": "Dare buca a qualcuno",
+  "en": "to stand someone up",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi ha dato buca di nuovo!",
+  "exEn": "He stood me up again!",
+  "note": "Literally 'to give someone a hole'. Informal."
+ },
+ {
+  "w": "Alzare il gomito",
+  "en": "to drink a lot",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Alla festa hanno alzato un po' troppo il gomito.",
+  "exEn": "At the party they drank rather a lot.",
+  "note": "Literally 'to raise the elbow'."
+ },
+ {
+  "w": "Essere in alto mare",
+  "en": "to be nowhere near a solution",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Sulle trattative siamo ancora in alto mare.",
+  "exEn": "On the negotiations we're still nowhere near a deal.",
+  "note": "Literally 'to be on the high seas'."
+ },
+ {
+  "w": "Essere di manica larga",
+  "en": "to be lenient",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il professore è di manica larga con i ritardi.",
+  "exEn": "The teacher is lenient about late arrivals.",
+  "note": "Literally 'to have wide sleeves'."
+ },
+ {
+  "w": "Un uccellino mi ha detto",
+  "en": "a little bird told me",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Un uccellino mi ha detto che ti sposi!",
+  "exEn": "A little bird told me you're getting married!",
+  "note": "Literally 'a little bird told me'."
+ },
+ {
+  "w": "Avere la faccia di bronzo",
+  "en": "to have a lot of nerve",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ha la faccia di bronzo: ha chiesto altri soldi.",
+  "exEn": "He has a lot of nerve: he asked for more money.",
+  "note": "Literally 'to have a bronze face'."
+ },
+ {
+  "w": "la figuraccia",
+  "en": "embarrassing blunder",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Ho dimenticato il suo nome: che figuraccia!",
+  "exEn": "I forgot his name: what an embarrassment!",
+  "note": "Augmentative of 'la figura' (figure, impression)."
+ },
+ {
+  "w": "Mettere la testa a posto",
+  "en": "to settle down",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dopo i vent'anni ha messo la testa a posto.",
+  "exEn": "After twenty he settled down.",
+  "note": "Literally 'to put the head in order'."
+ },
+ {
+  "w": "Stare con il fiato sospeso",
+  "en": "to hold one's breath (in suspense)",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il finale del film mi ha tenuto con il fiato sospeso.",
+  "exEn": "The film's ending had me on the edge of my seat.",
+  "note": "Literally 'to stay with the breath suspended'."
+ },
+ {
+  "w": "Non chiudere occhio",
+  "en": "to not sleep a wink",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ieri notte non ho chiuso occhio.",
+  "exEn": "Last night I didn't sleep a wink.",
+  "note": "Literally 'to not close an eye'."
+ }
+]

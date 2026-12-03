@@ -1,0 +1,4829 @@
+{
+ "lessons": [
+  {
+   "id": "articles",
+   "icon": "📖",
+   "level": "A1",
+   "title": {
+    "en": "Definite and indefinite articles"
+   },
+   "intro": {
+    "en": "<p>French nouns are masculine or feminine, and the article agrees with them.</p><table><tr><th></th><th>masc.</th><th>fem.</th><th>plural</th></tr><tr><td>the</td><td>le (l')</td><td>la (l')</td><td>les</td></tr><tr><td>a / some</td><td>un</td><td>une</td><td>des</td></tr></table><p>Before a vowel or mute h, le/la become <b>l'</b>: <b>l'ami</b>, <b>l'école</b>. Unlike English, plural \"des\" is required: <b>J'ai des amis.</b> (I have friends.)</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ livre est sur la table.",
+     "options": [
+      "Le",
+      "La",
+      "Les"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book is on the table."
+     },
+     "explain": {
+      "en": "livre is masculine: le livre."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle a ___ voiture rouge.",
+     "options": [
+      "un",
+      "une",
+      "des"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She has a red car."
+     },
+     "explain": {
+      "en": "voiture is feminine: une voiture."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "J'aime ___ musique française.",
+     "answer": [
+      "la"
+     ],
+     "tr": {
+      "en": "I like French music."
+     },
+     "explain": {
+      "en": "Nouns used in a general sense take the definite article: la musique."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ enfants jouent dans le jardin.",
+     "options": [
+      "Le",
+      "Les",
+      "Des"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The children are playing in the garden."
+     },
+     "explain": {
+      "en": "enfants is plural: les enfants."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voici ___ ami de Paul. (m.)",
+     "answer": [
+      "l'"
+     ],
+     "tr": {
+      "en": "Here is Paul's friend."
+     },
+     "explain": {
+      "en": "Before a vowel: l'ami."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous avons ___ chat et deux chiens.",
+     "options": [
+      "un",
+      "une",
+      "des"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We have a cat and two dogs."
+     },
+     "explain": {
+      "en": "chat is masculine: un chat."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il y a ___ pommes dans le panier.",
+     "answer": [
+      "des"
+     ],
+     "tr": {
+      "en": "There are apples in the basket."
+     },
+     "explain": {
+      "en": "Plural indefinite article: des."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je cherche ___ école de danse.",
+     "options": [
+      "un",
+      "une",
+      "le"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am looking for a dance school."
+     },
+     "explain": {
+      "en": "école is feminine: une école."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ soleil brille aujourd'hui.",
+     "answer": [
+      "le"
+     ],
+     "tr": {
+      "en": "The sun is shining today."
+     },
+     "explain": {
+      "en": "soleil is masculine; at the start \"Le\" also works."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Où est ___ clé ?",
+     "options": [
+      "le",
+      "la",
+      "les"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Where is the key?"
+     },
+     "explain": {
+      "en": "clé is feminine: la clé."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu as ___ frère ? (a brother)",
+     "answer": [
+      "un"
+     ],
+     "tr": {
+      "en": "Do you have a brother?"
+     },
+     "explain": {
+      "en": "frère is masculine: un frère."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "J'adore ___ chocolat.",
+     "options": [
+      "le",
+      "un",
+      "des"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I love chocolate."
+     },
+     "explain": {
+      "en": "After verbs of liking, use the definite article: le chocolat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "partitive",
+   "icon": "🥖",
+   "level": "A1",
+   "title": {
+    "en": "Partitive articles: du, de la, des"
+   },
+   "intro": {
+    "en": "<p>Use the partitive for an unspecified quantity of something (some): <b>du</b> (m.), <b>de la</b> (f.), <b>de l'</b> (vowel), <b>des</b> (pl.).</p><p>After a negation or an expression of quantity, it becomes <b>de / d'</b>: <b>Je ne mange pas de viande.</b> <b>Beaucoup de gens.</b></p><p>Examples: <b>Je bois du café.</b> <b>Elle mange de la salade.</b> <b>Il n'y a plus d'eau.</b></p><p>With verbs of liking (aimer, adorer, détester) use le/la/les.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Je bois ___ café le matin.",
+     "options": [
+      "du",
+      "de la",
+      "des"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I drink coffee in the morning."
+     },
+     "explain": {
+      "en": "café is masculine: du café."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle mange ___ salade.",
+     "options": [
+      "du",
+      "de la",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She is eating salad."
+     },
+     "explain": {
+      "en": "salade is feminine: de la salade."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous ne mangeons pas ___ viande. ",
+     "answer": [
+      "de",
+      "d'"
+     ],
+     "tr": {
+      "en": "We do not eat meat."
+     },
+     "explain": {
+      "en": "After a negation, du/de la/des become de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il y a ___ eau dans le verre.",
+     "options": [
+      "du",
+      "de la",
+      "de l'"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "There is water in the glass."
+     },
+     "explain": {
+      "en": "Before a vowel: de l'eau."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu veux ___ pain ?",
+     "answer": [
+      "du"
+     ],
+     "tr": {
+      "en": "Do you want some bread?"
+     },
+     "explain": {
+      "en": "pain is masculine: du pain."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "J'ai acheté ___ légumes.",
+     "options": [
+      "des",
+      "du",
+      "de la"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I bought vegetables."
+     },
+     "explain": {
+      "en": "Plural: des."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Beaucoup ___ gens aiment le sport.",
+     "options": [
+      "des",
+      "de",
+      "du"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Many people like sport."
+     },
+     "explain": {
+      "en": "After expressions of quantity: de."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il n'y a plus ___ lait. (m.)",
+     "answer": [
+      "de",
+      "d'"
+     ],
+     "tr": {
+      "en": "There is no more milk."
+     },
+     "explain": {
+      "en": "Negation: de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle n'a pas ___ voiture.",
+     "options": [
+      "une",
+      "de",
+      "la"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She does not have a car."
+     },
+     "explain": {
+      "en": "pas + de: indefinite articles become de."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je voudrais ___ eau, s'il vous plaît.",
+     "answer": [
+      "de l'"
+     ],
+     "tr": {
+      "en": "I would like some water, please."
+     },
+     "explain": {
+      "en": "Feminine noun starting with a vowel: de l'."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je déteste ___ fromage !",
+     "options": [
+      "du",
+      "le",
+      "de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I hate cheese!"
+     },
+     "explain": {
+      "en": "With aimer/détester use the definite article."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle prend un peu ___ sucre.",
+     "answer": [
+      "de",
+      "d'"
+     ],
+     "tr": {
+      "en": "She takes a little sugar."
+     },
+     "explain": {
+      "en": "After un peu (a quantity word): de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gender-plural",
+   "icon": "🔀",
+   "level": "A1",
+   "title": {
+    "en": "Gender and plural of nouns"
+   },
+   "intro": {
+    "en": "<p>Most plurals add <b>-s</b> (silent): <b>un livre / des livres</b>. Exceptions:</p><ul><li>-s, -x, -z: unchanged: <b>un prix / des prix</b></li><li>-eau, -eu: add -x: <b>un gâteau / des gâteaux</b></li><li>-al: -aux: <b>un journal / des journaux</b></li></ul><p>Feminine often adds -e: <b>un ami / une amie</b>. Also: <b>-eur / -euse</b> (vendeur, vendeuse), <b>-ien / -ienne</b> (musicien, musicienne). Words in -tion, -té are feminine: <b>la nation, la liberté</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "un journal → des ___",
+     "options": [
+      "journals",
+      "journaux",
+      "journalx"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "a newspaper → newspapers"
+     },
+     "explain": {
+      "en": "-al becomes -aux."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "un gâteau → des ___",
+     "answer": [
+      "gâteaux",
+      "gateaux"
+     ],
+     "tr": {
+      "en": "a cake → cakes"
+     },
+     "explain": {
+      "en": "-eau takes -x."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "un prix → des ___",
+     "options": [
+      "prixs",
+      "prix",
+      "prixes"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "a price → prices"
+     },
+     "explain": {
+      "en": "Nouns in -x are unchanged."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le mot \"nation\" est ___.",
+     "options": [
+      "masculin",
+      "féminin"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The word \"nation\" is ..."
+     },
+     "explain": {
+      "en": "Nouns in -tion are feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "un étudiant → une ___",
+     "answer": [
+      "étudiante",
+      "etudiante"
+     ],
+     "tr": {
+      "en": "a student (m.) → a student (f.)"
+     },
+     "explain": {
+      "en": "Add -e."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "un vendeur → une ___",
+     "options": [
+      "vendeure",
+      "vendeuse",
+      "vendrice"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "a salesman → a saleswoman"
+     },
+     "explain": {
+      "en": "-eur becomes -euse."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "un musicien → une ___",
+     "answer": [
+      "musicienne"
+     ],
+     "tr": {
+      "en": "a musician"
+     },
+     "explain": {
+      "en": "-ien becomes -ienne."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le mot \"voiture\" est ___.",
+     "options": [
+      "masculin",
+      "féminin"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The word \"voiture\" is ..."
+     },
+     "explain": {
+      "en": "voiture is feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "un cheval → des ___",
+     "answer": [
+      "chevaux"
+     ],
+     "tr": {
+      "en": "a horse → horses"
+     },
+     "explain": {
+      "en": "-al becomes -aux."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "un cheveu → des ___",
+     "options": [
+      "cheveus",
+      "cheveux",
+      "chevaux"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "a hair → hairs"
+     },
+     "explain": {
+      "en": "-eu usually takes -x."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le mot \"problème\" est ___.",
+     "options": [
+      "masculin",
+      "féminin"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The word \"problème\" is ..."
+     },
+     "explain": {
+      "en": "Words in -ème are often masculine (le problème, le système)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "un chat → une ___",
+     "answer": [
+      "chatte"
+     ],
+     "tr": {
+      "en": "a cat (m.) → a (female) cat"
+     },
+     "explain": {
+      "en": "Some nouns double the consonant: chat/chatte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adj-agreement",
+   "icon": "🎨",
+   "level": "A1",
+   "title": {
+    "en": "Adjective agreement and position"
+   },
+   "intro": {
+    "en": "<p>Adjectives agree in gender and number: <b>un grand garçon, une grande fille, des grands garçons</b>. Usually they go after the noun: <b>une voiture rouge</b>.</p><p>BANGS adjectives (Beauty, Age, Number, Goodness, Size) go before: <b>beau, joli, jeune, vieux, nouveau, petit, grand, gros, bon, mauvais, long</b>.</p><table><tr><th>masc.</th><th>before vowel</th><th>fem.</th></tr><tr><td>beau</td><td>bel</td><td>belle</td></tr><tr><td>nouveau</td><td>nouvel</td><td>nouvelle</td></tr><tr><td>vieux</td><td>vieil</td><td>vieille</td></tr></table><p><b>Un bel homme, une belle maison.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Une maison ___",
+     "options": [
+      "petit",
+      "petite",
+      "petites"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "A small house"
+     },
+     "explain": {
+      "en": "Agrees with feminine singular maison."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Un ___ appartement",
+     "options": [
+      "beau",
+      "bel",
+      "belle"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "A beautiful apartment"
+     },
+     "explain": {
+      "en": "beau becomes bel before a vowel."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle porte une robe ___. (noir)",
+     "answer": [
+      "noire"
+     ],
+     "tr": {
+      "en": "She is wearing a black dress."
+     },
+     "explain": {
+      "en": "Colour adjectives follow the noun and agree."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ce sont des ___ enfants.",
+     "options": [
+      "gentils",
+      "gentil",
+      "gentille"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They are kind children."
+     },
+     "explain": {
+      "en": "Plural masculine: gentils."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Une ___ idée",
+     "options": [
+      "bon",
+      "bonne",
+      "bonnes"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "A good idea"
+     },
+     "explain": {
+      "en": "idée is feminine; bon goes before the noun."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous avons une ___ voiture. (nouveau)",
+     "answer": [
+      "nouvelle"
+     ],
+     "tr": {
+      "en": "We have a new car."
+     },
+     "explain": {
+      "en": "Feminine of nouveau: nouvelle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Des voitures ___",
+     "options": [
+      "rouge",
+      "rouges",
+      "rougess"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Red cars"
+     },
+     "explain": {
+      "en": "Plural: -s."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Un ___ homme (vieux)",
+     "answer": [
+      "vieil"
+     ],
+     "tr": {
+      "en": "An old man"
+     },
+     "explain": {
+      "en": "vieux becomes vieil before a vowel."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Où est ton sac ___ ?",
+     "options": [
+      "noir",
+      "noire",
+      "noirs"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Where is your black bag?"
+     },
+     "explain": {
+      "en": "sac is masculine singular."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elles sont très ___.",
+     "options": [
+      "heureux",
+      "heureuse",
+      "heureuses"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "They are very happy."
+     },
+     "explain": {
+      "en": "Feminine plural: heureuses."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Une ___ fille (petit)",
+     "answer": [
+      "petite"
+     ],
+     "tr": {
+      "en": "A little girl"
+     },
+     "explain": {
+      "en": "petit goes before the noun, feminine: petite."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Un livre ___",
+     "options": [
+      "intéressant",
+      "intéressante",
+      "intéressants"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "An interesting book"
+     },
+     "explain": {
+      "en": "Masculine singular, after the noun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "contractions",
+   "icon": "🔗",
+   "level": "A1",
+   "title": {
+    "en": "Contractions: au, aux, du, des"
+   },
+   "intro": {
+    "en": "<p>The prepositions <b>à</b> and <b>de</b> merge with <b>le</b> and <b>les</b>:</p><table><tr><th></th><th>à</th><th>de</th></tr><tr><td>+ le</td><td><b>au</b></td><td><b>du</b></td></tr><tr><td>+ les</td><td><b>aux</b></td><td><b>des</b></td></tr><tr><td>+ la / l'</td><td>à la / à l'</td><td>de la / de l'</td></tr></table><p><b>Je vais au cinéma.</b> <b>Elle parle aux enfants.</b> <b>Le livre du professeur.</b> <b>La porte de la classe.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Je vais ___ cinéma.",
+     "options": [
+      "à le",
+      "au",
+      "aux"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am going to the cinema."
+     },
+     "explain": {
+      "en": "à + le = au."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il parle ___ étudiants.",
+     "options": [
+      "aux",
+      "au",
+      "à les"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He speaks to the students."
+     },
+     "explain": {
+      "en": "à + les = aux."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voici le livre ___ professeur.",
+     "answer": [
+      "du"
+     ],
+     "tr": {
+      "en": "Here is the teacher's book."
+     },
+     "explain": {
+      "en": "de + le = du."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle rentre ___ supermarché.",
+     "options": [
+      "du",
+      "de la",
+      "des"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She is coming back from the supermarket."
+     },
+     "explain": {
+      "en": "de + le = du."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous allons ___ gare. (la)",
+     "answer": [
+      "à la"
+     ],
+     "tr": {
+      "en": "We are going to the station."
+     },
+     "explain": {
+      "en": "No contraction with la."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Les clés ___ voisins sont ici.",
+     "options": [
+      "de les",
+      "des",
+      "du"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The neighbours' keys are here."
+     },
+     "explain": {
+      "en": "de + les = des."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il joue ___ football.",
+     "options": [
+      "à le",
+      "au",
+      "du"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He plays football."
+     },
+     "explain": {
+      "en": "jouer à + le = au."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle joue ___ piano. (jouer de)",
+     "answer": [
+      "du"
+     ],
+     "tr": {
+      "en": "She plays the piano."
+     },
+     "explain": {
+      "en": "jouer de + instrument: du piano."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je téléphone ___ médecin.",
+     "options": [
+      "au",
+      "du",
+      "à la"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am phoning the doctor."
+     },
+     "explain": {
+      "en": "téléphoner à + le = au."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu viens ___ école ? (de l')",
+     "answer": [
+      "de l'"
+     ],
+     "tr": {
+      "en": "Are you coming from school?"
+     },
+     "explain": {
+      "en": "No contraction before a vowel."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le nom ___ restaurant est connu.",
+     "options": [
+      "de le",
+      "du",
+      "au"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The restaurant's name is well known."
+     },
+     "explain": {
+      "en": "de + le = du."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "On va ___ États-Unis.",
+     "options": [
+      "au",
+      "aux",
+      "en"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We are going to the United States."
+     },
+     "explain": {
+      "en": "Plural country: aux."
+     }
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "icon": "👪",
+   "level": "A1",
+   "title": {
+    "en": "Possessive adjectives"
+   },
+   "intro": {
+    "en": "<p>They agree with the <b>thing owned</b>, not the owner.</p><table><tr><th></th><th>masc.</th><th>fem.</th><th>plural</th></tr><tr><td>my</td><td>mon</td><td>ma</td><td>mes</td></tr><tr><td>your</td><td>ton</td><td>ta</td><td>tes</td></tr><tr><td>his/her</td><td>son</td><td>sa</td><td>ses</td></tr><tr><td>our</td><td>notre</td><td>notre</td><td>nos</td></tr><tr><td>your (pl.)</td><td>votre</td><td>votre</td><td>vos</td></tr><tr><td>their</td><td>leur</td><td>leur</td><td>leurs</td></tr></table><p>Before a feminine noun starting with a vowel use mon/ton/son: <b>mon amie</b>. <b>Marie aime son frère</b> and <b>sa sœur</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Voici ___ mère.",
+     "options": [
+      "mon",
+      "ma",
+      "mes"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Here is my mother."
+     },
+     "explain": {
+      "en": "mère is feminine."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Paul aime ___ sœur.",
+     "options": [
+      "son",
+      "sa",
+      "ses"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Paul loves his sister."
+     },
+     "explain": {
+      "en": "Agrees with sœur (feminine)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle est ___ amie. (my)",
+     "answer": [
+      "mon"
+     ],
+     "tr": {
+      "en": "She is my friend."
+     },
+     "explain": {
+      "en": "Feminine noun starting with a vowel: mon amie."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Les enfants font ___ devoirs.",
+     "options": [
+      "leur",
+      "leurs",
+      "ses"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The children do their homework."
+     },
+     "explain": {
+      "en": "devoirs is plural: leurs."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous aimons ___ maison.",
+     "options": [
+      "notre",
+      "nos",
+      "nous"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We love our house."
+     },
+     "explain": {
+      "en": "notre before singular."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu as ___ clés ? (your, informal)",
+     "answer": [
+      "tes"
+     ],
+     "tr": {
+      "en": "Do you have your keys?"
+     },
+     "explain": {
+      "en": "Plural: tes."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marie et sa sœur vendent ___ voiture.",
+     "options": [
+      "son",
+      "sa",
+      "leur"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "Marie and her sister are selling their car."
+     },
+     "explain": {
+      "en": "Several owners, one car: leur."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Où sont ___ lunettes, madame ?",
+     "options": [
+      "vos",
+      "votre",
+      "ses"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Where are your glasses, madam?"
+     },
+     "explain": {
+      "en": "Formal address, plural: vos."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il cherche ___ portable. (his)",
+     "answer": [
+      "son"
+     ],
+     "tr": {
+      "en": "He is looking for his phone."
+     },
+     "explain": {
+      "en": "portable is masculine."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je téléphone à ___ parents.",
+     "options": [
+      "mon",
+      "ma",
+      "mes"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "I phone my parents."
+     },
+     "explain": {
+      "en": "parents is plural."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous invitons ___ amis. (our)",
+     "answer": [
+      "nos"
+     ],
+     "tr": {
+      "en": "We invite our friends."
+     },
+     "explain": {
+      "en": "Plural: nos."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "C'est l'idée de Léa ; c'est ___ idée.",
+     "options": [
+      "son",
+      "sa",
+      "ses"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is Léa's idea; it is her idea."
+     },
+     "explain": {
+      "en": "idée is feminine but starts with a vowel: son idée."
+     }
+    }
+   ]
+  },
+  {
+   "id": "demonstratives",
+   "icon": "👉",
+   "level": "A1",
+   "title": {
+    "en": "Demonstratives: ce, cet, cette, ces"
+   },
+   "intro": {
+    "en": "<p>this / that: <b>ce</b> (m.), <b>cet</b> (m. before a vowel), <b>cette</b> (f.), <b>ces</b> (pl.).</p><p><b>Ce livre, cet hôtel, cette maison, ces enfants.</b> To contrast, add <b>-ci</b> (here) / <b>-là</b> (there): <b>ce livre-ci, ce livre-là</b>.</p><p>Pronouns: <b>celui-ci / celle-ci / ceux-ci / celles-ci</b>: <b>Quelle robe ? Celle-ci ou celle-là ?</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ livre est très intéressant.",
+     "options": [
+      "Ce",
+      "Cet",
+      "Cette"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This book is very interesting."
+     },
+     "explain": {
+      "en": "livre is masculine: ce."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je loue ___ appartement.",
+     "options": [
+      "ce",
+      "cet",
+      "cette"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am renting this apartment."
+     },
+     "explain": {
+      "en": "Before a vowel: cet."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ maison est grande. (this)",
+     "answer": [
+      "cette"
+     ],
+     "tr": {
+      "en": "This house is big."
+     },
+     "explain": {
+      "en": "Feminine: cette."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tu aimes ___ chaussures ?",
+     "options": [
+      "ces",
+      "ce",
+      "cettes"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you like these shoes?"
+     },
+     "explain": {
+      "en": "Plural: ces."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quel pull ? ___ -ci ou celui-là ?",
+     "options": [
+      "Celle",
+      "Celui",
+      "Ceux"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Which sweater? This one or that one?"
+     },
+     "explain": {
+      "en": "pull is masculine: celui."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quelle robe préfères-tu ? ___-ci. (this one)",
+     "answer": [
+      "celle"
+     ],
+     "tr": {
+      "en": "Which dress do you prefer? This one."
+     },
+     "explain": {
+      "en": "robe is feminine: celle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je prends ___ hôtel-là.",
+     "options": [
+      "ce",
+      "cet",
+      "cette"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I take that hotel."
+     },
+     "explain": {
+      "en": "hôtel starts with a silent h: cet."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ces fleurs sont belles, mais ___-là sont fanées. (those)",
+     "answer": [
+      "celles"
+     ],
+     "tr": {
+      "en": "These flowers are beautiful, but those are wilted."
+     },
+     "explain": {
+      "en": "Feminine plural pronoun: celles."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ étudiants travaillent beaucoup.",
+     "options": [
+      "Ce",
+      "Cet",
+      "Ces"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "These students work a lot."
+     },
+     "explain": {
+      "en": "Plural: ces."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle habite dans ___ immeuble.",
+     "options": [
+      "ce",
+      "cet",
+      "cette"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She lives in this building."
+     },
+     "explain": {
+      "en": "Vowel start: cet."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ces pulls sont chers, mais ___-là sont bon marché. (those)",
+     "answer": [
+      "ceux"
+     ],
+     "tr": {
+      "en": "These sweaters are expensive, but those are cheap."
+     },
+     "explain": {
+      "en": "Masculine plural pronoun: ceux."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je pars en vacances ___ été.",
+     "options": [
+      "ce",
+      "cet",
+      "cette"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am going on holiday this summer."
+     },
+     "explain": {
+      "en": "été starts with a vowel: cet été."
+     }
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "icon": "🗺️",
+   "level": "A1",
+   "title": {
+    "en": "Prepositions with places"
+   },
+   "intro": {
+    "en": "<p>Cities: <b>à</b> (<b>à Paris, à Lyon</b>). Feminine countries/vowel countries: <b>en</b> (<b>en France, en Italie, en Iran</b>). Masculine countries: <b>au</b> (<b>au Canada, au Japon</b>). Plural: <b>aux</b> (<b>aux États-Unis</b>).</p><p>\"From\": <b>de</b> (Paris), <b>de France</b>, <b>du Canada</b>, <b>des États-Unis</b>. Others: <b>chez</b> (at someone's place): <b>chez le médecin, chez moi</b>; <b>dans</b> + defined place: <b>dans la cuisine</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "J'habite ___ Paris.",
+     "options": [
+      "à",
+      "en",
+      "au"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I live in Paris."
+     },
+     "explain": {
+      "en": "Cities take à."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle va ___ France cet été.",
+     "options": [
+      "à",
+      "en",
+      "au"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She is going to France this summer."
+     },
+     "explain": {
+      "en": "Feminine country: en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous voyageons ___ Canada.",
+     "options": [
+      "au",
+      "en",
+      "à"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We are travelling to Canada."
+     },
+     "explain": {
+      "en": "Masculine country: au."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il étudie ___ États-Unis.",
+     "answer": [
+      "aux"
+     ],
+     "tr": {
+      "en": "He studies in the United States."
+     },
+     "explain": {
+      "en": "Plural country: aux."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle revient ___ Italie.",
+     "options": [
+      "de",
+      "du",
+      "d'"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "She is coming back from Italy."
+     },
+     "explain": {
+      "en": "de + vowel = d'."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je suis ___ le médecin. (at the doctor's)",
+     "answer": [
+      "chez"
+     ],
+     "tr": {
+      "en": "I am at the doctor's."
+     },
+     "explain": {
+      "en": "chez + person."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mon frère vit ___ Japon.",
+     "options": [
+      "au",
+      "en",
+      "à"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My brother lives in Japan."
+     },
+     "explain": {
+      "en": "Masculine country: au."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ils viennent ___ Brésil. (from)",
+     "answer": [
+      "du"
+     ],
+     "tr": {
+      "en": "They come from Brazil."
+     },
+     "explain": {
+      "en": "Masculine country: du."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le chat dort ___ la cuisine.",
+     "options": [
+      "à",
+      "dans",
+      "en"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The cat is sleeping in the kitchen."
+     },
+     "explain": {
+      "en": "dans for enclosed spaces."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "On va ___ Mexique en avril.",
+     "options": [
+      "au",
+      "en",
+      "aux"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We are going to Mexico in April."
+     },
+     "explain": {
+      "en": "Masculine country: au."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle est née ___ Espagne.",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "She was born in Spain."
+     },
+     "explain": {
+      "en": "Feminine country: en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il habite ___ Londres.",
+     "options": [
+      "à",
+      "en",
+      "au"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He lives in London."
+     },
+     "explain": {
+      "en": "City: à."
+     }
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "icon": "🚫",
+   "level": "A1",
+   "title": {
+    "en": "Negation"
+   },
+   "intro": {
+    "en": "<p>ne … pas wraps the conjugated verb: <b>Je ne parle pas anglais.</b> With a vowel: <b>Je n'aime pas ça.</b></p><table><tr><td>ne … jamais</td><td>never</td></tr><tr><td>ne … rien</td><td>nothing</td></tr><tr><td>ne … personne</td><td>nobody</td></tr><tr><td>ne … plus</td><td>no more</td></tr><tr><td>ne … pas encore</td><td>not yet</td></tr></table><p>Passé composé: <b>Je n'ai rien vu.</b> <b>Je n'ai vu personne.</b> After a negation: <b>pas de</b>. In speech \"ne\" is often dropped but keep it when writing.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Je ___ parle pas anglais.",
+     "options": [
+      "ne",
+      "non",
+      "pas"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not speak English."
+     },
+     "explain": {
+      "en": "ne … pas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle ___ mange jamais de viande.",
+     "answer": [
+      "ne",
+      "n'"
+     ],
+     "tr": {
+      "en": "She never eats meat."
+     },
+     "explain": {
+      "en": "ne … jamais."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je n'ai ___ vu. (nothing)",
+     "options": [
+      "rien",
+      "personne",
+      "de"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I saw nothing."
+     },
+     "explain": {
+      "en": "rien = nothing; it goes before the participle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je ne parle à ___. (nobody)",
+     "options": [
+      "personne",
+      "rien",
+      "jamais"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I speak to nobody."
+     },
+     "explain": {
+      "en": "personne = nobody."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous n'avons ___ de temps. (no)",
+     "answer": [
+      "pas",
+      "plus",
+      "jamais"
+     ],
+     "tr": {
+      "en": "We have no time."
+     },
+     "explain": {
+      "en": "pas de + noun."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ne travaille ___ ici. (no longer)",
+     "options": [
+      "plus",
+      "pas",
+      "rien"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She no longer works here."
+     },
+     "explain": {
+      "en": "ne … plus."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je n'ai ___ mangé. (nothing)",
+     "options": [
+      "rien",
+      "personne",
+      "de"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have eaten nothing."
+     },
+     "explain": {
+      "en": "In the passé composé rien goes before the participle."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je n'ai vu ___. (nobody)",
+     "answer": [
+      "personne"
+     ],
+     "tr": {
+      "en": "I saw nobody."
+     },
+     "explain": {
+      "en": "personne goes after the participle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il n'a pas ___ voiture.",
+     "options": [
+      "une",
+      "de",
+      "la"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He does not have a car."
+     },
+     "explain": {
+      "en": "pas de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tu ___ viens pas ?",
+     "options": [
+      "ne",
+      "n'",
+      "non"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Aren't you coming?"
+     },
+     "explain": {
+      "en": "ne … pas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je n'ai ___ encore fini. (not yet)",
+     "answer": [
+      "pas"
+     ],
+     "tr": {
+      "en": "I have not finished yet."
+     },
+     "explain": {
+      "en": "ne … pas encore."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ne boit ___ café ni thé.",
+     "options": [
+      "ni",
+      "ou",
+      "pas"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She drinks neither coffee nor tea."
+     },
+     "explain": {
+      "en": "ne … ni … ni."
+     }
+    }
+   ]
+  },
+  {
+   "id": "numbers-time",
+   "icon": "🕒",
+   "level": "A1",
+   "title": {
+    "en": "Numbers and telling the time"
+   },
+   "intro": {
+    "en": "<p>70 = <b>soixante-dix</b>, 80 = <b>quatre-vingts</b>, 90 = <b>quatre-vingt-dix</b>, 21 = <b>vingt et un</b>, 71 = <b>soixante et onze</b>, 81 = <b>quatre-vingt-un</b>, 99 = <b>quatre-vingt-dix-neuf</b>.</p><p>Time: <b>Il est trois heures</b> (3:00), <b>trois heures et quart</b> (3:15), <b>trois heures et demie</b> (3:30), <b>quatre heures moins le quart</b> (3:45), <b>midi</b>, <b>minuit</b>. Use <b>à</b> for at: <b>à huit heures</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "70 se dit ___.",
+     "options": [
+      "septante",
+      "soixante-dix",
+      "soixante-dix-sept"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "70 is said ..."
+     },
+     "explain": {
+      "en": "Standard French: soixante-dix."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "80 se dit ___.",
+     "options": [
+      "huitante",
+      "quatre-vingts",
+      "octante"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "80 is said ..."
+     },
+     "explain": {
+      "en": "Standard French: quatre-vingts."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "21 = vingt ___ un",
+     "answer": [
+      "et"
+     ],
+     "tr": {
+      "en": "21"
+     },
+     "explain": {
+      "en": "vingt et un (no hyphens)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "90 se dit ___.",
+     "options": [
+      "nonante",
+      "quatre-vingt-dix",
+      "quatre-dix"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "90 is said ..."
+     },
+     "explain": {
+      "en": "quatre-vingt-dix."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il est 3 h 30 : trois heures et ___.",
+     "answer": [
+      "demie"
+     ],
+     "tr": {
+      "en": "It is 3:30."
+     },
+     "explain": {
+      "en": "\"et demie\" after \"heures\" (feminine)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "3 h 45 se dit ___.",
+     "options": [
+      "quatre heures moins le quart",
+      "trois heures et quart",
+      "quatre heures et quart"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "3:45"
+     },
+     "explain": {
+      "en": "moins le quart = quarter to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le cours commence ___ huit heures.",
+     "options": [
+      "à",
+      "en",
+      "dans"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The class starts at eight."
+     },
+     "explain": {
+      "en": "à + time."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "71 = soixante et ___",
+     "answer": [
+      "onze"
+     ],
+     "tr": {
+      "en": "71"
+     },
+     "explain": {
+      "en": "soixante et onze."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "12 h 00 : Il est ___.",
+     "options": [
+      "midi",
+      "minuit",
+      "douze"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is noon."
+     },
+     "explain": {
+      "en": "midi = noon."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quinze plus vingt font ___.",
+     "options": [
+      "trente-cinq",
+      "trente-quinze",
+      "quarante-cinq"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How much is 15 + 20?"
+     },
+     "explain": {
+      "en": "35 = trente-cinq."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "95 = quatre-vingt-___",
+     "answer": [
+      "quinze"
+     ],
+     "tr": {
+      "en": "95"
+     },
+     "explain": {
+      "en": "90 + 5: quatre-vingt-quinze."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il est ___ heure. (1 o'clock)",
+     "options": [
+      "un",
+      "une",
+      "le"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It is one o'clock."
+     },
+     "explain": {
+      "en": "heure is feminine: une heure."
+     }
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "icon": "❓",
+   "level": "A1",
+   "title": {
+    "en": "Asking questions"
+   },
+   "intro": {
+    "en": "<p>Three ways: raise your voice (<b>Tu viens ?</b>), <b>est-ce que</b> (<b>Est-ce que tu viens ?</b>) and inversion (<b>Viens-tu ?</b>, more formal).</p><table><tr><td>qui</td><td>who</td></tr><tr><td>que / qu'est-ce que</td><td>what</td></tr><tr><td>où, quand, comment, pourquoi</td><td>where, when, how, why</td></tr><tr><td>combien (de)</td><td>how much/many</td></tr><tr><td>quel / quelle / quels</td><td>which, what</td></tr></table><p><b>Où est-ce que tu habites ?</b> <b>Où habites-tu ?</b> <b>Quelle heure est-il ?</b> With il/elle after a vowel add -t-: <b>Parle-t-il ?</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ tu habites ?",
+     "options": [
+      "Où est-ce que",
+      "Où est-ce",
+      "Qui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Where do you live?"
+     },
+     "explain": {
+      "en": "Où est-ce que + subject + verb."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ heure est-il ?",
+     "options": [
+      "Quel",
+      "Quelle",
+      "Quels"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "What time is it?"
+     },
+     "explain": {
+      "en": "heure is feminine: quelle."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Est-ce ___ tu viens ce soir ?",
+     "answer": [
+      "que",
+      "qu'"
+     ],
+     "tr": {
+      "en": "Are you coming tonight?"
+     },
+     "explain": {
+      "en": "est-ce que + subject."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Parle-___-il français ?",
+     "options": [
+      "t",
+      "s",
+      "z"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Does he speak French?"
+     },
+     "explain": {
+      "en": "Linking -t- between two vowels."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ coûte ce livre ? (how much)",
+     "answer": [
+      "Combien"
+     ],
+     "tr": {
+      "en": "How much does this book cost?"
+     },
+     "explain": {
+      "en": "combien = how much."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ est-ce que tu fais ?",
+     "options": [
+      "Qu'",
+      "Que",
+      "Qui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What are you doing?"
+     },
+     "explain": {
+      "en": "Qu'est-ce que = what (object)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Pourquoi ___-vous ici ?",
+     "options": [
+      "êtes",
+      "es",
+      "être"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Why are you here?"
+     },
+     "explain": {
+      "en": "vous + êtes."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ est ton professeur ? (who)",
+     "answer": [
+      "qui"
+     ],
+     "tr": {
+      "en": "Who is your teacher?"
+     },
+     "explain": {
+      "en": "qui = who."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ livres lis-tu ?",
+     "options": [
+      "Quel",
+      "Quelle",
+      "Quels"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "Which books do you read?"
+     },
+     "explain": {
+      "en": "livres is masculine plural: quels."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Comment ___-tu ?",
+     "options": [
+      "vas",
+      "va",
+      "allez"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How are you?"
+     },
+     "explain": {
+      "en": "tu + vas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Où ___-tu ? (habiter)",
+     "answer": [
+      "habites"
+     ],
+     "tr": {
+      "en": "Where do you live?"
+     },
+     "explain": {
+      "en": "Inversion: habites-tu."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quand ___ -elle ?",
+     "options": [
+      "arrive-t",
+      "arrive",
+      "arrives"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "When is she arriving?"
+     },
+     "explain": {
+      "en": "Inversion with a vowel-ending verb: arrive-t-elle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "comparisons",
+   "icon": "⚖️",
+   "level": "A2",
+   "title": {
+    "en": "Comparisons"
+   },
+   "intro": {
+    "en": "<p>Adjectives and adverbs: <b>plus / moins / aussi + adj. + que</b>. Nouns: <b>plus de / moins de / autant de … que</b>.</p><p><b>Paul est plus grand que Marc.</b> <b>Elle court aussi vite que lui.</b> <b>J'ai moins de temps que toi.</b></p><p>Irregular: <b>bon → meilleur</b> (adjective), <b>bien → mieux</b> (adverb): <b>Ce gâteau est meilleur.</b> <b>Elle chante mieux que moi.</b> Note: <b>plus mauvais / pire</b>, <b>plus mal</b>. After que use stress pronouns: <b>que moi, que lui</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Paul est ___ grand que Marc.",
+     "options": [
+      "plus",
+      "mieux",
+      "autant"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Paul is taller than Marc."
+     },
+     "explain": {
+      "en": "plus + adjective + que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ce gâteau est ___ que l'autre.",
+     "options": [
+      "mieux",
+      "meilleur",
+      "plus bon"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "This cake is better than the other one."
+     },
+     "explain": {
+      "en": "The comparative of the adjective bon is meilleur."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle chante ___ que moi.",
+     "options": [
+      "meilleur",
+      "mieux",
+      "plus bien"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She sings better than I do."
+     },
+     "explain": {
+      "en": "The comparative of the adverb bien is mieux."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il est aussi intelligent ___ sa sœur.",
+     "answer": [
+      "que"
+     ],
+     "tr": {
+      "en": "He is as intelligent as his sister."
+     },
+     "explain": {
+      "en": "aussi … que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "J'ai ___ temps que toi.",
+     "options": [
+      "moins de",
+      "moins que",
+      "moins des"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have less time than you."
+     },
+     "explain": {
+      "en": "moins de + noun."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle a autant ___ livres que moi.",
+     "answer": [
+      "de",
+      "d'"
+     ],
+     "tr": {
+      "en": "She has as many books as I do."
+     },
+     "explain": {
+      "en": "autant de + noun."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je suis plus âgé que ___.",
+     "options": [
+      "il",
+      "lui",
+      "le"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am older than him."
+     },
+     "explain": {
+      "en": "Stress pronoun after que: lui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il travaille ___ vite que moi.",
+     "options": [
+      "plus",
+      "meilleur",
+      "plusse"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He works faster than I do."
+     },
+     "explain": {
+      "en": "plus + adverb + que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ce film est ___ que le livre. (better, adj.)",
+     "answer": [
+      "meilleur"
+     ],
+     "tr": {
+      "en": "This film is better than the book."
+     },
+     "explain": {
+      "en": "bon → meilleur."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Cette année, il pleut ___ que l'an dernier.",
+     "options": [
+      "plus",
+      "mieux",
+      "meilleur"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This year it rains more than last year."
+     },
+     "explain": {
+      "en": "Verb + plus que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle va ___ aujourd'hui qu'hier. (better)",
+     "answer": [
+      "mieux"
+     ],
+     "tr": {
+      "en": "She is better today than yesterday."
+     },
+     "explain": {
+      "en": "aller bien → aller mieux."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Léa est ___ patiente que sa mère.",
+     "options": [
+      "moins",
+      "mieux",
+      "aussi que"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Léa is less patient than her mother."
+     },
+     "explain": {
+      "en": "moins + adj. + que."
+     }
+    }
+   ]
+  },
+  {
+   "id": "superlatives",
+   "icon": "🏆",
+   "level": "A2",
+   "title": {
+    "en": "Superlatives"
+   },
+   "intro": {
+    "en": "<p>Superlative = definite article + comparative: <b>le plus / le moins / la plus / les plus + adj.</b>, followed by <b>de</b> (in).</p><p><b>C'est le plus grand pays d'Europe.</b> <b>Elle est la meilleure de la classe.</b> <b>Il court le plus vite.</b></p><p>If the adjective goes after the noun, the article is repeated: <b>la ville la plus belle du monde</b> or <b>la plus belle ville du monde</b>. Irregular: <b>le meilleur</b>, <b>le mieux</b>, <b>le pire</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "C'est ___ grand pays d'Europe.",
+     "options": [
+      "plus",
+      "le plus",
+      "la plus"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It is the biggest country in Europe."
+     },
+     "explain": {
+      "en": "le plus + masculine adjective."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle est ___ de la classe.",
+     "options": [
+      "la meilleure",
+      "le meilleur",
+      "la mieux"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She is the best in the class."
+     },
+     "explain": {
+      "en": "Feminine adjective: la meilleure."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Paris est la plus belle ville ___ monde.",
+     "answer": [
+      "du"
+     ],
+     "tr": {
+      "en": "Paris is the most beautiful city in the world."
+     },
+     "explain": {
+      "en": "\"in the\" after a superlative: de + le = du."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il court ___ vite de tous.",
+     "options": [
+      "le plus",
+      "la plus",
+      "plus"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He runs the fastest of all."
+     },
+     "explain": {
+      "en": "The adverb takes le plus."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "C'est le ___ restaurant de la ville.",
+     "options": [
+      "mieux",
+      "meilleur",
+      "plus bon"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It is the best restaurant in the city."
+     },
+     "explain": {
+      "en": "Adjective: meilleur."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ce sont les élèves les ___ sérieux. (least)",
+     "answer": [
+      "moins"
+     ],
+     "tr": {
+      "en": "They are the least serious students."
+     },
+     "explain": {
+      "en": "les moins + adj."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "C'est la ___ chose que j'aie vue.",
+     "options": [
+      "plus belle",
+      "plus beau",
+      "le plus belle"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It is the most beautiful thing I have seen."
+     },
+     "explain": {
+      "en": "Feminine, before the noun."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle chante le ___ de tous. (best, adv.)",
+     "answer": [
+      "mieux"
+     ],
+     "tr": {
+      "en": "She sings best of all."
+     },
+     "explain": {
+      "en": "Adverb: le mieux."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "C'est l'étudiant ___ de l'école.",
+     "options": [
+      "le plus jeune",
+      "plus jeune",
+      "le jeune plus"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He is the youngest student in the school."
+     },
+     "explain": {
+      "en": "le plus + adjective."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Voici la ville la plus chère ___ pays.",
+     "options": [
+      "de",
+      "du",
+      "dans"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Here is the most expensive city in the country."
+     },
+     "explain": {
+      "en": "de + le = du."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "C'est la ___ note de la classe. (the worst)",
+     "answer": [
+      "pire"
+     ],
+     "tr": {
+      "en": "It is the worst grade."
+     },
+     "explain": {
+      "en": "la pire / la plus mauvaise."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marie est ___ de ses sœurs.",
+     "options": [
+      "la plus âgée",
+      "le plus âgé",
+      "plus âgée"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Marie is the oldest of her sisters."
+     },
+     "explain": {
+      "en": "Feminine: la plus âgée."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time-prep",
+   "icon": "⏳",
+   "level": "A2",
+   "title": {
+    "en": "Time: depuis, pendant, il y a, dans"
+   },
+   "intro": {
+    "en": "<p><b>depuis</b> + present: an action still going on: <b>J'habite ici depuis trois ans.</b> (I have lived here for three years.)</p><p><b>pendant</b>: duration (past or future): <b>J'ai dormi pendant huit heures.</b></p><p><b>il y a</b> + time + passé composé: ago: <b>Il est arrivé il y a deux jours.</b></p><p><b>dans</b>: in (future): <b>Je pars dans une semaine.</b> <b>en</b>: how long it takes: <b>Je l'ai fait en une heure.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "J'habite à Lyon ___ cinq ans.",
+     "options": [
+      "depuis",
+      "pendant",
+      "il y a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have lived in Lyon for five years."
+     },
+     "explain": {
+      "en": "Still true now: depuis + present."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il a dormi ___ dix heures.",
+     "options": [
+      "depuis",
+      "pendant",
+      "dans"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He slept for ten hours."
+     },
+     "explain": {
+      "en": "Completed duration: pendant."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je l'ai vu ___ trois jours. (ago)",
+     "answer": [
+      "il y a"
+     ],
+     "tr": {
+      "en": "I saw him three days ago."
+     },
+     "explain": {
+      "en": "il y a + time = ago."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le train part ___ dix minutes.",
+     "options": [
+      "dans",
+      "depuis",
+      "il y a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The train leaves in ten minutes."
+     },
+     "explain": {
+      "en": "Future point: dans."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle apprend le français ___ 2022.",
+     "options": [
+      "pendant",
+      "depuis",
+      "dans"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She has been learning French since 2022."
+     },
+     "explain": {
+      "en": "depuis + starting point."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "J'ai fini le travail ___ une heure. (in, how long it took)",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "I finished the work in one hour."
+     },
+     "explain": {
+      "en": "en = how long it takes."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous avons attendu ___ une heure.",
+     "options": [
+      "depuis",
+      "pendant",
+      "il y a"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We waited for an hour."
+     },
+     "explain": {
+      "en": "Completed duration: pendant."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ils sont mariés ___ longtemps.",
+     "options": [
+      "depuis",
+      "il y a",
+      "dans"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They have been married for a long time."
+     },
+     "explain": {
+      "en": "Present state: depuis."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle est partie ___ deux mois.",
+     "answer": [
+      "il y a"
+     ],
+     "tr": {
+      "en": "She left two months ago."
+     },
+     "explain": {
+      "en": "il y a + passé composé."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je te rappelle ___ une heure.",
+     "options": [
+      "dans",
+      "en",
+      "pendant"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I will call you back in an hour."
+     },
+     "explain": {
+      "en": "Future point: dans."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il pleut ___ ce matin.",
+     "options": [
+      "depuis",
+      "pendant",
+      "il y a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It has been raining since this morning."
+     },
+     "explain": {
+      "en": "Starting point: depuis."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu as vécu à Rome ___ combien de temps ? (for how long, completed)",
+     "answer": [
+      "pendant"
+     ],
+     "tr": {
+      "en": "How long did you live in Rome?"
+     },
+     "explain": {
+      "en": "Completed past duration: pendant."
+     }
+    }
+   ]
+  },
+  {
+   "id": "object-pronouns",
+   "icon": "🎯",
+   "level": "A2",
+   "title": {
+    "en": "Object pronouns: le, la, les, lui, leur"
+   },
+   "intro": {
+    "en": "<p>Direct object (what/who): <b>le, la, l', les</b>. Indirect object (to whom): <b>lui</b> (to him/her), <b>leur</b> (to them). Pronouns go <b>before the verb</b>.</p><p><b>Je vois Paul → Je le vois.</b> <b>Je parle à Marie → Je lui parle.</b> <b>Je téléphone aux clients → Je leur téléphone.</b></p><p>Passé composé: before the auxiliary, and the participle agrees with a preceding direct object: <b>Je l'ai vue.</b> (la = Marie). With an infinitive: <b>Je vais le voir.</b> Negation wraps around: <b>Je ne le vois pas.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Je vois Paul. → Je ___ vois.",
+     "options": [
+      "le",
+      "lui",
+      "la"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I see Paul. → I see him."
+     },
+     "explain": {
+      "en": "voir = direct object: le."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je parle à Marie. → Je ___ parle.",
+     "options": [
+      "la",
+      "lui",
+      "leur"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I speak to Marie. → I speak to her."
+     },
+     "explain": {
+      "en": "parler à = indirect object: lui."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu connais ces gens ? Oui, je ___ connais.",
+     "answer": [
+      "les"
+     ],
+     "tr": {
+      "en": "Do you know these people? Yes, I know them."
+     },
+     "explain": {
+      "en": "Direct object plural: les."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle téléphone à ses parents. → Elle ___ téléphone.",
+     "options": [
+      "les",
+      "leur",
+      "lui"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She phones her parents. → She phones them."
+     },
+     "explain": {
+      "en": "téléphoner à = indirect: leur."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je prends la clé → Je ___ prends.",
+     "answer": [
+      "la"
+     ],
+     "tr": {
+      "en": "I take the key → I take it."
+     },
+     "explain": {
+      "en": "Feminine direct object: la."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il ___ aime. (he loves her)",
+     "options": [
+      "la",
+      "lui",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He loves her."
+     },
+     "explain": {
+      "en": "aimer takes a direct object: la."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je ne ___ vois pas.",
+     "options": [
+      "le",
+      "lui",
+      "leur"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not see him."
+     },
+     "explain": {
+      "en": "ne le vois pas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu as vu Marie ? Oui, je l'ai ___. (vu)",
+     "answer": [
+      "vue"
+     ],
+     "tr": {
+      "en": "Have you seen Marie? Yes, I saw her."
+     },
+     "explain": {
+      "en": "The participle agrees with preceding direct object: vue."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je vais ___ appeler demain. (Paul)",
+     "options": [
+      "le",
+      "lui",
+      "leur"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I will call him tomorrow."
+     },
+     "explain": {
+      "en": "With an infinitive: pronoun before the infinitive; appeler is direct."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il ___ donne un cadeau. (to us)",
+     "options": [
+      "nous",
+      "le",
+      "les"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He gives us a gift."
+     },
+     "explain": {
+      "en": "nous is both direct and indirect."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous écrivons à nos amis → Nous ___ écrivons.",
+     "answer": [
+      "leur"
+     ],
+     "tr": {
+      "en": "We write to our friends → We write to them."
+     },
+     "explain": {
+      "en": "écrire à = indirect: leur."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Les livres ? Je ___ ai lus.",
+     "options": [
+      "les",
+      "leur",
+      "lui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The books? I have read them."
+     },
+     "explain": {
+      "en": "Direct object plural; lus agrees."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pronominal",
+   "icon": "🪞",
+   "level": "A2",
+   "title": {
+    "en": "Pronominal (reflexive) verbs"
+   },
+   "intro": {
+    "en": "<p>Pronominal verbs use <b>me, te, se, nous, vous, se</b>: <b>je me lave, tu te lèves, il se couche</b>. Many describe daily routine: <b>se réveiller, se lever, s'habiller, se coucher, se promener</b>.</p><p>Negation: <b>Je ne me lève pas tôt.</b> In the passé composé they use <b>être</b>: <b>Elle s'est réveillée.</b> <b>Ils se sont levés.</b> The participle usually agrees with the subject.</p><p>Some verbs are only pronominal: <b>se souvenir de, s'en aller</b>. Some are reciprocal: <b>Ils se parlent.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Je ___ lève à sept heures.",
+     "options": [
+      "me",
+      "te",
+      "se"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I get up at seven."
+     },
+     "explain": {
+      "en": "je → me."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tu ___ couches tôt ?",
+     "options": [
+      "te",
+      "se",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you go to bed early?"
+     },
+     "explain": {
+      "en": "tu → te."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous ___ promenons dans le parc.",
+     "answer": [
+      "nous"
+     ],
+     "tr": {
+      "en": "We are going for a walk in the park."
+     },
+     "explain": {
+      "en": "nous → nous."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ___ est réveillée tard.",
+     "options": [
+      "s'",
+      "se",
+      "m'"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She woke up late."
+     },
+     "explain": {
+      "en": "Passé composé: elle s'est."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ils ___ sont levés tôt.",
+     "options": [
+      "se",
+      "s'",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They got up early."
+     },
+     "explain": {
+      "en": "Before a consonant: se."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vous ___ appelez comment ?",
+     "answer": [
+      "vous"
+     ],
+     "tr": {
+      "en": "What are you called?"
+     },
+     "explain": {
+      "en": "vous → vous."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je ne ___ lève pas le dimanche.",
+     "options": [
+      "me",
+      "ne",
+      "m'"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I do not get up on Sundays."
+     },
+     "explain": {
+      "en": "Negation wraps around me lève."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Marie s'est ___ (se laver, f.)",
+     "answer": [
+      "lavée"
+     ],
+     "tr": {
+      "en": "Marie washed herself."
+     },
+     "explain": {
+      "en": "Participle agrees with a feminine subject."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous ___ sommes bien amusés.",
+     "options": [
+      "nous",
+      "se",
+      "vous"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We had a good time."
+     },
+     "explain": {
+      "en": "nous nous sommes amusés."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elles ___ sont parlé hier.",
+     "options": [
+      "se",
+      "s'",
+      "ses"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They spoke to each other yesterday."
+     },
+     "explain": {
+      "en": "Reciprocal: se sont parlé (no agreement with indirect object)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je ___ habille vite le matin.",
+     "answer": [
+      "m'"
+     ],
+     "tr": {
+      "en": "I get dressed fast in the morning."
+     },
+     "explain": {
+      "en": "Before a vowel/mute h: m'habille."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il se ___ à huit heures.",
+     "options": [
+      "lève",
+      "levé",
+      "lever"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He gets up at eight."
+     },
+     "explain": {
+      "en": "Present tense, 3rd person singular."
+     }
+    }
+   ]
+  },
+  {
+   "id": "passe-compose",
+   "icon": "⏮️",
+   "level": "A2",
+   "title": {
+    "en": "Passé composé: avoir or être, and agreement"
+   },
+   "intro": {
+    "en": "<p>Most verbs use <b>avoir</b> + past participle: <b>J'ai mangé, tu as fini, il a vendu</b>. A handful (and all pronominal verbs) use <b>être</b>: <b>aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir</b>.</p><p>With être the participle agrees with the subject: <b>Elle est allée. Ils sont partis. Elles sont arrivées.</b> With avoir it agrees only with a direct object placed before: <b>les pommes que j'ai mangées</b>.</p><p>Participles: -er → é (parlé), -ir → i (fini), -re → u (vendu); irregular: fait, pris, eu, été, vu, dit, mis, écrit.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Hier, j'___ mangé une pizza.",
+     "options": [
+      "ai",
+      "suis",
+      "ai été"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday I ate a pizza."
+     },
+     "explain": {
+      "en": "manger takes avoir."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ___ arrivée à midi.",
+     "options": [
+      "a",
+      "est",
+      "es"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She arrived at noon."
+     },
+     "explain": {
+      "en": "arriver takes être."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous ___ allés au cinéma.",
+     "answer": [
+      "sommes"
+     ],
+     "tr": {
+      "en": "We went to the cinema."
+     },
+     "explain": {
+      "en": "aller takes être; plural masculine."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elles sont ___ à Paris.",
+     "options": [
+      "allé",
+      "allés",
+      "allées"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "They (f.) went to Paris."
+     },
+     "explain": {
+      "en": "Agreement with feminine plural subject."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu as ___ ton travail ? (finir)",
+     "answer": [
+      "fini"
+     ],
+     "tr": {
+      "en": "Did you finish your work?"
+     },
+     "explain": {
+      "en": "-ir verbs: fini."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il a ___ un livre.",
+     "options": [
+      "fait",
+      "fais",
+      "faire"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He made/did..."
+     },
+     "explain": {
+      "en": "fait is the participle of faire."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Les pommes que j'ai ___ étaient bonnes.",
+     "options": [
+      "mangé",
+      "mangée",
+      "mangées"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "The apples that I ate were good."
+     },
+     "explain": {
+      "en": "Agrees with the preceding direct object: les pommes."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ils ___ sortis hier soir.",
+     "answer": [
+      "sont"
+     ],
+     "tr": {
+      "en": "They went out last night."
+     },
+     "explain": {
+      "en": "sortir takes être."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marie est ___ à huit heures.",
+     "options": [
+      "parti",
+      "partie",
+      "partis"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Marie left at eight."
+     },
+     "explain": {
+      "en": "Feminine singular: partie."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous avons ___ la porte.",
+     "options": [
+      "ouvert",
+      "ouvri",
+      "ouvré"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We opened the door."
+     },
+     "explain": {
+      "en": "ouvrir → ouvert."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "J'ai ___ un message. (écrire)",
+     "answer": [
+      "écrit"
+     ],
+     "tr": {
+      "en": "I wrote a message."
+     },
+     "explain": {
+      "en": "écrire → écrit."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ___ née en 1990.",
+     "options": [
+      "a",
+      "est",
+      "as"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She was born in 1990."
+     },
+     "explain": {
+      "en": "naître takes être."
+     }
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "icon": "🔮",
+   "level": "A2",
+   "title": {
+    "en": "The future: futur proche and futur simple"
+   },
+   "intro": {
+    "en": "<p><b>Futur proche</b> = aller (present) + infinitive: <b>Je vais partir.</b> <b>Nous allons manger.</b> Used for plans and the near future.</p><p><b>Futur simple</b> = infinitive (drop -e of -re) + <b>-ai, -as, -a, -ons, -ez, -ont</b>: <b>je parlerai, tu finiras, il vendra</b>.</p><p>Irregular stems: <b>être → ser-, avoir → aur-, aller → ir-, faire → fer-, venir → viendr-, pouvoir → pourr-, voir → verr-, vouloir → voudr-, devoir → devr-</b>: <b>Elle sera là demain.</b> <b>Nous irons à Paris.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Demain, je ___ visiter le musée.",
+     "options": [
+      "vais",
+      "vas",
+      "vont"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Tomorrow I am going to visit the museum."
+     },
+     "explain": {
+      "en": "je vais + infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous ___ partir dans une heure.",
+     "options": [
+      "allons",
+      "allez",
+      "vont"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We are going to leave in an hour."
+     },
+     "explain": {
+      "en": "nous allons + infinitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Elle ___ (être) là demain.",
+     "answer": [
+      "sera"
+     ],
+     "tr": {
+      "en": "She will be here tomorrow."
+     },
+     "explain": {
+      "en": "être → ser-."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je ___ à Paris l'année prochaine.",
+     "options": [
+      "irai",
+      "allerai",
+      "vais"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I will go to Paris next year."
+     },
+     "explain": {
+      "en": "aller → ir-."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu ___ (faire) tes devoirs ce soir ?",
+     "answer": [
+      "feras"
+     ],
+     "tr": {
+      "en": "Will you do your homework tonight?"
+     },
+     "explain": {
+      "en": "faire → fer-."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ils ___ la réponse bientôt.",
+     "options": [
+      "aura",
+      "auront",
+      "avront"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "They will have the answer soon."
+     },
+     "explain": {
+      "en": "avoir → aur-; ils → -ont."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Demain, il ___.",
+     "options": [
+      "pleuvra",
+      "pleuvera",
+      "pleuvrai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Tomorrow it will rain."
+     },
+     "explain": {
+      "en": "pleuvoir → pleuvr-."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vous ___ (venir) à la fête ?",
+     "answer": [
+      "viendrez"
+     ],
+     "tr": {
+      "en": "Will you come to the party?"
+     },
+     "explain": {
+      "en": "venir → viendr-."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je ne ___ pas de voiture.",
+     "options": [
+      "vais acheter",
+      "vais acheté",
+      "allez acheter"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I am not going to buy a car."
+     },
+     "explain": {
+      "en": "ne vais pas acheter."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nous ___ la ville de nuit.",
+     "options": [
+      "verrons",
+      "voirons",
+      "voyons"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We will see the city at night."
+     },
+     "explain": {
+      "en": "voir → verr-."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quand tu ___ (pouvoir), appelle-moi.",
+     "answer": [
+      "pourras"
+     ],
+     "tr": {
+      "en": "When you can, call me."
+     },
+     "explain": {
+      "en": "pouvoir → pourr-."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ___ très heureuse.",
+     "options": [
+      "sera",
+      "serait",
+      "est"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She will be very happy."
+     },
+     "explain": {
+      "en": "futur simple of être."
+     }
+    }
+   ]
+  },
+  {
+   "id": "y-en",
+   "icon": "🔁",
+   "level": "B1",
+   "title": {
+    "en": "The pronouns y and en, and their order"
+   },
+   "intro": {
+    "en": "<p><b>y</b> replaces à/dans/en + place or thing: <b>Je vais à Paris → J'y vais.</b> <b>Je pense à ça → J'y pense.</b></p><p><b>en</b> replaces de + noun, or a quantity: <b>Je veux du pain → J'en veux.</b> <b>J'ai trois frères → J'en ai trois.</b> <b>Il parle de son travail → Il en parle.</b></p><p>Order before the verb: <b>me / te / se / nous / vous → le / la / les → lui / leur → y → en</b>: <b>Il me le donne.</b> <b>Je le lui dis.</b> <b>Il y en a.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Tu vas à la poste ? Oui, j'___ vais.",
+     "options": [
+      "y",
+      "en",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Are you going to the post office? Yes, I am going there."
+     },
+     "explain": {
+      "en": "y replaces à + place."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tu veux du café ? Oui, j'___ veux.",
+     "options": [
+      "en",
+      "y",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you want some coffee? Yes, I want some."
+     },
+     "explain": {
+      "en": "en replaces du + noun."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il a deux enfants → Il ___ a deux.",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "He has two children → He has two."
+     },
+     "explain": {
+      "en": "Quantities: en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il parle de son voyage → Il ___ parle.",
+     "options": [
+      "y",
+      "en",
+      "lui"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He talks about his trip → He talks about it."
+     },
+     "explain": {
+      "en": "parler de → en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je donne le livre à Paul → Je ___ donne.",
+     "options": [
+      "le lui",
+      "lui le",
+      "le leur"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I give the book to Paul → I give it to him."
+     },
+     "explain": {
+      "en": "Order: le before lui."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il y ___ a beaucoup. (there are many of them)",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "There are a lot of them."
+     },
+     "explain": {
+      "en": "y precedes en: il y en a."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle pense à son examen → Elle ___ pense.",
+     "options": [
+      "y",
+      "en",
+      "lui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She thinks about her exam → She thinks about it."
+     },
+     "explain": {
+      "en": "penser à + thing: y."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il me ___ donne.",
+     "options": [
+      "le",
+      "lui",
+      "y"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He gives it to me."
+     },
+     "explain": {
+      "en": "Order: me before le."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu as des frères ? Non, je n'___ ai pas.",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "Do you have brothers? No, I do not have any."
+     },
+     "explain": {
+      "en": "Negation: je n'en ai pas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je ne ___ vais jamais. (there)",
+     "options": [
+      "y",
+      "en",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I never go there."
+     },
+     "explain": {
+      "en": "y = there."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous ___ allons en voiture. (there)",
+     "answer": [
+      "y"
+     ],
+     "tr": {
+      "en": "We are going there by car."
+     },
+     "explain": {
+      "en": "y replaces a place."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il ___ en donne. (to her, some)",
+     "options": [
+      "lui",
+      "la",
+      "leur"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He gives her some."
+     },
+     "explain": {
+      "en": "lui before en."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pc-imparfait",
+   "icon": "🎞️",
+   "level": "B1",
+   "title": {
+    "en": "Passé composé vs. imparfait"
+   },
+   "intro": {
+    "en": "<p><b>Imparfait</b>: background, habits, descriptions, ongoing actions (stem of \"nous\" present minus -ons + -ais, -ais, -ait, -ions, -iez, -aient): <b>Il pleuvait. Nous jouions souvent.</b></p><p><b>Passé composé</b>: completed events, one-time actions, a sequence: <b>Il a ouvert la porte.</b></p><p>They often combine: <b>Je dormais quand le téléphone a sonné.</b> (the ongoing action vs. the interrupting event). Stative verbs (être, avoir, vouloir...) often use the imparfait for states.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Quand j'étais petit, je ___ au foot tous les jours.",
+     "options": [
+      "jouais",
+      "ai joué",
+      "joue"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "When I was little, I played football every day."
+     },
+     "explain": {
+      "en": "Habit in the past: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hier, nous ___ au restaurant.",
+     "options": [
+      "allions",
+      "sommes allés",
+      "allons"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Yesterday we went to the restaurant."
+     },
+     "explain": {
+      "en": "One-time event: passé composé."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il ___ quand elle est entrée. (dormir, imparfait)",
+     "answer": [
+      "dormait"
+     ],
+     "tr": {
+      "en": "He was sleeping when she came in."
+     },
+     "explain": {
+      "en": "Ongoing action: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il ___ beau et le soleil brillait.",
+     "options": [
+      "faisait",
+      "a fait",
+      "fait"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The weather was fine and the sun was shining."
+     },
+     "explain": {
+      "en": "Description: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Soudain, la porte ___.",
+     "options": [
+      "s'ouvrait",
+      "s'est ouverte",
+      "ouvre"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Suddenly the door opened."
+     },
+     "explain": {
+      "en": "Sudden event: passé composé."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Nous ___ à la maison quand tu as appelé. (être)",
+     "answer": [
+      "étions"
+     ],
+     "tr": {
+      "en": "We were at home when you called."
+     },
+     "explain": {
+      "en": "Ongoing situation: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Chaque été, ils ___ chez leurs grands-parents.",
+     "options": [
+      "sont allés",
+      "allaient",
+      "allèrent"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Every summer they went to their grandparents."
+     },
+     "explain": {
+      "en": "Repeated action: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle ___ la lettre puis elle est sortie.",
+     "options": [
+      "lisait",
+      "a lu",
+      "lit"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She read the letter then went out."
+     },
+     "explain": {
+      "en": "Sequence of events: passé composé."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Je ___ très fatigué hier. (être, imparfait)",
+     "answer": [
+      "étais"
+     ],
+     "tr": {
+      "en": "I was very tired yesterday."
+     },
+     "explain": {
+      "en": "State: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Pendant que je cuisinais, il ___ la télé.",
+     "options": [
+      "regardait",
+      "a regardé",
+      "regarde"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "While I was cooking, he was watching TV."
+     },
+     "explain": {
+      "en": "Simultaneous ongoing actions: imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le matin, nous ___ du pain.",
+     "options": [
+      "achetions",
+      "avons acheté",
+      "achetons"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "In the morning we used to buy bread."
+     },
+     "explain": {
+      "en": "Habit: imparfait."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il ___ (faire) très froid, alors nous sommes restés à la maison.",
+     "answer": [
+      "faisait"
+     ],
+     "tr": {
+      "en": "It was very cold so we stayed at home."
+     },
+     "explain": {
+      "en": "Background: imparfait."
+     }
+    }
+   ]
+  },
+  {
+   "id": "imperative",
+   "icon": "📣",
+   "level": "B1",
+   "title": {
+    "en": "The imperative and pronouns"
+   },
+   "intro": {
+    "en": "<p>Imperative: tu / nous / vous forms without the subject: <b>Parle ! Parlons ! Parlez !</b> -er verbs drop the -s in tu form: <b>Mange !</b> (but <b>Manges-en !</b>). Irregular: <b>sois, soyons, soyez</b>; <b>aie, ayons, ayez</b>.</p><p>Affirmative: pronouns <b>follow</b> with hyphens, <b>me → moi</b>: <b>Donne-le-moi !</b> <b>Dis-lui !</b> Negative: usual order: <b>Ne me le donne pas !</b> <b>Ne le lui dis pas !</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ ton travail ! (finir, tu)",
+     "options": [
+      "Finis",
+      "Finit",
+      "Finissez"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Finish your work!"
+     },
+     "explain": {
+      "en": "tu form of finir."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ à la maison ! (rester, tu)",
+     "answer": [
+      "reste",
+      "Reste"
+     ],
+     "tr": {
+      "en": "Stay at home!"
+     },
+     "explain": {
+      "en": "-er imperative: no s."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ gentil ! (être, tu)",
+     "options": [
+      "Es",
+      "Sois",
+      "Être"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Be kind!"
+     },
+     "explain": {
+      "en": "Irregular: sois."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Donne-___ le livre ! (to me)",
+     "options": [
+      "me",
+      "moi",
+      "m'"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Give me the book!"
+     },
+     "explain": {
+      "en": "me → moi after an affirmative imperative."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu veux ce gâteau ? Prends-___ ! (it)",
+     "answer": [
+      "le"
+     ],
+     "tr": {
+      "en": "Do you want this cake? Take it!"
+     },
+     "explain": {
+      "en": "Affirmative: verb-le."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ne ___ dis pas !",
+     "options": [
+      "lui le",
+      "le lui",
+      "lui-le"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Don't tell him!"
+     },
+     "explain": {
+      "en": "Negative: usual order, le before lui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ ! Il est tard. (partir, nous)",
+     "options": [
+      "Partons",
+      "Partez",
+      "Part"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Let's go! It is late."
+     },
+     "explain": {
+      "en": "nous form."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dis-___ la vérité ! (to him)",
+     "answer": [
+      "lui"
+     ],
+     "tr": {
+      "en": "Tell him the truth!"
+     },
+     "explain": {
+      "en": "Affirmative imperative with a hyphen."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Des légumes ? Manges-___ !",
+     "options": [
+      "en",
+      "y",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Vegetables? Eat some!"
+     },
+     "explain": {
+      "en": "en replaces the quantity; the tu form regains its -s before en: manges-en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ patients ! (être, vous)",
+     "options": [
+      "Soyez",
+      "Êtes",
+      "Sois"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Be patient!"
+     },
+     "explain": {
+      "en": "Irregular: soyez."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Va-t-___ ! (leave)",
+     "answer": [
+      "en"
+     ],
+     "tr": {
+      "en": "Go away!"
+     },
+     "explain": {
+      "en": "s'en aller → va-t-en."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ne ___ pas ! (te lever)",
+     "options": [
+      "te lève",
+      "lève-toi",
+      "toi lève"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Don't get up!"
+     },
+     "explain": {
+      "en": "Negative: te before the verb."
+     }
+    }
+   ]
+  },
+  {
+   "id": "subjonctif",
+   "icon": "🌀",
+   "level": "B1",
+   "title": {
+    "en": "The subjunctive"
+   },
+   "intro": {
+    "en": "<p>The subjunctive follows expressions of necessity, wish, emotion or doubt, with a change of subject: <b>il faut que, vouloir que, il est important que, bien que, pour que, avant que</b>.</p><p>Endings (stem = ils-form of the present): <b>-e, -es, -e, -ions, -iez, -ent</b>: <b>Il faut que tu parles. Je veux qu'il finisse.</b></p><p>Irregular: <b>être → sois, sois, soit, soyons, soyez, soient; avoir → aie, aies, ait, ayons, ayez, aient; aller → aille; faire → fasse; pouvoir → puisse; savoir → sache</b>. Same subject: use the infinitive: <b>Je veux partir.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Il faut que tu ___ tes devoirs.",
+     "options": [
+      "fais",
+      "fasses",
+      "fait"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "You have to do your homework."
+     },
+     "explain": {
+      "en": "il faut que → subjunctive of faire: fasses."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je veux qu'il ___ à l'heure.",
+     "options": [
+      "arrive",
+      "arrivera",
+      "arrivait"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want him to arrive on time."
+     },
+     "explain": {
+      "en": "vouloir que → subjunctive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il faut que nous ___ (partir) tôt.",
+     "answer": [
+      "partions"
+     ],
+     "tr": {
+      "en": "We have to leave early."
+     },
+     "explain": {
+      "en": "Subjunctive nous: partions."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il est important que vous ___ patients.",
+     "options": [
+      "êtes",
+      "soyez",
+      "serez"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "It is important that you are patient."
+     },
+     "explain": {
+      "en": "être → soyez."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je veux ___ en France.",
+     "options": [
+      "aller",
+      "que j'aille",
+      "que aller"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want to go to France."
+     },
+     "explain": {
+      "en": "Same subject: infinitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Bien qu'il ___ (avoir) peur, il continue.",
+     "answer": [
+      "ait"
+     ],
+     "tr": {
+      "en": "Although he is afraid, he continues."
+     },
+     "explain": {
+      "en": "bien que + subjunctive: ait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il faut que je ___ chez le médecin.",
+     "options": [
+      "vais",
+      "aille",
+      "allerai"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have to go to the doctor."
+     },
+     "explain": {
+      "en": "aller → aille."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je suis content que tu ___ là.",
+     "options": [
+      "es",
+      "sois",
+      "seras"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I am glad you are here."
+     },
+     "explain": {
+      "en": "Emotion + que: subjunctive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il faut que tu ___ (savoir) la vérité.",
+     "answer": [
+      "saches"
+     ],
+     "tr": {
+      "en": "You must know the truth."
+     },
+     "explain": {
+      "en": "savoir → sache."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle veut que nous ___ le dîner.",
+     "options": [
+      "préparons",
+      "préparions",
+      "préparerons"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She wants us to prepare dinner."
+     },
+     "explain": {
+      "en": "nous: préparions."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Je pense que tu ___ raison.",
+     "options": [
+      "as",
+      "aies",
+      "auras"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I think you are right."
+     },
+     "explain": {
+      "en": "penser que (affirmative) takes the indicative."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il faut que vous ___ (finir) avant midi.",
+     "answer": [
+      "finissiez"
+     ],
+     "tr": {
+      "en": "You must finish before noon."
+     },
+     "explain": {
+      "en": "finir → finissiez."
+     }
+    }
+   ]
+  },
+  {
+   "id": "si-clauses",
+   "icon": "🔀",
+   "level": "B1",
+   "title": {
+    "en": "If-clauses (si)"
+   },
+   "intro": {
+    "en": "<p>Three common patterns:</p><table><tr><td>si + présent → présent/futur</td><td><b>Si tu viens, nous sortirons.</b></td></tr><tr><td>si + imparfait → conditionnel</td><td><b>Si j'avais du temps, je voyagerais.</b></td></tr><tr><td>si + plus-que-parfait → conditionnel passé</td><td><b>Si j'avais su, je serais venu.</b></td></tr></table><p>Never use the future or conditional right after <b>si</b> (if). Conditional endings = future stem + imparfait endings: <b>je parlerais, nous irions</b>. Before il/ils: <b>s'il</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Si tu ___, nous irons au cinéma.",
+     "options": [
+      "veux",
+      "voudras",
+      "voudrais"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If you want, we will go to the cinema."
+     },
+     "explain": {
+      "en": "si + present."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si j'avais de l'argent, je ___ une voiture.",
+     "options": [
+      "achèterai",
+      "achèterais",
+      "achetais"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If I had money, I would buy a car."
+     },
+     "explain": {
+      "en": "si + imparfait → conditionnel."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "S'il pleut, nous ___ (rester) à la maison.",
+     "answer": [
+      "resterons"
+     ],
+     "tr": {
+      "en": "If it rains, we will stay at home."
+     },
+     "explain": {
+      "en": "si + present → futur."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si elle ___ plus tôt, elle aurait pris le train.",
+     "options": [
+      "partait",
+      "serait partie",
+      "était partie"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "If she had left earlier, she would have taken the train."
+     },
+     "explain": {
+      "en": "si + plus-que-parfait."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si j'étais riche, je ___ (voyager) partout.",
+     "answer": [
+      "voyagerais"
+     ],
+     "tr": {
+      "en": "If I were rich, I would travel everywhere."
+     },
+     "explain": {
+      "en": "Conditional."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Que ferais-tu si tu ___ ?",
+     "options": [
+      "gagnais",
+      "gagneras",
+      "gagnerais"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What would you do if you won?"
+     },
+     "explain": {
+      "en": "si + imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si tu as faim, ___ quelque chose !",
+     "options": [
+      "mange",
+      "mangerais",
+      "manges"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If you are hungry, eat something!"
+     },
+     "explain": {
+      "en": "si + present → imperative."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si nous ___ (avoir) le temps, nous visiterions Rome.",
+     "answer": [
+      "avions"
+     ],
+     "tr": {
+      "en": "If we had time, we would visit Rome."
+     },
+     "explain": {
+      "en": "si + imparfait."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ il vient, dis-lui de m'appeler.",
+     "options": [
+      "Si",
+      "S'",
+      "Se"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If he comes, tell him to call me."
+     },
+     "explain": {
+      "en": "si + il = s'il."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si j'étais toi, je ne ___ pas.",
+     "options": [
+      "partirai",
+      "partirais",
+      "partais"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If I were you, I would not leave."
+     },
+     "explain": {
+      "en": "Conditional."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Si tu étudies, tu ___ (réussir) l'examen.",
+     "answer": [
+      "réussiras"
+     ],
+     "tr": {
+      "en": "If you study, you will pass the exam."
+     },
+     "explain": {
+      "en": "si + present → futur."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Si nous ___ plus tôt, nous aurions vu le début.",
+     "options": [
+      "arrivions",
+      "étions arrivés",
+      "arriverions"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "If we had arrived earlier, we would have seen the beginning."
+     },
+     "explain": {
+      "en": "Plus-que-parfait with être."
+     }
+    }
+   ]
+  },
+  {
+   "id": "relatives",
+   "icon": "🧩",
+   "level": "B1",
+   "title": {
+    "en": "Relative pronouns: qui, que, où, dont"
+   },
+   "intro": {
+    "en": "<p><b>qui</b> = subject: <b>L'homme qui parle est mon père.</b> <b>que (qu')</b> = direct object: <b>Le livre que je lis est bon.</b> <b>où</b> = place/time: <b>La ville où j'habite.</b> <b>dont</b> = of which / whose: <b>Le film dont je parle.</b> <b>L'homme dont la voiture est rouge.</b></p><p>Use <b>dont</b> with verbs taking de (parler de, avoir besoin de). With prepositions: <b>avec qui, pour lequel</b>. The participle agrees with a preceding que-object: <b>La robe que j'ai achetée.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "La femme ___ parle est ma sœur.",
+     "options": [
+      "qui",
+      "que",
+      "dont"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The woman who is speaking is my sister."
+     },
+     "explain": {
+      "en": "Subject: qui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le livre ___ je lis est passionnant.",
+     "options": [
+      "qui",
+      "que",
+      "où"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The book I am reading is gripping."
+     },
+     "explain": {
+      "en": "Direct object: que."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "La ville ___ je suis né est petite.",
+     "answer": [
+      "où"
+     ],
+     "tr": {
+      "en": "The town where I was born is small."
+     },
+     "explain": {
+      "en": "Place: où."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le film ___ je te parle est excellent.",
+     "options": [
+      "que",
+      "dont",
+      "qui"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The film I am talking to you about is excellent."
+     },
+     "explain": {
+      "en": "parler de → dont."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "C'est l'ami ___ je t'ai parlé.",
+     "options": [
+      "dont",
+      "que",
+      "qui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This is the friend I told you about."
+     },
+     "explain": {
+      "en": "parler de → dont."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voici la clé ___ j'ai trouvée.",
+     "answer": [
+      "que",
+      "qu'"
+     ],
+     "tr": {
+      "en": "Here is the key that I found."
+     },
+     "explain": {
+      "en": "Direct object: que; participle agrees (trouvée)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "L'homme ___ la voiture est rouge habite ici.",
+     "options": [
+      "dont",
+      "que",
+      "qui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The man whose car is red lives here."
+     },
+     "explain": {
+      "en": "Whose: dont."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le jour ___ nous sommes arrivés, il pleuvait.",
+     "options": [
+      "que",
+      "où",
+      "qui"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The day we arrived, it was raining."
+     },
+     "explain": {
+      "en": "Time: où."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "C'est un livre ___ j'ai besoin.",
+     "answer": [
+      "dont"
+     ],
+     "tr": {
+      "en": "It is a book I need."
+     },
+     "explain": {
+      "en": "avoir besoin de → dont."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Les amis ___ j'ai invités sont venus.",
+     "options": [
+      "qui",
+      "que",
+      "dont"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The friends I invited came."
+     },
+     "explain": {
+      "en": "Direct object: que."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "La fille ___ travaille ici est française.",
+     "options": [
+      "que",
+      "qui",
+      "où"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The girl who works here is French."
+     },
+     "explain": {
+      "en": "Subject: qui."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Le restaurant ___ nous avons mangé était bon.",
+     "answer": [
+      "où"
+     ],
+     "tr": {
+      "en": "The restaurant where we ate was good."
+     },
+     "explain": {
+      "en": "Place: où."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adverbs",
+   "icon": "⚡",
+   "level": "B2",
+   "title": {
+    "en": "Adverbs in -ment"
+   },
+   "intro": {
+    "en": "<p>Most adverbs: feminine adjective + <b>-ment</b>: <b>lent → lentement</b>, <b>heureux → heureusement</b>, <b>doux → doucement</b>. If the adjective ends in a vowel: masculine + -ment: <b>vrai → vraiment</b>, <b>poli → poliment</b>. Adjectives in <b>-ant / -ent</b>: <b>-amment / -emment</b>: <b>constant → constamment</b>, <b>évident → évidemment</b>.</p><p>Irregular: <b>bon → bien, mauvais → mal, petit → peu</b>. Position: after the verb, between auxiliary and participle for short adverbs: <b>Il a bien dormi. Elle parle rapidement.</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "lent → ___",
+     "options": [
+      "lentment",
+      "lentement",
+      "lente"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "slow → slowly"
+     },
+     "explain": {
+      "en": "Feminine + -ment: lentement."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "heureux → ___",
+     "answer": [
+      "heureusement"
+     ],
+     "tr": {
+      "en": "happy → fortunately"
+     },
+     "explain": {
+      "en": "heureuse + ment."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "vrai → ___",
+     "options": [
+      "vraiment",
+      "vraiement",
+      "vraie-ment"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "true → truly"
+     },
+     "explain": {
+      "en": "Ends in a vowel: vraiment."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "constant → ___",
+     "options": [
+      "constantment",
+      "constamment",
+      "constanment"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "constant → constantly"
+     },
+     "explain": {
+      "en": "-ant → -amment."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "évident → ___",
+     "answer": [
+      "évidemment"
+     ],
+     "tr": {
+      "en": "obvious → obviously"
+     },
+     "explain": {
+      "en": "-ent → -emment."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il parle ___ français.",
+     "options": [
+      "bon",
+      "bien",
+      "bonnement"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He speaks French well."
+     },
+     "explain": {
+      "en": "bon → adverb bien."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle conduit ___. (prudent)",
+     "options": [
+      "prudentment",
+      "prudemment",
+      "prudement"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "She drives carefully."
+     },
+     "explain": {
+      "en": "prudent → prudemment."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "poli → ___",
+     "answer": [
+      "poliment"
+     ],
+     "tr": {
+      "en": "polite → politely"
+     },
+     "explain": {
+      "en": "Vowel ending: poliment."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il a ___ dormi.",
+     "options": [
+      "bon",
+      "bien",
+      "bonne"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He slept well."
+     },
+     "explain": {
+      "en": "Short adverbs go between the auxiliary and the participle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Elle est ___ intelligente. (very, really)",
+     "options": [
+      "vraiment",
+      "vrai",
+      "vraie"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She is really intelligent."
+     },
+     "explain": {
+      "en": "Adverb modifying an adjective."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "doux → ___",
+     "answer": [
+      "doucement"
+     ],
+     "tr": {
+      "en": "soft → softly"
+     },
+     "explain": {
+      "en": "douce + ment."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il parle ___.",
+     "options": [
+      "rapide",
+      "rapidement",
+      "rapidment"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "He speaks quickly."
+     },
+     "explain": {
+      "en": "rapide + -ment (ends in a vowel, no change)."
+     }
+    }
+   ]
+  }
+ ]
+}

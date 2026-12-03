@@ -1,0 +1,4406 @@
+{
+ "lessons": [
+  {
+   "id": "articles",
+   "icon": "📰",
+   "level": "A1",
+   "title": {
+    "en": "Articles: il, lo, la, un, una"
+   },
+   "intro": {
+    "en": "<p>Italian nouns need an article. <b>Definite</b> (the): <b>il</b> / <b>i</b> (masc., most consonants), <b>lo</b> / <b>gli</b> (before s+consonant, z, gn, ps, or vowel for gli), <b>l'</b> (before a vowel), <b>la</b> / <b>le</b> (fem.), <b>l'</b> / <b>le</b> before a vowel.</p>\n<table><tr><th></th><th>masc.</th><th>fem.</th></tr><tr><td>the</td><td>il libro, lo zio, l'amico</td><td>la casa, l'amica</td></tr><tr><td>the (pl.)</td><td>i libri, gli zii, gli amici</td><td>le case, le amiche</td></tr><tr><td>a</td><td>un libro, uno zio</td><td>una casa, un'amica</td></tr></table>\n<p>Examples: <b>lo</b> studente, <b>gli</b> studenti; <b>un'</b>amica, <b>uno</b> sbaglio.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ libro è sul tavolo.",
+     "options": [
+      "Il",
+      "Lo",
+      "La"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book is on the table."
+     },
+     "explain": {
+      "en": "libro: masculine, starts with a normal consonant, so il."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ studente arriva tardi.",
+     "options": [
+      "Il",
+      "Lo",
+      "L'"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The student arrives late."
+     },
+     "explain": {
+      "en": "Before s + consonant (st-) use lo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ho ___ amica a Roma.",
+     "options": [
+      "una",
+      "un'",
+      "uno"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I have a friend in Rome."
+     },
+     "explain": {
+      "en": "Feminine noun starting with a vowel: un' (with apostrophe)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vedo ___ zaino di Marco.",
+     "answer": [
+      "lo"
+     ],
+     "tr": {
+      "en": "I see Marco's backpack."
+     },
+     "explain": {
+      "en": "zaino starts with z: lo (plural gli zaini)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ amici di Luca sono simpatici.",
+     "options": [
+      "I",
+      "Gli",
+      "Le"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Luca's friends are nice."
+     },
+     "explain": {
+      "en": "Masculine plural before a vowel: gli."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mangio ___ mela ogni giorno.",
+     "answer": [
+      "una"
+     ],
+     "tr": {
+      "en": "I eat an apple every day."
+     },
+     "explain": {
+      "en": "mela is feminine; before a consonant the article is una."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vorrei ___ spagnolo, per favore.",
+     "options": [
+      "un",
+      "uno",
+      "una"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I would like a Spaniard, please."
+     },
+     "explain": {
+      "en": "spagnolo starts with s + consonant: uno."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ ragazze sono al cinema.",
+     "answer": [
+      "le"
+     ],
+     "tr": {
+      "en": "The girls are at the cinema."
+     },
+     "explain": {
+      "en": "Feminine plural: le."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Prendo ___ albero più grande.",
+     "options": [
+      "il",
+      "l'",
+      "lo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I take the biggest tree."
+     },
+     "explain": {
+      "en": "Before a vowel, il/lo become l'."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "C'è ___ psicologo nuovo.",
+     "options": [
+      "un",
+      "uno",
+      "un'"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "There is a new psychologist."
+     },
+     "explain": {
+      "en": "ps- needs uno / lo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ho ___ idea fantastica!",
+     "answer": [
+      "un'",
+      "un’"
+     ],
+     "tr": {
+      "en": "I have a fantastic idea!"
+     },
+     "explain": {
+      "en": "idea is feminine and starts with a vowel: un'idea."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dove sono ___ chiavi?",
+     "answer": [
+      "le"
+     ],
+     "tr": {
+      "en": "Where are the keys?"
+     },
+     "explain": {
+      "en": "la chiave, le chiavi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gender-plural",
+   "icon": "👥",
+   "level": "A1",
+   "title": {
+    "en": "Gender and plural"
+   },
+   "intro": {
+    "en": "<p>Nouns in <b>-o</b> are usually masculine (<b>-i</b> in plural), in <b>-a</b> feminine (<b>-e</b>), in <b>-e</b> either (<b>-i</b>).</p>\n<table><tr><td>libro → libri</td><td>casa → case</td><td>studente → studenti</td></tr><tr><td>-ca → -che: amica → amiche</td><td>-go → -ghi: lago → laghi</td><td>-cia/-gia → -ce/-ge: arancia → arance</td></tr></table>\n<p>Irregular: <b>uomo → uomini</b>, <b>mano → mani</b> (fem.), <b>uovo → uova</b>, <b>il film → i film</b>, <b>il caffè → i caffè</b> (unchanged), <b>-ista</b> → -isti / -iste.</p>\n<p>Examples: un <b>problema</b> (masc.), due <b>problemi</b>; la <b>mano</b>, le <b>mani</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Plural of \"amico\": ___",
+     "options": [
+      "amici",
+      "amichi",
+      "amice"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "friends"
+     },
+     "explain": {
+      "en": "Most masculine nouns in -co form the plural in -ci (amico → amici)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"amica\": le ___.",
+     "answer": [
+      "amiche"
+     ],
+     "tr": {
+      "en": "the (female) friends"
+     },
+     "explain": {
+      "en": "Feminine -ca → -che to keep the hard c sound."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Plural of \"uomo\": ___",
+     "options": [
+      "uomi",
+      "uomini",
+      "uomoi"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "men"
+     },
+     "explain": {
+      "en": "uomo → uomini is irregular."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"il film\": i ___.",
+     "answer": [
+      "film"
+     ],
+     "tr": {
+      "en": "the films"
+     },
+     "explain": {
+      "en": "Words of foreign origin stay unchanged."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Plural of \"la mano\": ___",
+     "options": [
+      "le mane",
+      "le mani",
+      "i mani"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "the hands"
+     },
+     "explain": {
+      "en": "mano ends in -o but is feminine; plural: le mani."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"il lago\": i ___.",
+     "answer": [
+      "laghi"
+     ],
+     "tr": {
+      "en": "the lakes"
+     },
+     "explain": {
+      "en": "-go → -ghi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Plural of \"l'uovo\": ___",
+     "options": [
+      "gli uovi",
+      "le uova",
+      "gli uova"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "the eggs"
+     },
+     "explain": {
+      "en": "uovo → uova is feminine plural: le uova."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"il turista\" (m.): i ___.",
+     "answer": [
+      "turisti"
+     ],
+     "tr": {
+      "en": "the tourists (male)"
+     },
+     "explain": {
+      "en": "-ista masculine → -isti; feminine → -iste."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Gender of \"il problema\": ___",
+     "options": [
+      "feminine",
+      "masculine",
+      "both"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "the problem"
+     },
+     "explain": {
+      "en": "Nouns in -ma from Greek are masculine: il problema, i problemi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"l'arancia\": le ___.",
+     "answer": [
+      "arance"
+     ],
+     "tr": {
+      "en": "the oranges"
+     },
+     "explain": {
+      "en": "-cia after a consonant → -ce."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Plural of \"il caffè\": ___",
+     "options": [
+      "i caffè",
+      "i caffèi",
+      "le caffè"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "the coffees"
+     },
+     "explain": {
+      "en": "Words with a stressed final vowel don't change."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Plural of \"la città\": le ___.",
+     "answer": [
+      "città"
+     ],
+     "tr": {
+      "en": "the cities"
+     },
+     "explain": {
+      "en": "Stressed final vowel: unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "icon": "🎨",
+   "level": "A1",
+   "title": {
+    "en": "Adjectives: agreement, bello, buono"
+   },
+   "intro": {
+    "en": "<p>Adjectives agree in gender and number. Most go <b>after</b> the noun. Adjectives in <b>-o</b> have four forms (alto, alta, alti, alte); those in <b>-e</b> have two (grande, grandi).</p>\n<p><b>Bello</b> before a noun behaves like the definite article: <b>un bel</b> libro, <b>un bello</b> zaino, <b>una bella</b> casa, <b>un bell'</b>amico, <b>bei</b> libri, <b>begli</b> amici. <b>Buono</b> follows the indefinite article: <b>un buon</b> amico, <b>una buona</b> idea, <b>un buono</b> studente.</p>\n<p>Examples: una casa <b>grande</b>; due ragazzi <b>simpatici</b>; un <b>bel</b> giorno.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Una ragazza ___.",
+     "options": [
+      "alto",
+      "alta",
+      "alte"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "A tall girl."
+     },
+     "explain": {
+      "en": "ragazza is feminine singular: alta."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Due libri ___.",
+     "options": [
+      "interessanti",
+      "interessante",
+      "interessanto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Two interesting books."
+     },
+     "explain": {
+      "en": "-e adjectives take -i in the plural."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Le scarpe sono ___ (nuovo).",
+     "answer": [
+      "nuove"
+     ],
+     "tr": {
+      "en": "The shoes are new."
+     },
+     "explain": {
+      "en": "Feminine plural: nuove."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Abbiamo un ___ giardino.",
+     "options": [
+      "bello",
+      "bel",
+      "bella"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We have a nice garden."
+     },
+     "explain": {
+      "en": "bello before a masculine noun with a consonant: bel (like il)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Che ___ (bello) zaino!",
+     "answer": [
+      "bello"
+     ],
+     "tr": {
+      "en": "What a nice backpack!"
+     },
+     "explain": {
+      "en": "Before z: bello, like lo zaino."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sono ___ amici.",
+     "options": [
+      "bei",
+      "begli",
+      "belli"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "They are fine friends."
+     },
+     "explain": {
+      "en": "Before vowel in the masc. plural: begli (like gli)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "È una ___ (buono) idea.",
+     "answer": [
+      "buona"
+     ],
+     "tr": {
+      "en": "It is a good idea."
+     },
+     "explain": {
+      "en": "buono follows una: buona."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marco è un ___ amico.",
+     "options": [
+      "buono",
+      "buon",
+      "buona"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Marco is a good friend."
+     },
+     "explain": {
+      "en": "Like un: un buon amico."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il vino ___ è caro.",
+     "options": [
+      "italiano",
+      "italiana",
+      "italiani"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Italian wine is expensive."
+     },
+     "explain": {
+      "en": "Masculine singular: italiano."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sono due ragazzi ___ (stanco).",
+     "answer": [
+      "stanchi"
+     ],
+     "tr": {
+      "en": "They are two tired boys."
+     },
+     "explain": {
+      "en": "-co → -chi to keep the hard c."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Che ___ giornata!",
+     "options": [
+      "bel",
+      "bello",
+      "bella"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "What a lovely day!"
+     },
+     "explain": {
+      "en": "giornata is feminine: bella."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Questa è una ___ (buono) pizza.",
+     "answer": [
+      "buona"
+     ],
+     "tr": {
+      "en": "This is a good pizza."
+     },
+     "explain": {
+      "en": "buono before a feminine noun follows una: buona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ce-ci-sono",
+   "icon": "📍",
+   "level": "A1",
+   "title": {
+    "en": "C'è and ci sono"
+   },
+   "intro": {
+    "en": "<p><b>C'è</b> (there is) + singular, <b>ci sono</b> (there are) + plural. Negative: <b>non c'è</b>, <b>non ci sono</b>. Question: <b>c'è...?</b> / <b>ci sono...?</b>. Past: <b>c'era</b> / <b>c'erano</b>. Don't confuse with <b>ecco</b> (here is) and <b>è</b> (is).</p>\n<p>Examples: <b>C'è</b> un bar qui vicino. <b>Ci sono</b> molte persone. In Italia <b>ci sono</b> venti regioni. Non <b>c'è</b> latte.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "In centro ___ un museo.",
+     "options": [
+      "c'è",
+      "ci sono",
+      "è"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "There is a museum downtown."
+     },
+     "explain": {
+      "en": "Singular noun: c'è."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nella borsa ___ due libri.",
+     "options": [
+      "c'è",
+      "ci sono",
+      "ci siamo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "There are two books in the bag."
+     },
+     "explain": {
+      "en": "Plural noun: ci sono."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Non ___ nessun problema.",
+     "answer": [
+      "c'è",
+      "c’è"
+     ],
+     "tr": {
+      "en": "There is no problem."
+     },
+     "explain": {
+      "en": "nessun problema is singular: non c'è."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quanti studenti ___ in classe?",
+     "answer": [
+      "ci sono"
+     ],
+     "tr": {
+      "en": "How many students are there in class?"
+     },
+     "explain": {
+      "en": "Plural: ci sono."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ieri sera al bar ___ tanta gente.",
+     "options": [
+      "c'era",
+      "c'è",
+      "ci sono"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Last night at the bar there were many people."
+     },
+     "explain": {
+      "en": "gente is singular in Italian; past: c'era."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Scusi, ___ una farmacia qui vicino?",
+     "options": [
+      "c'è",
+      "ecco",
+      "è"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Excuse me, is there a pharmacy near here?"
+     },
+     "explain": {
+      "en": "To ask whether something exists: c'è."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Oggi a scuola ___ un esame.",
+     "answer": [
+      "c'è",
+      "c’è"
+     ],
+     "tr": {
+      "en": "Today at school there is an exam."
+     },
+     "explain": {
+      "en": "un esame is singular: c'è."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sul tavolo ___ delle mele.",
+     "options": [
+      "c'è",
+      "ci sono",
+      "c'era"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "There are some apples on the table."
+     },
+     "explain": {
+      "en": "delle mele is plural: ci sono."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Non ___ posti liberi.",
+     "answer": [
+      "ci sono"
+     ],
+     "tr": {
+      "en": "There are no free seats."
+     },
+     "explain": {
+      "en": "Plural noun: non ci sono."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Nel frigo non ___ niente.",
+     "options": [
+      "ci sono",
+      "c'è",
+      "è"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "There is nothing in the fridge."
+     },
+     "explain": {
+      "en": "niente is singular: non c'è niente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "icon": "🚫",
+   "level": "A1",
+   "title": {
+    "en": "Negation"
+   },
+   "intro": {
+    "en": "<p>Put <b>non</b> before the verb. Negative words after the verb need <b>non</b> too (double negation): <b>non ... mai</b> (never), <b>non ... niente/nulla</b> (nothing), <b>non ... nessuno</b> (nobody), <b>non ... più</b> (no longer), <b>non ... ancora</b> (not yet), <b>non ... né ... né</b>. If the negative word comes first, there is no <b>non</b>.</p>\n<p>Examples: <b>Non</b> parlo francese. <b>Non</b> vedo <b>nessuno</b>. <b>Nessuno</b> parla. <b>Non</b> mangio <b>mai</b> carne.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Io ___ capisco.",
+     "options": [
+      "non",
+      "no",
+      "mai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I don't understand."
+     },
+     "explain": {
+      "en": "Negation is non before the verb."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non bevo ___ caffè la sera.",
+     "options": [
+      "mai",
+      "sempre",
+      "niente"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I never drink coffee in the evening."
+     },
+     "explain": {
+      "en": "non ... mai = never."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Non c'è ___ in casa. (nobody)",
+     "answer": [
+      "nessuno"
+     ],
+     "tr": {
+      "en": "There is nobody at home."
+     },
+     "explain": {
+      "en": "non ... nessuno = nobody."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ viene alla festa.",
+     "options": [
+      "Nessuno",
+      "Non nessuno",
+      "Non"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Nobody is coming to the party."
+     },
+     "explain": {
+      "en": "If nessuno comes first, no non is used."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Non voglio ___. (nothing)",
+     "answer": [
+      "niente",
+      "nulla"
+     ],
+     "tr": {
+      "en": "I don't want anything."
+     },
+     "explain": {
+      "en": "non ... niente/nulla."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hai già mangiato? - No, non ho ___ mangiato.",
+     "options": [
+      "ancora",
+      "mai",
+      "niente"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Have you eaten yet? - No, I haven't eaten yet."
+     },
+     "explain": {
+      "en": "non ... ancora = not yet."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Marco non abita ___ a Milano. (anymore)",
+     "answer": [
+      "più"
+     ],
+     "tr": {
+      "en": "Marco no longer lives in Milan."
+     },
+     "explain": {
+      "en": "non ... più = no longer."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non ho visto ___.",
+     "options": [
+      "nessuno",
+      "qualcuno",
+      "tutti"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I didn't see anyone."
+     },
+     "explain": {
+      "en": "Negative sentence: nessuno."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ mangio né carne né pesce.",
+     "answer": [
+      "non"
+     ],
+     "tr": {
+      "en": "I eat neither meat nor fish."
+     },
+     "explain": {
+      "en": "non ... né ... né."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non parla né inglese ___ tedesco.",
+     "options": [
+      "né",
+      "e",
+      "o"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He speaks neither English nor German."
+     },
+     "explain": {
+      "en": "né ... né with non."
+     }
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "icon": "❓",
+   "level": "A1",
+   "title": {
+    "en": "Question words"
+   },
+   "intro": {
+    "en": "<p>A yes/no question has the same word order as a statement; just raise your voice. Question words: <b>chi</b> (who), <b>che / cosa / che cosa</b> (what), <b>dove</b> (where), <b>quando</b> (when), <b>perché</b> (why / because), <b>come</b> (how), <b>quanto/a/i/e</b> (how much/many, agrees), <b>quale/quali</b> (which).</p>\n<p>Examples: <b>Dove</b> abiti? <b>Quanti</b> anni hai? <b>Qual</b> è il tuo numero? <b>Con chi</b> vai? Prepositions come before the question word.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ ti chiami?",
+     "options": [
+      "Come",
+      "Cosa",
+      "Dove"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What's your name?"
+     },
+     "explain": {
+      "en": "Come ti chiami? literally \"How do you call yourself?\""
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ abiti? - A Napoli.",
+     "answer": [
+      "dove"
+     ],
+     "tr": {
+      "en": "Where do you live? - In Naples."
+     },
+     "explain": {
+      "en": "dove = where."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ anni hai?",
+     "options": [
+      "Quanti",
+      "Quanto",
+      "Quali"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How old are you?"
+     },
+     "explain": {
+      "en": "anni is plural masculine: quanti."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ è la tua macchina? - Quella rossa.",
+     "options": [
+      "Qual",
+      "Quale cosa",
+      "Chi"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Which one is your car? - The red one."
+     },
+     "explain": {
+      "en": "qual è: quale drops -e before è."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ vai a Roma? - Con mia sorella. (with whom)",
+     "answer": [
+      "con chi"
+     ],
+     "tr": {
+      "en": "Who are you going to Rome with?"
+     },
+     "explain": {
+      "en": "Preposition + chi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ non vieni? - Perché sono stanco.",
+     "options": [
+      "Perché",
+      "Come",
+      "Quando"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Why aren't you coming? - Because I'm tired."
+     },
+     "explain": {
+      "en": "perché means both why and because."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ costa questo libro?",
+     "options": [
+      "Quanto",
+      "Quanti",
+      "Quale"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How much does this book cost?"
+     },
+     "explain": {
+      "en": "Singular uncountable: quanto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ arriva il treno? - Alle otto.",
+     "answer": [
+      "quando",
+      "a che ora"
+     ],
+     "tr": {
+      "en": "When does the train arrive?"
+     },
+     "explain": {
+      "en": "quando = when."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ fai? - Sono medico.",
+     "options": [
+      "Che lavoro",
+      "Chi lavoro",
+      "Dove lavoro"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What do you do? - I'm a doctor."
+     },
+     "explain": {
+      "en": "che + noun = what kind of."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ è il tuo cantante preferito? (who)",
+     "answer": [
+      "chi"
+     ],
+     "tr": {
+      "en": "Who is your favourite singer?"
+     },
+     "explain": {
+      "en": "Chi è...? asks about a person."
+     }
+    }
+   ]
+  },
+  {
+   "id": "numbers-time",
+   "icon": "🕐",
+   "level": "A1",
+   "title": {
+    "en": "Numbers and time"
+   },
+   "intro": {
+    "en": "<p>1-10: uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. 11-20: undici, dodici, tredici, quattordici, quindici, sedici, diciassette, diciotto, diciannove, venti. Tens: trenta, quaranta, cinquanta... Tens drop the final vowel before uno/otto: ventuno, ventotto. Hundred: cento; thousand: mille (2000 = duemila).</p>\n<p>Time: <b>Che ora è? / Che ore sono?</b> - <b>È l'una</b>; <b>Sono le due</b>, <b>le tre e mezza</b> (3:30), <b>le quattro e un quarto</b>, <b>le cinque meno un quarto</b>. At: <b>alle otto</b>, <b>all'una</b>, <b>a mezzanotte</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Che ore sono? - ___ le tre.",
+     "options": [
+      "Sono",
+      "È",
+      "Ci sono"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What time is it? - It's three o'clock."
+     },
+     "explain": {
+      "en": "Plural hours: sono le...; only È l'una, mezzogiorno, mezzanotte."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "È ___ una. (it's one o'clock)",
+     "answer": [
+      "l'",
+      "l’"
+     ],
+     "tr": {
+      "en": "It's one o'clock."
+     },
+     "explain": {
+      "en": "È l'una (singular)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il film comincia ___ otto.",
+     "options": [
+      "alle",
+      "nelle",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The film starts at eight."
+     },
+     "explain": {
+      "en": "Time: a + article = alle otto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sono le sette ___ mezza.",
+     "answer": [
+      "e"
+     ],
+     "tr": {
+      "en": "It's half past seven."
+     },
+     "explain": {
+      "en": "e mezza / e mezzo = half past."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Number 28: ___",
+     "options": [
+      "ventotto",
+      "venti otto",
+      "ventiotto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "twenty-eight"
+     },
+     "explain": {
+      "en": "The vowel of venti drops before otto/uno: ventotto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Number 33: ___",
+     "options": [
+      "trentatré",
+      "trentatre",
+      "tretrenta"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "thirty-three"
+     },
+     "explain": {
+      "en": "Compounds with tre carry an accent: trentatré."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il mio numero di scarpe è ___. (40)",
+     "answer": [
+      "quaranta"
+     ],
+     "tr": {
+      "en": "My shoe size is 40."
+     },
+     "explain": {
+      "en": "quaranta = 40."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sono le cinque ___ un quarto.",
+     "options": [
+      "e",
+      "a",
+      "da"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It's a quarter past five."
+     },
+     "explain": {
+      "en": "e un quarto = quarter past."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sono le sei ___ dieci.",
+     "answer": [
+      "meno"
+     ],
+     "tr": {
+      "en": "It's ten to six."
+     },
+     "explain": {
+      "en": "Sono le sei meno dieci = 5:50."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il treno parte a ___. (12:00 at night)",
+     "options": [
+      "mezzanotte",
+      "mezzogiorno",
+      "l'una"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The train leaves at midnight."
+     },
+     "explain": {
+      "en": "mezzanotte = midnight; mezzogiorno = noon."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "2000 = ___",
+     "options": [
+      "duemila",
+      "due mille",
+      "duecento"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "two thousand"
+     },
+     "explain": {
+      "en": "mille → mila in compound numbers: duemila, tremila."
+     }
+    }
+   ]
+  },
+  {
+   "id": "prep-articulated",
+   "icon": "🔗",
+   "level": "A1",
+   "title": {
+    "en": "Articulated prepositions"
+   },
+   "intro": {
+    "en": "<p>The prepositions <b>di, a, da, in, su</b> merge with the definite article.</p>\n<table><tr><th></th><th>il</th><th>lo</th><th>l'</th><th>la</th><th>i</th><th>gli</th><th>le</th></tr>\n<tr><td>di</td><td>del</td><td>dello</td><td>dell'</td><td>della</td><td>dei</td><td>degli</td><td>delle</td></tr>\n<tr><td>a</td><td>al</td><td>allo</td><td>all'</td><td>alla</td><td>ai</td><td>agli</td><td>alle</td></tr>\n<tr><td>da</td><td>dal</td><td>dallo</td><td>dall'</td><td>dalla</td><td>dai</td><td>dagli</td><td>dalle</td></tr>\n<tr><td>in</td><td>nel</td><td>nello</td><td>nell'</td><td>nella</td><td>nei</td><td>negli</td><td>nelle</td></tr>\n<tr><td>su</td><td>sul</td><td>sullo</td><td>sull'</td><td>sulla</td><td>sui</td><td>sugli</td><td>sulle</td></tr></table>\n<p>Examples: Il libro <b>del</b> professore. Vado <b>al</b> cinema. Sono <b>nella</b> stanza. <b>Con</b> and <b>per</b> are normally not merged.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Il libro ___ professore è nuovo.",
+     "options": [
+      "del",
+      "di il",
+      "dello"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The professor's book is new."
+     },
+     "explain": {
+      "en": "di + il = del."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vado ___ cinema stasera. (a + il)",
+     "answer": [
+      "al"
+     ],
+     "tr": {
+      "en": "I'm going to the cinema tonight."
+     },
+     "explain": {
+      "en": "a + il = al."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Le chiavi sono ___ borsa.",
+     "options": [
+      "nella",
+      "nel",
+      "sulla"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The keys are in the bag."
+     },
+     "explain": {
+      "en": "in + la = nella."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il gatto è ___ tavolo. (su + il)",
+     "answer": [
+      "sul"
+     ],
+     "tr": {
+      "en": "The cat is on the table."
+     },
+     "explain": {
+      "en": "su + il = sul."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Torno ___ ufficio alle sei.",
+     "options": [
+      "dall'",
+      "dal",
+      "dello"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I come back from the office at six."
+     },
+     "explain": {
+      "en": "da + l' = dall'."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Parliamo ___ studenti.",
+     "options": [
+      "degli",
+      "dei",
+      "delli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We are talking about the students."
+     },
+     "explain": {
+      "en": "parlare di + gli = degli (before a vowel)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Abito ___ Stati Uniti. (in + gli)",
+     "answer": [
+      "negli"
+     ],
+     "tr": {
+      "en": "I live in the United States."
+     },
+     "explain": {
+      "en": "in + gli = negli."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il regalo è ___ mia amica.",
+     "options": [
+      "della",
+      "dalla",
+      "nella"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The gift is from my friend."
+     },
+     "explain": {
+      "en": "Possession: di + la = della."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Vengo ___ stazione. (da + la)",
+     "answer": [
+      "dalla"
+     ],
+     "tr": {
+      "en": "I'm coming from the station."
+     },
+     "explain": {
+      "en": "da + la = dalla."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ho dato i soldi ___ bambini.",
+     "options": [
+      "ai",
+      "a i",
+      "dai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I gave the money to the children."
+     },
+     "explain": {
+      "en": "a + i = ai."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Con ___ amici esco spesso.",
+     "options": [
+      "gli",
+      "degli",
+      "negli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I often go out with the friends."
+     },
+     "explain": {
+      "en": "con is normally not merged: con gli amici."
+     }
+    }
+   ]
+  },
+  {
+   "id": "prepositions",
+   "icon": "🧭",
+   "level": "A2",
+   "title": {
+    "en": "Prepositions of place and time"
+   },
+   "intro": {
+    "en": "<p><b>a</b>: cities, small places (a Roma, a casa, a scuola). <b>in</b>: countries, regions, rooms (in Italia, in cucina, in centro, in ufficio). <b>da</b>: from; at someone's place (da Marco); <b>da + time</b> = since/for with ongoing action (Abito qui <b>da</b> due anni). <b>di</b>: of, from (sono di Roma). <b>per</b>: for, through; <b>con</b>: with; <b>su</b>: on; <b>tra / fra</b>: between, in (a time span).</p>\n<p>Examples: Vado <b>a</b> Milano <b>in</b> treno. Studio italiano <b>da</b> un anno. Ci vediamo <b>tra</b> due ore. Sono <b>di</b> Torino.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Vivo ___ Londra.",
+     "options": [
+      "a",
+      "in",
+      "da"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I live in London."
+     },
+     "explain": {
+      "en": "Cities take a."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marco abita ___ Spagna.",
+     "options": [
+      "a",
+      "in",
+      "da"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Marco lives in Spain."
+     },
+     "explain": {
+      "en": "Countries take in."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Studio italiano ___ due anni. (for, still ongoing)",
+     "answer": [
+      "da"
+     ],
+     "tr": {
+      "en": "I have been studying Italian for two years."
+     },
+     "explain": {
+      "en": "Present + da + time = for / since, action still continues."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Stasera ceniamo ___ Luca.",
+     "options": [
+      "da",
+      "a",
+      "di"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Tonight we're having dinner at Luca's."
+     },
+     "explain": {
+      "en": "da + person = at someone's place."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Parto ___ tre giorni. (in three days)",
+     "answer": [
+      "tra",
+      "fra"
+     ],
+     "tr": {
+      "en": "I'm leaving in three days."
+     },
+     "explain": {
+      "en": "tra/fra + time = in (future)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sono ___ Firenze, ma abito a Roma.",
+     "options": [
+      "di",
+      "da",
+      "a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I'm from Florence, but I live in Rome."
+     },
+     "explain": {
+      "en": "origin: essere di + city."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vado al lavoro ___ bicicletta.",
+     "options": [
+      "in",
+      "con",
+      "a"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I go to work by bike."
+     },
+     "explain": {
+      "en": "in + means of transport (in treno, in macchina)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Questo regalo è ___ te. (for)",
+     "answer": [
+      "per"
+     ],
+     "tr": {
+      "en": "This gift is for you."
+     },
+     "explain": {
+      "en": "per = for."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il libro è ___ tavolo.",
+     "options": [
+      "sul",
+      "dal",
+      "nel"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book is on the table."
+     },
+     "explain": {
+      "en": "su + il = sul."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Abito qui ___ 2019. (since)",
+     "answer": [
+      "dal"
+     ],
+     "tr": {
+      "en": "I've lived here since 2019."
+     },
+     "explain": {
+      "en": "da + il = dal (dal 2019)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Siamo ___ casa tutto il giorno.",
+     "options": [
+      "a",
+      "in",
+      "da"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "We are at home all day."
+     },
+     "explain": {
+      "en": "a casa is a fixed expression."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Esco ___ amici sabato. (with)",
+     "answer": [
+      "con"
+     ],
+     "tr": {
+      "en": "I'm going out with friends on Saturday."
+     },
+     "explain": {
+      "en": "con = with."
+     }
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "icon": "👪",
+   "level": "A2",
+   "title": {
+    "en": "Possessives"
+   },
+   "intro": {
+    "en": "<p>Possessives (<b>mio, tuo, suo, nostro, vostro, loro</b>) agree with the thing possessed, and normally take the article: <b>il mio libro, la mia casa, i miei amici, le mie amiche</b>. <b>Without the article</b> with singular family members: <b>mia madre, tuo fratello, nostra zia</b> (but <b>i miei genitori</b>, <b>le mie sorelle</b>, <b>il mio fratellino</b>, <b>la loro madre</b>). <b>Suo</b> = his, her, your (formal Lei); gender follows the noun, not the owner.</p>\n<p>Examples: <b>Mio</b> padre lavora. <b>La mia</b> amica è qui. Ecco <b>i suoi</b> libri.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ madre è di Napoli.",
+     "options": [
+      "Mia",
+      "La mia",
+      "Mio"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My mother is from Naples."
+     },
+     "explain": {
+      "en": "Singular family member: no article."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Dov'è ___ macchina?",
+     "options": [
+      "la tua",
+      "tua",
+      "il tuo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Where is your car?"
+     },
+     "explain": {
+      "en": "Not family: use the article. macchina is feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Questi sono ___ amici. (my, pl.)",
+     "answer": [
+      "i miei"
+     ],
+     "tr": {
+      "en": "These are my friends."
+     },
+     "explain": {
+      "en": "Masculine plural: i miei."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Maria e ___ fratello vengono a cena.",
+     "options": [
+      "suo",
+      "il suo",
+      "la sua"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Maria and her brother are coming to dinner."
+     },
+     "explain": {
+      "en": "Singular relative: no article; fratello is masculine: suo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ sorelle abitano a Parigi. (my)",
+     "answer": [
+      "le mie"
+     ],
+     "tr": {
+      "en": "My sisters live in Paris."
+     },
+     "explain": {
+      "en": "Plural family: article returns, le mie."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Conosci ___ genitori?",
+     "options": [
+      "i miei",
+      "miei",
+      "il mio"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you know my parents?"
+     },
+     "explain": {
+      "en": "Plural family members take the article."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ecco ___ casa. (their)",
+     "answer": [
+      "la loro"
+     ],
+     "tr": {
+      "en": "Here is their house."
+     },
+     "explain": {
+      "en": "loro is invariable and always keeps the article."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Lui parla con ___ madre.",
+     "options": [
+      "sua",
+      "la sua",
+      "suo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He talks with his mother."
+     },
+     "explain": {
+      "en": "Singular family member, no article; gender follows madre."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Signora, ecco ___ borsa.",
+     "options": [
+      "la sua",
+      "tua",
+      "il suo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Madam, here is your bag."
+     },
+     "explain": {
+      "en": "Formal Lei uses suo/sua; borsa is feminine."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ nonni sono simpatici. (our)",
+     "answer": [
+      "i nostri"
+     ],
+     "tr": {
+      "en": "Our grandparents are nice."
+     },
+     "explain": {
+      "en": "Plural: i nostri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "demonstratives",
+   "icon": "👉",
+   "level": "A2",
+   "title": {
+    "en": "Demonstratives: questo, quello"
+   },
+   "intro": {
+    "en": "<p><b>Questo</b> (this, near me) has four forms (questo, questa, questi, queste); before a vowel it can be <b>quest'</b>. <b>Codesto</b> is rare. <b>Quello</b> (that) before a noun behaves like the definite article: <b>quel</b> libro, <b>quello</b> zaino, <b>quell'</b>amico, <b>quella</b> casa, <b>quei</b> libri, <b>quegli</b> amici, <b>quelle</b> case. Alone as a pronoun: <b>quello</b> / <b>quella</b> / <b>quelli</b> / <b>quelle</b>.</p>\n<p>Examples: <b>Questa</b> borsa è mia. <b>Quel</b> ragazzo è alto. Preferisco <b>quella</b> rossa.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ libro è mio. (this)",
+     "options": [
+      "Questo",
+      "Questa",
+      "Quello"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This book is mine."
+     },
+     "explain": {
+      "en": "Masculine singular: questo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ ragazzo laggiù è mio cugino. (that)",
+     "options": [
+      "Quel",
+      "Quello",
+      "Quell'"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "That boy over there is my cousin."
+     },
+     "explain": {
+      "en": "Like il: quel ragazzo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ zaino è pesante. (that)",
+     "answer": [
+      "quello"
+     ],
+     "tr": {
+      "en": "That backpack is heavy."
+     },
+     "explain": {
+      "en": "Before z: quello, like lo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vedi ___ amici?",
+     "options": [
+      "quegli",
+      "quei",
+      "quelli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you see those friends?"
+     },
+     "explain": {
+      "en": "Before a vowel in the masc. plural: quegli."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ scarpe sono belle. (these)",
+     "answer": [
+      "queste"
+     ],
+     "tr": {
+      "en": "These shoes are beautiful."
+     },
+     "explain": {
+      "en": "Feminine plural: queste."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Preferisco questa borsa e non ___ . (that one)",
+     "options": [
+      "quella",
+      "quello",
+      "quel"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I prefer this bag and not that one."
+     },
+     "explain": {
+      "en": "As a pronoun, quella (feminine, singular)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi piace ___ albero. (that)",
+     "answer": [
+      "quell'",
+      "quell’"
+     ],
+     "tr": {
+      "en": "I like that tree."
+     },
+     "explain": {
+      "en": "Before a vowel: quell'."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ case sono molto vecchie. (those)",
+     "options": [
+      "Quelle",
+      "Quei",
+      "Quelli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Those houses are very old."
+     },
+     "explain": {
+      "en": "Feminine plural: quelle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quanto costano ___ pantaloni?",
+     "options": [
+      "quei",
+      "quegli",
+      "quelli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "How much do those trousers cost?"
+     },
+     "explain": {
+      "en": "pantaloni → like i: quei."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Questi occhiali sono miei, ___ sono di Anna. (those)",
+     "answer": [
+      "quelli"
+     ],
+     "tr": {
+      "en": "These glasses are mine, those are Anna's."
+     },
+     "explain": {
+      "en": "Pronoun, masculine plural: quelli."
+     }
+    }
+   ]
+  },
+  {
+   "id": "comparisons",
+   "icon": "⚖️",
+   "level": "A2",
+   "title": {
+    "en": "Comparisons and superlatives"
+   },
+   "intro": {
+    "en": "<p><b>più / meno + adjective + di</b> (before nouns/pronouns) or <b>che</b> (between two adjectives, verbs, nouns, or before a preposition): <b>Anna è più alta di Luca.</b> <b>È più simpatico che intelligente.</b> Equality: <b>(tanto) ... quanto</b>, <b>(così) ... come</b>. Irregular: <b>buono → migliore / il migliore</b>, <b>cattivo → peggiore</b>, <b>bene → meglio</b>, <b>male → peggio</b>, <b>grande → maggiore</b>, <b>piccolo → minore</b>.</p>\n<p><b>Relative superlative</b>: il/la più + adjective + <b>di</b>: <b>la più bella della città</b>. <b>Absolute superlative</b>: -issimo or molto: <b>bellissimo</b>, <b>molto bello</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Roma è ___ grande di Firenze.",
+     "options": [
+      "più",
+      "meno più",
+      "tanto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Rome is bigger than Florence."
+     },
+     "explain": {
+      "en": "più + adj + di."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi piace più leggere ___ guardare la TV.",
+     "options": [
+      "che",
+      "di",
+      "come"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I like reading more than watching TV."
+     },
+     "explain": {
+      "en": "Comparing two infinitives: che."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sei alto ___ tuo padre. (as ... as)",
+     "answer": [
+      "quanto",
+      "come"
+     ],
+     "tr": {
+      "en": "You are as tall as your father."
+     },
+     "explain": {
+      "en": "(tanto) alto quanto / come."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Questo vino è ___ di quello.",
+     "options": [
+      "migliore",
+      "più buono",
+      "più bene"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This wine is better than that one."
+     },
+     "explain": {
+      "en": "buono → migliore."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sto ___ oggi. (better)",
+     "answer": [
+      "meglio"
+     ],
+     "tr": {
+      "en": "I feel better today."
+     },
+     "explain": {
+      "en": "bene → meglio (adverb)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "È la ragazza ___ simpatica della classe.",
+     "options": [
+      "più",
+      "la più",
+      "molto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She's the nicest girl in the class."
+     },
+     "explain": {
+      "en": "The article is already before ragazza, so only più here."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Questa pizza è ottima: è ___ (buona, absolute superlative).",
+     "answer": [
+      "buonissima"
+     ],
+     "tr": {
+      "en": "This pizza is excellent: it's very good."
+     },
+     "explain": {
+      "en": "buona → buonissima."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "In estate a Napoli fa ___ caldo che a Milano.",
+     "options": [
+      "più",
+      "meglio",
+      "tanto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "In summer it is hotter in Naples than in Milan."
+     },
+     "explain": {
+      "en": "più caldo che/di... before a place preposition use che."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ho ___ soldi di te.",
+     "options": [
+      "meno",
+      "meno che",
+      "meno di"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I have less money than you."
+     },
+     "explain": {
+      "en": "Meno + noun + di + pronoun."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Questo film è ___ (bello, absolute superlative).",
+     "answer": [
+      "bellissimo"
+     ],
+     "tr": {
+      "en": "This film is gorgeous."
+     },
+     "explain": {
+      "en": "-issimo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "È più divertente ___ utile.",
+     "options": [
+      "che",
+      "di",
+      "come"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It's more fun than useful."
+     },
+     "explain": {
+      "en": "Two adjectives of the same noun: che."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "È il ristorante ___ caro di Roma. (most)",
+     "answer": [
+      "più"
+     ],
+     "tr": {
+      "en": "It's the most expensive restaurant in Rome."
+     },
+     "explain": {
+      "en": "il + noun + più + adj + di."
+     }
+    }
+   ]
+  },
+  {
+   "id": "object-pronouns",
+   "icon": "🎯",
+   "level": "A2",
+   "title": {
+    "en": "Direct and indirect object pronouns"
+   },
+   "intro": {
+    "en": "<p><b>Direct</b> (whom/what): <b>mi, ti, lo, la, ci, vi, li, le</b>. <b>Indirect</b> (to whom): <b>mi, ti, gli, le, ci, vi, gli</b> (loro is rarely used). They go <b>before</b> the conjugated verb, or attached to infinitive/imperative (tu, noi, voi): <b>vederlo, dammi</b>. With modals either: <b>Lo voglio vedere = Voglio vederlo.</b></p>\n<p>In the passato prossimo, lo/la/li/le agree with the participle: <b>L'ho vista</b> (her), <b>Li ho comprati</b>. Examples: <b>Lo</b> vedo. <b>Le</b> telefono. <b>Gli</b> scrivo ogni giorno.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Vedo Marco e ___ saluto.",
+     "options": [
+      "lo",
+      "gli",
+      "li"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I see Marco and greet him."
+     },
+     "explain": {
+      "en": "salutare takes a direct object: lo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Telefono a Maria: ___ telefono ogni giorno.",
+     "options": [
+      "le",
+      "la",
+      "gli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I phone her every day."
+     },
+     "explain": {
+      "en": "telefonare a = indirect: le."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Non ___ capisco. (you, sing.)",
+     "answer": [
+      "ti"
+     ],
+     "tr": {
+      "en": "I don't understand you."
+     },
+     "explain": {
+      "en": "direct object, 2nd person singular: ti."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ho comprato le mele e ___ ho mangiate.",
+     "options": [
+      "le",
+      "li",
+      "gli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I bought apples and ate them."
+     },
+     "explain": {
+      "en": "feminine plural + participle agreement: le ... mangiate."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voglio vedere il film. Voglio ___.",
+     "answer": [
+      "vederlo"
+     ],
+     "tr": {
+      "en": "I want to see it."
+     },
+     "explain": {
+      "en": "Pronoun is attached to the infinitive: vederlo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Scrivo a Luca e ___ dico la verità.",
+     "options": [
+      "gli",
+      "lo",
+      "li"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I write to Luca and tell him the truth."
+     },
+     "explain": {
+      "en": "dire a = indirect: gli."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dove sono Anna e Paolo? ___ cerco da un'ora. (them, m.)",
+     "answer": [
+      "li"
+     ],
+     "tr": {
+      "en": "Where are Anna and Paolo? I've been looking for them for an hour."
+     },
+     "explain": {
+      "en": "direct, masculine plural: li."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hai visto Maria? Sì, ___ ho vista ieri.",
+     "options": [
+      "l'",
+      "la",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Have you seen Maria? Yes, I saw her yesterday."
+     },
+     "explain": {
+      "en": "lo/la elide before ho: l'ho vista."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi puoi aiutare? - Certo, ___ aiuto subito. (you)",
+     "answer": [
+      "ti"
+     ],
+     "tr": {
+      "en": "Can you help me? - Of course, I'll help you right away."
+     },
+     "explain": {
+      "en": "Direct, tu: ti."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ai miei amici ___ regalo dei libri.",
+     "options": [
+      "gli",
+      "li",
+      "le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I give my friends some books."
+     },
+     "explain": {
+      "en": "Indirect, plural: gli."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ecco la chiave: ___ prendi?",
+     "options": [
+      "la",
+      "le",
+      "gli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Here's the key: do you take it?"
+     },
+     "explain": {
+      "en": "Direct, feminine singular."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Compro due biglietti e ___ do a Paola. (them: biglietti)",
+     "answer": [
+      "li"
+     ],
+     "tr": {
+      "en": "I buy two tickets and give them to Paola."
+     },
+     "explain": {
+      "en": "li = masculine plural, direct."
+     }
+    }
+   ]
+  },
+  {
+   "id": "reflexive",
+   "icon": "🪞",
+   "level": "A2",
+   "title": {
+    "en": "Reflexive verbs"
+   },
+   "intro": {
+    "en": "<p>The action goes back to the subject: <b>mi, ti, si, ci, vi, si</b> before the verb. <b>Svegliarsi</b>: mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano. Common: <b>alzarsi, lavarsi, vestirsi, divertirsi, chiamarsi, sentirsi, ricordarsi</b>.</p>\n<p>In the <b>passato prossimo</b> use <b>essere</b>; the participle agrees: <b>Mi sono svegliato/a</b>, <b>Si sono alzati</b>. With infinitives: <b>Voglio alzarmi</b> / <b>Mi voglio alzare</b>. Reciprocal: <b>Ci vediamo</b>, <b>Si amano</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Io ___ alzo alle sette.",
+     "options": [
+      "mi",
+      "ti",
+      "si"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I get up at seven."
+     },
+     "explain": {
+      "en": "1st person: mi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Lei ___ chiama Giulia.",
+     "options": [
+      "si",
+      "ti",
+      "mi"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She is called Giulia."
+     },
+     "explain": {
+      "en": "3rd person: si."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Noi ___ divertiamo molto alla festa.",
+     "answer": [
+      "ci"
+     ],
+     "tr": {
+      "en": "We have a lot of fun at the party."
+     },
+     "explain": {
+      "en": "noi: ci."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ieri Marco ___ alzato tardi.",
+     "options": [
+      "si è",
+      "ha",
+      "si ha"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday Marco got up late."
+     },
+     "explain": {
+      "en": "Reflexive verbs use essere."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Anna si è ___ (svegliare) presto.",
+     "answer": [
+      "svegliata"
+     ],
+     "tr": {
+      "en": "Anna woke up early."
+     },
+     "explain": {
+      "en": "The participle agrees with the subject: svegliata."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Voglio ___ prima di cena.",
+     "options": [
+      "lavarmi",
+      "lavare",
+      "mi lavare"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want to wash up before dinner."
+     },
+     "explain": {
+      "en": "Attach the pronoun to the infinitive: lavarmi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A che ora ti ___ la mattina? (alzare)",
+     "answer": [
+      "alzi"
+     ],
+     "tr": {
+      "en": "What time do you get up in the morning?"
+     },
+     "explain": {
+      "en": "2nd person singular: alzi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I bambini ___ divertiti al parco.",
+     "options": [
+      "si sono",
+      "si hanno",
+      "hanno"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The children had fun at the park."
+     },
+     "explain": {
+      "en": "Essere + plural participle."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voi ___ sentite bene? (reflexive)",
+     "answer": [
+      "vi"
+     ],
+     "tr": {
+      "en": "Do you feel well?"
+     },
+     "explain": {
+      "en": "voi: vi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ci ___ domani!",
+     "options": [
+      "vediamo",
+      "vedete",
+      "vedo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "See you tomorrow!"
+     },
+     "explain": {
+      "en": "Reciprocal: ci vediamo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "piacere",
+   "icon": "❤️",
+   "level": "A2",
+   "title": {
+    "en": "Piacere and similar verbs"
+   },
+   "intro": {
+    "en": "<p>With <b>piacere</b> the thing liked is the subject and the person is an indirect object: <b>Mi piace il gelato</b> (singular) / <b>Mi piacciono i gelati</b> (plural). Verb agrees with the thing liked. Indirect pronouns: <b>mi, ti, gli, le, ci, vi, gli</b>; stressed forms: <b>a me, a te, a lui...</b> Infinitive counts as singular: <b>Mi piace leggere</b>. Negative: <b>non mi piace</b>. Agreeing: <b>Anche a me</b>; disagreeing: <b>A me no</b>.</p>\n<p>Same pattern: <b>servire, mancare, interessare, bastare</b>. Past: <b>Mi è piaciuto il film</b>, <b>Mi sono piaciute le scarpe</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Mi ___ la pizza.",
+     "options": [
+      "piace",
+      "piacciono",
+      "piaci"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I like pizza."
+     },
+     "explain": {
+      "en": "Singular subject: piace."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ti ___ i gatti?",
+     "options": [
+      "piacciono",
+      "piace",
+      "piacete"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you like cats?"
+     },
+     "explain": {
+      "en": "Plural subject: piacciono."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A Marco ___ viaggiare. (verb form)",
+     "answer": [
+      "piace"
+     ],
+     "tr": {
+      "en": "Marco likes travelling."
+     },
+     "explain": {
+      "en": "Infinitive subject: piace."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A lei ___ piace il caffè.",
+     "options": [
+      "le",
+      "la",
+      "gli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She likes coffee."
+     },
+     "explain": {
+      "en": "Indirect pronoun for she: le."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "A noi ___ piacciono le feste. (us)",
+     "answer": [
+      "ci"
+     ],
+     "tr": {
+      "en": "We like parties."
+     },
+     "explain": {
+      "en": "noi: ci."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non ___ piace il pesce.",
+     "options": [
+      "mi",
+      "io",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I don't like fish."
+     },
+     "explain": {
+      "en": "non + indirect pronoun + piace."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi ___ piaciuto il concerto. (it was liked)",
+     "answer": [
+      "è"
+     ],
+     "tr": {
+      "en": "I liked the concert."
+     },
+     "explain": {
+      "en": "piacere uses essere in the passato prossimo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi sono ___ le tue scarpe.",
+     "options": [
+      "piaciute",
+      "piaciuti",
+      "piaciuto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I liked your shoes."
+     },
+     "explain": {
+      "en": "Participle agrees with the thing liked (feminine plural)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ti ___ i miei amici? (piacere, present)",
+     "answer": [
+      "piacciono"
+     ],
+     "tr": {
+      "en": "Do you like my friends?"
+     },
+     "explain": {
+      "en": "Plural: piacciono."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi ___ cento euro.",
+     "options": [
+      "mancano",
+      "manca",
+      "manco"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I'm missing 100 euros."
+     },
+     "explain": {
+      "en": "mancare works like piacere: plural subject."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ti piace il tè? - ___ me sì. (to)",
+     "answer": [
+      "a"
+     ],
+     "tr": {
+      "en": "Do you like tea? - I do."
+     },
+     "explain": {
+      "en": "A me sì."
+     }
+    }
+   ]
+  },
+  {
+   "id": "passato-prossimo",
+   "icon": "⏮️",
+   "level": "A2",
+   "title": {
+    "en": "Passato prossimo: avere or essere"
+   },
+   "intro": {
+    "en": "<p>Passato prossimo = <b>avere / essere</b> (present) + <b>past participle</b>. Participles: -are → <b>-ato</b>, -ere → <b>-uto</b>, -ire → <b>-ito</b>. Irregular: fatto, detto, visto, preso, scritto, letto, aperto, messo, bevuto, stato.</p>\n<p>Most verbs take <b>avere</b> (participle doesn't change): <b>Ho mangiato</b>. <b>Essere</b> is used with verbs of movement/change (andare, venire, partire, arrivare, uscire, nascere, diventare), <b>essere</b>, and reflexives; the participle <b>agrees</b> with the subject: <b>Maria è andata</b>, <b>Siamo arrivati</b>. With a direct pronoun lo/la/li/le, avere agrees: <b>Le ho viste</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ieri io ___ mangiato una pizza.",
+     "options": [
+      "ho",
+      "sono",
+      "ha"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday I ate a pizza."
+     },
+     "explain": {
+      "en": "mangiare takes avere."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Maria ___ andata al mercato.",
+     "options": [
+      "è",
+      "ha",
+      "sono"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Maria went to the market."
+     },
+     "explain": {
+      "en": "andare takes essere; participle agrees: andata."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Noi siamo ___ (arrivare) in ritardo. (masc. group)",
+     "answer": [
+      "arrivati"
+     ],
+     "tr": {
+      "en": "We arrived late."
+     },
+     "explain": {
+      "en": "Essere + agreeing participle."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Che cosa hai ___ ieri sera? (fare)",
+     "options": [
+      "fatto",
+      "fato",
+      "fatto fare"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What did you do last night?"
+     },
+     "explain": {
+      "en": "fare → fatto (irregular)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ho ___ (vedere) un bel film. (irregular)",
+     "answer": [
+      "visto"
+     ],
+     "tr": {
+      "en": "I saw a nice film."
+     },
+     "explain": {
+      "en": "vedere → visto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I miei genitori ___ partiti ieri.",
+     "options": [
+      "sono",
+      "hanno",
+      "è"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My parents left yesterday."
+     },
+     "explain": {
+      "en": "partire takes essere."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Le ragazze sono ___ (uscire) alle otto.",
+     "answer": [
+      "uscite"
+     ],
+     "tr": {
+      "en": "The girls went out at eight."
+     },
+     "explain": {
+      "en": "Feminine plural: uscite."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hai visto Giulia? Sì, l'ho ___.",
+     "options": [
+      "vista",
+      "visto",
+      "visti"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Have you seen Giulia? Yes, I saw her."
+     },
+     "explain": {
+      "en": "Direct pronoun la → participle agrees: vista."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Luca ___ stato in Italia due volte.",
+     "options": [
+      "è",
+      "ha",
+      "era"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Luca has been to Italy twice."
+     },
+     "explain": {
+      "en": "essere itself takes essere."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ieri ho ___ (bere) troppo caffè.",
+     "answer": [
+      "bevuto"
+     ],
+     "tr": {
+      "en": "Yesterday I drank too much coffee."
+     },
+     "explain": {
+      "en": "bere → bevuto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Anna e Paolo si ___ conosciuti a Roma.",
+     "options": [
+      "sono",
+      "hanno",
+      "si hanno"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Anna and Paolo met in Rome."
+     },
+     "explain": {
+      "en": "Reflexive/reciprocal verbs: essere."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ho ___ (scrivere) una lettera a mia nonna.",
+     "answer": [
+      "scritto"
+     ],
+     "tr": {
+      "en": "I wrote a letter to my grandmother."
+     },
+     "explain": {
+      "en": "scrivere → scritto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pp-imperfetto",
+   "icon": "⏳",
+   "level": "B1",
+   "title": {
+    "en": "Passato prossimo vs. imperfetto"
+   },
+   "intro": {
+    "en": "<p><b>Imperfetto</b>: -vo, -vi, -va, -vamo, -vate, -vano (parlavo, vedevo, dormivo). Irregular: <b>essere</b> (ero, eri, era...), <b>fare</b> (facevo), <b>dire</b> (dicevo), <b>bere</b> (bevevo).</p>\n<p>Use <b>imperfetto</b> for background, descriptions, habits, ongoing actions (<b>Quando ero piccolo, giocavo</b> ...). Use <b>passato prossimo</b> for completed events (<b>Ieri ho giocato</b>). Often combined: <b>Dormivo</b> quando <b>è suonato</b> il telefono. Mental states: <b>Volevo</b> uscire (wanted), <b>Ho voluto</b> (insisted).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Da bambino ___ sempre al mare.",
+     "options": [
+      "andavo",
+      "sono andato",
+      "vado"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "As a child I always went to the sea."
+     },
+     "explain": {
+      "en": "Repeated habit in the past: imperfetto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ieri sera ___ al cinema.",
+     "options": [
+      "sono andato",
+      "andavo",
+      "andai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Last night I went to the cinema."
+     },
+     "explain": {
+      "en": "A completed action on a specific night."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mentre io ___ (leggere), Marco è arrivato.",
+     "answer": [
+      "leggevo"
+     ],
+     "tr": {
+      "en": "While I was reading, Marco arrived."
+     },
+     "explain": {
+      "en": "Ongoing background action: imperfetto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Faceva freddo e ___ tanto.",
+     "options": [
+      "pioveva",
+      "è piovuto",
+      "piove"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It was cold and it was raining a lot."
+     },
+     "explain": {
+      "en": "Description of the weather in the background."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quando ___ (essere, io) giovane, abitavo a Roma.",
+     "answer": [
+      "ero"
+     ],
+     "tr": {
+      "en": "When I was young, I lived in Rome."
+     },
+     "explain": {
+      "en": "essere → ero."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "L'anno scorso ___ in Francia.",
+     "options": [
+      "siamo stati",
+      "eravamo",
+      "siamo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Last year we were in France."
+     },
+     "explain": {
+      "en": "A completed period in a specific year."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Io ___ (volere) uscire, ma pioveva.",
+     "answer": [
+      "volevo"
+     ],
+     "tr": {
+      "en": "I wanted to go out, but it was raining."
+     },
+     "explain": {
+      "en": "Desire in the past: imperfetto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mentre ___ la cena, ho sentito un rumore.",
+     "options": [
+      "preparavo",
+      "ho preparato",
+      "preparo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "While I was preparing dinner, I heard a noise."
+     },
+     "explain": {
+      "en": "Background action: imperfetto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ogni estate noi ___ (andare) dai nonni.",
+     "answer": [
+      "andavamo"
+     ],
+     "tr": {
+      "en": "Every summer we used to go to our grandparents'."
+     },
+     "explain": {
+      "en": "Habit: andavamo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Che cosa ___ quando ti ho chiamato?",
+     "options": [
+      "facevi",
+      "hai fatto",
+      "fai"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What were you doing when I called you?"
+     },
+     "explain": {
+      "en": "Ongoing at the moment: facevi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ieri ho incontrato Anna: ___ molto stanca.",
+     "options": [
+      "era",
+      "è stata",
+      "sarà"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday I met Anna: she was very tired."
+     },
+     "explain": {
+      "en": "Description of the state: era."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Alle otto ___ (essere, loro) ancora a letto.",
+     "answer": [
+      "erano"
+     ],
+     "tr": {
+      "en": "At eight they were still in bed."
+     },
+     "explain": {
+      "en": "essere → erano."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ci-ne",
+   "icon": "🧩",
+   "level": "B1",
+   "title": {
+    "en": "Ci and ne"
+   },
+   "intro": {
+    "en": "<p><b>Ci</b> replaces a place or \"a + thing\": <b>Vai a Roma? Sì, ci vado.</b> <b>Pensi al lavoro? Ci penso.</b> Also in <b>ci vuole / ci vogliono</b> (it takes). <b>Ne</b> replaces \"di + thing/person\", a quantity, or \"from there\": <b>Parlo di lui → ne parlo</b>; <b>Quanti libri hai? Ne ho tre.</b> <b>Ne vuoi?</b> Past: participle agrees with ne of quantity: <b>Ne ho mangiate due</b> (mele).</p>\n<p>Examples: <b>Ci</b> vado domani. <b>Ne</b> ho molti. Non <b>ne</b> voglio più.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Vai in banca? - Sì, ___ vado ora.",
+     "options": [
+      "ci",
+      "ne",
+      "lo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Are you going to the bank? - Yes, I'm going there now."
+     },
+     "explain": {
+      "en": "ci replaces a place."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hai fratelli? - Sì, ___ ho due.",
+     "options": [
+      "ne",
+      "ci",
+      "li"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you have brothers? - Yes, I have two."
+     },
+     "explain": {
+      "en": "ne expresses quantity."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Pensi al viaggio? - Sì, ___ penso spesso.",
+     "answer": [
+      "ci"
+     ],
+     "tr": {
+      "en": "Are you thinking about the trip? - Yes, I think about it often."
+     },
+     "explain": {
+      "en": "pensare a → ci."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Vuoi del caffè? - Sì, ___ voglio un po'.",
+     "options": [
+      "ne",
+      "ci",
+      "lo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you want some coffee? - Yes, I want some."
+     },
+     "explain": {
+      "en": "ne = partitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Parli di Marco? - Sì, ___ parlo sempre.",
+     "answer": [
+      "ne"
+     ],
+     "tr": {
+      "en": "Are you talking about Marco? - Yes, I always talk about him."
+     },
+     "explain": {
+      "en": "parlare di → ne."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Per arrivare ___ vogliono due ore.",
+     "options": [
+      "ci",
+      "ne",
+      "si"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "It takes two hours to get there."
+     },
+     "explain": {
+      "en": "ci vuole / ci vogliono = it takes."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Quante mele hai comprato? - ___ ho comprate sei.",
+     "answer": [
+      "ne"
+     ],
+     "tr": {
+      "en": "How many apples did you buy? - I bought six."
+     },
+     "explain": {
+      "en": "ne + agreement with comprate."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sei mai stato a Venezia? - Sì, ___ sono stato due volte.",
+     "options": [
+      "ci",
+      "ne",
+      "lo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Have you ever been to Venice? - Yes, I've been twice."
+     },
+     "explain": {
+      "en": "ci replaces a Venezia."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sei uscito dal cinema? - Sì, ___ sono appena uscito.",
+     "answer": [
+      "ne"
+     ],
+     "tr": {
+      "en": "Did you leave the cinema? - Yes, I've just come out of it."
+     },
+     "explain": {
+      "en": "ne replaces da + place (from there)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non ___ posso più!",
+     "options": [
+      "ne",
+      "ci",
+      "lo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I can't take it any more!"
+     },
+     "explain": {
+      "en": "ne in fixed expressions: non ne posso più."
+     }
+    }
+   ]
+  },
+  {
+   "id": "combined-pronouns",
+   "icon": "🔀",
+   "level": "B1",
+   "title": {
+    "en": "Combined pronouns: glielo, me lo"
+   },
+   "intro": {
+    "en": "<p>Indirect + direct pronouns combine: the indirect form changes before lo/la/li/le/ne: <b>mi → me</b>, <b>ti → te</b>, <b>ci → ce</b>, <b>vi → ve</b>, <b>gli / le → glie</b> (written as one word: <b>glielo, gliela, glieli, gliele, gliene</b>).</p>\n<p>Examples: Mi dai il libro? <b>Me lo</b> dai? / Do il libro a Paolo → <b>Glielo</b> do. Ti ho comprato i fiori → <b>Te li</b> ho comprati. With infinitive: <b>darglielo</b>; with the imperative: <b>dammelo</b>, <b>dagliela</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Mi dai il libro? - Sì, ___ do subito.",
+     "options": [
+      "te lo",
+      "me lo",
+      "glielo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Will you give me the book? - Yes, I'll give it to you right away."
+     },
+     "explain": {
+      "en": "ti + lo = te lo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hai detto la verità a Marco? - Sì, ___ ho detta.",
+     "options": [
+      "gliel'",
+      "glie la",
+      "me l'"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Did you tell Marco the truth? - Yes, I told it to him."
+     },
+     "explain": {
+      "en": "gli + la = gliela, elided before ho: gliel'ho."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dai le chiavi a Maria? - Sì, ___ do. (gliele)",
+     "answer": [
+      "gliele"
+     ],
+     "tr": {
+      "en": "Are you giving the keys to Maria? - Yes, I'm giving them to her."
+     },
+     "explain": {
+      "en": "gli/le + le = gliele."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ci mandi le foto? - Sì, ___ mando domani.",
+     "options": [
+      "ve le",
+      "ce le",
+      "te le"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Will you send us the photos? - Yes, I'll send them to you tomorrow."
+     },
+     "explain": {
+      "en": "ci mandi (to us) → I send to you (voi): ve le."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il regalo è per Anna: ___ do domani. (to her, it)",
+     "answer": [
+      "glielo"
+     ],
+     "tr": {
+      "en": "The gift is for Anna: I'll give it to her tomorrow."
+     },
+     "explain": {
+      "en": "le + lo = glielo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ho comprato un libro per te. ___ regalo.",
+     "options": [
+      "Te lo",
+      "Ti lo",
+      "Lo ti"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I bought a book for you. I'm giving it to you."
+     },
+     "explain": {
+      "en": "ti + lo = te lo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi hai chiesto il numero: ___ ho dato ieri. (to you, it)",
+     "answer": [
+      "te l'",
+      "te l’"
+     ],
+     "tr": {
+      "en": "You asked me for the number: I gave it to you yesterday."
+     },
+     "explain": {
+      "en": "ti + lo = te lo, elided before ho: te l'ho dato."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Parla a tuo padre! Digli subito: ___",
+     "options": [
+      "diglielo",
+      "dillo lui",
+      "dilegli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Talk to your father! Tell him right away: tell it to him."
+     },
+     "explain": {
+      "en": "Imperative + gli + lo: diglielo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi presti la penna? - Sì, ___ presto. (to you)",
+     "answer": [
+      "te la"
+     ],
+     "tr": {
+      "en": "Will you lend me the pen? - Yes, I'll lend it to you."
+     },
+     "explain": {
+      "en": "ti + la = te la."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hai dato i biglietti a Luca? - Sì, ___ ho dati.",
+     "options": [
+      "glieli",
+      "gli li",
+      "li gli"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Did you give the tickets to Luca? - Yes, I gave them to him."
+     },
+     "explain": {
+      "en": "gli + li = glieli."
+     }
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "icon": "🔮",
+   "level": "B1",
+   "title": {
+    "en": "Future: futuro, stare per, stare + gerundio"
+   },
+   "intro": {
+    "en": "<p><b>Futuro semplice</b>: -are/-ere → <b>-erò, -erai, -erà, -eremo, -erete, -eranno</b> (parlerò, venderò; -are: -arò → -erò); -ire → <b>-irò</b> (partirò). Irregular stems: <b>essere → sarò, avere → avrò, andare → andrò, fare → farò, venire → verrò, potere → potrò, vedere → vedrò, dare → darò</b>. The future also expresses probability: <b>Sarà a casa</b> (he's probably home).</p>\n<p><b>Stare per + infinitive</b> = to be about to: <b>Sto per uscire</b>. <b>Stare + gerund</b> = to be doing now: <b>Sto mangiando</b> (-ando / -endo). Often the present is used for near future: <b>Domani vado a Roma</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Domani io ___ a Roma.",
+     "options": [
+      "andrò",
+      "vado andare",
+      "andavo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Tomorrow I will go to Rome."
+     },
+     "explain": {
+      "en": "andare → andrò (irregular stem)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "L'anno prossimo (noi) ___ (partire) per l'Italia.",
+     "answer": [
+      "partiremo"
+     ],
+     "tr": {
+      "en": "Next year we will leave for Italy."
+     },
+     "explain": {
+      "en": "-ire → -iremo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Che cosa ___ stasera?",
+     "options": [
+      "farai",
+      "fai fare",
+      "fare"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What will you do tonight?"
+     },
+     "explain": {
+      "en": "fare → farò, farai..."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sto ___ (mangiare) in questo momento.",
+     "answer": [
+      "mangiando"
+     ],
+     "tr": {
+      "en": "I'm eating at the moment."
+     },
+     "explain": {
+      "en": "stare + gerund: mangiando."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il film ___ per cominciare.",
+     "options": [
+      "sta",
+      "è",
+      "fa"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The film is about to start."
+     },
+     "explain": {
+      "en": "stare per + infinitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Tu ___ (essere) molto felice, vedrai.",
+     "answer": [
+      "sarai"
+     ],
+     "tr": {
+      "en": "You'll be very happy, you'll see."
+     },
+     "explain": {
+      "en": "essere → sarò, sarai..."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Che ora è? - Non so... ___ le tre.",
+     "options": [
+      "Saranno",
+      "Sono",
+      "Sarà"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "What time is it? - I don't know... it's probably three."
+     },
+     "explain": {
+      "en": "Future of probability."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Marco sta ___ (leggere) il giornale.",
+     "answer": [
+      "leggendo"
+     ],
+     "tr": {
+      "en": "Marco is reading the newspaper."
+     },
+     "explain": {
+      "en": "-ere → -endo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Quando ___ in Italia, ti telefonerò.",
+     "options": [
+      "sarò",
+      "ero",
+      "sono stato"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "When I'm in Italy, I'll phone you."
+     },
+     "explain": {
+      "en": "After quando with future meaning, Italian uses the future."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mamma, sto ___ uscire! (about to)",
+     "answer": [
+      "per"
+     ],
+     "tr": {
+      "en": "Mum, I'm just about to go out!"
+     },
+     "explain": {
+      "en": "sto per + infinitive."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Loro ___ domani sera. (venire)",
+     "options": [
+      "verranno",
+      "verrano",
+      "vengono venire"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "They will come tomorrow evening."
+     },
+     "explain": {
+      "en": "venire → verr-: verranno."
+     }
+    }
+   ]
+  },
+  {
+   "id": "imperative",
+   "icon": "📣",
+   "level": "B1",
+   "title": {
+    "en": "Imperative (with pronouns)"
+   },
+   "intro": {
+    "en": "<p>Regular forms: <b>tu</b> parla / prendi / senti (or finisci), <b>Lei</b> parli / prenda / senta, <b>noi</b> parliamo, <b>voi</b> parlate. Negative <b>tu</b>: <b>non + infinitive</b>: <b>Non parlare!</b> Irregular tu: <b>va' / vai, fa' / fai, di', da' / dai, sta' / stai</b>.</p>\n<p>Pronouns attach to the affirmative tu/noi/voi forms (<b>dimmi, diglielo, alzati, sediamoci</b>) and double the consonant after a short form (<b>dammi, dimmi, fammi</b>, except gli: <b>digli</b>); they come before Lei forms: <b>Mi dica</b>. With a negative tu either: <b>Non farlo / Non lo fare</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ la porta, per favore! (tu, chiudere)",
+     "options": [
+      "Chiudi",
+      "Chiudete",
+      "Chiude"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Close the door, please!"
+     },
+     "explain": {
+      "en": "tu imperative of -ere: chiudi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ (parlare, voi) più piano!",
+     "answer": [
+      "parlate"
+     ],
+     "tr": {
+      "en": "Speak more quietly!"
+     },
+     "explain": {
+      "en": "voi imperative = present: parlate."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non ___ così, per favore! (tu, parlare)",
+     "options": [
+      "parlare",
+      "parli",
+      "parla"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Don't talk like that, please!"
+     },
+     "explain": {
+      "en": "Negative tu: non + infinitive."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ (Lei, scusare) il disturbo.",
+     "answer": [
+      "scusi"
+     ],
+     "tr": {
+      "en": "Excuse the disturbance. (formal)"
+     },
+     "explain": {
+      "en": "Lei form of -are: -i."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ i soldi! (tu, dare + mi)",
+     "options": [
+      "Dammi",
+      "Mi da",
+      "Dami"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Give me the money!"
+     },
+     "explain": {
+      "en": "da' + mi → dammi (doubling)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Sono le otto! ___ (svegliarsi, tu)!",
+     "answer": [
+      "svegliati"
+     ],
+     "tr": {
+      "en": "Wake up! You're still in bed!"
+     },
+     "explain": {
+      "en": "Reflexive pronoun attached: svegliati."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mi ___, signora?",
+     "options": [
+      "dica",
+      "dice",
+      "dici"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yes, madam? (How can I help you?)"
+     },
+     "explain": {
+      "en": "Lei imperative of dire: dica, pronoun before."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ (andare, tu) a casa e riposati!",
+     "answer": [
+      "va'",
+      "vai",
+      "va"
+     ],
+     "tr": {
+      "en": "Go home and rest!"
+     },
+     "explain": {
+      "en": "andare: va' / vai."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il libro? ___ a me! (tu, dare + lo)",
+     "options": [
+      "Dammelo",
+      "Damelo",
+      "Dallo me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book? Give it to me!"
+     },
+     "explain": {
+      "en": "da' + mi + lo → dammelo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Andiamo! ___ (sederci) qui!",
+     "answer": [
+      "sediamoci"
+     ],
+     "tr": {
+      "en": "Come on! Let's sit down here!"
+     },
+     "explain": {
+      "en": "noi + ci: sediamoci."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marco è qui? ___ che entri!",
+     "options": [
+      "Digli",
+      "Dilo",
+      "Diglielo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Is Marco here? Tell him to come in!"
+     },
+     "explain": {
+      "en": "di' + gli → digli (no doubling)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "icon": "🔁",
+   "level": "B1",
+   "title": {
+    "en": "Relative pronouns: che, cui, chi"
+   },
+   "intro": {
+    "en": "<p><b>Che</b> (who, which, that) is the subject or direct object and never changes: <b>L'uomo che parla</b>, <b>il libro che leggo</b>. <b>Cui</b> follows a preposition: <b>la ragazza di cui parlo</b>, <b>la casa in cui abito</b>, <b>l'amico a cui scrivo</b> (<b>a</b> can be dropped: l'amico cui scrivo). <b>Il quale / la quale</b> is more formal. <b>Chi</b> = the one who, anyone who: <b>Chi dorme non piglia pesci</b>. <b>Quello che / ciò che</b> = what: <b>Non capisco quello che dici</b>. <b>Il cui</b> = whose.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Il ragazzo ___ parla è mio fratello.",
+     "options": [
+      "che",
+      "cui",
+      "chi"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The boy who is talking is my brother."
+     },
+     "explain": {
+      "en": "Subject relative: che."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Questa è la casa ___ abito.",
+     "options": [
+      "in cui",
+      "che",
+      "dove che"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "This is the house in which I live."
+     },
+     "explain": {
+      "en": "preposition + cui."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "L'amico di ___ ti parlavo è qui.",
+     "answer": [
+      "cui"
+     ],
+     "tr": {
+      "en": "The friend I was telling you about is here."
+     },
+     "explain": {
+      "en": "di + cui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Il libro ___ leggo è bellissimo.",
+     "options": [
+      "che",
+      "cui",
+      "il quale che"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The book I'm reading is wonderful."
+     },
+     "explain": {
+      "en": "Direct object: che."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ studia, impara.",
+     "answer": [
+      "chi"
+     ],
+     "tr": {
+      "en": "Whoever studies, learns."
+     },
+     "explain": {
+      "en": "chi = anyone who."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non capisco ___ dici.",
+     "options": [
+      "quello che",
+      "chi",
+      "cui"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I don't understand what you're saying."
+     },
+     "explain": {
+      "en": "quello che = what."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Il cinema, ___ cui sono andato ieri, è chiuso. (in)",
+     "answer": [
+      "in"
+     ],
+     "tr": {
+      "en": "The cinema, where I went yesterday, is closed."
+     },
+     "explain": {
+      "en": "Here: in cui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "La ragazza con ___ esco è italiana.",
+     "options": [
+      "cui",
+      "che",
+      "chi"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The girl I go out with is Italian."
+     },
+     "explain": {
+      "en": "con + cui."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "L'uomo ___ figlio è medico abita qui.",
+     "options": [
+      "il cui",
+      "di cui",
+      "che il"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "The man whose son is a doctor lives here."
+     },
+     "explain": {
+      "en": "il cui = whose; article agrees with the thing possessed."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Ecco le foto ___ ho fatto in vacanza.",
+     "answer": [
+      "che"
+     ],
+     "tr": {
+      "en": "Here are the photos that I took on holiday."
+     },
+     "explain": {
+      "en": "Direct object: che."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Ho trovato tutto ___ cercavo.",
+     "options": [
+      "quello che",
+      "ciò cui",
+      "che quello"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I found everything I was looking for."
+     },
+     "explain": {
+      "en": "tutto quello che."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adverbs",
+   "icon": "💨",
+   "level": "B1",
+   "title": {
+    "en": "Adverbs in -mente"
+   },
+   "intro": {
+    "en": "<p>Make an adverb by taking the <b>feminine singular</b> adjective + <b>-mente</b>: <b>lento → lenta → lentamente</b>, <b>chiaro → chiaramente</b>. Adjectives in -e just add it: <b>veloce → velocemente</b>. If the adjective ends in <b>-le or -re</b> (after a vowel), the <b>e</b> drops: <b>facile → facilmente</b>, <b>normale → normalmente</b>, <b>regolare → regolarmente</b>.</p>\n<p>Irregular: <b>buono → bene</b>, <b>cattivo → male</b>. Position: after the verb. Examples: Parla <b>lentamente</b>. Lavora <b>bene</b>. Vengo <b>raramente</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Parla ___ perché è timido. (lento)",
+     "options": [
+      "lentamente",
+      "lentomente",
+      "lento"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He talks slowly because he is shy."
+     },
+     "explain": {
+      "en": "feminine lenta + mente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Capisci ___ (facile) l'italiano?",
+     "answer": [
+      "facilmente"
+     ],
+     "tr": {
+      "en": "Do you understand Italian easily?"
+     },
+     "explain": {
+      "en": "-le: drop the e: facilmente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Marco canta ___ . (buono)",
+     "options": [
+      "bene",
+      "buonamente",
+      "buono"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Marco sings well."
+     },
+     "explain": {
+      "en": "buono → bene."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Guida ___ (veloce): è pericoloso!",
+     "answer": [
+      "velocemente"
+     ],
+     "tr": {
+      "en": "He drives fast: it's dangerous!"
+     },
+     "explain": {
+      "en": "-e adjective + mente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Lei lavora ___ . (cattivo)",
+     "options": [
+      "male",
+      "cattivamente",
+      "malamente"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "She works badly."
+     },
+     "explain": {
+      "en": "cattivo → male."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Arriva ___ (regolare) alle otto.",
+     "answer": [
+      "regolarmente"
+     ],
+     "tr": {
+      "en": "He regularly arrives at eight."
+     },
+     "explain": {
+      "en": "regolare → regolarmente (-re drops e)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ non esco la sera. (probabile)",
+     "options": [
+      "Probabilmente",
+      "Probabilemente",
+      "Probabile"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Probably I won't go out in the evening."
+     },
+     "explain": {
+      "en": "probabile → probabilmente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Risponde ___ (chiaro).",
+     "answer": [
+      "chiaramente"
+     ],
+     "tr": {
+      "en": "He answers clearly."
+     },
+     "explain": {
+      "en": "chiaro → chiara → chiaramente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Fortunatamente nessuno si è fatto ___ .",
+     "options": [
+      "male",
+      "mal",
+      "maleamente"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Luckily nobody got hurt."
+     },
+     "explain": {
+      "en": "farsi male: male."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Studia ___ (intelligente): non perde tempo.",
+     "answer": [
+      "intelligentemente"
+     ],
+     "tr": {
+      "en": "He studies intelligently: he doesn't waste time."
+     },
+     "explain": {
+      "en": "-e adjective + mente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "congiuntivo",
+   "icon": "🌀",
+   "level": "B2",
+   "title": {
+    "en": "Congiuntivo presente"
+   },
+   "intro": {
+    "en": "<p>The subjunctive follows <b>che</b> after verbs of opinion, wish, doubt, emotion when the subjects differ: <b>penso che, credo che, spero che, voglio che, è importante che, temo che, dubito che</b>. Forms: -are: <b>-i, -i, -i, -iamo, -iate, -ino</b>; -ere/-ire: <b>-a, -a, -a, -iamo, -iate, -ano</b> (-isc- verbs: finisca). Irregular: <b>essere → sia</b>, <b>avere → abbia</b>, <b>andare → vada</b>, <b>fare → faccia</b>, <b>potere → possa</b>, <b>volere → voglia</b>, <b>venire → venga</b>, <b>dire → dica</b>, <b>stare → stia</b>.</p>\n<p>If the subject is the same, use the infinitive: <b>Voglio partire</b> but <b>Voglio che tu parta</b>. Examples: <b>Penso che sia</b> vero. <b>Spero che tu venga</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Penso che Marco ___ a casa.",
+     "options": [
+      "sia",
+      "è",
+      "fosse stato"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I think Marco is at home."
+     },
+     "explain": {
+      "en": "penso che + congiuntivo: sia."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Voglio che tu ___ (venire) con me.",
+     "answer": [
+      "venga"
+     ],
+     "tr": {
+      "en": "I want you to come with me."
+     },
+     "explain": {
+      "en": "venire → venga."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Spero che tu ___ bene.",
+     "options": [
+      "stia",
+      "stai",
+      "stare"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I hope you are well."
+     },
+     "explain": {
+      "en": "stare → stia."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Credo che lei ___ (avere) ragione.",
+     "answer": [
+      "abbia"
+     ],
+     "tr": {
+      "en": "I think she is right."
+     },
+     "explain": {
+      "en": "avere → abbia."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Voglio ___ al cinema.",
+     "options": [
+      "andare",
+      "che vada",
+      "che andare"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want to go to the cinema."
+     },
+     "explain": {
+      "en": "Same subject: infinitive, no che."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "È importante che noi ___ (parlare) italiano.",
+     "answer": [
+      "parliamo"
+     ],
+     "tr": {
+      "en": "It's important that we speak Italian."
+     },
+     "explain": {
+      "en": "noi: -iamo (same as indicative)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Non penso che loro ___ venire.",
+     "options": [
+      "possano",
+      "possono",
+      "potere"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I don't think they can come."
+     },
+     "explain": {
+      "en": "potere → possa/possano after non penso che."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mi dispiace che tu ___ (essere) malato.",
+     "answer": [
+      "sia"
+     ],
+     "tr": {
+      "en": "I'm sorry that you're ill."
+     },
+     "explain": {
+      "en": "essere → sia."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Voglio che tu mi ___ la verità.",
+     "options": [
+      "dica",
+      "dici",
+      "dire"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I want you to tell me the truth."
+     },
+     "explain": {
+      "en": "dire → dica."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Dubito che lui ___ (fare) i compiti.",
+     "answer": [
+      "faccia"
+     ],
+     "tr": {
+      "en": "I doubt he does the homework."
+     },
+     "explain": {
+      "en": "fare → faccia."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sono sicuro che lui ___ onesto.",
+     "options": [
+      "è",
+      "sia",
+      "fosse"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I'm sure he is honest."
+     },
+     "explain": {
+      "en": "Certainty (sono sicuro che) takes the indicative."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Spero che voi ___ (capire) la lezione.",
+     "answer": [
+      "capiate"
+     ],
+     "tr": {
+      "en": "I hope you understand the lesson."
+     },
+     "explain": {
+      "en": "-ere/-ire voi: -iate."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ipotetico",
+   "icon": "⚙️",
+   "level": "B2",
+   "title": {
+    "en": "If-clauses: se + congiuntivo imperfetto"
+   },
+   "intro": {
+    "en": "<p><b>Real</b> (possible): <b>se + presente + presente/futuro</b>: <b>Se piove, resto a casa.</b> <b>Unreal / improbable</b>: <b>se + congiuntivo imperfetto + condizionale presente</b>: <b>Se avessi tempo, viaggerei.</b> Imperfect subjunctive: parlare → parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero; <b>essere → fossi, fossi, fosse...</b>; <b>avere → avessi</b>; <b>fare → facessi</b>; <b>dare → dessi</b>; <b>stare → stessi</b>. Conditional: parlerei, vorrei, potrei, andrei, avrei, sarei.</p>\n<p>Impossible past: <b>Se avessi studiato, avrei passato l'esame.</b> (congiuntivo trapassato + condizionale passato). Examples: <b>Se fossi ricco</b>, comprerei una casa.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Se ___ tempo, verrei con te.",
+     "options": [
+      "avessi",
+      "ho",
+      "avrei"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If I had time, I would come with you."
+     },
+     "explain": {
+      "en": "Se + congiuntivo imperfetto: avessi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se io ___ (essere) ricco, comprerei un'isola.",
+     "answer": [
+      "fossi"
+     ],
+     "tr": {
+      "en": "If I were rich, I would buy an island."
+     },
+     "explain": {
+      "en": "essere → fossi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se piove, ___ a casa.",
+     "options": [
+      "resto",
+      "resterei",
+      "restassi"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If it rains, I stay at home."
+     },
+     "explain": {
+      "en": "Real condition: present + present."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se lei ___ (parlare) italiano, lavorerebbe qui.",
+     "answer": [
+      "parlasse"
+     ],
+     "tr": {
+      "en": "If she spoke Italian, she would work here."
+     },
+     "explain": {
+      "en": "3rd person: parlasse."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se avessi studiato, ___ l'esame.",
+     "options": [
+      "avrei passato",
+      "passerei",
+      "ho passato"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If I had studied, I would have passed the exam."
+     },
+     "explain": {
+      "en": "Past unreal: condizionale passato."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se potessi, ___ (andare) in Giappone.",
+     "answer": [
+      "andrei"
+     ],
+     "tr": {
+      "en": "If I could, I would go to Japan."
+     },
+     "explain": {
+      "en": "andare → andrei."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se noi ___ più soldi, viaggeremmo di più.",
+     "options": [
+      "avessimo",
+      "abbiamo",
+      "avremmo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If we had more money, we would travel more."
+     },
+     "explain": {
+      "en": "noi: avessimo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Che cosa faresti se ___ (vincere, tu) la lotteria?",
+     "answer": [
+      "vincessi"
+     ],
+     "tr": {
+      "en": "What would you do if you won the lottery?"
+     },
+     "explain": {
+      "en": "vincere → vincessi."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se ___ un gatto, lo chiamerei Pepe.",
+     "options": [
+      "avessi",
+      "avrei",
+      "ho"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If I had a cat, I'd call it Pepe."
+     },
+     "explain": {
+      "en": "Hypothetical: avessi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se fossimo in Italia, ___ (mangiare) la pizza ogni giorno.",
+     "answer": [
+      "mangeremmo"
+     ],
+     "tr": {
+      "en": "If we were in Italy, we'd eat pizza every day."
+     },
+     "explain": {
+      "en": "mangiare → mangerei, mangeremmo (the i drops before e)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se tu ___ più gentile, avresti più amici.",
+     "options": [
+      "fossi",
+      "sei",
+      "saresti"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If you were kinder, you'd have more friends."
+     },
+     "explain": {
+      "en": "essere → fossi."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Se ___ (sapere, io) la risposta, te la direi.",
+     "answer": [
+      "sapessi"
+     ],
+     "tr": {
+      "en": "If I knew the answer, I'd tell you."
+     },
+     "explain": {
+      "en": "sapere → sapessi."
+     }
+    }
+   ]
+  }
+ ]
+}
