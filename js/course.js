@@ -22,7 +22,6 @@
       strings: {
         'practice.reflNote': 'Reflexive – include the pronoun (e.g. “me levanto”, “levanta-te”)',
         'vocab.f.esPh': 'e.g. a praia', 'vocab.f.exPh': 'e.g. Vamos à praia.',
-        'app.description': 'Conjugate and practice Brazilian Portuguese verbs – offline.',
         'settings.accentHint': '“Lenient” accepts <i>voce</i> instead of <i>você</i> as correct, but points out the accent mistake.',
       },
     },

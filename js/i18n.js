@@ -8,7 +8,7 @@
 
   const DICT = {
     en: {
-      'app.description': 'Conjugate and practice Spanish verbs – offline.',
+      'app.description': 'Learn Spanish, Portuguese, French and Italian with friends – offline.',
       'lang.native': 'English',
       'lang.spanish': 'Spanish',
       'course.title': 'I\'m learning',
@@ -145,7 +145,7 @@
       'stats.last14': 'Answers in the last 14 days',
       'stats.srsHint': '🔥 {n} days in a row · Green = daily goal ({goal}) reached · “solid” = interval ≥ 3 weeks',
 
-      'sync.intro': 'Stores your progress on the Conjuga server and keeps it in sync across your devices (e.g. iPhone and Mac). Enter your access code:',
+      'sync.intro': 'Stores your progress on the él ías server and keeps it in sync across your devices (e.g. iPhone and Mac). Enter your access code:',
       'sync.connect': 'Sign in',
       'sync.connected': '✓ Signed in as {user}',
       'sync.syncing': 'Syncing …',
@@ -166,7 +166,7 @@
       'sync.importFail': 'Import failed: {msg}',
       'sync.invalidFile': 'Invalid file',
       'sync.fileName': 'conjuga-backup',
-      'sync.shareTitle': 'Conjuga backup',
+      'sync.shareTitle': 'él ías backup',
       'sync.err.offline': 'Cannot reach the server (offline?)',
       'sync.err.status': 'Server error {status}',
       'sync.err.code': 'Invalid access code',

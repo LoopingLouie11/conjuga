@@ -1,4 +1,6 @@
-# Conjuga – Spanische Verben (PWA)
+# él ías – Sprachtrainer (PWA)
+
+*Name: „él“ (er) + „-ías“ (Konjugationsendung, wie in comías). Intern heißt das Projekt weiterhin „conjuga“ (Speicherschlüssel, Server, Repo).*
 
 Die Oberfläche ist ausschließlich Englisch; alle Kurse (es, pt, fr, it) richten sich an Englisch-Sprechende (deutsche Oberfläche: siehe `archive/german-ui/`).
 

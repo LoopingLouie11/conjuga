@@ -10,11 +10,11 @@
   const esc = A.esc;
   const STR = {
     en: {
-      hi: 'Hi {user}!', hello: 'Welcome to Conjuga!', sub: 'Three quick questions, then you’re off.',
+      hi: 'Hi {user}!', hello: 'Welcome to él ías!', sub: 'Three quick questions, then you’re off.',
       lang: 'Which language do you want to learn?', langSub: 'You can switch any time later.',
       goal: 'How much do you want to practise daily?', goalSub: 'Answers per day – pick a goal that suits you.',
       goalHint: { 10: 'relaxed', 20: 'steady', 30: 'ambitious', 50: 'intense' },
-      a2hs: 'Add it to your home screen', a2hsSub: 'Conjuga then opens like a real app – even offline.',
+      a2hs: 'Add it to your home screen', a2hsSub: 'él ías then opens like a real app – even offline.',
       step1: 'In Safari, tap Share', step2: 'Choose “Add to Home Screen”',
       next: 'Next', done: 'Let’s go', back: 'Back',
     },

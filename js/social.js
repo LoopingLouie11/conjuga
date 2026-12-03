@@ -18,7 +18,7 @@
       removeConfirm: 'Remove access for “{name}”? Their progress stays on the server.',
       newCodeConfirm: 'Create a new code for “{name}”? The old link will stop working.',
       never: 'never', lastActive: 'last {when}', loadFail: 'Could not load: {msg}', todayLine: 'today',
-      inviteText: 'Learn languages with me on Conjuga:',
+      inviteText: 'Learn languages with me on él ías:',
       guest: 'Guest', signInCta: 'Sign in to sync & join friends', signInHint: 'Your progress is saved on this device only.',
       editName: 'Edit display name', namePh2: 'Your name', allBadges: 'All badges', noBadges: 'No badges yet – a 3-day streak is the first one.',
       goalAria: 'Daily goal: {n} of {goal}', streakAria: '{n} day streak', course: 'Change course', loading: 'Loading …', retry: 'Try again',
@@ -302,7 +302,7 @@
       const link = `${location.origin}${location.pathname}?course=${cid}#code=${code}`;
       $('#inviteOut').innerHTML = `<p class="hint">${esc(tt('inviteFor', { name }))}</p><p class="invite-link"><code>${esc(link)}</code></p>
         <div class="sync-actions">${navigator.share ? `<button class="btn" id="shareLink">${esc(tt('share'))}</button>` : ''}<button class="btn" id="copyLink">${esc(tt('copy'))}</button></div>`;
-      $('#shareLink')?.addEventListener('click', () => navigator.share({ title: 'Conjuga', text: tt('inviteText'), url: link }).catch(() => {}));
+      $('#shareLink')?.addEventListener('click', () => navigator.share({ title: 'él ías', text: tt('inviteText'), url: link }).catch(() => {}));
       $('#copyLink').addEventListener('click', async (e) => { try { await navigator.clipboard.writeText(link); e.target.textContent = tt('copied'); } catch (err) { /* manuell kopieren */ } });
     };
     wrap.querySelector('#inviteLang').addEventListener('click', (e) => {
