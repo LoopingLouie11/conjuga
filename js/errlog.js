@@ -65,6 +65,8 @@
     } catch (e) { /* nie selbst werfen */ }
   }
 
+  window.ErrLog = { report: function (msg) { report(msg, 'diag', 0, 0, ''); } };
+
   window.addEventListener('error', function (e) {
     if (!e || (!e.message && !e.error)) return; // z. B. Ressourcen-Ladefehler
     report(e.message || (e.error && e.error.message), e.filename, e.lineno, e.colno, e.error && e.error.stack);

@@ -68,6 +68,20 @@
     document.addEventListener('click', once, true);
   }
 
+  // Diagnose für Geräte ohne Ton: meldet Stimmen-Infos ans Fehlerprotokoll (Admin › „App errors“)
+  function diag(why) {
+    try {
+      const vs = synth.getVoices();
+      const same = vs.filter((v) => (v.lang || '').replace('_', '-').slice(0, 2) === LANG.slice(0, 2));
+      const as = navigator.audioSession ? navigator.audioSession.type + '/' + navigator.audioSession.state : 'none';
+      if (root.ErrLog) root.ErrLog.report('Speech ' + why + ' · lang=' + LANG + ' · voices=' + vs.length + ' (' + same.length +
+        ' match) · voice=' + (voice ? voice.name + '/' + voice.lang + (voice.localService ? '' : '/remote') : 'none') +
+        ' · speaking=' + synth.speaking + ' pending=' + synth.pending + ' paused=' + synth.paused +
+        ' · standalone=' + !!(navigator.standalone || (root.matchMedia && root.matchMedia('(display-mode: standalone)').matches)) +
+        ' · audioSession=' + as);
+    } catch (e) { /* nie werfen */ }
+  }
+
   // speak(text, { onstart, onend, onfail, rate }) → false, wenn nicht unterstützt
   function speak(text, opts = {}) {
     if (!supported) { if (opts.onfail) opts.onfail('unsupported'); return false; }
@@ -82,6 +96,7 @@
       u.onend = () => { if (opts.onend) opts.onend(); };
       u.onerror = (e) => {
         if (opts.onend) opts.onend();
+        if (e.error !== 'interrupted' && e.error !== 'canceled') diag('error:' + e.error);
         if (e.error !== 'interrupted' && e.error !== 'canceled' && opts.onfail) opts.onfail(e.error);
       };
       return u;
@@ -92,7 +107,11 @@
     synth.speak(make()); // synchron – sonst blockiert iOS
     // iOS verschluckt manchmal das erste speak() nach cancel(): einmal wiederholen
     setTimeout(() => { if (!started && !synth.speaking) { synth.cancel(); synth.speak(make()); } }, 350);
-    if (opts.onfail) setTimeout(() => { if (!started) opts.onfail('timeout'); }, 2500);
+    setTimeout(() => {
+      if (started) return;
+      diag('timeout');
+      if (opts.onfail) opts.onfail('timeout');
+    }, 2500);
     return true;
   }
 
