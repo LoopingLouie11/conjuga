@@ -11,7 +11,7 @@
   const { esc, $ } = A;
   const STR = {
     de: {
-      friends: 'Freunde', week: 'Woche', today: 'heute', you: 'du', noFriends: 'Noch keine Freunde mit Lernstand.',
+      friends: 'Freunde', week: 'Woche', today: 'heute', you: 'du', noFriends: 'Noch keine anderen Nutzer – lade Freunde ein!',
       profile: 'Profil', displayName: 'Anzeigename', inRanking: 'In der Rangliste zeigen', photo: 'Foto ändern', removePhoto: 'Foto entfernen',
       admin: 'Freunde einladen', namePh: 'name (a–z, 0–9)', invite: 'Einladen', inviteFor: 'Einladungslink für {name}:',
       share: 'Teilen', copy: 'Kopieren', copied: 'Kopiert ✓', newCode: 'Neuer Code', remove: 'Entfernen',
@@ -21,7 +21,7 @@
       inviteText: 'Lern mit mir Sprachen mit Conjuga:',
     },
     en: {
-      friends: 'Friends', week: 'Week', today: 'today', you: 'you', noFriends: 'No friends with progress yet.',
+      friends: 'Friends', week: 'Week', today: 'today', you: 'you', noFriends: 'No other users yet – invite your friends!',
       profile: 'Profile', displayName: 'Display name', inRanking: 'Show me in the ranking', photo: 'Change photo', removePhoto: 'Remove photo',
       admin: 'Invite friends', namePh: 'name (a–z, 0–9)', invite: 'Invite', inviteFor: 'Invite link for {name}:',
       share: 'Share', copy: 'Copy', copied: 'Copied ✓', newCode: 'New code', remove: 'Remove',
@@ -107,9 +107,10 @@
   function renderFriends() {
     const el = $('#friendsCard');
     if (!el || !friends) return;
-    const rows = friends.map((f) => ({ f, ...figures(f.courses) })).filter((r) => r.f.me || r.week || r.streak)
-      .sort((a, b) => b.week - a.week || b.streak - a.streak);
-    if (rows.length <= 1 && !rows.some((r) => r.week)) { el.innerHTML = `<p class="hint">${esc(tt('noFriends'))}</p>`; return; }
+    // alle Nutzer, auch ohne Aktivität; sortiert nach Woche, Serie, Name
+    const rows = friends.map((f) => ({ f, ...figures(f.courses) }))
+      .sort((a, b) => b.week - a.week || b.streak - a.streak || a.f.display.localeCompare(b.f.display));
+    if (rows.length <= 1) { el.innerHTML = `<p class="hint">${esc(tt('noFriends'))}</p>`; return; }
     el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th></tr>` +
       rows.map((r, i) => `<tr class="${r.f.me ? 'me' : ''}"><td class="rank">${i + 1}</td>
         <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}</small></span></td>
@@ -124,7 +125,6 @@
         <button class="avatar-btn" id="avatarBtn" aria-label="${esc(tt('photo'))}">${avatarHtml(me.user, p.display, p.avatar, 64)}<span class="cam">📷</span></button>
         <div class="profile-fields">
           <label>${esc(tt('displayName'))}<input class="search" id="displayName" maxlength="40" value="${esc(p.display)}"></label>
-          <label class="check"><input type="checkbox" id="inRanking" ${p.ranking ? 'checked' : ''}> ${esc(tt('inRanking'))}</label>
         </div></div>
       ${p.avatar ? `<button class="btn ghost small" id="avatarRemove">${esc(tt('removePhoto'))}</button>` : ''}
       <input type="file" id="avatarFile" accept="image/*" hidden>`;
@@ -134,7 +134,6 @@
       refresh();
     };
     $('#displayName').addEventListener('change', (e) => saveProfile({ display: e.target.value }));
-    $('#inRanking').addEventListener('change', (e) => saveProfile({ ranking: e.target.checked }));
     $('#avatarBtn').addEventListener('click', () => $('#avatarFile').click());
     $('#avatarFile').addEventListener('change', async (e) => {
       const file = e.target.files[0];

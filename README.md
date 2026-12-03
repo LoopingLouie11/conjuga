@@ -15,7 +15,7 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 
 ## Gemeinsam lernen & Übungen
 - **Freunde**: Wochen-Rangliste über alle Sprachen, „heute geübt“-Zeile im Tab „Üben“, Profilbild und Anzeigename
-  (Tab „Statistik“; Rangliste lässt sich abschalten).
+  (Tab „Statistik“; alle Nutzer des Servers sind für alle sichtbar).
 - **Lückensätze**: Verbform im Beispielsatz ergänzen · **Hören**: Wort oder Satz anhören und aufschreiben.
 - **Fehleranalyse** (Tab „Statistik“): Schwachstellen nach Zeitform, Person, Sonderfall und Verb, mit „Üben ›“.
 - **Zusatzpakete** (Vokabeln → Kategorien): 16 Pakete à 40 Wörter/Sätze je Sprache (Themen, Redewendungen,

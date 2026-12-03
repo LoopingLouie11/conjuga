@@ -357,9 +357,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == '/api/friends' and self.command in ('GET', 'HEAD'):
             out = []
             for name in sorted(self.store.users()):
-                prof = self.store.profile(name)
-                if not prof['ranking'] and name != user:
-                    continue
+                prof = self.store.profile(name)  # alle Nutzer sind für alle sichtbar (nur Freunde auf dem Server)
                 courses = {c: s for c in COURSES if (s := self.store.summary(name, c))}
                 out.append({'user': name, 'display': prof['display'], 'avatar': prof['avatar'],
                             'me': name == user, 'courses': courses})
