@@ -9,7 +9,7 @@
   const { esc } = A;
   const I = window.I18N;
 
-  const TXT = {
+  const TXT = I18N.dict({
     en: {
       cloze: 'Gaps', listen: 'Listen',
       clozeTitle: 'Fill in the correct form', listenWord: 'Word', listenSentence: 'Sentence',
@@ -20,13 +20,23 @@
       replay: 'Play again', slow: 'Slower', noAudio: 'Speech output is not available.',
       placeholder: 'Answer', yourAnswer: 'Your answer:',
     },
-  };
+    es: {
+      cloze: 'Huecos', listen: 'Escuchar',
+      clozeTitle: 'Completa con la forma correcta', listenWord: 'Palabra', listenSentence: 'Frase',
+      listenTitle: 'Escribe lo que oyes ({lang})',
+      check: 'Comprobar', next: 'Siguiente', skip: 'Omitir',
+      ok: '¡Correcto!', accentOk: 'Casi – cuidado con los acentos.', accentBad: 'El acento no es correcto.',
+      wrong: 'Casi.', solution: 'Solución:', empty: 'No hay suficientes frases de ejemplo para este curso.', loading: 'Cargando …', loadFail: 'No se pudo cargar el vocabulario. Revisa tu conexión.',
+      replay: 'Repetir', slow: 'Más lento', noAudio: 'La salida de voz no está disponible.',
+      placeholder: 'Respuesta', yourAnswer: 'Tu respuesta:',
+    },
+  });
   const tx = (k, v) => {
-    let s = TXT.en[k] || k;
+    let s = TXT[k] || k;
     if (v) for (const [a, b] of Object.entries(v)) s = s.replace('{' + a + '}', b);
     return s;
   };
-  const courseName = () => window.COURSE.en || '';
+  const courseName = () => (I.lang === 'es' ? window.COURSE.es : window.COURSE.en) || '';
 
   const norm = (s) => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim();
   // Satzzeichen ignorieren: nur Buchstaben, Ziffern, Apostroph, Bindestrich

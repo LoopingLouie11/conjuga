@@ -69,7 +69,7 @@
     const fr = window.Social ? window.Social.friendsHtml() : '';
     // ——— Settings ———
     let se = `<div class="section-title first">${esc(t('course.title'))}</div><div class="card lang-card" id="courseCard"><div class="segmented course-seg" id="courseSeg">${
-      COURSE.ORDER.map((id) => { const c = COURSE.ALL[id]; return `<button class="${COURSE.id === id ? 'on' : ''}" data-course="${id}" lang="${id}"><span class="flag">${c.flag}</span>${esc(c.name)}</button>`; }).join('')}</div>
+      COURSE.ORDER.map((id) => { const c = COURSE.ALL[id]; return `<button class="${COURSE.id === id ? 'on' : ''}" data-course="${id}" lang="${id}"><span class="flag">${c.flag}</span>${esc(c.label || c.name)}</button>`; }).join('')}</div>
       <p class="hint">${esc(t('course.hint'))}</p></div>`;
     se += `<div class="section-title">${esc(t('prof.goals'))}</div><div class="card goals-card">
       <div class="tense-group">${esc(t('prof.dailyGoal'))}</div><div class="segmented" id="pGoalSeg"></div>

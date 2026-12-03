@@ -8,13 +8,22 @@
   const A = window.App;
   const { esc } = A;
   const WEEKS = 20;
-  const STR = {
-    title: 'Learning calendar', less: 'Less', more: 'More', answers: ['answer', 'answers'], noAnswers: 'no answers',
-    summary: '{n} answers on {d} {days} in the last {w} weeks', day: ['day', 'days'],
-  };
-  const WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const fmt = (n) => Number(n).toLocaleString('en-US');
+  const STR = window.I18N.dict({
+    en: {
+      title: 'Learning calendar', less: 'Less', more: 'More', answers: ['answer', 'answers'], noAnswers: 'no answers',
+      summary: '{n} answers on {d} {days} in the last {w} weeks', day: ['day', 'days'],
+      WD: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+      MON: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    },
+    es: {
+      title: 'Calendario de aprendizaje', less: 'Menos', more: 'Más', answers: ['respuesta', 'respuestas'], noAnswers: 'sin respuestas',
+      summary: '{n} respuestas en {d} {days} en las últimas {w} semanas', day: ['día', 'días'],
+      WD: ['lun', 'mar', 'mié', 'jue', 'vie', 'sáb', 'dom'],
+      MON: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
+    },
+  });
+  const { WD, MON } = STR;
+  const fmt = (n) => Number(n).toLocaleString(window.I18N.locale);
   const mondayIndex = (d) => (d.getDay() + 6) % 7;
 
   // Stufe 0–4 relativ zum Tagesziel

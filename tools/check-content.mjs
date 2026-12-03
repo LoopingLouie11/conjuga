@@ -1,10 +1,11 @@
 // Prüft js/reading/<kurs>.json und js/dialogues/<kurs>.json (Format: docs/reading-dialogues.md)
 // Aufruf: node tools/check-content.mjs [kurs]
 import fs from 'fs';
-const courses = process.argv[2] ? [process.argv[2]] : ['es', 'pt', 'fr', 'it'];
+const courses = process.argv[2] ? [process.argv[2]] : ['es', 'pt', 'fr', 'it', 'en'];
 const LV = ['A1', 'A2', 'B1', 'B2'];
 let bad = 0;
-const tx = (o, c, w, p) => { if (!o || !o.en) p.push(`${w}: en fehlt`);; };
+const TK = { en: 'es' }; // Kurs en: Übersetzungen auf Spanisch (Schlüssel "es"); alle anderen: "en"
+const tx = (o, c, w, p) => { const k = TK[c] || 'en'; if (!o || !o[k]) p.push(`${w}: ${k} fehlt`); };
 for (const c of courses) {
   const p = [];
   let r = null, d = null;

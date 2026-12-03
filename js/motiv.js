@@ -35,12 +35,12 @@
     w.id = 'motiv';
     w.dataset.open = '';
     w.innerHTML = `<div class="strip" id="strip">
-        <button class="strip-b grow" id="chipToday" aria-expanded="false"><span class="s-ic" aria-hidden="true">📅</span><span class="s-t" id="chipTodayTxt"><b>Today</b></span><span class="s-chev" aria-hidden="true">⌄</span></button>
-        <button class="strip-b hidden" id="chipDuel" aria-expanded="false" aria-label="Duels">⚔️<span class="s-lbl">Duel</span></button>
-        <button class="strip-b hidden" id="chipWeek" aria-expanded="false" aria-label="Last week">📊<span class="s-lbl">Recap</span></button>
-        <button class="strip-b hidden" id="chipGroup" aria-expanded="false" aria-label="Group goal">🤝<span class="s-lbl" id="chipGroupTxt"></span></button>
-        <button class="strip-b hidden" id="chipWord" aria-expanded="false" aria-label="Word of the day">📖<span class="s-lbl">Word</span><i class="s-dot hidden" id="chipWordDot"></i></button>
-        <button class="strip-b hidden" id="chipFriends" aria-expanded="false" aria-label="Friends today">👥<span class="s-lbl" id="chipFriendsN"></span></button>
+        <button class="strip-b grow" id="chipToday" aria-expanded="false"><span class="s-ic" aria-hidden="true">📅</span><span class="s-t" id="chipTodayTxt"><b>${K.t('motiv.today')}</b></span><span class="s-chev" aria-hidden="true">⌄</span></button>
+        <button class="strip-b hidden" id="chipDuel" aria-expanded="false" aria-label="${K.t('motiv.duels')}">⚔️<span class="s-lbl">${K.t('motiv.duel')}</span></button>
+        <button class="strip-b hidden" id="chipWeek" aria-expanded="false" aria-label="${K.t('motiv.lastWeek')}">📊<span class="s-lbl">${K.t('motiv.recap')}</span></button>
+        <button class="strip-b hidden" id="chipGroup" aria-expanded="false" aria-label="${K.t('motiv.group')}">🤝<span class="s-lbl" id="chipGroupTxt"></span></button>
+        <button class="strip-b hidden" id="chipWord" aria-expanded="false" aria-label="${K.t('motiv.wotd')}">📖<span class="s-lbl">${K.t('motiv.word')}</span><i class="s-dot hidden" id="chipWordDot"></i></button>
+        <button class="strip-b hidden" id="chipFriends" aria-expanded="false" aria-label="${K.t('motiv.friends')}">👥<span class="s-lbl" id="chipFriendsN"></span></button>
       </div>
       <div class="strip-panel" id="motivPanel"><div id="motivDuel"></div><div id="motivWeekly"></div><div id="motivToday"></div><div id="motivGroup"></div><div id="motivWord"></div></div>`;
     $('#view-practice').prepend(w);

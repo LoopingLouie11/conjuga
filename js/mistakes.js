@@ -8,13 +8,22 @@
   'use strict';
   const A = window.App, Conj = window.Conj, COURSE = window.COURSE, I18N = window.I18N;
   const { esc } = A;
-  const STR = {
-    label: 'Mistakes', title: 'My mistakes', left: ['{n} mistake left', '{n} mistakes left'], empty: 'No mistakes – great!',
-    emptyHint: 'Wrong answers show up here until you get them right twice in a row.', back: 'Back to review',
-    check: 'Check', next: 'Next', skip: 'Skip', show: 'Show answer', got: 'Got it', missed: 'Missed it', placeholder: 'Answer',
-    ok: 'Correct!', almost: 'Almost – watch the accents.', accentBad: 'Accent is wrong.', wrong: 'Not quite.', solution: 'Solution:',
-    streak: 'Right in a row', loading: 'Loading …', word: 'Word', form: 'Verb form', listen: 'Listen',
-  };
+  const STR = I18N.dict({
+    en: {
+      label: 'Mistakes', title: 'My mistakes', left: ['{n} mistake left', '{n} mistakes left'], empty: 'No mistakes – great!',
+      emptyHint: 'Wrong answers show up here until you get them right twice in a row.', back: 'Back to review',
+      check: 'Check', next: 'Next', skip: 'Skip', show: 'Show answer', got: 'Got it', missed: 'Missed it', placeholder: 'Answer',
+      ok: 'Correct!', almost: 'Almost – watch the accents.', accentBad: 'Accent is wrong.', wrong: 'Not quite.', solution: 'Solution:',
+      streak: 'Right in a row', loading: 'Loading …', word: 'Word', form: 'Verb form', listen: 'Listen',
+    },
+    es: {
+      label: 'Errores', title: 'Mis errores', left: ['queda {n} error', 'quedan {n} errores'], empty: '¡Sin errores – genial!',
+      emptyHint: 'Las respuestas incorrectas aparecen aquí hasta que aciertes dos veces seguidas.', back: 'Volver al repaso',
+      check: 'Comprobar', next: 'Siguiente', skip: 'Omitir', show: 'Mostrar respuesta', got: 'Lo sabía', missed: 'No lo sabía', placeholder: 'Respuesta',
+      ok: '¡Correcto!', almost: 'Casi – cuidado con los acentos.', accentBad: 'El acento no es correcto.', wrong: 'Casi.', solution: 'Solución:',
+      streak: 'Aciertos seguidos', loading: 'Cargando …', word: 'Palabra', form: 'Forma verbal', listen: 'Escuchar',
+    },
+  });
   const st = { cur: null, recent: [], flipped: false, answered: false };
 
   const wordKey = (id) => 'v:' + id;

@@ -6,15 +6,20 @@
   'use strict';
   const A = window.App, Sync = window.Sync, I18N = window.I18N;
   const { esc, $ } = A;
-  const STR = {
+  const STR = I18N.dict({
     en: {
       today: 'Today', done: 'done', allDone: 'All done 🎉', goal: 'Daily goal', forms: 'Verb forms due', vocab: 'Vocab due', lessons: 'Lesson refreshers',
       go: 'Go', weekly: 'Last week', answers: 'answers', days: 'active days', words: 'new words', lessonsDone: 'lessons', rank: 'Rank {n} of {total}',
       dismiss: 'Dismiss', of: 'of', weeklyEmpty: 'Practice this week – your recap shows up here next Monday.',
     },
-  };
+    es: {
+      today: 'Hoy', done: 'hecho', allDone: 'Todo hecho 🎉', goal: 'Objetivo diario', forms: 'Formas verbales pendientes', vocab: 'Vocabulario pendiente', lessons: 'Repasos de lecciones',
+      go: 'Ir', weekly: 'Semana pasada', answers: 'respuestas', days: 'días activos', words: 'palabras nuevas', lessonsDone: 'lecciones', rank: 'Puesto {n} de {total}',
+      dismiss: 'Descartar', of: 'de', weeklyEmpty: 'Practica esta semana – tu resumen aparecerá aquí el próximo lunes.',
+    },
+  });
   const tt = (k, v) => {
-    let s = STR.en[k] || k;
+    let s = STR[k] || k;
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };

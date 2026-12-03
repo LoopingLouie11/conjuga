@@ -1,0 +1,2462 @@
+[
+ {
+  "id": "bueno-a.adj",
+  "w": "good",
+  "en": "bueno/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "The food here is very good.",
+  "exEn": "La comida aquí es muy buena."
+ },
+ {
+  "id": "malo-a.adj",
+  "w": "bad",
+  "en": "malo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "It's a bad idea.",
+  "exEn": "Es una mala idea."
+ },
+ {
+  "id": "grande.adj",
+  "w": "big",
+  "en": "grande",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "We live in a big house.",
+  "exEn": "Vivimos en una casa grande."
+ },
+ {
+  "id": "pequeno-a.adj",
+  "w": "small",
+  "en": "pequeño/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "I have a small apartment downtown.",
+  "exEn": "Tengo un piso pequeño en el centro."
+ },
+ {
+  "id": "nuevo-a.adj",
+  "w": "new",
+  "en": "nuevo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Do you like my new car?",
+  "exEn": "¿Te gusta mi coche nuevo?"
+ },
+ {
+  "id": "viejo-a.adj",
+  "w": "old",
+  "en": "viejo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "This computer is really old now.",
+  "exEn": "Este ordenador ya es muy viejo."
+ },
+ {
+  "id": "bonito-a.adj",
+  "w": "beautiful",
+  "en": "bonito/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "What a beautiful city!",
+  "exEn": "¡Qué ciudad tan bonita!"
+ },
+ {
+  "id": "feo-a.adj",
+  "w": "ugly",
+  "en": "feo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "That building is pretty ugly.",
+  "exEn": "Ese edificio es bastante feo."
+ },
+ {
+  "id": "facil.adj",
+  "w": "easy",
+  "en": "fácil",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "The exam was very easy.",
+  "exEn": "El examen fue muy fácil."
+ },
+ {
+  "id": "dificil.adj",
+  "w": "hard",
+  "en": "difícil",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Spanish isn't that hard.",
+  "exEn": "El español no es tan difícil."
+ },
+ {
+  "id": "importante.adj",
+  "w": "important",
+  "en": "importante",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "It's important to sleep well.",
+  "exEn": "Es importante dormir bien."
+ },
+ {
+  "id": "mejor.adj",
+  "w": "better",
+  "en": "mejor",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "This hotel is better than the other one.",
+  "exEn": "Este hotel es mejor que el otro."
+ },
+ {
+  "id": "otro-a.adj",
+  "w": "other",
+  "en": "otro/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Could I have another coffee, please?",
+  "exEn": "¿Me pones otro café, por favor?"
+ },
+ {
+  "id": "rapido-a.adj",
+  "w": "fast",
+  "en": "rápido/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "The train is faster than the bus.",
+  "exEn": "El tren es más rápido que el autobús."
+ },
+ {
+  "id": "largo-a.adj",
+  "w": "long",
+  "en": "largo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "It's been a very long day.",
+  "exEn": "Ha sido un día muy largo."
+ },
+ {
+  "id": "corto-a.adj",
+  "w": "short",
+  "en": "corto/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "The movie is pretty short.",
+  "exEn": "La película es bastante corta."
+ },
+ {
+  "id": "alto-a.adj",
+  "w": "tall",
+  "en": "alto/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "My father is very tall.",
+  "exEn": "Mi padre es muy alto."
+ },
+ {
+  "id": "bajo-a.adj",
+  "w": "short (not tall)",
+  "en": "bajo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "My sister is shorter than me.",
+  "exEn": "Mi hermana es más baja que yo."
+ },
+ {
+  "id": "caliente.adj",
+  "w": "hot",
+  "en": "caliente",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Careful, the soup is very hot.",
+  "exEn": "Cuidado, la sopa está muy caliente."
+ },
+ {
+  "id": "frio-a.adj",
+  "w": "cold",
+  "en": "frío/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "The sea water is still cold.",
+  "exEn": "El agua del mar todavía está fría."
+ },
+ {
+  "id": "guapo-a.adj",
+  "w": "good-looking",
+  "en": "guapo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Your boyfriend is really good-looking.",
+  "exEn": "Tu novio es muy guapo."
+ },
+ {
+  "id": "interesante.adj",
+  "w": "interesting",
+  "en": "interesante",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "It's a very interesting book.",
+  "exEn": "Es un libro muy interesante."
+ },
+ {
+  "id": "libre.adj",
+  "w": "free (not occupied)",
+  "en": "libre",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Excuse me, is this chair free?",
+  "exEn": "Perdone, ¿está libre esta silla?"
+ },
+ {
+  "id": "normal.adj",
+  "w": "normal",
+  "en": "normal",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "In Spain it's normal to eat dinner late.",
+  "exEn": "En España es normal cenar tarde."
+ },
+ {
+  "id": "diferente.adj",
+  "w": "different",
+  "en": "diferente",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "My life here is very different.",
+  "exEn": "Mi vida aquí es muy diferente."
+ },
+ {
+  "id": "ultimo-a.adj",
+  "w": "last",
+  "en": "último/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "It's the last time, I promise.",
+  "exEn": "Es la última vez, te lo prometo."
+ },
+ {
+  "id": "moderno-a.adj",
+  "w": "modern",
+  "en": "moderno/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "It's a very modern building.",
+  "exEn": "Es un edificio muy moderno."
+ },
+ {
+  "id": "gordo-a.adj",
+  "w": "fat",
+  "en": "gordo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "My cat is very fat.",
+  "exEn": "Mi gato está muy gordo."
+ },
+ {
+  "id": "delgado-a.adj",
+  "w": "slim",
+  "en": "delgado/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "My sister is tall and slim.",
+  "exEn": "Mi hermana es alta y delgada."
+ },
+ {
+  "id": "perfecto-a.adj",
+  "w": "perfect",
+  "en": "perfecto/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "Perfect! See you at eight.",
+  "exEn": "¡Perfecto! Nos vemos a las ocho."
+ },
+ {
+  "id": "genial.adj",
+  "w": "great",
+  "en": "genial",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "What a great idea!",
+  "exEn": "¡Qué idea tan genial!"
+ },
+ {
+  "id": "solo-a.adj",
+  "w": "alone",
+  "en": "solo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Eigenschaften",
+  "ex": "I've lived alone for two years.",
+  "exEn": "Vivo solo desde hace dos años."
+ },
+ {
+  "id": "mismo-a.adj",
+  "w": "same",
+  "en": "mismo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "We have the same phone.",
+  "exEn": "Tenemos el mismo móvil."
+ },
+ {
+  "id": "posible.adj",
+  "w": "possible",
+  "en": "posible",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Is it possible to change the flight date?",
+  "exEn": "¿Es posible cambiar la fecha del vuelo?"
+ },
+ {
+  "id": "imposible.adj",
+  "w": "impossible",
+  "en": "imposible",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "It's impossible to park in this neighborhood.",
+  "exEn": "Es imposible aparcar en este barrio."
+ },
+ {
+  "id": "lento-a.adj",
+  "w": "slow",
+  "en": "lento/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The internet is really slow today.",
+  "exEn": "Hoy internet va muy lento."
+ },
+ {
+  "id": "vacio-a.adj",
+  "w": "empty",
+  "en": "vacío/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The street is empty at this time of day.",
+  "exEn": "La calle está vacía a estas horas."
+ },
+ {
+  "id": "peor.adj",
+  "w": "worse",
+  "en": "peor",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Traffic is worse than ever today.",
+  "exEn": "El tráfico hoy está peor que nunca."
+ },
+ {
+  "id": "cierto-a.adj",
+  "w": "true",
+  "en": "cierto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "That's not true.",
+  "exEn": "Eso no es cierto."
+ },
+ {
+  "id": "fuerte.adj",
+  "w": "strong",
+  "en": "fuerte",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "My grandfather is still very strong.",
+  "exEn": "Mi abuelo todavía es muy fuerte."
+ },
+ {
+  "id": "pobre.adj",
+  "w": "poor",
+  "en": "pobre",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "It's a very poor country.",
+  "exEn": "Es un país muy pobre."
+ },
+ {
+  "id": "ocupado-a.adj",
+  "w": "busy",
+  "en": "ocupado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Sorry, I'm very busy right now.",
+  "exEn": "Lo siento, ahora estoy muy ocupada."
+ },
+ {
+  "id": "seguro-a.adj",
+  "w": "sure",
+  "en": "seguro/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Are you sure it's here?",
+  "exEn": "¿Estás seguro de que es aquí?"
+ },
+ {
+  "id": "preparado-a.adj",
+  "w": "ready",
+  "en": "preparado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Are you ready for the exam?",
+  "exEn": "¿Estáis preparados para el examen?"
+ },
+ {
+  "id": "necesario-a.adj",
+  "w": "necessary",
+  "en": "necesario/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "You don't need to reserve a table.",
+  "exEn": "No es necesario reservar mesa."
+ },
+ {
+  "id": "raro-a.adj",
+  "w": "weird",
+  "en": "raro/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "That's weird, he's not answering the phone.",
+  "exEn": "Qué raro, no contesta al teléfono."
+ },
+ {
+  "id": "igual.adj",
+  "w": "equal",
+  "en": "igual",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Both teams have an equal number of points.",
+  "exEn": "Los dos equipos tienen el mismo número de puntos."
+ },
+ {
+  "id": "unico-a.adj",
+  "w": "only",
+  "en": "único/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "He's my only brother.",
+  "exEn": "Es mi único hermano."
+ },
+ {
+  "id": "siguiente.adj",
+  "w": "following",
+  "en": "siguiente",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The following day we went to the beach.",
+  "exEn": "Al día siguiente fuimos a la playa."
+ },
+ {
+  "id": "antiguo-a.adj",
+  "w": "ancient",
+  "en": "antiguo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Rome is an ancient city.",
+  "exEn": "Roma es una ciudad antigua."
+ },
+ {
+  "id": "duro-a.adj",
+  "w": "hard (firm)",
+  "en": "duro/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Yesterday's bread is hard.",
+  "exEn": "El pan de ayer está duro."
+ },
+ {
+  "id": "pesado-a.adj",
+  "w": "heavy",
+  "en": "pesado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "This suitcase is very heavy.",
+  "exEn": "Esta maleta es muy pesada."
+ },
+ {
+  "id": "ligero-a.adj",
+  "w": "lightweight",
+  "en": "ligero/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "This jacket is very lightweight.",
+  "exEn": "Esta chaqueta es muy ligera."
+ },
+ {
+  "id": "famoso-a.adj",
+  "w": "famous",
+  "en": "famoso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "He's a very famous singer in Spain.",
+  "exEn": "Es un cantante muy famoso en España."
+ },
+ {
+  "id": "increible.adj",
+  "w": "incredible",
+  "en": "increíble",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The views from here are incredible.",
+  "exEn": "Las vistas desde aquí son increíbles."
+ },
+ {
+  "id": "maravilloso-a.adj",
+  "w": "wonderful",
+  "en": "maravilloso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "We spent a wonderful day at the beach.",
+  "exEn": "Pasamos un día maravilloso en la playa."
+ },
+ {
+  "id": "horrible.adj",
+  "w": "horrible",
+  "en": "horrible",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The weather is horrible.",
+  "exEn": "Hace un tiempo horrible."
+ },
+ {
+  "id": "estupendo-a.adj",
+  "w": "fantastic",
+  "en": "estupendo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The concert was fantastic!",
+  "exEn": "¡El concierto fue estupendo!"
+ },
+ {
+  "id": "peligroso-a.adj",
+  "w": "dangerous",
+  "en": "peligroso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "It's dangerous to swim here.",
+  "exEn": "Es peligroso bañarse aquí."
+ },
+ {
+  "id": "publico-a.adj",
+  "w": "public",
+  "en": "público/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Is there a public restroom around here?",
+  "exEn": "¿Hay un baño público por aquí?"
+ },
+ {
+  "id": "especial.adj",
+  "w": "special",
+  "en": "especial",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Today is a very special day.",
+  "exEn": "Hoy es un día muy especial."
+ },
+ {
+  "id": "junto-a.adj",
+  "w": "together",
+  "en": "junto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Shall we go to the movies together?",
+  "exEn": "¿Vamos juntos al cine?"
+ },
+ {
+  "id": "sencillo-a.adj",
+  "w": "simple",
+  "en": "sencillo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "It's a very simple recipe.",
+  "exEn": "Es una receta muy sencilla."
+ },
+ {
+  "id": "complicado-a.adj",
+  "w": "complicated",
+  "en": "complicado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The situation is a bit complicated.",
+  "exEn": "La situación es un poco complicada."
+ },
+ {
+  "id": "correcto-a.adj",
+  "w": "correct",
+  "en": "correcto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Your answer is correct.",
+  "exEn": "Tu respuesta es correcta."
+ },
+ {
+  "id": "falso-a.adj",
+  "w": "false",
+  "en": "falso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "That news story is false.",
+  "exEn": "Esa noticia es falsa."
+ },
+ {
+  "id": "agradable.adj",
+  "w": "pleasant",
+  "en": "agradable",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "The temperature is very pleasant.",
+  "exEn": "Hace una temperatura muy agradable."
+ },
+ {
+  "id": "querido-a.adj",
+  "w": "dear",
+  "en": "querido/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Eigenschaften",
+  "ex": "Dear Ana, how are you?",
+  "exEn": "Querida Ana, ¿cómo estás?"
+ },
+ {
+  "id": "debil.adj",
+  "w": "weak",
+  "en": "débil",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Eigenschaften",
+  "ex": "After the flu I feel weak.",
+  "exEn": "Después de la gripe me siento débil."
+ },
+ {
+  "id": "propio-a.adj",
+  "w": "own",
+  "en": "propio/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Eigenschaften",
+  "ex": "I want to have my own house.",
+  "exEn": "Quiero tener mi propia casa."
+ },
+ {
+  "id": "principal.adj",
+  "w": "main",
+  "en": "principal",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Eigenschaften",
+  "ex": "The main problem is the price.",
+  "exEn": "El problema principal es el precio."
+ },
+ {
+  "id": "verdadero-a.adj",
+  "w": "real",
+  "en": "verdadero/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Eigenschaften",
+  "ex": "That is the real reason.",
+  "exEn": "Esa es la verdadera razón."
+ },
+ {
+  "id": "muy.adv",
+  "w": "very",
+  "en": "muy",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "I'm very well, thanks.",
+  "exEn": "Estoy muy bien, gracias."
+ },
+ {
+  "id": "bien.adv",
+  "w": "well",
+  "en": "bien",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "You speak Spanish very well.",
+  "exEn": "Hablas español muy bien."
+ },
+ {
+  "id": "mal.adv",
+  "w": "badly",
+  "en": "mal",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "I slept badly last night.",
+  "exEn": "Esta noche he dormido mal."
+ },
+ {
+  "id": "mucho.adv",
+  "w": "a lot",
+  "en": "mucho",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "I really like this neighborhood.",
+  "exEn": "Me gusta mucho este barrio."
+ },
+ {
+  "id": "poco.adv",
+  "w": "little",
+  "en": "poco",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "Lately I haven't been sleeping much.",
+  "exEn": "Últimamente duermo poco."
+ },
+ {
+  "id": "tambien.adv",
+  "w": "too",
+  "en": "también",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "I want a coffee too.",
+  "exEn": "Yo también quiero un café."
+ },
+ {
+  "id": "tampoco.adv",
+  "w": "neither",
+  "en": "tampoco",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "\"I don't like it.\" \"Me neither.\"",
+  "exEn": "—No me gusta. —A mí tampoco."
+ },
+ {
+  "id": "aqui.adv",
+  "w": "here",
+  "en": "aquí",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "Do you live near here?",
+  "exEn": "¿Vives aquí cerca?"
+ },
+ {
+  "id": "alli.adv",
+  "w": "there",
+  "en": "allí",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "The station is over there.",
+  "exEn": "Allí está la estación."
+ },
+ {
+  "id": "mas.adv",
+  "w": "more",
+  "en": "más",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "Do you want more water?",
+  "exEn": "¿Quieres más agua?"
+ },
+ {
+  "id": "menos.adv",
+  "w": "less",
+  "en": "menos",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "Now I work less than before.",
+  "exEn": "Ahora trabajo menos que antes."
+ },
+ {
+  "id": "a-veces.adv",
+  "w": "sometimes",
+  "en": "a veces",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "Sometimes I work from home.",
+  "exEn": "A veces trabajo desde casa."
+ },
+ {
+  "id": "normalmente.adv",
+  "w": "usually",
+  "en": "normalmente",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "I usually have dinner at nine.",
+  "exEn": "Normalmente ceno a las nueve."
+ },
+ {
+  "id": "otra-vez.adv",
+  "w": "again",
+  "en": "otra vez",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Adverbien",
+  "ex": "You're late again!",
+  "exEn": "¡Llegas tarde otra vez!"
+ },
+ {
+  "id": "demasiado.adv",
+  "w": "too much",
+  "en": "demasiado",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "You talk too fast for me.",
+  "exEn": "Hablas demasiado rápido para mí."
+ },
+ {
+  "id": "bastante.adv",
+  "w": "quite",
+  "en": "bastante",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "The hotel is pretty expensive.",
+  "exEn": "El hotel es bastante caro."
+ },
+ {
+  "id": "casi.adv",
+  "w": "almost",
+  "en": "casi",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "I almost always walk to work.",
+  "exEn": "Casi siempre voy al trabajo a pie."
+ },
+ {
+  "id": "tan.adv",
+  "w": "so",
+  "en": "tan",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "Don't talk so loud!",
+  "exEn": "¡No hables tan alto!"
+ },
+ {
+  "id": "asi.adv",
+  "w": "like this",
+  "en": "así",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "You do it like this, see?",
+  "exEn": "Se hace así, ¿ves?"
+ },
+ {
+  "id": "a-menudo.adv",
+  "w": "often",
+  "en": "a menudo",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "We often go to the movies.",
+  "exEn": "Vamos a menudo al cine."
+ },
+ {
+  "id": "quizas.adv",
+  "w": "maybe",
+  "en": "quizás",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "Maybe you're right.",
+  "exEn": "Quizás tienes razón."
+ },
+ {
+  "id": "entonces.adv",
+  "w": "then",
+  "en": "entonces",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "If you're hungry, then let's eat.",
+  "exEn": "Si tienes hambre, entonces comamos."
+ },
+ {
+  "id": "enseguida.adv",
+  "w": "right away",
+  "en": "enseguida",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "I'll bring you the check right away.",
+  "exEn": "Enseguida le traigo la cuenta."
+ },
+ {
+  "id": "despacio.adv",
+  "w": "slowly",
+  "en": "despacio",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "Could you speak more slowly, please?",
+  "exEn": "¿Puede hablar más despacio, por favor?"
+ },
+ {
+  "id": "dentro.adv",
+  "w": "inside",
+  "en": "dentro",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "It's cold, let's go inside.",
+  "exEn": "Hace frío, vamos dentro."
+ },
+ {
+  "id": "fuera.adv",
+  "w": "outside",
+  "en": "fuera",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "The kids are playing outside.",
+  "exEn": "Los niños están jugando fuera."
+ },
+ {
+  "id": "arriba.adv",
+  "w": "upstairs",
+  "en": "arriba",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "My room is upstairs.",
+  "exEn": "Mi habitación está arriba."
+ },
+ {
+  "id": "abajo.adv",
+  "w": "downstairs",
+  "en": "abajo",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "I'll wait for you downstairs, on the street.",
+  "exEn": "Te espero abajo, en la calle."
+ },
+ {
+  "id": "ademas.adv",
+  "w": "also",
+  "en": "además",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "It's cheap and it's also very close.",
+  "exEn": "Es barato y además está muy cerca."
+ },
+ {
+  "id": "por-fin.adv",
+  "w": "finally",
+  "en": "por fin",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "Vacation is finally here!",
+  "exEn": "¡Por fin han llegado las vacaciones!"
+ },
+ {
+  "id": "al-final.adv",
+  "w": "in the end",
+  "en": "al final",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "In the end we didn't go to the party.",
+  "exEn": "Al final no fuimos a la fiesta."
+ },
+ {
+  "id": "sobre-todo.adv",
+  "w": "especially",
+  "en": "sobre todo",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "I like sports, especially soccer.",
+  "exEn": "Me gusta el deporte, sobre todo el fútbol."
+ },
+ {
+  "id": "de-verdad.adv",
+  "w": "really",
+  "en": "de verdad",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "Really? I can't believe it!",
+  "exEn": "¿De verdad? ¡No me lo creo!"
+ },
+ {
+  "id": "exactamente.adv",
+  "w": "exactly",
+  "en": "exactamente",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Adverbien",
+  "ex": "What exactly do you mean?",
+  "exEn": "¿Qué quieres decir exactamente?"
+ },
+ {
+  "id": "de-repente.adv",
+  "w": "suddenly",
+  "en": "de repente",
+  "pos": "adv",
+  "lvl": "B1",
+  "topic": "Adverbien",
+  "ex": "Suddenly it started to rain.",
+  "exEn": "De repente empezó a llover."
+ },
+ {
+  "id": "seguramente.adv",
+  "w": "probably",
+  "en": "seguramente",
+  "pos": "adv",
+  "lvl": "B1",
+  "topic": "Adverbien",
+  "ex": "He'll probably be a little late.",
+  "exEn": "Seguramente llega un poco tarde."
+ },
+ {
+  "id": "apenas.adv",
+  "w": "hardly",
+  "en": "apenas",
+  "pos": "adv",
+  "lvl": "B1",
+  "topic": "Adverbien",
+  "ex": "I hardly have any free time.",
+  "exEn": "Apenas tengo tiempo libre."
+ },
+ {
+  "id": "incluso.adv",
+  "w": "even",
+  "en": "incluso",
+  "pos": "adv",
+  "lvl": "B1",
+  "topic": "Adverbien",
+  "ex": "She even works on Sundays.",
+  "exEn": "Trabaja incluso los domingos."
+ },
+ {
+  "id": "ni-siquiera.adv",
+  "w": "not even",
+  "en": "ni siquiera",
+  "pos": "adv",
+  "lvl": "B1",
+  "topic": "Adverbien",
+  "ex": "He hasn't even called me.",
+  "exEn": "Ni siquiera me ha llamado."
+ },
+ {
+  "id": "y.conj",
+  "w": "and",
+  "en": "y",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I want bread and cheese.",
+  "exEn": "Quiero pan y queso."
+ },
+ {
+  "id": "o.conj",
+  "w": "or",
+  "en": "o",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Do you want coffee or tea?",
+  "exEn": "¿Quieres café o té?"
+ },
+ {
+  "id": "pero.conj",
+  "w": "but",
+  "en": "pero",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "It's expensive, but it's very good.",
+  "exEn": "Es caro, pero es muy bueno."
+ },
+ {
+  "id": "porque.conj",
+  "w": "because",
+  "en": "porque",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I'm not going because I'm tired.",
+  "exEn": "No voy porque estoy cansado."
+ },
+ {
+  "id": "que.conj",
+  "w": "that",
+  "en": "que",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "He says he can't come.",
+  "exEn": "Dice que no puede venir."
+ },
+ {
+  "id": "si.conj",
+  "w": "if",
+  "en": "si",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "If you want, I'll help you.",
+  "exEn": "Si quieres, te ayudo."
+ },
+ {
+  "id": "cuando.conj",
+  "w": "when",
+  "en": "cuando",
+  "pos": "conj",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "When I get home, I have dinner.",
+  "exEn": "Cuando llego a casa, ceno."
+ },
+ {
+  "id": "a.prep",
+  "w": "to",
+  "en": "a",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Tomorrow I'm going to Barcelona.",
+  "exEn": "Mañana voy a Barcelona."
+ },
+ {
+  "id": "de.prep",
+  "w": "of",
+  "en": "de",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I'm from Germany.",
+  "exEn": "Soy de Alemania."
+ },
+ {
+  "id": "en.prep",
+  "w": "in",
+  "en": "en",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I live in an apartment downtown.",
+  "exEn": "Vivo en un piso en el centro."
+ },
+ {
+  "id": "con.prep",
+  "w": "with",
+  "en": "con",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Do you want to come with us?",
+  "exEn": "¿Quieres venir con nosotros?"
+ },
+ {
+  "id": "sin.prep",
+  "w": "without",
+  "en": "sin",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "A coffee without sugar, please.",
+  "exEn": "Un café sin azúcar, por favor."
+ },
+ {
+  "id": "para.prep",
+  "w": "for",
+  "en": "para",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "This gift is for you.",
+  "exEn": "Este regalo es para ti."
+ },
+ {
+  "id": "hasta.prep",
+  "w": "until",
+  "en": "hasta",
+  "pos": "prep",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "The store is open until nine.",
+  "exEn": "La tienda abre hasta las nueve."
+ },
+ {
+  "id": "yo.pron",
+  "w": "I",
+  "en": "yo",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I'm from Berlin.",
+  "exEn": "Yo soy de Berlín."
+ },
+ {
+  "id": "tu.pron",
+  "w": "you",
+  "en": "tú",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Are you coming too?",
+  "exEn": "¿Tú también vienes?"
+ },
+ {
+  "id": "el.pron",
+  "w": "he",
+  "en": "él",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "He's my brother.",
+  "exEn": "Él es mi hermano."
+ },
+ {
+  "id": "ella.pron",
+  "w": "she",
+  "en": "ella",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "She works at a hospital.",
+  "exEn": "Ella trabaja en un hospital."
+ },
+ {
+  "id": "nosotros-as.pron",
+  "w": "we",
+  "en": "nosotros/as",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "We live in Valencia.",
+  "exEn": "Nosotros vivimos en Valencia."
+ },
+ {
+  "id": "ellos-as.pron",
+  "w": "they",
+  "en": "ellos/as",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "They don't speak German.",
+  "exEn": "Ellos no hablan alemán."
+ },
+ {
+  "id": "nos.pron",
+  "w": "us",
+  "en": "nos",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "See you tomorrow.",
+  "exEn": "Nos vemos mañana."
+ },
+ {
+  "id": "mi.pron",
+  "w": "my",
+  "en": "mi",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "My mother is a teacher.",
+  "exEn": "Mi madre es profesora."
+ },
+ {
+  "id": "tu.pron2",
+  "w": "your",
+  "en": "tu",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "What's your phone number?",
+  "exEn": "¿Cuál es tu número de teléfono?"
+ },
+ {
+  "id": "su.pron",
+  "w": "his",
+  "en": "su",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Ana lives with her boyfriend.",
+  "exEn": "Ana vive con su novio."
+ },
+ {
+  "id": "nuestro-a.pron",
+  "w": "our",
+  "en": "nuestro/a",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Our house is near the sea.",
+  "exEn": "Nuestra casa está cerca del mar."
+ },
+ {
+  "id": "este-a.pron",
+  "w": "this",
+  "en": "este/a",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "This bar is very good.",
+  "exEn": "Este bar es muy bueno."
+ },
+ {
+  "id": "ese-a.pron",
+  "w": "that",
+  "en": "ese/a",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "How much is that T-shirt?",
+  "exEn": "¿Cuánto cuesta esa camiseta?"
+ },
+ {
+  "id": "algo.pron",
+  "w": "something",
+  "en": "algo",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Do you want to get something to drink?",
+  "exEn": "¿Quieres tomar algo?"
+ },
+ {
+  "id": "nada.pron",
+  "w": "nothing",
+  "en": "nada",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I don't have anything in the fridge.",
+  "exEn": "No tengo nada en la nevera."
+ },
+ {
+  "id": "todo-a.other",
+  "w": "all",
+  "en": "todo/a",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "I've worked all day.",
+  "exEn": "He trabajado todo el día."
+ },
+ {
+  "id": "mucho-a.other",
+  "w": "a lot of",
+  "en": "mucho/a",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "There are a lot of people at the beach.",
+  "exEn": "Hay mucha gente en la playa."
+ },
+ {
+  "id": "si.other",
+  "w": "yes",
+  "en": "sí",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "\"Do you speak Spanish?\" \"Yes, a little.\"",
+  "exEn": "—¿Hablas español? —Sí, un poco."
+ },
+ {
+  "id": "no.other",
+  "w": "no",
+  "en": "no",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "No, thanks, I don't want any more.",
+  "exEn": "No, gracias, no quiero más."
+ },
+ {
+  "id": "que.pron",
+  "w": "what",
+  "en": "qué",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "What do you want to drink?",
+  "exEn": "¿Qué quieres beber?"
+ },
+ {
+  "id": "quien.pron",
+  "w": "who",
+  "en": "quién",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Who's that girl?",
+  "exEn": "¿Quién es esa chica?"
+ },
+ {
+  "id": "como.other",
+  "w": "how",
+  "en": "cómo",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "How do you get to work?",
+  "exEn": "¿Cómo vas al trabajo?"
+ },
+ {
+  "id": "donde.other",
+  "w": "where",
+  "en": "dónde",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Where's the bathroom?",
+  "exEn": "¿Dónde está el baño?"
+ },
+ {
+  "id": "cuando.other",
+  "w": "when",
+  "en": "cuándo",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "When does class start?",
+  "exEn": "¿Cuándo empieza la clase?"
+ },
+ {
+  "id": "cuanto-a.other",
+  "w": "how much",
+  "en": "cuánto/a",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "How old are you?",
+  "exEn": "¿Cuántos años tienes?"
+ },
+ {
+  "id": "cual.pron",
+  "w": "which",
+  "en": "cuál",
+  "pos": "pron",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "What's your favorite movie?",
+  "exEn": "¿Cuál es tu película favorita?"
+ },
+ {
+  "id": "por-que.other",
+  "w": "why",
+  "en": "por qué",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kleine Wörter",
+  "ex": "Why are you studying Spanish?",
+  "exEn": "¿Por qué estudias español?"
+ },
+ {
+  "id": "desde.prep",
+  "w": "since",
+  "en": "desde",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I've lived here since 2020.",
+  "exEn": "Vivo aquí desde 2020."
+ },
+ {
+  "id": "entre.prep",
+  "w": "between",
+  "en": "entre",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "The bank is between the pharmacy and the bar.",
+  "exEn": "El banco está entre la farmacia y el bar."
+ },
+ {
+  "id": "sobre.prep",
+  "w": "on",
+  "en": "sobre",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "The keys are on the table.",
+  "exEn": "Las llaves están sobre la mesa."
+ },
+ {
+  "id": "durante.prep",
+  "w": "during",
+  "en": "durante",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "During the summer I work at a hotel.",
+  "exEn": "Durante el verano trabajo en un hotel."
+ },
+ {
+  "id": "encima-de.prep",
+  "w": "on top of",
+  "en": "encima de",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "The cat sleeps on top of the couch.",
+  "exEn": "El gato duerme encima del sofá."
+ },
+ {
+  "id": "debajo-de.prep",
+  "w": "under",
+  "en": "debajo de",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "The sneakers are under the bed.",
+  "exEn": "Las zapatillas están debajo de la cama."
+ },
+ {
+  "id": "antes-de.prep",
+  "w": "before",
+  "en": "antes de",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I always read a little before going to sleep.",
+  "exEn": "Siempre leo un poco antes de dormir."
+ },
+ {
+  "id": "despues-de.prep",
+  "w": "after",
+  "en": "después de",
+  "pos": "prep",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "After class we're going to the bar.",
+  "exEn": "Después de clase vamos al bar."
+ },
+ {
+  "id": "como.conj",
+  "w": "as",
+  "en": "como",
+  "pos": "conj",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "Since I don't have a car, I take the subway.",
+  "exEn": "Como no tengo coche, voy en metro."
+ },
+ {
+  "id": "mientras.conj",
+  "w": "while",
+  "en": "mientras",
+  "pos": "conj",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I listen to music while I cook.",
+  "exEn": "Escucho música mientras cocino."
+ },
+ {
+  "id": "aunque.conj",
+  "w": "although",
+  "en": "aunque",
+  "pos": "conj",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "Even though it's raining, we're going out.",
+  "exEn": "Aunque llueve, vamos a salir."
+ },
+ {
+  "id": "por-eso.conj",
+  "w": "that's why",
+  "en": "por eso",
+  "pos": "conj",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I'm sick, so I'm not going.",
+  "exEn": "Estoy enfermo, por eso no voy."
+ },
+ {
+  "id": "conmigo.pron",
+  "w": "with me",
+  "en": "conmigo",
+  "pos": "pron",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "Do you want to dance with me?",
+  "exEn": "¿Quieres bailar conmigo?"
+ },
+ {
+  "id": "contigo.pron",
+  "w": "with you",
+  "en": "contigo",
+  "pos": "pron",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I always learn a lot with you.",
+  "exEn": "Siempre aprendo mucho contigo."
+ },
+ {
+  "id": "mio-a.pron",
+  "w": "mine",
+  "en": "mío/a",
+  "pos": "pron",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "That book is mine.",
+  "exEn": "Ese libro es mío."
+ },
+ {
+  "id": "tuyo-a.pron",
+  "w": "yours",
+  "en": "tuyo/a",
+  "pos": "pron",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "Is this jacket yours?",
+  "exEn": "¿Esta chaqueta es tuya?"
+ },
+ {
+  "id": "alguien.pron",
+  "w": "someone",
+  "en": "alguien",
+  "pos": "pron",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "Is anyone home?",
+  "exEn": "¿Hay alguien en casa?"
+ },
+ {
+  "id": "nadie.pron",
+  "w": "nobody",
+  "en": "nadie",
+  "pos": "pron",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I don't know anyone here.",
+  "exEn": "No conozco a nadie aquí."
+ },
+ {
+  "id": "cada.other",
+  "w": "each",
+  "en": "cada",
+  "pos": "other",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I go to the gym every week.",
+  "exEn": "Voy al gimnasio cada semana."
+ },
+ {
+  "id": "suficiente.other",
+  "w": "enough",
+  "en": "suficiente",
+  "pos": "other",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "We don't have enough money.",
+  "exEn": "No tenemos suficiente dinero."
+ },
+ {
+  "id": "medio-a.other",
+  "w": "half",
+  "en": "medio/a",
+  "pos": "other",
+  "lvl": "A2",
+  "topic": "Kleine Wörter",
+  "ex": "I'll be back in half an hour.",
+  "exEn": "Vuelvo en media hora."
+ },
+ {
+  "id": "hacia.prep",
+  "w": "toward",
+  "en": "hacia",
+  "pos": "prep",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "We walk toward the beach.",
+  "exEn": "Caminamos hacia la playa."
+ },
+ {
+  "id": "segun.prep",
+  "w": "according to",
+  "en": "según",
+  "pos": "prep",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "According to the doctor, it's not serious.",
+  "exEn": "Según el médico, no es grave."
+ },
+ {
+  "id": "asi-que.conj",
+  "w": "so",
+  "en": "así que",
+  "pos": "conj",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "It's raining, so I'm staying home.",
+  "exEn": "Llueve, así que me quedo en casa."
+ },
+ {
+  "id": "sin-embargo.conj",
+  "w": "however",
+  "en": "sin embargo",
+  "pos": "conj",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "It's hard; however, I like it.",
+  "exEn": "Es difícil; sin embargo, me gusta."
+ },
+ {
+  "id": "es-decir.conj",
+  "w": "that is",
+  "en": "es decir",
+  "pos": "conj",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "I'll be back in two weeks, that is, on the 15th.",
+  "exEn": "Vuelvo en dos semanas, es decir, el día 15."
+ },
+ {
+  "id": "para-que.conj",
+  "w": "so that",
+  "en": "para que",
+  "pos": "conj",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "I'll explain it to you so that you understand it.",
+  "exEn": "Te lo explico para que lo entiendas."
+ },
+ {
+  "id": "cualquiera.pron",
+  "w": "any",
+  "en": "cualquiera",
+  "pos": "pron",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "You can come any day.",
+  "exEn": "Puedes venir cualquier día."
+ },
+ {
+  "id": "varios-as.other",
+  "w": "several",
+  "en": "varios/as",
+  "pos": "other",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "I've been to Spain several times.",
+  "exEn": "He estado en España varias veces."
+ },
+ {
+  "id": "ambos-as.other",
+  "w": "both",
+  "en": "ambos/as",
+  "pos": "other",
+  "lvl": "B1",
+  "topic": "Kleine Wörter",
+  "ex": "Both brothers live in Madrid.",
+  "exEn": "Ambos hermanos viven en Madrid."
+ },
+ {
+  "id": "hola.phrase",
+  "w": "Hello!, Hi!",
+  "en": "¡Hola!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Hi! How are you?",
+  "exEn": "¡Hola! ¿Qué tal estás?"
+ },
+ {
+  "id": "buenos-dias.phrase",
+  "w": "Good morning",
+  "en": "Buenos días",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Good morning, how can I help you?",
+  "exEn": "Buenos días, ¿qué desea?"
+ },
+ {
+  "id": "buenas-tardes.phrase",
+  "w": "Good afternoon, Good evening",
+  "en": "Buenas tardes",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Good evening, do you have a table for two?",
+  "exEn": "Buenas tardes, ¿tienen mesa para dos?"
+ },
+ {
+  "id": "buenas-noches.phrase",
+  "w": "Good evening, Good night",
+  "en": "Buenas noches",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Good night, see you tomorrow.",
+  "exEn": "Buenas noches, hasta mañana."
+ },
+ {
+  "id": "que-tal.phrase",
+  "w": "How are you?, How's it going?",
+  "en": "¿Qué tal?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Hi, Marta, how's it going?",
+  "exEn": "Hola, Marta, ¿qué tal?"
+ },
+ {
+  "id": "muy-bien-gracias.phrase",
+  "w": "Very well, thanks",
+  "en": "Muy bien, gracias",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "\"How are you?\" \"Very well, thanks, and you?\"",
+  "exEn": "—¿Qué tal? —Muy bien, gracias, ¿y tú?"
+ },
+ {
+  "id": "y-tu.phrase",
+  "w": "And you?",
+  "en": "¿Y tú?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "I'm from Munich, and you?",
+  "exEn": "Yo soy de Múnich, ¿y tú?"
+ },
+ {
+  "id": "me-llamo.phrase",
+  "w": "My name is…",
+  "en": "Me llamo…",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Hi, my name is Laura.",
+  "exEn": "Hola, me llamo Laura."
+ },
+ {
+  "id": "como-te-llamas.phrase",
+  "w": "What's your name?",
+  "en": "¿Cómo te llamas?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "\"What's your name?\" \"My name is Jonas.\"",
+  "exEn": "—¿Cómo te llamas? —Me llamo Jonas."
+ },
+ {
+  "id": "bienvenido-a.phrase",
+  "w": "Welcome",
+  "en": "Bienvenido/a",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Welcome to Madrid!",
+  "exEn": "¡Bienvenidos a Madrid!"
+ },
+ {
+  "id": "adios.phrase",
+  "w": "Goodbye, Bye",
+  "en": "Adiós",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Bye, have a nice day!",
+  "exEn": "Adiós, ¡que tengas un buen día!"
+ },
+ {
+  "id": "hasta-luego.phrase",
+  "w": "See you later, Bye",
+  "en": "Hasta luego",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "I'm leaving now. See you later!",
+  "exEn": "Me voy ya. ¡Hasta luego!"
+ },
+ {
+  "id": "hasta-manana.phrase",
+  "w": "See you tomorrow",
+  "en": "Hasta mañana",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "I'm going home. See you tomorrow!",
+  "exEn": "Me voy a casa. ¡Hasta mañana!"
+ },
+ {
+  "id": "hasta-pronto.phrase",
+  "w": "See you soon",
+  "en": "Hasta pronto",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "It's been a pleasure. See you soon!",
+  "exEn": "Ha sido un placer. ¡Hasta pronto!"
+ },
+ {
+  "id": "nos-vemos.phrase",
+  "w": "See you",
+  "en": "Nos vemos",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "See you on Monday in class.",
+  "exEn": "Nos vemos el lunes en clase."
+ },
+ {
+  "id": "no-pasa-nada.phrase",
+  "w": "No problem, It's okay, Don't worry about it",
+  "en": "No pasa nada",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "\"Sorry I'm late.\" \"No problem.\"",
+  "exEn": "—Perdona, llego tarde. —No pasa nada."
+ },
+ {
+  "id": "tener-razon.phrase",
+  "w": "to be right",
+  "en": "tener razón",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "You're right, it's too expensive.",
+  "exEn": "Tienes razón, es demasiado caro."
+ },
+ {
+  "id": "no-se.phrase",
+  "w": "I don't know",
+  "en": "No sé",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "I don't know where my keys are.",
+  "exEn": "No sé dónde están mis llaves."
+ },
+ {
+  "id": "no-entiendo.phrase",
+  "w": "I don't understand",
+  "en": "No entiendo",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Sorry, I don't understand this word.",
+  "exEn": "Perdona, no entiendo esta palabra."
+ },
+ {
+  "id": "un-momento.phrase",
+  "w": "Just a moment, One moment",
+  "en": "Un momento",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "One moment, please, I'll be right back.",
+  "exEn": "Un momento, por favor, ahora vuelvo."
+ },
+ {
+  "id": "me-puedes-ayudar.phrase",
+  "w": "Can you help me?",
+  "en": "¿Me puedes ayudar?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Excuse me, can you help me with the suitcase?",
+  "exEn": "Perdona, ¿me puedes ayudar con la maleta?"
+ },
+ {
+  "id": "que-bien.phrase",
+  "w": "Great!, How nice!",
+  "en": "¡Qué bien!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "You're coming to the party? Great!",
+  "exEn": "¿Vienes a la fiesta? ¡Qué bien!"
+ },
+ {
+  "id": "buena-suerte.phrase",
+  "w": "Good luck!",
+  "en": "¡Buena suerte!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Your exam is tomorrow, right? Good luck!",
+  "exEn": "Mañana es tu examen, ¿no? ¡Buena suerte!"
+ },
+ {
+  "id": "cuidado.phrase",
+  "w": "Careful!, Watch out!",
+  "en": "¡Cuidado!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Careful, the floor is wet!",
+  "exEn": "¡Cuidado, el suelo está mojado!"
+ },
+ {
+  "id": "vamos.phrase",
+  "w": "Let's go!, Come on!",
+  "en": "¡Vamos!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "Come on, the movie's starting!",
+  "exEn": "¡Vamos, que empieza la película!"
+ },
+ {
+  "id": "que-pasa.phrase",
+  "w": "What's going on?, What's wrong?",
+  "en": "¿Qué pasa?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "What's going on? Why are you shouting?",
+  "exEn": "¿Qué pasa? ¿Por qué gritas?"
+ },
+ {
+  "id": "por-ejemplo.phrase",
+  "w": "for example",
+  "en": "Por ejemplo",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "I like sports, for example, tennis.",
+  "exEn": "Me gustan los deportes, por ejemplo, el tenis."
+ },
+ {
+  "id": "te-quiero.phrase",
+  "w": "I love you",
+  "en": "Te quiero",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Redewendungen",
+  "ex": "I love you so much, Mom.",
+  "exEn": "Te quiero mucho, mamá."
+ },
+ {
+  "id": "buenas.phrase",
+  "w": "Hi!, Hey!",
+  "en": "¡Buenas!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Hi! What can I get you?",
+  "exEn": "¡Buenas! ¿Qué os pongo?"
+ },
+ {
+  "id": "no-hay-de-que.phrase",
+  "w": "Don't mention it, You're welcome",
+  "en": "No hay de qué",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Thanks for everything.\" \"Don't mention it.\"",
+  "exEn": "—Gracias por todo. —No hay de qué."
+ },
+ {
+  "id": "con-permiso.phrase",
+  "w": "Excuse me, May I?",
+  "en": "Con permiso",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Excuse me, may I come in?",
+  "exEn": "Con permiso, ¿puedo pasar?"
+ },
+ {
+  "id": "por-supuesto.phrase",
+  "w": "Of course",
+  "en": "Por supuesto",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Can I sit here?\" \"Of course.\"",
+  "exEn": "—¿Puedo sentarme aquí? —Por supuesto."
+ },
+ {
+  "id": "exacto.phrase",
+  "w": "Exactly",
+  "en": "Exacto",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"So it's tomorrow?\" \"Exactly!\"",
+  "exEn": "—Entonces, ¿es mañana? —¡Exacto!"
+ },
+ {
+  "id": "da-igual.phrase",
+  "w": "Whatever, It doesn't matter",
+  "en": "Da igual",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Pizza or pasta?\" \"I don't mind.\"",
+  "exEn": "—¿Pizza o pasta? —Da igual."
+ },
+ {
+  "id": "ojala.phrase",
+  "w": "Hopefully, I hope so, If only",
+  "en": "Ojalá",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "I hope the weather's nice tomorrow!",
+  "exEn": "¡Ojalá haga buen tiempo mañana!"
+ },
+ {
+  "id": "que-suerte.phrase",
+  "w": "How lucky!, Lucky you!",
+  "en": "¡Qué suerte!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "You won the lottery? Lucky you!",
+  "exEn": "¿Te ha tocado la lotería? ¡Qué suerte!"
+ },
+ {
+  "id": "que-horror.phrase",
+  "w": "How awful!, That's terrible!",
+  "en": "¡Qué horror!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Forty degrees? How awful!",
+  "exEn": "¿Cuarenta grados? ¡Qué horror!"
+ },
+ {
+  "id": "enhorabuena.phrase",
+  "w": "Congratulations!",
+  "en": "¡Enhorabuena!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "You passed? Congratulations!",
+  "exEn": "¿Has aprobado? ¡Enhorabuena!"
+ },
+ {
+  "id": "felicidades.phrase",
+  "w": "Congratulations!, Happy birthday!, Best wishes!",
+  "en": "¡Felicidades!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Congratulations on your new job!",
+  "exEn": "¡Felicidades por tu nuevo trabajo!"
+ },
+ {
+  "id": "animo.phrase",
+  "w": "Cheer up!, Hang in there!, You can do it!",
+  "en": "¡Ánimo!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Hang in there, you're almost done!",
+  "exEn": "¡Ánimo, ya casi has terminado!"
+ },
+ {
+  "id": "venga.phrase",
+  "w": "Come on!, Let's go!",
+  "en": "¡Venga!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Come on, we're going to be late!",
+  "exEn": "¡Venga, que llegamos tarde!"
+ },
+ {
+  "id": "no-te-preocupes.phrase",
+  "w": "Don't worry",
+  "en": "No te preocupes",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Don't worry, everything's going to be fine.",
+  "exEn": "No te preocupes, todo va a salir bien."
+ },
+ {
+  "id": "no-importa.phrase",
+  "w": "It doesn't matter, Never mind",
+  "en": "No importa",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "It doesn't matter if you're a little late.",
+  "exEn": "No importa si llegas un poco tarde."
+ },
+ {
+  "id": "sin-problema.phrase",
+  "w": "No problem",
+  "en": "Sin problema",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Can you come at six?\" \"No problem.\"",
+  "exEn": "—¿Puedes venir a las seis? —Sin problema."
+ },
+ {
+  "id": "hay-que.phrase",
+  "w": "one has to, you have to",
+  "en": "hay que",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "You have to book in advance.",
+  "exEn": "Hay que reservar con antelación."
+ },
+ {
+  "id": "hace-falta.phrase",
+  "w": "it's necessary, … is needed",
+  "en": "hace falta",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "More time is needed.",
+  "exEn": "Hace falta más tiempo."
+ },
+ {
+  "id": "tener-prisa.phrase",
+  "w": "to be in a hurry",
+  "en": "tener prisa",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Sorry, I'm in a big hurry.",
+  "exEn": "Lo siento, tengo mucha prisa."
+ },
+ {
+  "id": "tener-suerte.phrase",
+  "w": "to be lucky",
+  "en": "tener suerte",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "We've been really lucky with the weather.",
+  "exEn": "Hemos tenido mucha suerte con el tiempo."
+ },
+ {
+  "id": "echar-de-menos.phrase",
+  "w": "to miss",
+  "en": "echar de menos",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "I miss my family.",
+  "exEn": "Echo de menos a mi familia."
+ },
+ {
+  "id": "me-alegro.phrase",
+  "w": "I'm glad",
+  "en": "Me alegro",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "You're feeling better? I'm so glad.",
+  "exEn": "¿Ya estás mejor? Me alegro mucho."
+ },
+ {
+  "id": "ni-idea.phrase",
+  "w": "No idea",
+  "en": "Ni idea",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Where's Juan?\" \"No idea.\"",
+  "exEn": "—¿Dónde está Juan? —Ni idea."
+ },
+ {
+  "id": "depende.phrase",
+  "w": "It depends",
+  "en": "Depende",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Are you coming tomorrow?\" \"It depends on the weather.\"",
+  "exEn": "—¿Vienes mañana? —Depende del tiempo."
+ },
+ {
+  "id": "me-parece-bien.phrase",
+  "w": "Sounds good, That's fine with me",
+  "en": "Me parece bien",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Shall we have dinner at home?\" \"Sounds good.\"",
+  "exEn": "—¿Cenamos en casa? —Me parece bien."
+ },
+ {
+  "id": "que-tengas-un-buen-dia.phrase",
+  "w": "Have a nice day",
+  "en": "Que tengas un buen día",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Thanks for everything, have a nice day!",
+  "exEn": "Gracias por todo, ¡que tengas un buen día!"
+ },
+ {
+  "id": "igualmente.phrase",
+  "w": "Same to you, You too",
+  "en": "Igualmente",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "\"Have a nice weekend!\" \"Thanks, you too.\"",
+  "exEn": "—¡Buen fin de semana! —Gracias, igualmente."
+ },
+ {
+  "id": "te-apetece.phrase",
+  "w": "Do you feel like…?, Would you like…?",
+  "en": "¿Te apetece…?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Do you feel like getting a drink?",
+  "exEn": "¿Te apetece tomar algo?"
+ },
+ {
+  "id": "a-ver.phrase",
+  "w": "Let's see, Let me see",
+  "en": "A ver",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "Let's see, what do we have here?",
+  "exEn": "A ver, ¿qué tenemos aquí?"
+ },
+ {
+  "id": "ya-esta.phrase",
+  "w": "Done!, That's it",
+  "en": "Ya está",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Redewendungen",
+  "ex": "There, I'm done.",
+  "exEn": "Ya está, he terminado."
+ },
+ {
+  "id": "valer-la-pena.phrase",
+  "w": "to be worth it",
+  "en": "valer la pena",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Redewendungen",
+  "ex": "Granada is worth visiting.",
+  "exEn": "Vale la pena visitar Granada."
+ },
+ {
+  "id": "que-va.phrase",
+  "w": "No way!, Not at all!",
+  "en": "¡Qué va!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Redewendungen",
+  "ex": "\"Are you tired?\" \"Not at all! I feel great.\"",
+  "exEn": "—¿Estás cansado? —¡Qué va! Estoy genial."
+ },
+ {
+  "id": "menos-mal.phrase",
+  "w": "Thank goodness, Luckily",
+  "en": "Menos mal",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Redewendungen",
+  "ex": "Thank goodness you brought the umbrella.",
+  "exEn": "Menos mal que has traído el paraguas."
+ },
+ {
+  "id": "o-sea.phrase",
+  "w": "I mean, so, in other words",
+  "en": "O sea",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Redewendungen",
+  "ex": "So you're not coming, right?",
+  "exEn": "O sea, que no vienes, ¿no?"
+ },
+ {
+  "id": "que-rollo.phrase",
+  "w": "What a drag!, How boring!",
+  "en": "¡Qué rollo!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Redewendungen",
+  "ex": "I have to work on Saturday. What a drag!",
+  "exEn": "Tengo que trabajar el sábado. ¡Qué rollo!"
+ },
+ {
+  "id": "que-guay.phrase",
+  "w": "How cool!, Awesome!",
+  "en": "¡Qué guay!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Redewendungen",
+  "ex": "You're going to Ibiza? How cool!",
+  "exEn": "¿Te vas a Ibiza? ¡Qué guay!"
+ }
+]

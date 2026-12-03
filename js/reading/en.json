@@ -1,0 +1,3230 @@
+{
+ "texts": [
+  {
+   "id": "cafe-morning",
+   "level": "A1",
+   "icon": "☕",
+   "title": {
+    "es": "Una mañana en la cafetería"
+   },
+   "text": "Every morning, Lucy goes to the coffee shop on the corner. She always orders a latte and a bagel with cream cheese. The barista is called Pablo, and he is very friendly. Lucy reads the news on her phone while she has breakfast.\n\nAt eight thirty she pays the bill and leaves. Then she takes the bus to work. She works in an office downtown. In the afternoon, she sometimes goes back to the same coffee shop with her friend Marta to drink orange juice and chat.",
+   "gloss": {
+    "every": {
+     "es": "cada"
+    },
+    "morning": {
+     "es": "mañana"
+    },
+    "goes": {
+     "es": "va (to go)"
+    },
+    "corner": {
+     "es": "esquina"
+    },
+    "always": {
+     "es": "siempre"
+    },
+    "orders": {
+     "es": "pide (to order)"
+    },
+    "latte": {
+     "es": "café con leche"
+    },
+    "bagel": {
+     "es": "bagel (pan en forma de rosca)"
+    },
+    "cream": {
+     "es": "crema"
+    },
+    "cheese": {
+     "es": "queso"
+    },
+    "barista": {
+     "es": "camarero/a de cafetería"
+    },
+    "called": {
+     "es": "llamado"
+    },
+    "friendly": {
+     "es": "simpático"
+    },
+    "reads": {
+     "es": "lee (to read)"
+    },
+    "news": {
+     "es": "noticias"
+    },
+    "phone": {
+     "es": "teléfono"
+    },
+    "while": {
+     "es": "mientras"
+    },
+    "breakfast": {
+     "es": "desayuno"
+    },
+    "pays": {
+     "es": "paga (to pay)"
+    },
+    "bill": {
+     "es": "cuenta"
+    },
+    "leaves": {
+     "es": "sale (to leave)"
+    },
+    "then": {
+     "es": "luego"
+    },
+    "takes": {
+     "es": "toma (to take)"
+    },
+    "bus": {
+     "es": "autobús"
+    },
+    "works": {
+     "es": "trabaja (to work)"
+    },
+    "office": {
+     "es": "oficina"
+    },
+    "downtown": {
+     "es": "centro de la ciudad"
+    },
+    "afternoon": {
+     "es": "tarde"
+    },
+    "sometimes": {
+     "es": "a veces"
+    },
+    "back": {
+     "es": "de vuelta"
+    },
+    "same": {
+     "es": "mismo"
+    },
+    "drink": {
+     "es": "beber"
+    },
+    "orange": {
+     "es": "naranja"
+    },
+    "juice": {
+     "es": "jugo"
+    },
+    "chat": {
+     "es": "charlar"
+    },
+    "friend": {
+     "es": "amiga"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Qué pide Lucy siempre?"
+     },
+     "options": [
+      {
+       "es": "Un café con leche y un bagel"
+      },
+      {
+       "es": "Té y una tostada"
+      },
+      {
+       "es": "Jugo de naranja y un sándwich"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Cómo va Lucy al trabajo?"
+     },
+     "options": [
+      {
+       "es": "En coche"
+      },
+      {
+       "es": "En autobús"
+      },
+      {
+       "es": "A pie"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Con quién va Lucy a la cafetería por la tarde?"
+     },
+     "options": [
+      {
+       "es": "Con Pablo"
+      },
+      {
+       "es": "Con su jefe"
+      },
+      {
+       "es": "Con su amiga Marta"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "my-family",
+   "level": "A1",
+   "icon": "👨‍👩‍👧‍👦",
+   "title": {
+    "es": "Mi familia"
+   },
+   "text": "My name is Daniel and I am twenty-eight years old. I live in Chicago with my wife, Emma, and our two children. Our son is six and our daughter is three. They are very funny and they never stop talking!\n\nMy parents live in Texas. They have a small house with a big garden and a dog named Max. We visit them every summer. My sister Karen lives near them. She is a teacher, and she has a cat. On Sundays we all talk on the phone for an hour.",
+   "gloss": {
+    "name": {
+     "es": "nombre"
+    },
+    "years": {
+     "es": "años"
+    },
+    "old": {
+     "es": "viejo (edad)"
+    },
+    "live": {
+     "es": "vivir"
+    },
+    "wife": {
+     "es": "esposa"
+    },
+    "our": {
+     "es": "nuestro"
+    },
+    "two": {
+     "es": "dos"
+    },
+    "children": {
+     "es": "niños, hijos"
+    },
+    "son": {
+     "es": "hijo"
+    },
+    "daughter": {
+     "es": "hija"
+    },
+    "six": {
+     "es": "seis"
+    },
+    "three": {
+     "es": "tres"
+    },
+    "funny": {
+     "es": "gracioso"
+    },
+    "never": {
+     "es": "nunca"
+    },
+    "stop": {
+     "es": "parar"
+    },
+    "talking": {
+     "es": "hablando (to talk)"
+    },
+    "parents": {
+     "es": "padres"
+    },
+    "small": {
+     "es": "pequeño"
+    },
+    "house": {
+     "es": "casa"
+    },
+    "big": {
+     "es": "grande"
+    },
+    "garden": {
+     "es": "jardín"
+    },
+    "dog": {
+     "es": "perro"
+    },
+    "named": {
+     "es": "llamado"
+    },
+    "visit": {
+     "es": "visitamos (to visit)"
+    },
+    "every": {
+     "es": "cada"
+    },
+    "summer": {
+     "es": "verano"
+    },
+    "sister": {
+     "es": "hermana"
+    },
+    "near": {
+     "es": "cerca de"
+    },
+    "teacher": {
+     "es": "maestra"
+    },
+    "cat": {
+     "es": "gato"
+    },
+    "sundays": {
+     "es": "los domingos"
+    },
+    "all": {
+     "es": "todos"
+    },
+    "phone": {
+     "es": "teléfono"
+    },
+    "hour": {
+     "es": "hora"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuántos hijos tiene Daniel?"
+     },
+     "options": [
+      {
+       "es": "Uno"
+      },
+      {
+       "es": "Dos"
+      },
+      {
+       "es": "Tres"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Dónde viven los padres de Daniel?"
+     },
+     "options": [
+      {
+       "es": "En Chicago"
+      },
+      {
+       "es": "En Texas"
+      },
+      {
+       "es": "En un apartamento"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué hace Karen?"
+     },
+     "options": [
+      {
+       "es": "Es maestra"
+      },
+      {
+       "es": "Es doctora"
+      },
+      {
+       "es": "Es cocinera"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "farmers-market",
+   "level": "A1",
+   "icon": "🍎",
+   "title": {
+    "es": "El mercado del sábado"
+   },
+   "text": "On Saturday morning, Ben goes to the farmers market. It is open from eight to one. There are many stands with fruit, vegetables, bread and flowers.\n\nBen buys a bag of apples. They cost four dollars. He also buys fresh tomatoes and a loaf of bread. A woman gives him a free slice of cheese to try. \"It's delicious!\" he says, and he buys some.\n\nAt noon, he is tired and his bags are heavy. He sits on a bench with a cup of coffee and watches the people walk by. Then he goes home to make lunch.",
+   "gloss": {
+    "saturday": {
+     "es": "sábado"
+    },
+    "farmers": {
+     "es": "agricultores"
+    },
+    "market": {
+     "es": "mercado"
+    },
+    "open": {
+     "es": "abierto"
+    },
+    "from": {
+     "es": "de, desde"
+    },
+    "many": {
+     "es": "muchos"
+    },
+    "stands": {
+     "es": "puestos"
+    },
+    "fruit": {
+     "es": "fruta"
+    },
+    "vegetables": {
+     "es": "verduras"
+    },
+    "bread": {
+     "es": "pan"
+    },
+    "flowers": {
+     "es": "flores"
+    },
+    "buys": {
+     "es": "compra (to buy)"
+    },
+    "bag": {
+     "es": "bolsa"
+    },
+    "apples": {
+     "es": "manzanas"
+    },
+    "cost": {
+     "es": "cuestan (to cost)"
+    },
+    "dollars": {
+     "es": "dólares"
+    },
+    "also": {
+     "es": "también"
+    },
+    "fresh": {
+     "es": "frescos"
+    },
+    "tomatoes": {
+     "es": "tomates"
+    },
+    "loaf": {
+     "es": "barra (de pan)"
+    },
+    "woman": {
+     "es": "mujer"
+    },
+    "gives": {
+     "es": "da (to give)"
+    },
+    "free": {
+     "es": "gratis"
+    },
+    "slice": {
+     "es": "rebanada"
+    },
+    "try": {
+     "es": "probar"
+    },
+    "delicious": {
+     "es": "delicioso"
+    },
+    "says": {
+     "es": "dice (to say)"
+    },
+    "some": {
+     "es": "un poco"
+    },
+    "noon": {
+     "es": "mediodía"
+    },
+    "tired": {
+     "es": "cansado"
+    },
+    "bags": {
+     "es": "bolsas"
+    },
+    "heavy": {
+     "es": "pesado"
+    },
+    "sits": {
+     "es": "se sienta (to sit)"
+    },
+    "bench": {
+     "es": "banca"
+    },
+    "cup": {
+     "es": "taza"
+    },
+    "watches": {
+     "es": "mira (to watch)"
+    },
+    "people": {
+     "es": "gente"
+    },
+    "walk": {
+     "es": "caminar"
+    },
+    "home": {
+     "es": "a casa"
+    },
+    "make": {
+     "es": "preparar"
+    },
+    "lunch": {
+     "es": "almuerzo"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuánto cuestan las manzanas?"
+     },
+     "options": [
+      {
+       "es": "Cuatro dólares"
+      },
+      {
+       "es": "Ocho dólares"
+      },
+      {
+       "es": "Un dólar"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué le da la mujer a Ben gratis?"
+     },
+     "options": [
+      {
+       "es": "Una manzana"
+      },
+      {
+       "es": "Una rebanada de queso"
+      },
+      {
+       "es": "Una flor"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué hace Ben al mediodía?"
+     },
+     "options": [
+      {
+       "es": "Compra flores"
+      },
+      {
+       "es": "Se va a trabajar"
+      },
+      {
+       "es": "Se sienta en una banca con un café"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "new-york-city",
+   "level": "A1",
+   "icon": "🏙️",
+   "title": {
+    "es": "Nueva York"
+   },
+   "text": "New York is the biggest city in the United States. About eight million people live there. It has tall buildings, large parks and famous museums.\n\nMany tourists visit Times Square, the Statue of Liberty and Central Park. You can walk everywhere, or you can take the subway. The subway runs all day and all night.\n\nNew Yorkers are always in a hurry, but they are usually kind when you ask for help. The food is great: you can eat pizza, bagels or tacos on almost every street. Winters are cold, and summers are hot, so spring and fall are the best seasons to visit.",
+   "gloss": {
+    "biggest": {
+     "es": "el más grande"
+    },
+    "city": {
+     "es": "ciudad"
+    },
+    "about": {
+     "es": "alrededor de"
+    },
+    "million": {
+     "es": "millón"
+    },
+    "tall": {
+     "es": "alto"
+    },
+    "buildings": {
+     "es": "edificios"
+    },
+    "large": {
+     "es": "grande"
+    },
+    "parks": {
+     "es": "parques"
+    },
+    "famous": {
+     "es": "famoso"
+    },
+    "museums": {
+     "es": "museos"
+    },
+    "many": {
+     "es": "muchos"
+    },
+    "tourists": {
+     "es": "turistas"
+    },
+    "visit": {
+     "es": "visitar"
+    },
+    "statue": {
+     "es": "estatua"
+    },
+    "liberty": {
+     "es": "libertad"
+    },
+    "walk": {
+     "es": "caminar"
+    },
+    "everywhere": {
+     "es": "a todas partes"
+    },
+    "take": {
+     "es": "tomar"
+    },
+    "subway": {
+     "es": "metro"
+    },
+    "runs": {
+     "es": "funciona, corre (to run)"
+    },
+    "all": {
+     "es": "todo"
+    },
+    "day": {
+     "es": "día"
+    },
+    "night": {
+     "es": "noche"
+    },
+    "always": {
+     "es": "siempre"
+    },
+    "hurry": {
+     "es": "prisa"
+    },
+    "usually": {
+     "es": "normalmente"
+    },
+    "kind": {
+     "es": "amable"
+    },
+    "ask": {
+     "es": "pedir, preguntar"
+    },
+    "help": {
+     "es": "ayuda"
+    },
+    "food": {
+     "es": "comida"
+    },
+    "great": {
+     "es": "genial"
+    },
+    "almost": {
+     "es": "casi"
+    },
+    "every": {
+     "es": "cada"
+    },
+    "street": {
+     "es": "calle"
+    },
+    "winters": {
+     "es": "inviernos"
+    },
+    "cold": {
+     "es": "frío"
+    },
+    "summers": {
+     "es": "veranos"
+    },
+    "hot": {
+     "es": "caluroso"
+    },
+    "spring": {
+     "es": "primavera"
+    },
+    "fall": {
+     "es": "otoño"
+    },
+    "best": {
+     "es": "mejores"
+    },
+    "seasons": {
+     "es": "estaciones"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuántas personas viven en Nueva York, más o menos?"
+     },
+     "options": [
+      {
+       "es": "Ocho millones"
+      },
+      {
+       "es": "Ochenta mil"
+      },
+      {
+       "es": "Dos millones"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Cómo puedes moverte por la ciudad?"
+     },
+     "options": [
+      {
+       "es": "Solo en coche"
+      },
+      {
+       "es": "Caminando o en metro"
+      },
+      {
+       "es": "Solo en bicicleta"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Cuáles son las mejores estaciones para visitar?"
+     },
+     "options": [
+      {
+       "es": "Invierno y verano"
+      },
+      {
+       "es": "Solo verano"
+      },
+      {
+       "es": "Primavera y otoño"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "road-trip",
+   "level": "A2",
+   "icon": "🚗",
+   "title": {
+    "es": "Un viaje por carretera"
+   },
+   "text": "Last summer, Jake and his sister Mia drove from Los Angeles to San Francisco. They decided to take Highway 1, the road along the coast, because they wanted to see the ocean.\n\nThey left early on Friday morning and stopped for breakfast in a small town. After that, they drove for three hours and visited Big Sur, where they took a lot of photos. The views were amazing, but the road was narrow and full of curves.\n\nThey arrived in San Francisco at sunset. They were tired, so they checked into a cheap motel and ordered a pizza. The next day they walked across the Golden Gate Bridge. It was a little foggy, but they had a great time.",
+   "gloss": {
+    "last": {
+     "es": "pasado"
+    },
+    "summer": {
+     "es": "verano"
+    },
+    "drove": {
+     "es": "condujeron (to drive)"
+    },
+    "from": {
+     "es": "de, desde"
+    },
+    "decided": {
+     "es": "decidieron (to decide)"
+    },
+    "highway": {
+     "es": "autopista"
+    },
+    "road": {
+     "es": "camino, carretera"
+    },
+    "along": {
+     "es": "a lo largo de"
+    },
+    "coast": {
+     "es": "costa"
+    },
+    "because": {
+     "es": "porque"
+    },
+    "wanted": {
+     "es": "quisieron (to want)"
+    },
+    "ocean": {
+     "es": "océano"
+    },
+    "left": {
+     "es": "salieron (to leave)"
+    },
+    "early": {
+     "es": "temprano"
+    },
+    "stopped": {
+     "es": "pararon (to stop)"
+    },
+    "breakfast": {
+     "es": "desayuno"
+    },
+    "small": {
+     "es": "pequeño"
+    },
+    "town": {
+     "es": "pueblo"
+    },
+    "after": {
+     "es": "después de"
+    },
+    "hours": {
+     "es": "horas"
+    },
+    "visited": {
+     "es": "visitaron (to visit)"
+    },
+    "where": {
+     "es": "donde"
+    },
+    "took": {
+     "es": "tomaron (to take)"
+    },
+    "photos": {
+     "es": "fotos"
+    },
+    "views": {
+     "es": "vistas"
+    },
+    "amazing": {
+     "es": "increíble"
+    },
+    "narrow": {
+     "es": "estrecha"
+    },
+    "full": {
+     "es": "lleno"
+    },
+    "curves": {
+     "es": "curvas"
+    },
+    "arrived": {
+     "es": "llegaron (to arrive)"
+    },
+    "sunset": {
+     "es": "atardecer"
+    },
+    "tired": {
+     "es": "cansados"
+    },
+    "checked": {
+     "es": "se registraron (to check in)"
+    },
+    "cheap": {
+     "es": "barato"
+    },
+    "motel": {
+     "es": "motel"
+    },
+    "ordered": {
+     "es": "pidieron (to order)"
+    },
+    "next": {
+     "es": "siguiente"
+    },
+    "walked": {
+     "es": "caminaron (to walk)"
+    },
+    "across": {
+     "es": "a través de"
+    },
+    "bridge": {
+     "es": "puente"
+    },
+    "foggy": {
+     "es": "con niebla"
+    },
+    "great": {
+     "es": "genial"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Por qué tomaron la Highway 1?"
+     },
+     "options": [
+      {
+       "es": "Porque era más rápida"
+      },
+      {
+       "es": "Porque querían ver el océano"
+      },
+      {
+       "es": "Porque no había otra carretera"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Cómo era la carretera?"
+     },
+     "options": [
+      {
+       "es": "Estrecha y con muchas curvas"
+      },
+      {
+       "es": "Ancha y recta"
+      },
+      {
+       "es": "Muy larga y aburrida"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Dónde pasaron la noche?"
+     },
+     "options": [
+      {
+       "es": "En un hotel de lujo"
+      },
+      {
+       "es": "En casa de unos amigos"
+      },
+      {
+       "es": "En un motel barato"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "apartment-hunting",
+   "level": "A2",
+   "icon": "🏠",
+   "title": {
+    "es": "Buscando apartamento"
+   },
+   "text": "Sara is looking for a new apartment in Seattle. She wants a place with two bedrooms, because she shares it with her friend Nora. Their budget is about two thousand dollars a month.\n\nFirst, they check the listings online. Many apartments are too expensive or too far from downtown. On Saturday, they visit three places. The first one is small and dark. The second one is nice, but it has no parking.\n\nThe third apartment is perfect. It has a big kitchen, a balcony and a washing machine. The landlord asks for a deposit and the first month's rent. Sara and Nora sign the lease the next day. They are very happy.",
+   "gloss": {
+    "looking": {
+     "es": "buscando (to look for)"
+    },
+    "apartment": {
+     "es": "apartamento"
+    },
+    "wants": {
+     "es": "quiere (to want)"
+    },
+    "place": {
+     "es": "lugar"
+    },
+    "bedrooms": {
+     "es": "recámaras, habitaciones"
+    },
+    "shares": {
+     "es": "comparte (to share)"
+    },
+    "budget": {
+     "es": "presupuesto"
+    },
+    "thousand": {
+     "es": "mil"
+    },
+    "month": {
+     "es": "mes"
+    },
+    "check": {
+     "es": "revisar"
+    },
+    "listings": {
+     "es": "anuncios"
+    },
+    "online": {
+     "es": "en línea"
+    },
+    "expensive": {
+     "es": "caro"
+    },
+    "far": {
+     "es": "lejos"
+    },
+    "downtown": {
+     "es": "centro de la ciudad"
+    },
+    "visit": {
+     "es": "visitar"
+    },
+    "first": {
+     "es": "primero"
+    },
+    "dark": {
+     "es": "oscuro"
+    },
+    "second": {
+     "es": "segundo"
+    },
+    "nice": {
+     "es": "agradable"
+    },
+    "parking": {
+     "es": "estacionamiento"
+    },
+    "third": {
+     "es": "tercero"
+    },
+    "perfect": {
+     "es": "perfecto"
+    },
+    "kitchen": {
+     "es": "cocina"
+    },
+    "balcony": {
+     "es": "balcón"
+    },
+    "washing": {
+     "es": "lavado"
+    },
+    "machine": {
+     "es": "máquina"
+    },
+    "landlord": {
+     "es": "casero, propietario"
+    },
+    "asks": {
+     "es": "pide (to ask for)"
+    },
+    "deposit": {
+     "es": "depósito"
+    },
+    "rent": {
+     "es": "renta"
+    },
+    "sign": {
+     "es": "firmar"
+    },
+    "lease": {
+     "es": "contrato de renta"
+    },
+    "happy": {
+     "es": "feliz"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuántas recámaras quiere Sara?"
+     },
+     "options": [
+      {
+       "es": "Una"
+      },
+      {
+       "es": "Dos"
+      },
+      {
+       "es": "Tres"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué problema tiene el segundo apartamento?"
+     },
+     "options": [
+      {
+       "es": "No tiene estacionamiento"
+      },
+      {
+       "es": "Es muy oscuro"
+      },
+      {
+       "es": "Es demasiado pequeño"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué hacen Sara y Nora al día siguiente?"
+     },
+     "options": [
+      {
+       "es": "Buscan otro lugar"
+      },
+      {
+       "es": "Piden un descuento"
+      },
+      {
+       "es": "Firman el contrato"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "doctor-visit",
+   "level": "A2",
+   "icon": "🩺",
+   "title": {
+    "es": "En el consultorio"
+   },
+   "text": "Tom doesn't feel well. He has a sore throat, a cough and a headache. Since yesterday, he also has a fever. He calls the clinic and makes an appointment for ten o'clock.\n\nAt the clinic, the nurse takes his temperature and asks him some questions. Then Dr. Evans comes in. She listens to his chest and looks into his throat.\n\n\"It's only a bad cold,\" she says. \"You need to rest and drink a lot of water. Take these pills twice a day, after meals.\" She also tells him to stay home from work for three days. Tom thanks her, picks up his medicine at the pharmacy and goes straight to bed.",
+   "gloss": {
+    "feel": {
+     "es": "sentirse"
+    },
+    "well": {
+     "es": "bien"
+    },
+    "sore": {
+     "es": "adolorido"
+    },
+    "throat": {
+     "es": "garganta"
+    },
+    "cough": {
+     "es": "tos"
+    },
+    "headache": {
+     "es": "dolor de cabeza"
+    },
+    "since": {
+     "es": "desde"
+    },
+    "yesterday": {
+     "es": "ayer"
+    },
+    "also": {
+     "es": "también"
+    },
+    "fever": {
+     "es": "fiebre"
+    },
+    "calls": {
+     "es": "llama (to call)"
+    },
+    "clinic": {
+     "es": "clínica"
+    },
+    "makes": {
+     "es": "hace (to make)"
+    },
+    "appointment": {
+     "es": "cita"
+    },
+    "nurse": {
+     "es": "enfermera"
+    },
+    "takes": {
+     "es": "toma (to take)"
+    },
+    "temperature": {
+     "es": "temperatura"
+    },
+    "asks": {
+     "es": "hace (preguntas) (to ask)"
+    },
+    "questions": {
+     "es": "preguntas"
+    },
+    "comes": {
+     "es": "entra (to come)"
+    },
+    "listens": {
+     "es": "escucha (to listen)"
+    },
+    "chest": {
+     "es": "pecho"
+    },
+    "looks": {
+     "es": "mira (to look)"
+    },
+    "bad": {
+     "es": "fuerte, malo"
+    },
+    "cold": {
+     "es": "resfriado"
+    },
+    "need": {
+     "es": "necesitas (to need)"
+    },
+    "rest": {
+     "es": "descansar"
+    },
+    "drink": {
+     "es": "beber"
+    },
+    "water": {
+     "es": "agua"
+    },
+    "pills": {
+     "es": "pastillas"
+    },
+    "twice": {
+     "es": "dos veces"
+    },
+    "meals": {
+     "es": "comidas"
+    },
+    "tells": {
+     "es": "le dice (to tell)"
+    },
+    "stay": {
+     "es": "quedarse"
+    },
+    "thanks": {
+     "es": "agradece (to thank)"
+    },
+    "picks": {
+     "es": "recoge (to pick up)"
+    },
+    "medicine": {
+     "es": "medicina"
+    },
+    "pharmacy": {
+     "es": "farmacia"
+    },
+    "straight": {
+     "es": "directo"
+    },
+    "bed": {
+     "es": "cama"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Qué síntomas tiene Tom?"
+     },
+     "options": [
+      {
+       "es": "Dolor de estómago y mareo"
+      },
+      {
+       "es": "Dolor de garganta, tos, dolor de cabeza y fiebre"
+      },
+      {
+       "es": "Solo dolor de espalda"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué le dice la doctora?"
+     },
+     "options": [
+      {
+       "es": "Que tiene un resfriado fuerte"
+      },
+      {
+       "es": "Que debe ir al hospital"
+      },
+      {
+       "es": "Que no tiene nada"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué debe hacer Tom?"
+     },
+     "options": [
+      {
+       "es": "Trabajar menos horas"
+      },
+      {
+       "es": "Hacer ejercicio"
+      },
+      {
+       "es": "Descansar y tomar las pastillas"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "thanksgiving",
+   "level": "A2",
+   "icon": "🦃",
+   "title": {
+    "es": "El Día de Acción de Gracias"
+   },
+   "text": "Thanksgiving is one of the most important holidays in the United States. It is on the fourth Thursday of November. Families get together for a big dinner and say what they are thankful for.\n\nThe main dish is a roasted turkey. People also serve mashed potatoes, stuffing, green beans and cranberry sauce. For dessert, there is always pumpkin pie.\n\nIn the morning, many people watch a parade on TV, and in the afternoon they watch football. Some families go around the table and share something good from the year. The next day, Black Friday, many stores have big sales, and people go shopping early.",
+   "gloss": {
+    "thanksgiving": {
+     "es": "Día de Acción de Gracias"
+    },
+    "one": {
+     "es": "uno"
+    },
+    "most": {
+     "es": "más"
+    },
+    "important": {
+     "es": "importante"
+    },
+    "holidays": {
+     "es": "días festivos"
+    },
+    "fourth": {
+     "es": "cuarto"
+    },
+    "thursday": {
+     "es": "jueves"
+    },
+    "november": {
+     "es": "noviembre"
+    },
+    "families": {
+     "es": "familias"
+    },
+    "get": {
+     "es": "reunirse (to get together)"
+    },
+    "together": {
+     "es": "juntos"
+    },
+    "big": {
+     "es": "grande"
+    },
+    "dinner": {
+     "es": "cena"
+    },
+    "say": {
+     "es": "decir"
+    },
+    "thankful": {
+     "es": "agradecido"
+    },
+    "main": {
+     "es": "principal"
+    },
+    "dish": {
+     "es": "plato"
+    },
+    "roasted": {
+     "es": "asado"
+    },
+    "turkey": {
+     "es": "pavo"
+    },
+    "serve": {
+     "es": "servir"
+    },
+    "mashed": {
+     "es": "en puré"
+    },
+    "potatoes": {
+     "es": "papas"
+    },
+    "stuffing": {
+     "es": "relleno"
+    },
+    "green": {
+     "es": "verdes"
+    },
+    "beans": {
+     "es": "ejotes"
+    },
+    "cranberry": {
+     "es": "arándano rojo"
+    },
+    "sauce": {
+     "es": "salsa"
+    },
+    "dessert": {
+     "es": "postre"
+    },
+    "pumpkin": {
+     "es": "calabaza"
+    },
+    "pie": {
+     "es": "pastel"
+    },
+    "morning": {
+     "es": "mañana"
+    },
+    "watch": {
+     "es": "ver"
+    },
+    "parade": {
+     "es": "desfile"
+    },
+    "football": {
+     "es": "fútbol americano"
+    },
+    "around": {
+     "es": "alrededor de"
+    },
+    "table": {
+     "es": "mesa"
+    },
+    "share": {
+     "es": "compartir"
+    },
+    "year": {
+     "es": "año"
+    },
+    "stores": {
+     "es": "tiendas"
+    },
+    "sales": {
+     "es": "ofertas"
+    },
+    "shopping": {
+     "es": "de compras"
+    },
+    "early": {
+     "es": "temprano"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuándo es el Día de Acción de Gracias?"
+     },
+     "options": [
+      {
+       "es": "El cuarto jueves de noviembre"
+      },
+      {
+       "es": "El primero de enero"
+      },
+      {
+       "es": "El 25 de diciembre"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Cuál es el plato principal?"
+     },
+     "options": [
+      {
+       "es": "Pollo frito"
+      },
+      {
+       "es": "Un pavo asado"
+      },
+      {
+       "es": "Una pizza"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué postre hay siempre?"
+     },
+     "options": [
+      {
+       "es": "Helado"
+      },
+      {
+       "es": "Pastel de manzana"
+      },
+      {
+       "es": "Pastel de calabaza"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "first-job",
+   "level": "A2",
+   "icon": "🛍️",
+   "title": {
+    "es": "Mi primer trabajo"
+   },
+   "text": "Last month, Rachel started her first job. She works at a bookstore near her university, three afternoons a week. She is a cashier, but she also helps customers find books and puts new ones on the shelves.\n\nAt first, she was nervous. She didn't know the computer system, and she made some mistakes. Her manager, Mr. Lopez, was patient. He showed her everything step by step.\n\nNow she feels more confident. She likes her coworkers, and she loves talking about books with customers. She earns twelve dollars an hour, which isn't much, but she is saving money for a trip to Europe next summer.",
+   "gloss": {
+    "started": {
+     "es": "empezó (to start)"
+    },
+    "first": {
+     "es": "primero"
+    },
+    "job": {
+     "es": "trabajo"
+    },
+    "works": {
+     "es": "trabaja"
+    },
+    "bookstore": {
+     "es": "librería"
+    },
+    "near": {
+     "es": "cerca de"
+    },
+    "university": {
+     "es": "universidad"
+    },
+    "afternoons": {
+     "es": "tardes"
+    },
+    "week": {
+     "es": "semana"
+    },
+    "cashier": {
+     "es": "cajera"
+    },
+    "helps": {
+     "es": "ayuda (to help)"
+    },
+    "customers": {
+     "es": "clientes"
+    },
+    "find": {
+     "es": "encontrar"
+    },
+    "puts": {
+     "es": "pone (to put)"
+    },
+    "shelves": {
+     "es": "estantes"
+    },
+    "nervous": {
+     "es": "nerviosa"
+    },
+    "know": {
+     "es": "conocía (to know)"
+    },
+    "system": {
+     "es": "sistema"
+    },
+    "mistakes": {
+     "es": "errores"
+    },
+    "manager": {
+     "es": "gerente"
+    },
+    "patient": {
+     "es": "paciente"
+    },
+    "showed": {
+     "es": "le mostró (to show)"
+    },
+    "everything": {
+     "es": "todo"
+    },
+    "step": {
+     "es": "paso"
+    },
+    "feels": {
+     "es": "se siente (to feel)"
+    },
+    "confident": {
+     "es": "segura de sí misma"
+    },
+    "likes": {
+     "es": "le gustan (to like)"
+    },
+    "coworkers": {
+     "es": "compañeros de trabajo"
+    },
+    "loves": {
+     "es": "le encanta (to love)"
+    },
+    "talking": {
+     "es": "hablar"
+    },
+    "earns": {
+     "es": "gana (to earn)"
+    },
+    "hour": {
+     "es": "hora"
+    },
+    "much": {
+     "es": "mucho"
+    },
+    "saving": {
+     "es": "ahorrando (to save)"
+    },
+    "money": {
+     "es": "dinero"
+    },
+    "trip": {
+     "es": "viaje"
+    },
+    "summer": {
+     "es": "verano"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Dónde trabaja Rachel?"
+     },
+     "options": [
+      {
+       "es": "En un banco"
+      },
+      {
+       "es": "En una librería"
+      },
+      {
+       "es": "En un restaurante"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Cómo era el gerente con ella?"
+     },
+     "options": [
+      {
+       "es": "Estricto"
+      },
+      {
+       "es": "Impaciente"
+      },
+      {
+       "es": "Paciente"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "es": "¿Para qué ahorra dinero?"
+     },
+     "options": [
+      {
+       "es": "Para un viaje a Europa"
+      },
+      {
+       "es": "Para un coche"
+      },
+      {
+       "es": "Para la universidad"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "remote-work",
+   "level": "B1",
+   "icon": "💻",
+   "title": {
+    "es": "Trabajar desde casa"
+   },
+   "text": "Since the pandemic, working from home has become a normal part of life for millions of Americans. Maria, a software designer in Denver, hasn't been to the office in almost three years. She says the biggest advantage is flexibility: she can start early, take a long walk at lunchtime and finish her tasks in the evening if she prefers.\n\nHowever, remote work isn't perfect. Maria admits that it is sometimes lonely, and it is harder to separate work from personal life. \"When your kitchen is your office, you never really leave work,\" she explains.\n\nTo solve this problem, she has set some rules for herself. She turns off her notifications at six, she goes to a coworking space twice a week, and she meets her colleagues for lunch once a month. Many companies are now trying a hybrid model, where employees work from home a few days and from the office on the others. Maria thinks this might be the best of both worlds.",
+   "gloss": {
+    "since": {
+     "es": "desde"
+    },
+    "pandemic": {
+     "es": "pandemia"
+    },
+    "working": {
+     "es": "trabajar"
+    },
+    "become": {
+     "es": "convertirse (become = se ha vuelto)"
+    },
+    "normal": {
+     "es": "normal"
+    },
+    "millions": {
+     "es": "millones"
+    },
+    "software": {
+     "es": "software"
+    },
+    "designer": {
+     "es": "diseñadora"
+    },
+    "almost": {
+     "es": "casi"
+    },
+    "biggest": {
+     "es": "mayor"
+    },
+    "advantage": {
+     "es": "ventaja"
+    },
+    "flexibility": {
+     "es": "flexibilidad"
+    },
+    "start": {
+     "es": "empezar"
+    },
+    "early": {
+     "es": "temprano"
+    },
+    "lunchtime": {
+     "es": "hora del almuerzo"
+    },
+    "finish": {
+     "es": "terminar"
+    },
+    "tasks": {
+     "es": "tareas"
+    },
+    "evening": {
+     "es": "noche (atardecer)"
+    },
+    "prefers": {
+     "es": "prefiere (to prefer)"
+    },
+    "however": {
+     "es": "sin embargo"
+    },
+    "remote": {
+     "es": "a distancia"
+    },
+    "admits": {
+     "es": "admite (to admit)"
+    },
+    "sometimes": {
+     "es": "a veces"
+    },
+    "lonely": {
+     "es": "solitario"
+    },
+    "harder": {
+     "es": "más difícil"
+    },
+    "separate": {
+     "es": "separar"
+    },
+    "personal": {
+     "es": "personal"
+    },
+    "kitchen": {
+     "es": "cocina"
+    },
+    "leave": {
+     "es": "dejar"
+    },
+    "explains": {
+     "es": "explica (to explain)"
+    },
+    "solve": {
+     "es": "resolver"
+    },
+    "problem": {
+     "es": "problema"
+    },
+    "set": {
+     "es": "establecido (to set)"
+    },
+    "rules": {
+     "es": "reglas"
+    },
+    "turns": {
+     "es": "apaga (to turn off)"
+    },
+    "notifications": {
+     "es": "notificaciones"
+    },
+    "coworking": {
+     "es": "espacio de trabajo compartido"
+    },
+    "space": {
+     "es": "espacio"
+    },
+    "twice": {
+     "es": "dos veces"
+    },
+    "meets": {
+     "es": "se reúne con (to meet)"
+    },
+    "colleagues": {
+     "es": "colegas"
+    },
+    "once": {
+     "es": "una vez"
+    },
+    "companies": {
+     "es": "empresas"
+    },
+    "trying": {
+     "es": "probando (to try)"
+    },
+    "hybrid": {
+     "es": "híbrido"
+    },
+    "model": {
+     "es": "modelo"
+    },
+    "employees": {
+     "es": "empleados"
+    },
+    "few": {
+     "es": "algunos"
+    },
+    "others": {
+     "es": "otros"
+    },
+    "might": {
+     "es": "podría"
+    },
+    "worlds": {
+     "es": "mundos"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuál es la mayor ventaja del trabajo remoto según María?"
+     },
+     "options": [
+      {
+       "es": "La flexibilidad"
+      },
+      {
+       "es": "El sueldo"
+      },
+      {
+       "es": "Que no hay reuniones"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué desventaja menciona?"
+     },
+     "options": [
+      {
+       "es": "Que cuesta más dinero"
+      },
+      {
+       "es": "Que es difícil separar trabajo y vida personal"
+      },
+      {
+       "es": "Que el internet es lento"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué modelo prueban muchas empresas?"
+     },
+     "options": [
+      {
+       "es": "Trabajar solo en la oficina"
+      },
+      {
+       "es": "Trabajar cuatro días a la semana"
+      },
+      {
+       "es": "Un modelo híbrido"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "national-parks",
+   "level": "B1",
+   "icon": "🥾",
+   "title": {
+    "es": "Los parques nacionales"
+   },
+   "text": "The United States has more than sixty national parks, from the deserts of Arizona to the glaciers of Alaska. Each year, around three hundred million people visit them. Yellowstone, founded in 1872, was the first national park in the world, and it is famous for its geysers and wild animals.\n\nVisiting a national park requires some planning. Popular parks like Yosemite or the Grand Canyon get very crowded in summer, so it's a good idea to book a campsite or a hotel months in advance. You should also bring plenty of water, wear comfortable boots and check the weather forecast before you set out.\n\nRangers remind visitors to follow a simple rule: leave no trace. That means taking your trash with you, staying on marked trails and never feeding the animals. If everyone respects these rules, future generations will be able to enjoy these places as well.",
+   "gloss": {
+    "national": {
+     "es": "nacional"
+    },
+    "parks": {
+     "es": "parques"
+    },
+    "sixty": {
+     "es": "sesenta"
+    },
+    "deserts": {
+     "es": "desiertos"
+    },
+    "glaciers": {
+     "es": "glaciares"
+    },
+    "each": {
+     "es": "cada"
+    },
+    "around": {
+     "es": "alrededor de"
+    },
+    "hundred": {
+     "es": "cien"
+    },
+    "visit": {
+     "es": "visitar"
+    },
+    "founded": {
+     "es": "fundado"
+    },
+    "first": {
+     "es": "primero"
+    },
+    "famous": {
+     "es": "famoso"
+    },
+    "geysers": {
+     "es": "géiseres"
+    },
+    "wild": {
+     "es": "salvajes"
+    },
+    "animals": {
+     "es": "animales"
+    },
+    "visiting": {
+     "es": "visitar"
+    },
+    "requires": {
+     "es": "requiere (to require)"
+    },
+    "planning": {
+     "es": "planificación"
+    },
+    "popular": {
+     "es": "popular"
+    },
+    "crowded": {
+     "es": "lleno de gente"
+    },
+    "summer": {
+     "es": "verano"
+    },
+    "idea": {
+     "es": "idea"
+    },
+    "book": {
+     "es": "reservar"
+    },
+    "campsite": {
+     "es": "sitio para acampar"
+    },
+    "months": {
+     "es": "meses"
+    },
+    "advance": {
+     "es": "anticipación"
+    },
+    "should": {
+     "es": "deberías"
+    },
+    "bring": {
+     "es": "llevar"
+    },
+    "plenty": {
+     "es": "mucho"
+    },
+    "wear": {
+     "es": "usar"
+    },
+    "comfortable": {
+     "es": "cómodo"
+    },
+    "boots": {
+     "es": "botas"
+    },
+    "check": {
+     "es": "revisar"
+    },
+    "weather": {
+     "es": "clima"
+    },
+    "forecast": {
+     "es": "pronóstico"
+    },
+    "set": {
+     "es": "salir (to set out)"
+    },
+    "rangers": {
+     "es": "guardabosques"
+    },
+    "remind": {
+     "es": "recuerdan (to remind)"
+    },
+    "visitors": {
+     "es": "visitantes"
+    },
+    "follow": {
+     "es": "seguir"
+    },
+    "simple": {
+     "es": "sencillo"
+    },
+    "rule": {
+     "es": "regla"
+    },
+    "trace": {
+     "es": "huella"
+    },
+    "means": {
+     "es": "significa (to mean)"
+    },
+    "taking": {
+     "es": "llevarse"
+    },
+    "trash": {
+     "es": "basura"
+    },
+    "staying": {
+     "es": "quedarse"
+    },
+    "marked": {
+     "es": "marcado"
+    },
+    "trails": {
+     "es": "senderos"
+    },
+    "feeding": {
+     "es": "alimentar"
+    },
+    "respects": {
+     "es": "respeta (to respect)"
+    },
+    "future": {
+     "es": "futuro"
+    },
+    "generations": {
+     "es": "generaciones"
+    },
+    "enjoy": {
+     "es": "disfrutar"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Qué fue Yellowstone?"
+     },
+     "options": [
+      {
+       "es": "El parque más visitado"
+      },
+      {
+       "es": "El primer parque nacional del mundo"
+      },
+      {
+       "es": "Un parque de Alaska"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué conviene hacer antes de visitar un parque popular en verano?"
+     },
+     "options": [
+      {
+       "es": "Reservar con meses de anticipación"
+      },
+      {
+       "es": "Ir sin planear nada"
+      },
+      {
+       "es": "Llevar poca agua"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué significa “leave no trace”?"
+     },
+     "options": [
+      {
+       "es": "No tomar fotos"
+      },
+      {
+       "es": "Caminar muy rápido"
+      },
+      {
+       "es": "No dejar basura ni huellas de tu visita"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "college-life",
+   "level": "B1",
+   "icon": "🎓",
+   "title": {
+    "es": "La vida universitaria"
+   },
+   "text": "For many American teenagers, going to college means leaving home for the first time. Most students live in dorms during their first year, sharing a small room with a roommate they have never met. It can be awkward at first, but many people make lifelong friends this way.\n\nUniversity classes are different from high school. Professors give long lectures, and students are expected to study on their own. Grades usually depend on exams, essays and group projects. Many students also work part-time to pay for their expenses, because tuition can cost tens of thousands of dollars a year.\n\nStill, college isn't only about studying. There are sports teams, clubs, concerts and parties. Students join groups that match their interests, from robotics to theater. Most graduates say that their college years were the most memorable of their lives.",
+   "gloss": {
+    "many": {
+     "es": "muchos"
+    },
+    "teenagers": {
+     "es": "adolescentes"
+    },
+    "college": {
+     "es": "universidad"
+    },
+    "means": {
+     "es": "significa (to mean)"
+    },
+    "leaving": {
+     "es": "dejar"
+    },
+    "first": {
+     "es": "primero"
+    },
+    "time": {
+     "es": "vez"
+    },
+    "most": {
+     "es": "la mayoría de"
+    },
+    "students": {
+     "es": "estudiantes"
+    },
+    "dorms": {
+     "es": "dormitorios universitarios"
+    },
+    "during": {
+     "es": "durante"
+    },
+    "sharing": {
+     "es": "compartiendo"
+    },
+    "room": {
+     "es": "cuarto"
+    },
+    "roommate": {
+     "es": "compañero de cuarto"
+    },
+    "met": {
+     "es": "conocido (to meet)"
+    },
+    "awkward": {
+     "es": "incómodo"
+    },
+    "lifelong": {
+     "es": "de toda la vida"
+    },
+    "classes": {
+     "es": "clases"
+    },
+    "different": {
+     "es": "diferente"
+    },
+    "professors": {
+     "es": "profesores"
+    },
+    "lectures": {
+     "es": "conferencias, clases magistrales"
+    },
+    "expected": {
+     "es": "se espera que (to expect)"
+    },
+    "own": {
+     "es": "cuenta propia"
+    },
+    "grades": {
+     "es": "calificaciones"
+    },
+    "usually": {
+     "es": "normalmente"
+    },
+    "depend": {
+     "es": "dependen (to depend)"
+    },
+    "exams": {
+     "es": "exámenes"
+    },
+    "essays": {
+     "es": "ensayos"
+    },
+    "group": {
+     "es": "grupo"
+    },
+    "projects": {
+     "es": "proyectos"
+    },
+    "part-time": {
+     "es": "de medio tiempo"
+    },
+    "pay": {
+     "es": "pagar"
+    },
+    "expenses": {
+     "es": "gastos"
+    },
+    "because": {
+     "es": "porque"
+    },
+    "tuition": {
+     "es": "colegiatura"
+    },
+    "cost": {
+     "es": "costar"
+    },
+    "tens": {
+     "es": "decenas"
+    },
+    "thousands": {
+     "es": "miles"
+    },
+    "still": {
+     "es": "sin embargo"
+    },
+    "studying": {
+     "es": "estudiar"
+    },
+    "sports": {
+     "es": "deportes"
+    },
+    "teams": {
+     "es": "equipos"
+    },
+    "clubs": {
+     "es": "clubes"
+    },
+    "concerts": {
+     "es": "conciertos"
+    },
+    "parties": {
+     "es": "fiestas"
+    },
+    "join": {
+     "es": "se unen a (to join)"
+    },
+    "match": {
+     "es": "coinciden con (to match)"
+    },
+    "interests": {
+     "es": "intereses"
+    },
+    "robotics": {
+     "es": "robótica"
+    },
+    "theater": {
+     "es": "teatro"
+    },
+    "graduates": {
+     "es": "graduados"
+    },
+    "memorable": {
+     "es": "memorable"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Dónde viven la mayoría de los estudiantes el primer año?"
+     },
+     "options": [
+      {
+       "es": "En un apartamento propio"
+      },
+      {
+       "es": "En dormitorios universitarios"
+      },
+      {
+       "es": "Con sus padres"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Por qué muchos estudiantes trabajan medio tiempo?"
+     },
+     "options": [
+      {
+       "es": "Porque no hay clases"
+      },
+      {
+       "es": "Porque la colegiatura es muy cara"
+      },
+      {
+       "es": "Porque es obligatorio"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué dicen la mayoría de los graduados?"
+     },
+     "options": [
+      {
+       "es": "Que fue una época aburrida"
+      },
+      {
+       "es": "Que estudiaron demasiado"
+      },
+      {
+       "es": "Que fueron los años más memorables de su vida"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "tipping-culture",
+   "level": "B1",
+   "icon": "💵",
+   "title": {
+    "es": "La cultura de las propinas"
+   },
+   "text": "Visitors to the United States are often surprised by tipping. In a restaurant, it is customary to leave an extra fifteen to twenty percent on top of the bill. This is not just a kind gesture: many servers earn a very low base wage, so tips make up most of their income.\n\nThe custom also applies to taxis, hair salons, hotel staff and food delivery. On the other hand, you don't usually tip in fast-food restaurants, although many cash registers now show a screen that suggests an amount.\n\nSome people think this system is unfair, because the price on the menu is never the real price. Others argue that tips reward good service. A few restaurants have recently abolished tipping and raised their prices instead. Whatever you think, the best advice for travelers is simple: check the bill, and don't forget to leave a tip.",
+   "gloss": {
+    "visitors": {
+     "es": "visitantes"
+    },
+    "often": {
+     "es": "a menudo"
+    },
+    "surprised": {
+     "es": "sorprendido"
+    },
+    "tipping": {
+     "es": "dar propina"
+    },
+    "restaurant": {
+     "es": "restaurante"
+    },
+    "customary": {
+     "es": "costumbre"
+    },
+    "leave": {
+     "es": "dejar"
+    },
+    "extra": {
+     "es": "extra"
+    },
+    "fifteen": {
+     "es": "quince"
+    },
+    "twenty": {
+     "es": "veinte"
+    },
+    "percent": {
+     "es": "por ciento"
+    },
+    "bill": {
+     "es": "cuenta"
+    },
+    "just": {
+     "es": "solo"
+    },
+    "kind": {
+     "es": "amable"
+    },
+    "gesture": {
+     "es": "gesto"
+    },
+    "servers": {
+     "es": "meseros"
+    },
+    "earn": {
+     "es": "ganar"
+    },
+    "low": {
+     "es": "bajo"
+    },
+    "base": {
+     "es": "base"
+    },
+    "wage": {
+     "es": "salario"
+    },
+    "tips": {
+     "es": "propinas"
+    },
+    "make": {
+     "es": "componen (to make up)"
+    },
+    "most": {
+     "es": "la mayor parte"
+    },
+    "income": {
+     "es": "ingresos"
+    },
+    "custom": {
+     "es": "costumbre"
+    },
+    "applies": {
+     "es": "se aplica (to apply)"
+    },
+    "taxis": {
+     "es": "taxis"
+    },
+    "hair": {
+     "es": "cabello"
+    },
+    "salons": {
+     "es": "salones de belleza"
+    },
+    "staff": {
+     "es": "personal"
+    },
+    "delivery": {
+     "es": "entrega a domicilio"
+    },
+    "usually": {
+     "es": "normalmente"
+    },
+    "tip": {
+     "es": "dar propina"
+    },
+    "fast-food": {
+     "es": "comida rápida"
+    },
+    "although": {
+     "es": "aunque"
+    },
+    "cash": {
+     "es": "efectivo"
+    },
+    "registers": {
+     "es": "cajas registradoras"
+    },
+    "screen": {
+     "es": "pantalla"
+    },
+    "suggests": {
+     "es": "sugiere (to suggest)"
+    },
+    "amount": {
+     "es": "cantidad"
+    },
+    "system": {
+     "es": "sistema"
+    },
+    "unfair": {
+     "es": "injusto"
+    },
+    "price": {
+     "es": "precio"
+    },
+    "menu": {
+     "es": "menú"
+    },
+    "real": {
+     "es": "real"
+    },
+    "others": {
+     "es": "otros"
+    },
+    "argue": {
+     "es": "sostienen (to argue)"
+    },
+    "reward": {
+     "es": "premiar"
+    },
+    "service": {
+     "es": "servicio"
+    },
+    "recently": {
+     "es": "recientemente"
+    },
+    "abolished": {
+     "es": "eliminado (to abolish)"
+    },
+    "raised": {
+     "es": "subido (to raise)"
+    },
+    "instead": {
+     "es": "en su lugar"
+    },
+    "whatever": {
+     "es": "lo que sea que"
+    },
+    "advice": {
+     "es": "consejo"
+    },
+    "travelers": {
+     "es": "viajeros"
+    },
+    "forget": {
+     "es": "olvidar"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Cuánto se suele dejar de propina en un restaurante?"
+     },
+     "options": [
+      {
+       "es": "Entre 15 y 20 por ciento"
+      },
+      {
+       "es": "Entre 1 y 5 por ciento"
+      },
+      {
+       "es": "Nada"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Por qué la propina es tan importante para los meseros?"
+     },
+     "options": [
+      {
+       "es": "Porque el salario base es muy bajo"
+      },
+      {
+       "es": "Porque la comida es cara"
+      },
+      {
+       "es": "Porque es una ley nacional"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué han hecho algunos restaurantes?"
+     },
+     "options": [
+      {
+       "es": "Cobrar más propina"
+      },
+      {
+       "es": "Eliminar las propinas y subir los precios"
+      },
+      {
+       "es": "Cerrar los fines de semana"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "weekend-plans",
+   "level": "B1",
+   "icon": "🎉",
+   "title": {
+    "es": "Planes para el fin de semana"
+   },
+   "text": "It's Thursday evening, and Chris is trying to organize the weekend with his friends. Nobody can decide what to do. Ana suggests going hiking in the hills, but the forecast says it will rain on Saturday. Mike would rather stay in town and see the new superhero movie.\n\n\"What if we go hiking on Sunday instead?\" asks Chris. \"If the weather clears up, we can leave at eight and be back by dinner.\" Everyone agrees. For Saturday, they decide to have a barbecue at Ana's place. Mike will bring the drinks, Chris will pick up the meat, and Ana will make a salad.\n\nThe plan isn't complicated, but it took them almost an hour to arrive at it. \"Next time,\" Chris jokes, \"I'm choosing the plan myself!\" Ana laughs and answers that she will believe it when she sees it.",
+   "gloss": {
+    "evening": {
+     "es": "noche"
+    },
+    "trying": {
+     "es": "tratando (to try)"
+    },
+    "organize": {
+     "es": "organizar"
+    },
+    "nobody": {
+     "es": "nadie"
+    },
+    "decide": {
+     "es": "decidir"
+    },
+    "suggests": {
+     "es": "sugiere (to suggest)"
+    },
+    "hiking": {
+     "es": "senderismo"
+    },
+    "hills": {
+     "es": "colinas"
+    },
+    "forecast": {
+     "es": "pronóstico"
+    },
+    "rain": {
+     "es": "llover"
+    },
+    "rather": {
+     "es": "preferiría (would rather)"
+    },
+    "stay": {
+     "es": "quedarse"
+    },
+    "town": {
+     "es": "ciudad"
+    },
+    "superhero": {
+     "es": "superhéroe"
+    },
+    "movie": {
+     "es": "película"
+    },
+    "instead": {
+     "es": "en su lugar"
+    },
+    "weather": {
+     "es": "clima"
+    },
+    "clears": {
+     "es": "despeja (to clear up)"
+    },
+    "leave": {
+     "es": "salir"
+    },
+    "back": {
+     "es": "de regreso"
+    },
+    "dinner": {
+     "es": "cena"
+    },
+    "everyone": {
+     "es": "todos"
+    },
+    "agrees": {
+     "es": "está de acuerdo (to agree)"
+    },
+    "barbecue": {
+     "es": "asado"
+    },
+    "place": {
+     "es": "casa"
+    },
+    "bring": {
+     "es": "traer"
+    },
+    "drinks": {
+     "es": "bebidas"
+    },
+    "pick": {
+     "es": "recoger (to pick up)"
+    },
+    "meat": {
+     "es": "carne"
+    },
+    "salad": {
+     "es": "ensalada"
+    },
+    "plan": {
+     "es": "plan"
+    },
+    "complicated": {
+     "es": "complicado"
+    },
+    "took": {
+     "es": "tomó (to take)"
+    },
+    "almost": {
+     "es": "casi"
+    },
+    "hour": {
+     "es": "hora"
+    },
+    "arrive": {
+     "es": "llegar"
+    },
+    "jokes": {
+     "es": "bromea (to joke)"
+    },
+    "choosing": {
+     "es": "escogiendo (to choose)"
+    },
+    "laughs": {
+     "es": "ríe (to laugh)"
+    },
+    "answers": {
+     "es": "responde (to answer)"
+    },
+    "believe": {
+     "es": "creer"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Por qué no pueden ir de excursión el sábado?"
+     },
+     "options": [
+      {
+       "es": "Porque Ana trabaja"
+      },
+      {
+       "es": "Porque el pronóstico dice que lloverá"
+      },
+      {
+       "es": "Porque Mike está enfermo"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué deciden hacer el sábado?"
+     },
+     "options": [
+      {
+       "es": "Un asado en casa de Ana"
+      },
+      {
+       "es": "Ir al cine"
+      },
+      {
+       "es": "Una excursión"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Cuánto tardaron en ponerse de acuerdo?"
+     },
+     "options": [
+      {
+       "es": "Unos minutos"
+      },
+      {
+       "es": "Casi una hora"
+      },
+      {
+       "es": "Todo el fin de semana"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "housing-costs",
+   "level": "B2",
+   "icon": "🏙️",
+   "title": {
+    "es": "El costo de la vivienda"
+   },
+   "text": "Over the past decade, housing prices in major American cities have risen dramatically, far outpacing wages. In places like San Francisco, Boston and New York, a modest one-bedroom apartment can easily cost more than three thousand dollars a month. As a result, many young professionals are forced to share apartments with several roommates well into their thirties, or to move back in with their parents.\n\nEconomists point to a combination of factors. Strict zoning laws limit the construction of new buildings, while demand keeps growing as people flock to cities with strong job markets. Meanwhile, investors have bought up properties and turned them into short-term rentals, which reduces the supply available for residents.\n\nSome cities are experimenting with solutions, such as allowing taller buildings near transit stations or offering subsidies to first-time buyers. Others are moving away from the most expensive areas altogether: remote work has made it possible for thousands of people to relocate to smaller, more affordable towns. Whether these measures will be enough to ease the crisis remains to be seen, but one thing is clear: the dream of owning a home is becoming harder to reach for an entire generation.",
+   "gloss": {
+    "decade": {
+     "es": "década"
+    },
+    "housing": {
+     "es": "vivienda"
+    },
+    "major": {
+     "es": "grandes"
+    },
+    "risen": {
+     "es": "subido (to rise)"
+    },
+    "dramatically": {
+     "es": "drásticamente"
+    },
+    "outpacing": {
+     "es": "superando (to outpace)"
+    },
+    "wages": {
+     "es": "salarios"
+    },
+    "modest": {
+     "es": "modesto"
+    },
+    "easily": {
+     "es": "fácilmente"
+    },
+    "result": {
+     "es": "resultado"
+    },
+    "professionals": {
+     "es": "profesionales"
+    },
+    "forced": {
+     "es": "obligados (to force)"
+    },
+    "several": {
+     "es": "varios"
+    },
+    "roommates": {
+     "es": "compañeros de cuarto"
+    },
+    "thirties": {
+     "es": "treinta y tantos"
+    },
+    "economists": {
+     "es": "economistas"
+    },
+    "point": {
+     "es": "señalan (to point to)"
+    },
+    "combination": {
+     "es": "combinación"
+    },
+    "factors": {
+     "es": "factores"
+    },
+    "strict": {
+     "es": "estricto"
+    },
+    "zoning": {
+     "es": "zonificación"
+    },
+    "laws": {
+     "es": "leyes"
+    },
+    "limit": {
+     "es": "limitar"
+    },
+    "construction": {
+     "es": "construcción"
+    },
+    "demand": {
+     "es": "demanda"
+    },
+    "keeps": {
+     "es": "sigue (to keep)"
+    },
+    "growing": {
+     "es": "creciendo"
+    },
+    "flock": {
+     "es": "acudir en masa"
+    },
+    "strong": {
+     "es": "fuerte"
+    },
+    "markets": {
+     "es": "mercados"
+    },
+    "meanwhile": {
+     "es": "mientras tanto"
+    },
+    "investors": {
+     "es": "inversionistas"
+    },
+    "bought": {
+     "es": "comprado (to buy)"
+    },
+    "properties": {
+     "es": "propiedades"
+    },
+    "turned": {
+     "es": "convertido (to turn)"
+    },
+    "short-term": {
+     "es": "de corta duración"
+    },
+    "rentals": {
+     "es": "rentas"
+    },
+    "reduces": {
+     "es": "reduce (to reduce)"
+    },
+    "supply": {
+     "es": "oferta"
+    },
+    "available": {
+     "es": "disponible"
+    },
+    "residents": {
+     "es": "residentes"
+    },
+    "experimenting": {
+     "es": "experimentando"
+    },
+    "solutions": {
+     "es": "soluciones"
+    },
+    "allowing": {
+     "es": "permitir"
+    },
+    "taller": {
+     "es": "más altos"
+    },
+    "transit": {
+     "es": "transporte público"
+    },
+    "subsidies": {
+     "es": "subsidios"
+    },
+    "buyers": {
+     "es": "compradores"
+    },
+    "altogether": {
+     "es": "por completo"
+    },
+    "remote": {
+     "es": "a distancia"
+    },
+    "relocate": {
+     "es": "mudarse"
+    },
+    "affordable": {
+     "es": "asequible"
+    },
+    "towns": {
+     "es": "pueblos"
+    },
+    "measures": {
+     "es": "medidas"
+    },
+    "ease": {
+     "es": "aliviar"
+    },
+    "crisis": {
+     "es": "crisis"
+    },
+    "remains": {
+     "es": "queda (to remain)"
+    },
+    "clear": {
+     "es": "claro"
+    },
+    "dream": {
+     "es": "sueño"
+    },
+    "owning": {
+     "es": "poseer"
+    },
+    "harder": {
+     "es": "más difícil"
+    },
+    "reach": {
+     "es": "alcanzar"
+    },
+    "entire": {
+     "es": "entera"
+    },
+    "generation": {
+     "es": "generación"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Qué ha pasado con los precios de la vivienda?"
+     },
+     "options": [
+      {
+       "es": "Han bajado ligeramente"
+      },
+      {
+       "es": "Han subido mucho más que los salarios"
+      },
+      {
+       "es": "Se han mantenido estables"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Cuál es una causa que mencionan los economistas?"
+     },
+     "options": [
+      {
+       "es": "La falta de inversionistas"
+      },
+      {
+       "es": "La poca demanda"
+      },
+      {
+       "es": "Las leyes que limitan construir edificios nuevos"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "es": "¿Qué hacen algunas personas gracias al trabajo remoto?"
+     },
+     "options": [
+      {
+       "es": "Se mudan a pueblos más baratos"
+      },
+      {
+       "es": "Compran varias casas"
+      },
+      {
+       "es": "Rentan oficinas"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "work-life-balance",
+   "level": "B2",
+   "icon": "🕒",
+   "title": {
+    "es": "Trabajo y vida personal"
+   },
+   "text": "Americans are known for working long hours. Unlike most European countries, the United States has no federal law guaranteeing paid vacation, and many employees take fewer days off than they are entitled to. Some even feel guilty about leaving the office on time, afraid that their bosses might think they are not committed enough.\n\nThis \"hustle culture\" has its critics. Studies have linked overwork to burnout, anxiety and strained relationships. In response, some companies have begun to experiment with four-day workweeks, unlimited vacation policies and mental health days. The early results are promising: employees report lower stress levels, and productivity often stays the same or even improves.\n\nStill, a cultural shift takes time. In industries where competition is fierce, staying late is still seen as a sign of dedication. Younger workers, however, are pushing back. They tend to value flexibility and personal fulfillment above a big salary, and they are not afraid to change jobs if their employers refuse to adapt. If this trend continues, the traditional nine-to-five may eventually become a thing of the past.",
+   "gloss": {
+    "known": {
+     "es": "conocido (to know)"
+    },
+    "hours": {
+     "es": "horas"
+    },
+    "unlike": {
+     "es": "a diferencia de"
+    },
+    "federal": {
+     "es": "federal"
+    },
+    "guaranteeing": {
+     "es": "garantizando"
+    },
+    "paid": {
+     "es": "pagado"
+    },
+    "vacation": {
+     "es": "vacaciones"
+    },
+    "employees": {
+     "es": "empleados"
+    },
+    "fewer": {
+     "es": "menos"
+    },
+    "entitled": {
+     "es": "con derecho a"
+    },
+    "guilty": {
+     "es": "culpable"
+    },
+    "leaving": {
+     "es": "salir de"
+    },
+    "afraid": {
+     "es": "con miedo"
+    },
+    "bosses": {
+     "es": "jefes"
+    },
+    "might": {
+     "es": "podrían"
+    },
+    "committed": {
+     "es": "comprometido"
+    },
+    "enough": {
+     "es": "suficiente"
+    },
+    "hustle": {
+     "es": "ajetreo"
+    },
+    "critics": {
+     "es": "críticos"
+    },
+    "studies": {
+     "es": "estudios"
+    },
+    "linked": {
+     "es": "vinculado (to link)"
+    },
+    "overwork": {
+     "es": "exceso de trabajo"
+    },
+    "burnout": {
+     "es": "agotamiento"
+    },
+    "anxiety": {
+     "es": "ansiedad"
+    },
+    "strained": {
+     "es": "tensas"
+    },
+    "relationships": {
+     "es": "relaciones"
+    },
+    "response": {
+     "es": "respuesta"
+    },
+    "begun": {
+     "es": "comenzado (to begin)"
+    },
+    "experiment": {
+     "es": "experimentar"
+    },
+    "unlimited": {
+     "es": "ilimitado"
+    },
+    "policies": {
+     "es": "políticas"
+    },
+    "mental": {
+     "es": "mental"
+    },
+    "early": {
+     "es": "primeros"
+    },
+    "results": {
+     "es": "resultados"
+    },
+    "promising": {
+     "es": "prometedor"
+    },
+    "report": {
+     "es": "informan (to report)"
+    },
+    "lower": {
+     "es": "menor"
+    },
+    "stress": {
+     "es": "estrés"
+    },
+    "levels": {
+     "es": "niveles"
+    },
+    "productivity": {
+     "es": "productividad"
+    },
+    "often": {
+     "es": "a menudo"
+    },
+    "stays": {
+     "es": "se mantiene (to stay)"
+    },
+    "improves": {
+     "es": "mejora (to improve)"
+    },
+    "cultural": {
+     "es": "cultural"
+    },
+    "shift": {
+     "es": "cambio"
+    },
+    "industries": {
+     "es": "industrias"
+    },
+    "competition": {
+     "es": "competencia"
+    },
+    "fierce": {
+     "es": "feroz"
+    },
+    "late": {
+     "es": "tarde"
+    },
+    "dedication": {
+     "es": "dedicación"
+    },
+    "younger": {
+     "es": "más jóvenes"
+    },
+    "workers": {
+     "es": "trabajadores"
+    },
+    "pushing": {
+     "es": "oponiéndose (to push back)"
+    },
+    "tend": {
+     "es": "tienden (to tend)"
+    },
+    "value": {
+     "es": "valorar"
+    },
+    "fulfillment": {
+     "es": "realización"
+    },
+    "salary": {
+     "es": "sueldo"
+    },
+    "employers": {
+     "es": "empleadores"
+    },
+    "refuse": {
+     "es": "se niegan (to refuse)"
+    },
+    "adapt": {
+     "es": "adaptarse"
+    },
+    "trend": {
+     "es": "tendencia"
+    },
+    "continues": {
+     "es": "continúa"
+    },
+    "traditional": {
+     "es": "tradicional"
+    },
+    "eventually": {
+     "es": "con el tiempo"
+    },
+    "become": {
+     "es": "convertirse"
+    },
+    "thing": {
+     "es": "cosa"
+    },
+    "past": {
+     "es": "pasado"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "es": "¿Qué es distinto en Estados Unidos respecto a Europa?"
+     },
+     "options": [
+      {
+       "es": "No hay ley federal que garantice vacaciones pagadas"
+      },
+      {
+       "es": "Se trabaja menos horas"
+      },
+      {
+       "es": "Hay más días festivos"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "es": "¿Qué resultados tienen las semanas laborales de cuatro días?"
+     },
+     "options": [
+      {
+       "es": "La productividad cae mucho"
+      },
+      {
+       "es": "Los empleados tienen menos estrés y la productividad se mantiene"
+      },
+      {
+       "es": "Los empleados piden más sueldo"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "es": "¿Qué valoran los trabajadores más jóvenes?"
+     },
+     "options": [
+      {
+       "es": "Solo el dinero"
+      },
+      {
+       "es": "Quedarse hasta tarde"
+      },
+      {
+       "es": "La flexibilidad y la realización personal"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5922 @@
+{
+ "lessons": [
+  {
+   "id": "subject-pronouns",
+   "icon": "👤",
+   "level": "A1",
+   "title": {
+    "es": "Pronombres sujeto obligatorios"
+   },
+   "intro": {
+    "es": "<p>En inglés el sujeto <b>nunca se omite</b>: no se dice «Es alto», sino <b>He is tall</b>. Pronombres: <b>I, you, he, she, it, we, you, they</b>.</p><ul><li><b>It</b> is cold. (Hace frío.)</li><li><b>They</b> live in Lima.</li></ul><p>Con el clima, la hora y las cosas se usa <b>it</b>: <b>It is</b> late.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ is a teacher. (María)",
+     "options": [
+      "He",
+      "She",
+      "It"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella es profesora."
+     },
+     "explain": {
+      "es": "María es mujer: she."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ am from Chile.",
+     "options": [
+      "I",
+      "He",
+      "We"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Soy de Chile."
+     },
+     "explain": {
+      "es": "Con am siempre va I."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ is raining today.",
+     "answer": [
+      "it"
+     ],
+     "tr": {
+      "es": "Hoy está lloviendo."
+     },
+     "explain": {
+      "es": "Para el clima se usa it como sujeto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ are my friends. (Ana and Luis)",
+     "options": [
+      "We",
+      "They",
+      "You"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Son mis amigos."
+     },
+     "explain": {
+      "es": "Ana y Luis = they."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where is the book? ___ is on the table.",
+     "options": [
+      "He",
+      "It",
+      "She"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Dónde está el libro? Está sobre la mesa."
+     },
+     "explain": {
+      "es": "Las cosas son it."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My brother and I live here. ___ like it.",
+     "answer": [
+      "we"
+     ],
+     "tr": {
+      "es": "Mi hermano y yo vivimos aquí. Nos gusta."
+     },
+     "explain": {
+      "es": "Tú + otra persona hablando = we."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Is Tom at home? No, ___ is at work.",
+     "options": [
+      "he",
+      "it",
+      "she"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Está Tom en casa? No, está en el trabajo."
+     },
+     "explain": {
+      "es": "No se puede omitir el sujeto: he."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ is ten o'clock.",
+     "options": [
+      "It",
+      "He",
+      "There"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Son las diez."
+     },
+     "explain": {
+      "es": "La hora se expresa con it."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Anna, ___ are very kind.",
+     "answer": [
+      "you"
+     ],
+     "tr": {
+      "es": "Anna, eres muy amable."
+     },
+     "explain": {
+      "es": "Hablas directamente a Anna: you."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tengo hambre → ___ hungry.",
+     "options": [
+      "Am",
+      "I am",
+      "Have"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tengo hambre."
+     },
+     "explain": {
+      "es": "Falta el sujeto en la primera y se usa be, no have."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hay mucho ruido → ___ very noisy.",
+     "options": [
+      "Is",
+      "It is",
+      "He is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Hay mucho ruido / Es muy ruidoso."
+     },
+     "explain": {
+      "es": "Sujeto it obligatorio."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My parents are tired. ___ work a lot.",
+     "answer": [
+      "they"
+     ],
+     "tr": {
+      "es": "Mis padres están cansados. Trabajan mucho."
+     },
+     "explain": {
+      "es": "Plural de tercera persona: they."
+     }
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "icon": "📰",
+   "level": "A1",
+   "title": {
+    "es": "Artículos: a, an, the"
+   },
+   "intro": {
+    "es": "<p><b>a</b> + consonante, <b>an</b> + sonido vocálico (<b>an</b> apple, <b>an</b> hour, <b>a</b> university). <b>the</b> para algo ya conocido o único.</p><p>Importante: en generalizaciones <b>no</b> se usa artículo: <b>Dogs</b> are loyal (no «The dogs…»). Tampoco con profesiones tras be sin <b>a</b>: <b>She is a</b> doctor (el artículo sí es obligatorio).</p><ul><li>I need <b>a</b> pen. <b>The</b> pen is red.</li><li><b>Life</b> is beautiful.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I have ___ apple.",
+     "options": [
+      "a",
+      "an",
+      "the"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tengo una manzana."
+     },
+     "explain": {
+      "es": "Apple empieza con sonido vocálico: an."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She is ___ engineer.",
+     "options": [
+      "a",
+      "an",
+      "—"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella es ingeniera."
+     },
+     "explain": {
+      "es": "Con profesiones se usa artículo: an engineer."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He works in ___ university.",
+     "answer": [
+      "a"
+     ],
+     "tr": {
+      "es": "Él trabaja en una universidad."
+     },
+     "explain": {
+      "es": "University empieza con sonido /ju/, consonante: a."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ love is important.",
+     "options": [
+      "The",
+      "A",
+      "—"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "El amor es importante."
+     },
+     "explain": {
+      "es": "En general no se usa artículo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Close ___ door, please.",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Cierra la puerta, por favor."
+     },
+     "explain": {
+      "es": "Se trata de una puerta concreta: the."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I wait for an hour. It is ___ hour I never forget.",
+     "answer": [
+      "an"
+     ],
+     "tr": {
+      "es": "Espero una hora. Es una hora que nunca olvido."
+     },
+     "explain": {
+      "es": "Hour tiene h muda: an."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I like ___ music.",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Me gusta la música."
+     },
+     "explain": {
+      "es": "Gusto en general: sin artículo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The sun is ___ star.",
+     "options": [
+      "a",
+      "an",
+      "the"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "El sol es una estrella."
+     },
+     "explain": {
+      "es": "Una estrella entre muchas: a star."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where is ___ nearest bank?",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Dónde está el banco más cercano?"
+     },
+     "explain": {
+      "es": "Con superlativos se usa the."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She plays ___ piano every day.",
+     "answer": [
+      "the"
+     ],
+     "tr": {
+      "es": "Ella toca el piano todos los días."
+     },
+     "explain": {
+      "es": "Con instrumentos se usa the."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Children need ___ love.",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Los niños necesitan amor."
+     },
+     "explain": {
+      "es": "Plural y general: sin artículo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Let's go to ___ school together. (as students)",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Vamos juntos a la escuela."
+     },
+     "explain": {
+      "es": "Con school como actividad habitual, sin artículo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "plurals",
+   "icon": "🔢",
+   "level": "A1",
+   "title": {
+    "es": "Plurales regulares e irregulares"
+   },
+   "intro": {
+    "es": "<p>Regla general: <b>-s</b> (cat → cats). Tras s, x, ch, sh: <b>-es</b> (box → boxes). Consonante + y → <b>-ies</b> (city → cities).</p><p>Irregulares: man → <b>men</b>, woman → <b>women</b>, child → <b>children</b>, foot → <b>feet</b>, tooth → <b>teeth</b>, person → <b>people</b>, mouse → <b>mice</b>.</p><p>Los adjetivos <b>no</b> toman plural: <b>red</b> cars (no «reds cars»).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Two ___ are playing outside.",
+     "options": [
+      "childs",
+      "children",
+      "childrens"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Dos niños están jugando fuera."
+     },
+     "explain": {
+      "es": "Plural irregular: children."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I have two ___ . (box)",
+     "answer": [
+      "boxes"
+     ],
+     "tr": {
+      "es": "Tengo dos cajas."
+     },
+     "explain": {
+      "es": "Tras -x se añade -es."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "There are many ___ in the park.",
+     "options": [
+      "persons",
+      "peoples",
+      "people"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Hay mucha gente en el parque."
+     },
+     "explain": {
+      "es": "People es el plural de person."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The plural of \"city\" is ___ .",
+     "options": [
+      "citys",
+      "cities",
+      "cityes"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Plural de ciudad."
+     },
+     "explain": {
+      "es": "Consonante + y → ies."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My ___ hurt. (foot)",
+     "answer": [
+      "feet"
+     ],
+     "tr": {
+      "es": "Me duelen los pies."
+     },
+     "explain": {
+      "es": "Plural irregular: feet."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She has two ___ . (baby)",
+     "options": [
+      "babys",
+      "babies",
+      "babyes"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella tiene dos bebés."
+     },
+     "explain": {
+      "es": "Consonante + y → ies."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have two ___ dogs.",
+     "options": [
+      "blacks",
+      "black",
+      "blackes"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tengo dos perros negros."
+     },
+     "explain": {
+      "es": "El adjetivo no cambia en plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The ___ are in the kitchen. (woman)",
+     "options": [
+      "womans",
+      "womens",
+      "women"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Las mujeres están en la cocina."
+     },
+     "explain": {
+      "es": "Plural irregular: women."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Brush your ___ every day. (tooth)",
+     "answer": [
+      "teeth"
+     ],
+     "tr": {
+      "es": "Cepíllate los dientes todos los días."
+     },
+     "explain": {
+      "es": "Plural irregular: teeth."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The news ___ good.",
+     "options": [
+      "are",
+      "is",
+      "were"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Las noticias son buenas."
+     },
+     "explain": {
+      "es": "News es incontable y lleva verbo singular."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Two ___ ran across the kitchen.",
+     "options": [
+      "mouses",
+      "mice",
+      "mouse"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Dos ratones cruzaron la cocina."
+     },
+     "explain": {
+      "es": "Plural irregular: mice."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We bought three ___ . (watch)",
+     "answer": [
+      "watches"
+     ],
+     "tr": {
+      "es": "Compramos tres relojes."
+     },
+     "explain": {
+      "es": "Tras -ch se añade -es."
+     }
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "icon": "🔑",
+   "level": "A1",
+   "title": {
+    "es": "Posesivos: my, your y 's"
+   },
+   "intro": {
+    "es": "<p>Adjetivos posesivos: <b>my, your, his, her, its, our, their</b>. Se eligen según el <b>poseedor</b>, no según la cosa: <b>his</b> mother (la madre de él), <b>her</b> brother.</p><p>Para personas: <b>'s</b>: <b>Tom's</b> car, the <b>girls'</b> room (plural: apóstrofo solo). Para cosas: the door <b>of</b> the house.</p><p>Con partes del cuerpo y ropa se usa el posesivo, no el artículo: <b>My</b> head hurts.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "This is Maria. ___ husband is a doctor.",
+     "options": [
+      "His",
+      "Her",
+      "Their"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Esta es María. Su marido es médico."
+     },
+     "explain": {
+      "es": "Poseedor femenino: her."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tom is ___ brother.",
+     "options": [
+      "Anna",
+      "Anna's",
+      "Annas"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tom es el hermano de Anna."
+     },
+     "explain": {
+      "es": "Poseedor persona: 's."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I love ___ dog. (a dog of mine)",
+     "answer": [
+      "my"
+     ],
+     "tr": {
+      "es": "Quiero a mi perro."
+     },
+     "explain": {
+      "es": "Poseedor I: my."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They are cleaning ___ house.",
+     "options": [
+      "them",
+      "their",
+      "theirs"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Están limpiando su casa."
+     },
+     "explain": {
+      "es": "Adjetivo posesivo: their."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The ___ toys are on the floor.",
+     "options": [
+      "children's",
+      "childrens'",
+      "childrens"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Los juguetes de los niños están en el suelo."
+     },
+     "explain": {
+      "es": "Plural irregular: children's."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The cat is licking ___ paw.",
+     "options": [
+      "it's",
+      "its",
+      "her's"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "El gato se lame la pata."
+     },
+     "explain": {
+      "es": "its = posesivo (sin apóstrofo)."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Please give me ___ phone. (belongs to you)",
+     "answer": [
+      "your"
+     ],
+     "tr": {
+      "es": "Por favor, dame tu teléfono."
+     },
+     "explain": {
+      "es": "Poseedor you: your."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He is washing ___ hands.",
+     "options": [
+      "the",
+      "his",
+      "him"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Se está lavando las manos."
+     },
+     "explain": {
+      "es": "Con partes del cuerpo se usa el posesivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The legs of the table = the ___ .",
+     "options": [
+      "table legs",
+      "legs table",
+      "table's legs"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Las patas de la mesa."
+     },
+     "explain": {
+      "es": "Con cosas se prefiere un nombre compuesto."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Those are ___ shoes. (my sister and me)",
+     "options": [
+      "our",
+      "ours",
+      "us"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Esos son nuestros zapatos."
+     },
+     "explain": {
+      "es": "Posesivo adjetivo antes del nombre: our."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "This book is not mine. It is ___ . (Sara)",
+     "answer": [
+      "hers"
+     ],
+     "tr": {
+      "es": "Este libro no es mío. Es suyo."
+     },
+     "explain": {
+      "es": "Pronombre posesivo sin nombre: hers."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The ___ room is big. (more than one girl)",
+     "options": [
+      "girl's",
+      "girls'",
+      "girls"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "El cuarto de las chicas es grande. ¿Cuántas chicas?"
+     },
+     "explain": {
+      "es": "Apóstrofo después de la s = plural."
+     }
+    }
+   ]
+  },
+  {
+   "id": "demonstratives",
+   "icon": "👆",
+   "level": "A1",
+   "title": {
+    "es": "this, that, these, those"
+   },
+   "intro": {
+    "es": "<p><b>this</b> (singular, cerca), <b>these</b> (plural, cerca), <b>that</b> (singular, lejos), <b>those</b> (plural, lejos).</p><ul><li><b>This</b> book here / <b>that</b> book there.</li><li><b>These</b> shoes / <b>those</b> shoes.</li></ul><p>Al presentar: <b>This is</b> Ana (no «She is Ana»). Por teléfono: <b>This is</b> Tom (soy Tom).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ pen in my hand is blue.",
+     "options": [
+      "This",
+      "That",
+      "Those"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Este bolígrafo en mi mano es azul."
+     },
+     "explain": {
+      "es": "Cerca y singular: this."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Look at ___ birds over there!",
+     "options": [
+      "that",
+      "these",
+      "those"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "¡Mira esos pájaros de allí!"
+     },
+     "explain": {
+      "es": "Lejos y plural: those."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Can I try ___ shoes here? (near, plural)",
+     "answer": [
+      "these"
+     ],
+     "tr": {
+      "es": "¿Puedo probarme estos zapatos de aquí?"
+     },
+     "explain": {
+      "es": "Cerca y plural: these."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Mum, ___ is my friend Sam.",
+     "options": [
+      "he",
+      "this",
+      "that"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Mamá, este es mi amigo Sam."
+     },
+     "explain": {
+      "es": "Al presentar se usa this is."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "How much is ___ jacket over there?",
+     "options": [
+      "this",
+      "these",
+      "that"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "¿Cuánto cuesta esa chaqueta de allí?"
+     },
+     "explain": {
+      "es": "Lejos y singular: that."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ apples I'm holding are sweet.",
+     "options": [
+      "That",
+      "Those",
+      "These"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Estas manzanas que sostengo son dulces."
+     },
+     "explain": {
+      "es": "Cerca y plural: these."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Hello, ___ is Peter speaking.",
+     "answer": [
+      "this"
+     ],
+     "tr": {
+      "es": "Hola, soy Peter."
+     },
+     "explain": {
+      "es": "Al teléfono, this is."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Is ___ your car across the street?",
+     "options": [
+      "this",
+      "that",
+      "these"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Es ese tu coche al otro lado de la calle?"
+     },
+     "explain": {
+      "es": "Lejos: that."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ books are new.",
+     "options": [
+      "These",
+      "This",
+      "That"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Estos libros son nuevos."
+     },
+     "explain": {
+      "es": "Con plural se usa <b>these</b> (cerca) o <b>those</b> (lejos)."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I love ___ . (talking about what you just heard)",
+     "options": [
+      "this",
+      "that",
+      "these"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Me encanta eso."
+     },
+     "explain": {
+      "es": "Se refiere a algo dicho ya: that."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Look at ___ stars up there! (far, plural)",
+     "answer": [
+      "those"
+     ],
+     "tr": {
+      "es": "¡Mira esas estrellas de ahí arriba!"
+     },
+     "explain": {
+      "es": "Lejos y plural: those."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What's ___ ? (holding an object)",
+     "options": [
+      "this",
+      "those",
+      "these"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Qué es esto?"
+     },
+     "explain": {
+      "es": "Objeto en la mano: this."
+     }
+    }
+   ]
+  },
+  {
+   "id": "be-there",
+   "icon": "📍",
+   "level": "A1",
+   "title": {
+    "es": "to be y there is / there are"
+   },
+   "intro": {
+    "es": "<p><b>to be</b>: I <b>am</b>, you/we/they <b>are</b>, he/she/it <b>is</b>. Negativa: <b>isn't</b>, <b>aren't</b>.</p><p><b>There is</b> (singular) / <b>There are</b> (plural) = <b>hay</b>. Pregunta: <b>Is there…?</b> / <b>Are there…?</b>. No se usa «It has»/«Have».</p><ul><li><b>There is</b> a cat in the garden.</li><li><b>There are</b> two bags.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ a supermarket near here?",
+     "options": [
+      "Is there",
+      "Are there",
+      "Has"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Hay un supermercado cerca de aquí?"
+     },
+     "explain": {
+      "es": "Hay + singular: Is there."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "There ___ three chairs in the room.",
+     "options": [
+      "is",
+      "are",
+      "have"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Hay tres sillas en la habitación."
+     },
+     "explain": {
+      "es": "Plural: are."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We ___ happy today.",
+     "answer": [
+      "are"
+     ],
+     "tr": {
+      "es": "Estamos felices hoy."
+     },
+     "explain": {
+      "es": "we + are."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Hay un problema → ___ a problem.",
+     "options": [
+      "It has",
+      "There is",
+      "Has"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Hay un problema."
+     },
+     "explain": {
+      "es": "Hay = there is."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ a nurse.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella es enfermera."
+     },
+     "explain": {
+      "es": "she + is."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "There ___ not any milk in the fridge.",
+     "answer": [
+      "is"
+     ],
+     "tr": {
+      "es": "No hay leche en la nevera."
+     },
+     "explain": {
+      "es": "Milk es incontable: is not."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ any students in class today?",
+     "options": [
+      "Is there",
+      "Are there",
+      "Have there"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Hay estudiantes en clase hoy?"
+     },
+     "explain": {
+      "es": "Plural: Are there."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ 25 years old.",
+     "options": [
+      "have",
+      "am",
+      "are"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tengo 25 años."
+     },
+     "explain": {
+      "es": "La edad usa be en inglés."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The kids ___ at school.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Los niños están en la escuela."
+     },
+     "explain": {
+      "es": "Plural: are."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "There ___ a good restaurant on this street.",
+     "answer": [
+      "is"
+     ],
+     "tr": {
+      "es": "Hay un buen restaurante en esta calle."
+     },
+     "explain": {
+      "es": "Singular: is."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ hungry. (negative)",
+     "options": [
+      "isn't",
+      "aren't",
+      "doesn't"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Ella no tiene hambre."
+     },
+     "explain": {
+      "es": "Negativa de be: isn't."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Are there any bananas? Yes, ___.",
+     "options": [
+      "there are",
+      "they are",
+      "it is"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Hay plátanos? Sí, hay."
+     },
+     "explain": {
+      "es": "Respuesta corta: there are."
+     }
+    }
+   ]
+  },
+  {
+   "id": "have-got",
+   "icon": "🎒",
+   "level": "A1",
+   "title": {
+    "es": "have / have got y has"
+   },
+   "intro": {
+    "es": "<p>Posesión: <b>have</b> o <b>have got</b> (he/she/it: <b>has</b>/<b>has got</b>). No se mezclan con <b>be</b>.</p><ul><li>I <b>have</b> a sister. / I <b>'ve got</b> a sister.</li><li>She <b>has</b> two cats. / She <b>'s got</b> two cats.</li></ul><p>Negativa con have got: <b>haven't got</b>; con have: <b>don't have</b>. Pregunta: <b>Have you got…?</b> / <b>Do you have…?</b></p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "He ___ a new bike.",
+     "options": [
+      "have",
+      "has",
+      "is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Él tiene una bici nueva."
+     },
+     "explain": {
+      "es": "he + has."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ got two brothers.",
+     "options": [
+      "'ve",
+      "has",
+      "am"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tengo dos hermanos."
+     },
+     "explain": {
+      "es": "I + have got."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She ___ blue eyes.",
+     "answer": [
+      "has"
+     ],
+     "tr": {
+      "es": "Ella tiene ojos azules."
+     },
+     "explain": {
+      "es": "Tercera persona: has."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ you got a pen?",
+     "options": [
+      "Do",
+      "Have",
+      "Are"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Tienes un bolígrafo?"
+     },
+     "explain": {
+      "es": "Have you got...?"
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We ___ a big garden.",
+     "options": [
+      "have",
+      "has",
+      "are"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tenemos un jardín grande."
+     },
+     "explain": {
+      "es": "we + have."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ any money. (negative)",
+     "options": [
+      "don't have",
+      "doesn't have",
+      "haven't"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "No tienen dinero."
+     },
+     "explain": {
+      "es": "Negativa con have: don't have."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Does she ___ a car?",
+     "answer": [
+      "have"
+     ],
+     "tr": {
+      "es": "¿Tiene ella coche?"
+     },
+     "explain": {
+      "es": "Después de does va el infinitivo: have."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ hungry.",
+     "options": [
+      "am",
+      "have",
+      "have got"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tengo hambre."
+     },
+     "explain": {
+      "es": "«Tener hambre» en inglés es <b>be hungry</b>: I am hungry."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "It ___ got four legs.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tiene cuatro patas."
+     },
+     "explain": {
+      "es": "it + has got."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have ___ go now.",
+     "options": [
+      "to",
+      "—",
+      "for"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tengo que irme ya."
+     },
+     "explain": {
+      "es": "Obligación: <b>have to</b> + infinitivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My dad ___ got a beard.",
+     "answer": [
+      "has"
+     ],
+     "tr": {
+      "es": "Mi padre tiene barba."
+     },
+     "explain": {
+      "es": "Tercera persona: has got."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Does he have a dog? No, he ___.",
+     "options": [
+      "hasn't",
+      "doesn't",
+      "isn't"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Tiene un perro? No."
+     },
+     "explain": {
+      "es": "Respuesta con do/does: doesn't."
+     }
+    }
+   ]
+  },
+  {
+   "id": "present-simple",
+   "icon": "📅",
+   "level": "A1",
+   "title": {
+    "es": "Presente simple y la -s de he/she/it"
+   },
+   "intro": {
+    "es": "<p>Rutinas y hechos. Igual que el infinitivo, pero con <b>he/she/it</b> se añade <b>-s</b>: <b>he works</b>, <b>she plays</b>.</p><p>Ortografía: -es tras s, sh, ch, x, o (<b>watches</b>, <b>goes</b>); consonante + y → <b>-ies</b> (<b>studies</b>); <b>have → has</b>.</p><ul><li>I <b>work</b> every day.</li><li>She <b>studies</b> English.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "He ___ in a bank.",
+     "options": [
+      "work",
+      "works",
+      "working"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Él trabaja en un banco."
+     },
+     "explain": {
+      "es": "he + verbo con -s."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My sister ___ tennis on Sundays. (play)",
+     "answer": [
+      "plays"
+     ],
+     "tr": {
+      "es": "Mi hermana juega tenis los domingos."
+     },
+     "explain": {
+      "es": "Tercera persona: plays."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ TV every evening.",
+     "options": [
+      "watchs",
+      "watches",
+      "watch"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella ve la tele cada noche."
+     },
+     "explain": {
+      "es": "Tras -ch: -es."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ near the sea.",
+     "options": [
+      "lives",
+      "live",
+      "living"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ellos viven cerca del mar."
+     },
+     "explain": {
+      "es": "they: sin -s."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ his homework after dinner.",
+     "options": [
+      "do",
+      "does",
+      "dos"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Él hace su tarea después de cenar."
+     },
+     "explain": {
+      "es": "do → does en tercera persona."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She ___ English at university. (study)",
+     "answer": [
+      "studies"
+     ],
+     "tr": {
+      "es": "Ella estudia inglés en la universidad."
+     },
+     "explain": {
+      "es": "Consonante + y → ies."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "My dog ___ a lot.",
+     "options": [
+      "sleep",
+      "sleeps",
+      "sleepes"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Mi perro duerme mucho."
+     },
+     "explain": {
+      "es": "dog = it: sleeps."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ to school by bus.",
+     "options": [
+      "go",
+      "goes",
+      "gos"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Él va a la escuela."
+     },
+     "explain": {
+      "es": "go → goes."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We ___ coffee in the morning.",
+     "options": [
+      "drinks",
+      "drink",
+      "drinking"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Bebemos café por la mañana."
+     },
+     "explain": {
+      "es": "we: sin -s."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "The train ___ at 8. (leave)",
+     "answer": [
+      "leaves"
+     ],
+     "tr": {
+      "es": "El tren sale a las 8."
+     },
+     "explain": {
+      "es": "Tercera persona: leaves."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "My mother ___ very early.",
+     "options": [
+      "wakes up",
+      "wake up",
+      "waking up"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Mi madre se levanta muy temprano."
+     },
+     "explain": {
+      "es": "Tercera persona: -s al verbo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He never ___ late.",
+     "options": [
+      "arrive",
+      "arrives",
+      "arriving"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Él nunca llega tarde."
+     },
+     "explain": {
+      "es": "Con never sigue la -s."
+     }
+    }
+   ]
+  },
+  {
+   "id": "do-does",
+   "icon": "❓",
+   "level": "A1",
+   "title": {
+    "es": "do / does: preguntas y negativas"
+   },
+   "intro": {
+    "es": "<p>Para preguntas y negativas en presente simple se usa el auxiliar <b>do/does</b> (he/she/it → <b>does</b>) y el verbo queda en <b>infinitivo</b> sin -s.</p><ul><li><b>Do</b> you like tea? — No, I <b>don't</b>.</li><li><b>Does</b> she work here? — She <b>doesn't work</b> here.</li></ul><p>No se usa con <b>be</b>: <b>Is</b> he tall? (no «Does he be tall?»).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ you speak English?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Hablas inglés?"
+     },
+     "explain": {
+      "es": "you + do."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ like coffee.",
+     "options": [
+      "don't",
+      "doesn't",
+      "isn't"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "A ella no le gusta el café."
+     },
+     "explain": {
+      "es": "she + doesn't."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ he live here?",
+     "answer": [
+      "does"
+     ],
+     "tr": {
+      "es": "¿Vive él aquí?"
+     },
+     "explain": {
+      "es": "he + does."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He doesn't ___ meat.",
+     "options": [
+      "eats",
+      "eat",
+      "eating"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Él no come carne."
+     },
+     "explain": {
+      "es": "Tras doesn't va el infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What time ___ the shop open?",
+     "options": [
+      "do",
+      "does",
+      "is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿A qué hora abre la tienda?"
+     },
+     "explain": {
+      "es": "shop = it: does."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I ___ not understand. (contraction: don't)",
+     "answer": [
+      "do"
+     ],
+     "tr": {
+      "es": "No entiendo."
+     },
+     "explain": {
+      "es": "I + do not."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Does she ___ ?",
+     "options": [
+      "works",
+      "work",
+      "working"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Trabaja ella?"
+     },
+     "explain": {
+      "es": "Con does el verbo no lleva -s."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ watch TV on weekdays.",
+     "options": [
+      "doesn't",
+      "don't",
+      "aren't"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "No ven la tele entre semana."
+     },
+     "explain": {
+      "es": "they + don't."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where ___ your parents live?",
+     "options": [
+      "do",
+      "does",
+      "are"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Dónde viven tus padres?"
+     },
+     "explain": {
+      "es": "Plural: do."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Does your brother ___ football?",
+     "answer": [
+      "play"
+     ],
+     "tr": {
+      "es": "¿Juega tu hermano al fútbol?"
+     },
+     "explain": {
+      "es": "Infinitivo tras does."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Short answer: Do you smoke? No, ___.",
+     "options": [
+      "I don't",
+      "I doesn't",
+      "I not"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Fumas? No."
+     },
+     "explain": {
+      "es": "Respuesta corta con do."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ he tall? (be with adjectives)",
+     "options": [
+      "Does",
+      "Is",
+      "Do"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Es alto?"
+     },
+     "explain": {
+      "es": "Con adjetivos se usa be, no do."
+     }
+    }
+   ]
+  },
+  {
+   "id": "present-cont",
+   "icon": "🏃",
+   "level": "A2",
+   "title": {
+    "es": "Presente continuo vs. simple"
+   },
+   "intro": {
+    "es": "<p><b>Presente continuo</b> = <b>am/is/are + -ing</b>: acción ahora o temporal (<b>I'm reading</b> now). <b>Presente simple</b>: hábitos y hechos (<b>I read</b> every night).</p><p>Verbos de estado (know, like, want, love, understand, need) <b>no</b> se usan en continuo: <b>I know</b> (no «I am knowing»).</p><ul><li>She <b>is cooking</b> now.</li><li>She <b>cooks</b> every Sunday.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Be quiet! The baby ___.",
+     "options": [
+      "sleeps",
+      "is sleeping",
+      "sleeping"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¡Silencio! El bebé está durmiendo."
+     },
+     "explain": {
+      "es": "Acción en este momento: continuo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I usually ___ at 7.",
+     "options": [
+      "get up",
+      "am getting up",
+      "gets up"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Normalmente me levanto a las 7."
+     },
+     "explain": {
+      "es": "Hábito: presente simple."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Look! It ___ snowing.",
+     "answer": [
+      "is",
+      "'s"
+     ],
+     "tr": {
+      "es": "¡Mira! Está nevando."
+     },
+     "explain": {
+      "es": "Continuo: is + -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ the answer. (know)",
+     "options": [
+      "am knowing",
+      "know",
+      "knows"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Sé la respuesta."
+     },
+     "explain": {
+      "es": "Know es verbo de estado."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ in Madrid this month.",
+     "options": [
+      "live",
+      "are living",
+      "lives"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Viven en Madrid este mes."
+     },
+     "explain": {
+      "es": "Situación temporal: continuo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What ___ now?",
+     "options": [
+      "do you do",
+      "are you doing",
+      "you do"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Qué haces ahora?"
+     },
+     "explain": {
+      "es": "Ahora: are you doing."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He ___ coffee. He prefers tea. (not like)",
+     "answer": [
+      "doesn't like",
+      "does not like"
+     ],
+     "tr": {
+      "es": "No le gusta el café. Prefiere el té."
+     },
+     "explain": {
+      "es": "like es de estado: simple."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Why ___ you laughing?",
+     "options": [
+      "do",
+      "are",
+      "is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Por qué te ríes?"
+     },
+     "explain": {
+      "es": "are + -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "My brother ___ to work by bus.",
+     "options": [
+      "goes",
+      "is going",
+      "go"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Mi hermano va al trabajo en bus (siempre)."
+     },
+     "explain": {
+      "es": "Hábito: simple."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ a new language this year.",
+     "options": [
+      "learn",
+      "am learning",
+      "learns"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Estoy aprendiendo un idioma nuevo este año."
+     },
+     "explain": {
+      "es": "Proyecto temporal: continuo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Spelling: run → ___ .",
+     "options": [
+      "runing",
+      "running",
+      "runming"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "correr → corriendo"
+     },
+     "explain": {
+      "es": "Se dobla la consonante final."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She ___ to music right now. (listen)",
+     "answer": [
+      "is listening",
+      "'s listening"
+     ],
+     "tr": {
+      "es": "Ella está escuchando música ahora mismo."
+     },
+     "explain": {
+      "es": "Continuo: is listening."
+     }
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "icon": "🎨",
+   "level": "A2",
+   "title": {
+    "es": "Adjetivos: orden y sin plural"
+   },
+   "intro": {
+    "es": "<p>El adjetivo va <b>antes</b> del nombre y <b>no concuerda</b>: a <b>red</b> car, two <b>red</b> cars. Con be va después: The car <b>is red</b>.</p><p>Orden: opinión → tamaño → edad → forma → color → origen → material: a <b>beautiful big old</b> wooden table.</p><p>-ed/-ing: <b>bored</b> (aburrido, persona) / <b>boring</b> (aburrido, cosa): I am <b>bored</b>; the film is <b>boring</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "She has ___ eyes.",
+     "options": [
+      "green big",
+      "big green",
+      "greens big"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella tiene ojos verdes grandes."
+     },
+     "explain": {
+      "es": "Tamaño antes de color."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They are ___ children.",
+     "options": [
+      "smarts",
+      "smart",
+      "smarter"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Son niños listos."
+     },
+     "explain": {
+      "es": "El adjetivo no lleva plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I am ___ in this lesson.",
+     "options": [
+      "bored",
+      "boring",
+      "bore"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Estoy aburrido en esta clase."
+     },
+     "explain": {
+      "es": "Persona que siente: -ed."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "The movie was really ___ . (interest: -ing)",
+     "answer": [
+      "interesting"
+     ],
+     "tr": {
+      "es": "La película fue muy interesante."
+     },
+     "explain": {
+      "es": "Cosa que causa: -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "A ___ house.",
+     "options": [
+      "white big",
+      "big white",
+      "whites big"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Una casa grande y blanca."
+     },
+     "explain": {
+      "es": "Tamaño antes de color."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have a ___ car.",
+     "options": [
+      "car red",
+      "red car",
+      "red cars"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tengo un coche rojo."
+     },
+     "explain": {
+      "es": "Adjetivo antes del nombre."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The news is ___ .",
+     "options": [
+      "shocked",
+      "shocking",
+      "shock"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "La noticia es impactante."
+     },
+     "explain": {
+      "es": "Cosa: -ing."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I am very ___ about the exam. (worry: -ed)",
+     "answer": [
+      "worried"
+     ],
+     "tr": {
+      "es": "Estoy muy preocupado por el examen."
+     },
+     "explain": {
+      "es": "Sentimiento: -ed."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "It is a ___ table.",
+     "options": [
+      "wooden old",
+      "old wooden",
+      "woodens old"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Es una mesa vieja de madera."
+     },
+     "explain": {
+      "es": "Edad antes de material."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I like ___ cars.",
+     "options": [
+      "Italians",
+      "Italian",
+      "Italiano"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Coches italianos."
+     },
+     "explain": {
+      "es": "Sin plural y delante."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She looks ___ today.",
+     "options": [
+      "happily",
+      "happy",
+      "happies"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Hoy se ve contenta."
+     },
+     "explain": {
+      "es": "Tras look/be: adjetivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She lives in a ___ cottage.",
+     "options": [
+      "lovely small old",
+      "small lovely old",
+      "old small lovely"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Una linda casita vieja."
+     },
+     "explain": {
+      "es": "Opinión → tamaño → edad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "comparatives",
+   "icon": "⚖️",
+   "level": "A2",
+   "title": {
+    "es": "Comparativos y superlativos"
+   },
+   "intro": {
+    "es": "<p>Cortos: <b>-er / -est</b> (tall, taller, the tallest). Largos: <b>more / the most</b> (beautiful). Irregulares: good → <b>better</b> → <b>the best</b>, bad → <b>worse</b> → <b>the worst</b>.</p><p>Comparar: <b>than</b> (no «that»): taller <b>than</b> me. Igualdad: <b>as … as</b>. Superlativo siempre con <b>the</b>: <b>the</b> biggest.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ana is ___ than Luis.",
+     "options": [
+      "taller",
+      "more tall",
+      "tallest"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Ana es más alta que Luis."
+     },
+     "explain": {
+      "es": "Adjetivo corto: -er."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "This is ___ film I have ever seen.",
+     "options": [
+      "the most boring",
+      "more boring",
+      "boringest"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Es la película más aburrida que he visto."
+     },
+     "explain": {
+      "es": "Largo: the most."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "My car is ___ than yours. (fast)",
+     "answer": [
+      "faster"
+     ],
+     "tr": {
+      "es": "Mi coche es más rápido que el tuyo."
+     },
+     "explain": {
+      "es": "Corto: faster."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "London is bigger ___ Paris.",
+     "options": [
+      "that",
+      "than",
+      "as"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Londres es más grande que París."
+     },
+     "explain": {
+      "es": "Comparativo + than."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He is ___ player in the team.",
+     "options": [
+      "best",
+      "the best",
+      "better"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Es el mejor jugador del equipo."
+     },
+     "explain": {
+      "es": "Superlativo con the."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "This exam is ___ than the last one.",
+     "options": [
+      "more difficult",
+      "difficulter",
+      "most difficult"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Este examen es más difícil que el último."
+     },
+     "explain": {
+      "es": "Largo: more."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She is as tall ___ her mother.",
+     "answer": [
+      "as"
+     ],
+     "tr": {
+      "es": "Es tan alta como su madre."
+     },
+     "explain": {
+      "es": "as … as."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The weather today is ___ than yesterday.",
+     "options": [
+      "worse",
+      "badder",
+      "more bad"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Hoy el tiempo está peor que ayer."
+     },
+     "explain": {
+      "es": "bad → worse."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Spelling: big → ___ .",
+     "options": [
+      "biger",
+      "bigger",
+      "more big"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "grande → más grande"
+     },
+     "explain": {
+      "es": "Se dobla la consonante."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Spelling: happy → ___ .",
+     "options": [
+      "happier",
+      "more happy",
+      "happyer"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "feliz → más feliz"
+     },
+     "explain": {
+      "es": "y → ier."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Mount Everest is ___ highest mountain in the world.",
+     "answer": [
+      "the"
+     ],
+     "tr": {
+      "es": "El Everest es la montaña más alta del mundo."
+     },
+     "explain": {
+      "es": "Superlativo: the."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He drives ___ than me.",
+     "options": [
+      "more careful",
+      "more carefully",
+      "carefulest"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Conduce con más cuidado que yo."
+     },
+     "explain": {
+      "es": "Adverbio largo: more carefully."
+     }
+    }
+   ]
+  },
+  {
+   "id": "past-simple",
+   "icon": "⏪",
+   "level": "A2",
+   "title": {
+    "es": "Pasado simple: regulares e irregulares"
+   },
+   "intro": {
+    "es": "<p>Regulares: <b>-ed</b> (work → worked; study → <b>studied</b>; stop → <b>stopped</b>). Irregulares hay que aprenderlos: go → <b>went</b>, see → <b>saw</b>, have → <b>had</b>, buy → <b>bought</b>, eat → <b>ate</b>, make → <b>made</b>.</p><p>Negativa: <b>didn't + infinitivo</b>. Se usa con <b>yesterday, last week, ago, in 2010</b>.</p><ul><li>I <b>went</b> to Cuba last year.</li><li>She <b>didn't call</b> me.</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I ___ to the cinema yesterday.",
+     "options": [
+      "go",
+      "went",
+      "gone"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ayer fui al cine."
+     },
+     "explain": {
+      "es": "go → went."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ her keys last week.",
+     "options": [
+      "losed",
+      "lost",
+      "lose"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Perdió sus llaves la semana pasada."
+     },
+     "explain": {
+      "es": "lose → lost."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We ___ pizza for dinner. (eat)",
+     "answer": [
+      "ate"
+     ],
+     "tr": {
+      "es": "Comimos pizza en la cena."
+     },
+     "explain": {
+      "es": "eat → ate."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ the game.",
+     "options": [
+      "didn't win",
+      "didn't won",
+      "not won"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "No ganaron el partido."
+     },
+     "explain": {
+      "es": "didn't + infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ hard for the exam.",
+     "options": [
+      "studied",
+      "studyed",
+      "studed"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Estudió mucho para el examen."
+     },
+     "explain": {
+      "es": "y → ied."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ a nice shirt last Saturday.",
+     "options": [
+      "buyed",
+      "bought",
+      "buy"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Compré una camisa bonita el sábado pasado."
+     },
+     "explain": {
+      "es": "buy → bought."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She ___ a letter to her mother. (write)",
+     "answer": [
+      "wrote"
+     ],
+     "tr": {
+      "es": "Escribió una carta a su madre."
+     },
+     "explain": {
+      "es": "write → wrote."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ him two years ago.",
+     "options": [
+      "saw",
+      "see",
+      "seen"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Lo vi hace dos años."
+     },
+     "explain": {
+      "es": "see → saw."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We ___ hungry, so we ate.",
+     "options": [
+      "was",
+      "were",
+      "are"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Teníamos hambre, así que comimos."
+     },
+     "explain": {
+      "es": "were para plural."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She didn't ___ to the party.",
+     "options": [
+      "went",
+      "go",
+      "goes"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella no fue."
+     },
+     "explain": {
+      "es": "Tras didn't va el infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The film ___ at nine.",
+     "options": [
+      "started",
+      "start",
+      "startd"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "La película empezó a las nueve."
+     },
+     "explain": {
+      "es": "Regular: -ed."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I ___ him at the party. (meet)",
+     "answer": [
+      "met"
+     ],
+     "tr": {
+      "es": "Lo conocí en la fiesta."
+     },
+     "explain": {
+      "es": "meet → met."
+     }
+    }
+   ]
+  },
+  {
+   "id": "did-questions",
+   "icon": "🕘",
+   "level": "A2",
+   "title": {
+    "es": "Preguntas en pasado con did"
+   },
+   "intro": {
+    "es": "<p>Pregunta: <b>Did + sujeto + infinitivo</b>? <b>Did</b> you <b>go</b>? (no «Did you went?»). Con palabra interrogativa: <b>Where did</b> you <b>go</b>?</p><p>Respuestas cortas: Yes, I <b>did</b>. / No, I <b>didn't</b>. Con <b>be</b> no se usa did: <b>Were</b> you tired?</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ you call him yesterday?",
+     "options": [
+      "Do",
+      "Did",
+      "Were"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Lo llamaste ayer?"
+     },
+     "explain": {
+      "es": "Pasado: did."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where ___ she go on holiday?",
+     "options": [
+      "did",
+      "does",
+      "was"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Adónde fue ella de vacaciones?"
+     },
+     "explain": {
+      "es": "Did + infinitivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Did he ___ the door? (lock)",
+     "answer": [
+      "lock"
+     ],
+     "tr": {
+      "es": "¿Cerró la puerta con llave?"
+     },
+     "explain": {
+      "es": "Infinitivo tras did."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Did you ___ it?",
+     "options": [
+      "saw",
+      "see",
+      "seen"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Lo viste?"
+     },
+     "explain": {
+      "es": "Infinitivo tras did."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What time ___ the film start?",
+     "options": [
+      "did",
+      "was",
+      "does"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿A qué hora empezó la película?"
+     },
+     "explain": {
+      "es": "Pregunta en pasado: did."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Did they win? No, they ___.",
+     "options": [
+      "didn't",
+      "weren't",
+      "not"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Ganaron? No."
+     },
+     "explain": {
+      "es": "Respuesta corta con did."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "How ___ you meet your wife?",
+     "answer": [
+      "did"
+     ],
+     "tr": {
+      "es": "¿Cómo conociste a tu esposa?"
+     },
+     "explain": {
+      "es": "Pregunta con did."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ the soup good?",
+     "options": [
+      "Did",
+      "Was",
+      "Does"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Estaba buena la sopa?"
+     },
+     "explain": {
+      "es": "Con be: was."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Why ___ you leave early?",
+     "options": [
+      "did",
+      "were",
+      "do"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Por qué te fuiste temprano?"
+     },
+     "explain": {
+      "es": "did + leave."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Who ___ the window? (subject question)",
+     "options": [
+      "did break",
+      "broke",
+      "breaks"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Quién rompió la ventana?"
+     },
+     "explain": {
+      "es": "Si who es el sujeto no se usa did."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Did she ___ a good time? (have)",
+     "answer": [
+      "have"
+     ],
+     "tr": {
+      "es": "¿Lo pasó bien?"
+     },
+     "explain": {
+      "es": "Infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ it rain last night?",
+     "options": [
+      "Did",
+      "Was",
+      "Does"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Llovió anoche?"
+     },
+     "explain": {
+      "es": "Verbo rain: did."
+     }
+    }
+   ]
+  },
+  {
+   "id": "past-cont",
+   "icon": "🌧️",
+   "level": "A2",
+   "title": {
+    "es": "Pasado continuo"
+   },
+   "intro": {
+    "es": "<p><b>was/were + -ing</b>: acción en progreso en el pasado. Contrasta con el pasado simple para una acción que interrumpe: <b>I was cooking when</b> the phone <b>rang</b>.</p><ul><li>At 8 pm I <b>was watching</b> TV.</li><li>They <b>were playing</b> while she <b>was working</b>.</li></ul><p><b>While</b> + continuo, <b>when</b> + simple.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I ___ TV when she called.",
+     "options": [
+      "watched",
+      "was watching",
+      "were watching"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Veía la tele cuando ella llamó."
+     },
+     "explain": {
+      "es": "Acción en progreso: was watching."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ football at 5 pm.",
+     "options": [
+      "was playing",
+      "were playing",
+      "played"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Jugaban fútbol a las 5."
+     },
+     "explain": {
+      "es": "Plural: were."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She ___ sleeping when I arrived.",
+     "answer": [
+      "was"
+     ],
+     "tr": {
+      "es": "Ella estaba durmiendo cuando llegué."
+     },
+     "explain": {
+      "es": "she + was."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "While I ___ , it started to rain.",
+     "options": [
+      "walked",
+      "was walking",
+      "walk"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Mientras caminaba, empezó a llover."
+     },
+     "explain": {
+      "es": "while + continuo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The phone rang ___ I was in the shower.",
+     "options": [
+      "while",
+      "when",
+      "during"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "El teléfono sonó cuando estaba en la ducha."
+     },
+     "explain": {
+      "es": "when + estado/pasado."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What ___ you doing at ten?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Qué hacías a las diez?"
+     },
+     "explain": {
+      "es": "you + were."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He ___ not listening to me. (was)",
+     "answer": [
+      "was"
+     ],
+     "tr": {
+      "es": "No me estaba escuchando."
+     },
+     "explain": {
+      "es": "he + was."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We ___ dinner when the lights went out.",
+     "options": [
+      "had",
+      "were having",
+      "was having"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Cenábamos cuando se fue la luz."
+     },
+     "explain": {
+      "es": "Acción en progreso interrumpida."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Yesterday I ___ to work when I saw an accident.",
+     "options": [
+      "drove",
+      "was driving",
+      "am driving"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ayer iba conduciendo al trabajo cuando vi un accidente."
+     },
+     "explain": {
+      "es": "Acción larga + corta."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ the answer.",
+     "options": [
+      "was knowing",
+      "knew",
+      "was knew"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Lo sabía."
+     },
+     "explain": {
+      "es": "know es de estado."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ a book while he cooked.",
+     "options": [
+      "read",
+      "was reading",
+      "reads"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella leía un libro mientras él cocinaba."
+     },
+     "explain": {
+      "es": "Dos acciones simultáneas."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "They ___ studying when I came in. (were)",
+     "answer": [
+      "were"
+     ],
+     "tr": {
+      "es": "Estaban estudiando cuando entré."
+     },
+     "explain": {
+      "es": "they + were."
+     }
+    }
+   ]
+  },
+  {
+   "id": "present-perfect",
+   "icon": "🧳",
+   "level": "B1",
+   "title": {
+    "es": "Present perfect: have + participio"
+   },
+   "intro": {
+    "es": "<p><b>have/has + participio</b>. Se usa para experiencias (<b>ever, never</b>), resultados actuales y para lo que empezó antes y sigue: <b>I have lived here for 5 years</b>.</p><ul><li><b>Have</b> you <b>ever</b> been to Mexico?</li><li>She <b>has never</b> eaten sushi.</li></ul><p>No se usa con tiempo terminado (<b>yesterday</b>, <b>last year</b>): <b>I went</b> yesterday.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I have never ___ to Japan.",
+     "options": [
+      "been",
+      "be",
+      "was"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Nunca he estado en Japón."
+     },
+     "explain": {
+      "es": "have + been."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ already left.",
+     "options": [
+      "have",
+      "has",
+      "is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella ya se ha ido."
+     },
+     "explain": {
+      "es": "she + has."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Have you ever ___ sushi? (eat)",
+     "answer": [
+      "eaten"
+     ],
+     "tr": {
+      "es": "¿Has comido sushi alguna vez?"
+     },
+     "explain": {
+      "es": "Participio: eaten."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have lived here ___ 2015.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Vivo aquí desde 2015."
+     },
+     "explain": {
+      "es": "since + punto en el tiempo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have known him ___ ten years.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Lo conozco desde hace diez años."
+     },
+     "explain": {
+      "es": "for + duración."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ him yesterday.",
+     "options": [
+      "have seen",
+      "saw",
+      "see"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Lo vi ayer."
+     },
+     "explain": {
+      "es": "Con yesterday: pasado simple."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He has just ___ home. (arrive)",
+     "answer": [
+      "arrived"
+     ],
+     "tr": {
+      "es": "Él acaba de llegar a casa."
+     },
+     "explain": {
+      "es": "just + participio."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Have you finished ___?",
+     "options": [
+      "yet",
+      "already",
+      "ever"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Has terminado ya?"
+     },
+     "explain": {
+      "es": "En preguntas/negativas: yet."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I've ___ done my homework.",
+     "options": [
+      "yet",
+      "already",
+      "ever"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ya hice mi tarea."
+     },
+     "explain": {
+      "es": "En afirmativas: already."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ their keys. (lose)",
+     "options": [
+      "have lost",
+      "has lost",
+      "losed"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Han perdido sus llaves."
+     },
+     "explain": {
+      "es": "Participio irregular: lost."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I haven't seen her ___ last week.",
+     "answer": [
+      "since"
+     ],
+     "tr": {
+      "es": "No la veo desde la semana pasada."
+     },
+     "explain": {
+      "es": "since + punto en el tiempo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She has ___ to Rome, so she is there now.",
+     "options": [
+      "been",
+      "gone",
+      "went"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella ha estado/ido a Roma."
+     },
+     "explain": {
+      "es": "been = regresó; gone = sigue allí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "icon": "🔮",
+   "level": "B1",
+   "title": {
+    "es": "Futuro: will, going to y presente continuo"
+   },
+   "intro": {
+    "es": "<p><b>will</b>: decisiones espontáneas, predicciones, promesas. <b>be going to</b>: planes e intenciones, o pruebas actuales. <b>Presente continuo</b>: acuerdos fijos.</p><ul><li>The phone's ringing. I<b>'ll</b> answer. (decisión ahora)</li><li>I<b>'m going to</b> study law. (plan)</li><li>We<b>'re meeting</b> Tom at 6. (cita)</li></ul><p>Tras <b>if, when, as soon as</b> se usa presente, no will: <b>If it rains</b>, we'll stay.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "\"I'm thirsty.\" — \"I ___ you some water.\"",
+     "options": [
+      "will get",
+      "am going to get",
+      "get"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tengo sed. — Te traigo agua."
+     },
+     "explain": {
+      "es": "Decisión espontánea: will."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Look at those clouds! It ___ rain.",
+     "options": [
+      "will",
+      "is going to",
+      "rains"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¡Mira esas nubes! Va a llover."
+     },
+     "explain": {
+      "es": "Prueba presente: going to."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We ___ meeting Ana at six. (are)",
+     "answer": [
+      "are"
+     ],
+     "tr": {
+      "es": "Quedamos con Ana a las seis."
+     },
+     "explain": {
+      "es": "Cita fija: presente continuo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I promise I ___ tell anyone.",
+     "options": [
+      "won't",
+      "don't",
+      "am not"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Prometo que no se lo diré a nadie."
+     },
+     "explain": {
+      "es": "Promesa: will/won't."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "If it ___ tomorrow, we will stay home.",
+     "options": [
+      "will rain",
+      "rains",
+      "is raining"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Si llueve mañana, nos quedaremos en casa."
+     },
+     "explain": {
+      "es": "if + presente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I've decided: I ___ a new car.",
+     "options": [
+      "will buy",
+      "am going to buy",
+      "buy"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "He decidido: voy a comprar un coche."
+     },
+     "explain": {
+      "es": "Plan ya decidido: going to."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "When I ___ home, I'll call you. (get)",
+     "answer": [
+      "get"
+     ],
+     "tr": {
+      "es": "Cuando llegue a casa, te llamaré."
+     },
+     "explain": {
+      "es": "when + presente."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tomorrow I ___ the dentist at 9.",
+     "options": [
+      "will see",
+      "see",
+      "am seeing"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Mañana veo al dentista a las 9."
+     },
+     "explain": {
+      "es": "Cita fija: continuo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I think she ___ the job.",
+     "options": [
+      "gets",
+      "will get",
+      "is getting"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Creo que conseguirá el trabajo."
+     },
+     "explain": {
+      "es": "Opinión: will."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ have a baby. (expecting)",
+     "options": [
+      "is going to",
+      "will",
+      "has"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Ella va a tener un bebé."
+     },
+     "explain": {
+      "es": "Evidencia presente."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "The sun ___ rise at 6:30 tomorrow. (will)",
+     "answer": [
+      "will"
+     ],
+     "tr": {
+      "es": "El sol saldrá a las 6:30 mañana."
+     },
+     "explain": {
+      "es": "Predicción: will."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "As soon as I ___ , I'll tell you.",
+     "options": [
+      "will know",
+      "know",
+      "am knowing"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "En cuanto lo sepa, te lo diré."
+     },
+     "explain": {
+      "es": "as soon as + presente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modals",
+   "icon": "🧩",
+   "level": "B1",
+   "title": {
+    "es": "can, could, must, have to, should"
+   },
+   "intro": {
+    "es": "<p>Los modales van con infinitivo <b>sin to</b> y sin -s: <b>He can swim</b>.</p><ul><li><b>can / could</b>: habilidad, permiso.</li><li><b>must</b>: obligación fuerte; <b>mustn't</b> = prohibido.</li><li><b>have to</b>: obligación externa; <b>don't have to</b> = no hace falta.</li><li><b>should</b>: consejo.</li></ul><p>Cuidado: <b>mustn't</b> ≠ <b>don't have to</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "She ___ swim very well.",
+     "options": [
+      "can",
+      "cans",
+      "can to"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Ella sabe nadar muy bien."
+     },
+     "explain": {
+      "es": "can + infinitivo sin to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "You ___ smoke here. It's forbidden.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "shouldn't to"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "No debes fumar aquí. Está prohibido."
+     },
+     "explain": {
+      "es": "Prohibición: mustn't."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "You ___ pay. It's free. (not necessary)",
+     "answer": [
+      "don't have to",
+      "do not have to"
+     ],
+     "tr": {
+      "es": "No tienes que pagar. Es gratis."
+     },
+     "explain": {
+      "es": "No es obligatorio."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "You look tired. You ___ rest.",
+     "options": [
+      "should",
+      "must to",
+      "can to"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Te ves cansado. Deberías descansar."
+     },
+     "explain": {
+      "es": "Consejo: should."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ I open the window?",
+     "options": [
+      "May",
+      "Do",
+      "Am"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Puedo abrir la ventana?"
+     },
+     "explain": {
+      "es": "Permiso: may/can/could."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ speak Chinese when he was five.",
+     "options": [
+      "can",
+      "could",
+      "cans"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Hablaba chino a los cinco años."
+     },
+     "explain": {
+      "es": "Habilidad pasada: could."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She has to ___ early.",
+     "options": [
+      "wakes up",
+      "wake up",
+      "waking up"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tiene que levantarse temprano."
+     },
+     "explain": {
+      "es": "Infinitivo tras have to."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Does he ___ to work tomorrow? (have)",
+     "answer": [
+      "have"
+     ],
+     "tr": {
+      "es": "¿Tiene que trabajar mañana?"
+     },
+     "explain": {
+      "es": "Pregunta con does: have to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ finish this today. It's urgent.",
+     "options": [
+      "must",
+      "am must",
+      "musts"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Debo terminar esto hoy. Es urgente."
+     },
+     "explain": {
+      "es": "must + infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "You ___ be 18 to vote.",
+     "options": [
+      "have to",
+      "must to",
+      "should to"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tienes que tener 18 años para votar."
+     },
+     "explain": {
+      "es": "have to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ drive.",
+     "options": [
+      "cans",
+      "can",
+      "can to"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella sabe conducir."
+     },
+     "explain": {
+      "es": "Modal + infinitivo, sin -s."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ you help me, please? (polite request)",
+     "options": [
+      "Could",
+      "Did",
+      "Are"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Podrías ayudarme?"
+     },
+     "explain": {
+      "es": "Petición educada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "countable",
+   "icon": "🥛",
+   "level": "A2",
+   "title": {
+    "es": "Contables e incontables: some, any, much, many"
+   },
+   "intro": {
+    "es": "<p>Incontables (sin plural): <b>water, money, advice, information, news, bread, furniture</b>. Con <b>much</b> / <b>a little</b>. Contables: <b>many</b> / <b>a few</b>.</p><ul><li>How <b>much</b> money? How <b>many</b> friends?</li><li>I need <b>some</b> help. Do you have <b>any</b> questions?</li></ul><p><b>some</b> en afirmativas; <b>any</b> en preguntas y negativas.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "How ___ water do you drink?",
+     "options": [
+      "many",
+      "much",
+      "few"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Cuánta agua bebes?"
+     },
+     "explain": {
+      "es": "Incontable: much."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "How ___ brothers have you got?",
+     "options": [
+      "much",
+      "many",
+      "some"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Cuántos hermanos tienes?"
+     },
+     "explain": {
+      "es": "Contable: many."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I don't have ___ money.",
+     "answer": [
+      "any"
+     ],
+     "tr": {
+      "es": "No tengo dinero."
+     },
+     "explain": {
+      "es": "Negativa: any."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Can you give me ___ advice?",
+     "options": [
+      "an",
+      "some",
+      "a"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Puedes darme algún consejo?"
+     },
+     "explain": {
+      "es": "Advice es incontable: some."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I need some ___ .",
+     "options": [
+      "informations",
+      "information",
+      "an information"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Necesito información."
+     },
+     "explain": {
+      "es": "Information es incontable."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "There are only ___ eggs left.",
+     "options": [
+      "a few",
+      "a little",
+      "much"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Solo quedan unos pocos huevos."
+     },
+     "explain": {
+      "es": "Contable: a few."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "There is only a ___ milk left.",
+     "answer": [
+      "little"
+     ],
+     "tr": {
+      "es": "Solo queda un poco de leche."
+     },
+     "explain": {
+      "es": "Incontable: a little."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Do you want ___ tea?",
+     "options": [
+      "some",
+      "a",
+      "many"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Quieres té?"
+     },
+     "explain": {
+      "es": "Oferta: some."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "My furniture ___ new.",
+     "options": [
+      "are",
+      "is",
+      "were"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Mis muebles son nuevos."
+     },
+     "explain": {
+      "es": "Furniture es incontable: singular."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We don't have ___ time.",
+     "options": [
+      "many",
+      "much",
+      "few"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "No tenemos mucho tiempo."
+     },
+     "explain": {
+      "es": "Incontable: much."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have ___ homework.",
+     "options": [
+      "a lot of",
+      "many",
+      "a few"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tengo mucha tarea."
+     },
+     "explain": {
+      "es": "Homework es incontable."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Tengo noticias → I have some ___ .",
+     "options": [
+      "news",
+      "newses",
+      "a news"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Unas noticias."
+     },
+     "explain": {
+      "es": "News es incontable."
+     }
+    }
+   ]
+  },
+  {
+   "id": "prepositions",
+   "icon": "📌",
+   "level": "A2",
+   "title": {
+    "es": "Preposiciones: in, on, at"
+   },
+   "intro": {
+    "es": "<p><b>Tiempo</b>: <b>at</b> + hora (at 5, at night); <b>on</b> + día/fecha (on Monday, on May 5th); <b>in</b> + mes/año/estación/parte del día (in July, in 2020, in the morning).</p><p><b>Lugar</b>: <b>at</b> punto (at home, at the bus stop); <b>on</b> superficie (on the table); <b>in</b> dentro (in the box, in London).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I wake up ___ 7 o'clock.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Me despierto a las 7."
+     },
+     "explain": {
+      "es": "Hora: at."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "My birthday is ___ March.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Mi cumpleaños es en marzo."
+     },
+     "explain": {
+      "es": "Mes: in."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "We have class ___ Monday.",
+     "answer": [
+      "on"
+     ],
+     "tr": {
+      "es": "Tenemos clase el lunes."
+     },
+     "explain": {
+      "es": "Día: on."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The keys are ___ the table.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Las llaves están sobre la mesa."
+     },
+     "explain": {
+      "es": "Superficie: on."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She is ___ home.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Ella está en casa."
+     },
+     "explain": {
+      "es": "at home."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I work ___ the morning.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Trabajo por la mañana."
+     },
+     "explain": {
+      "es": "in the morning."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I don't sleep well ___ night.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "No duermo bien de noche."
+     },
+     "explain": {
+      "es": "at night."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He lives ___ Madrid.",
+     "answer": [
+      "in"
+     ],
+     "tr": {
+      "es": "Vive en Madrid."
+     },
+     "explain": {
+      "es": "Ciudad: in."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "See you ___ Saturday evening.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Nos vemos el sábado por la tarde."
+     },
+     "explain": {
+      "es": "on Saturday evening."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The meeting is ___ 2:30 pm.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "La reunión es a las 2:30 pm."
+     },
+     "explain": {
+      "es": "Hora: at."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We arrived ___ the airport.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Llegamos al aeropuerto."
+     },
+     "explain": {
+      "es": "Punto de llegada: at."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I was born ___ 1995.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Nací en 1995."
+     },
+     "explain": {
+      "es": "Año: in."
+     }
+    }
+   ]
+  },
+  {
+   "id": "object-pronouns",
+   "icon": "🔁",
+   "level": "A2",
+   "title": {
+    "es": "Pronombres objeto"
+   },
+   "intro": {
+    "es": "<p><b>me, you, him, her, it, us, them</b> van <b>después</b> del verbo o preposición: I love <b>her</b>. Give <b>it</b> to <b>him</b>.</p><p>No se omiten como en español («Lo vi» → <b>I saw him/it</b>). Con dos objetos: <b>give me the book</b> / <b>give it to me</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Where is Tom? I can't see ___.",
+     "options": [
+      "he",
+      "him",
+      "his"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Dónde está Tom? No lo veo."
+     },
+     "explain": {
+      "es": "Objeto: him."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She loves ___ . (me)",
+     "options": [
+      "I",
+      "me",
+      "my"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella me quiere."
+     },
+     "explain": {
+      "es": "Objeto: me."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "This is a present for ___ . (Anna and me)",
+     "answer": [
+      "us"
+     ],
+     "tr": {
+      "es": "Esto es un regalo para nosotros."
+     },
+     "explain": {
+      "es": "Objeto: us."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I bought a book and gave ___ to Mary.",
+     "options": [
+      "it",
+      "him",
+      "them"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Compré un libro y se lo di a Mary."
+     },
+     "explain": {
+      "es": "it: referido al libro."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Do you know those men? Yes, I know ___.",
+     "options": [
+      "they",
+      "them",
+      "their"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Conoces a esos hombres? Sí, los conozco."
+     },
+     "explain": {
+      "es": "Objeto: them."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Can you help ___ ?",
+     "options": [
+      "I",
+      "my",
+      "me"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "¿Puedes ayudarme?"
+     },
+     "explain": {
+      "es": "Objeto: me."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Look at the baby. ___ is so cute! (subject)",
+     "answer": [
+      "he",
+      "she",
+      "it"
+     ],
+     "tr": {
+      "es": "Mira al bebé. ¡Es tan lindo!"
+     },
+     "explain": {
+      "es": "Sujeto: he/she/it según el bebé."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He told ___ the truth. (to us)",
+     "options": [
+      "we",
+      "us",
+      "our"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Nos dijo la verdad."
+     },
+     "explain": {
+      "es": "Objeto: us."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Give ___ the money. (to her)",
+     "options": [
+      "she",
+      "her",
+      "hers"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Dale el dinero a ella."
+     },
+     "explain": {
+      "es": "Objeto: her."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where are my keys? I can't find ___.",
+     "options": [
+      "it",
+      "them",
+      "they"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Dónde están mis llaves? No las encuentro."
+     },
+     "explain": {
+      "es": "Plural: them."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I saw ___ yesterday at the station.",
+     "options": [
+      "him",
+      "he",
+      "his"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Lo vi ayer en la estación."
+     },
+     "explain": {
+      "es": "Después del verbo va el pronombre objeto: <b>him</b>. En inglés el objeto siempre se expresa."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She likes you, but you don't like ___ . (her)",
+     "answer": [
+      "her"
+     ],
+     "tr": {
+      "es": "Le gustas, pero a ti no te gusta ella."
+     },
+     "explain": {
+      "es": "Objeto: her."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gerund-inf",
+   "icon": "🔤",
+   "level": "B1",
+   "title": {
+    "es": "Gerundio o infinitivo"
+   },
+   "intro": {
+    "es": "<p>Tras <b>enjoy, finish, stop, avoid, mind, keep, suggest</b> y tras <b>preposiciones</b> va <b>-ing</b>: I enjoy <b>reading</b>; I'm good at <b>cooking</b>.</p><p>Tras <b>want, need, hope, decide, plan, learn, would like</b> va <b>to + infinitivo</b>: I want <b>to go</b>.</p><p><b>like/love/start</b>: ambos. Cambia el sentido: <b>stop to</b> (parar para) / <b>stop -ing</b> (dejar de).</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I enjoy ___ music.",
+     "options": [
+      "listen to",
+      "to listen to",
+      "listening to"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Disfruto escuchando música."
+     },
+     "explain": {
+      "es": "enjoy + -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She wants ___ a doctor.",
+     "options": [
+      "be",
+      "to be",
+      "being"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella quiere ser médica."
+     },
+     "explain": {
+      "es": "want + to."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He is good at ___ . (cook)",
+     "answer": [
+      "cooking"
+     ],
+     "tr": {
+      "es": "Es bueno cocinando."
+     },
+     "explain": {
+      "es": "Preposición + -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We decided ___ early.",
+     "options": [
+      "leave",
+      "to leave",
+      "leaving"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Decidimos irnos temprano."
+     },
+     "explain": {
+      "es": "decide + to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Please stop ___ !",
+     "options": [
+      "talk",
+      "to talk",
+      "talking"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "¡Deja de hablar, por favor!"
+     },
+     "explain": {
+      "es": "stop + -ing = dejar de."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I'm looking forward to ___ you.",
+     "options": [
+      "see",
+      "seeing",
+      "to see"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tengo ganas de verte."
+     },
+     "explain": {
+      "es": "to es preposición aquí: -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She hopes ___ the exam.",
+     "options": [
+      "pass",
+      "passing",
+      "to pass"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Ella espera aprobar el examen."
+     },
+     "explain": {
+      "es": "hope + to."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Would you like ___ some tea? (have)",
+     "answer": [
+      "to have"
+     ],
+     "tr": {
+      "es": "¿Quieres tomar té?"
+     },
+     "explain": {
+      "es": "would like + to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He avoids ___ meat.",
+     "options": [
+      "to eat",
+      "eating",
+      "eat"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Evita comer carne."
+     },
+     "explain": {
+      "es": "avoid + -ing."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I need ___ a new phone.",
+     "options": [
+      "buying",
+      "to buy",
+      "buy"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Necesito comprar un teléfono nuevo."
+     },
+     "explain": {
+      "es": "need + to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I stopped ___ a coffee on the way.",
+     "options": [
+      "to buy",
+      "buying",
+      "buy"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Paré para comprar un café."
+     },
+     "explain": {
+      "es": "stop to = parar para."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Don't forget ___ the door.",
+     "options": [
+      "locking",
+      "to lock",
+      "lock"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "No olvides cerrar la puerta."
+     },
+     "explain": {
+      "es": "forget + to (tarea pendiente)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "conditionals",
+   "icon": "🌦️",
+   "level": "B1",
+   "title": {
+    "es": "Condicionales 1 y 2"
+   },
+   "intro": {
+    "es": "<p><b>Primera</b> (posible): <b>If + presente, will + infinitivo</b>. If it rains, I <b>will stay</b> home.</p><p><b>Segunda</b> (irreal/improbable): <b>If + pasado, would + infinitivo</b>. If I <b>had</b> money, I <b>would travel</b>. Con be: <b>If I were</b> you…</p><p>No se usa <b>will/would</b> en la parte con <b>if</b>.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "If it rains, we ___ at home.",
+     "options": [
+      "stay",
+      "will stay",
+      "would stay"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Si llueve, nos quedaremos en casa."
+     },
+     "explain": {
+      "es": "Primera: will."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "If I ___ rich, I would travel.",
+     "options": [
+      "am",
+      "was",
+      "were"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Si fuera rico, viajaría."
+     },
+     "explain": {
+      "es": "Segunda: were."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "If you study, you ___ pass. (will)",
+     "answer": [
+      "will"
+     ],
+     "tr": {
+      "es": "Si estudias, aprobarás."
+     },
+     "explain": {
+      "es": "Primera: will + infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "If she ___ more, she would be healthier.",
+     "options": [
+      "exercises",
+      "exercised",
+      "will exercise"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Si hiciera más ejercicio, estaría más sana."
+     },
+     "explain": {
+      "es": "Segunda: pasado."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I would buy that house if I ___ enough money.",
+     "options": [
+      "have",
+      "had",
+      "will have"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Compraría esa casa si tuviera suficiente dinero."
+     },
+     "explain": {
+      "es": "Segunda: had."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "If I see him, I ___ him.",
+     "options": [
+      "tell",
+      "will tell",
+      "would tell"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Si lo veo, se lo diré."
+     },
+     "explain": {
+      "es": "Primera."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "If I were you, I ___ accept. (would)",
+     "answer": [
+      "would",
+      "'d"
+     ],
+     "tr": {
+      "es": "Si yo fuera tú, aceptaría."
+     },
+     "explain": {
+      "es": "Segunda: would."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "If I ___ go, I'll call.",
+     "options": [
+      "will",
+      "went",
+      "go"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "Si voy, llamaré."
+     },
+     "explain": {
+      "es": "No will en la cláusula de if."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What ___ you do if you won the lottery?",
+     "options": [
+      "will",
+      "would",
+      "do"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Qué harías si ganaras la lotería?"
+     },
+     "explain": {
+      "es": "Segunda: would."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "If they ___ late, we will start without them.",
+     "options": [
+      "are",
+      "will be",
+      "would be"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Si llegan tarde, empezaremos sin ellos."
+     },
+     "explain": {
+      "es": "Primera: presente en if."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Unless you hurry = ___ you hurry.",
+     "options": [
+      "if not",
+      "if",
+      "when"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "A menos que."
+     },
+     "explain": {
+      "es": "unless = if not."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "If I ___ you, I would call her. (be)",
+     "answer": [
+      "were"
+     ],
+     "tr": {
+      "es": "Si yo fuera tú, la llamaría."
+     },
+     "explain": {
+      "es": "Segunda: were."
+     }
+    }
+   ]
+  },
+  {
+   "id": "make-do",
+   "icon": "🛠️",
+   "level": "A2",
+   "title": {
+    "es": "make vs. do"
+   },
+   "intro": {
+    "es": "<p><b>do</b>: actividades y tareas: do homework, do the dishes, do business, do your best, do exercise.</p><p><b>make</b>: crear o producir: make a cake, make a mistake, make a decision, make money, make a phone call, make noise.</p><p>En español ambos son «hacer». Memoriza las colocaciones.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I need to ___ my homework.",
+     "options": [
+      "make",
+      "do",
+      "get"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Necesito hacer mi tarea."
+     },
+     "explain": {
+      "es": "do homework."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ a delicious cake.",
+     "options": [
+      "did",
+      "made",
+      "made it"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella hizo un pastel delicioso."
+     },
+     "explain": {
+      "es": "make a cake."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Don't ___ a mistake! (make)",
+     "answer": [
+      "make"
+     ],
+     "tr": {
+      "es": "¡No cometas un error!"
+     },
+     "explain": {
+      "es": "make a mistake."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Can you ___ me a favor?",
+     "options": [
+      "make",
+      "do",
+      "give"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Puedes hacerme un favor?"
+     },
+     "explain": {
+      "es": "do a favor."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He is ___ the dishes.",
+     "options": [
+      "making",
+      "doing",
+      "having"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Está lavando los platos."
+     },
+     "explain": {
+      "es": "do the dishes."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "We need to ___ a decision.",
+     "options": [
+      "do",
+      "make",
+      "take"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Tenemos que tomar una decisión."
+     },
+     "explain": {
+      "es": "make a decision."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ a lot of noise last night.",
+     "options": [
+      "did",
+      "made",
+      "had"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Hice mucho ruido anoche."
+     },
+     "explain": {
+      "es": "make noise."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Let's ___ some exercise. (do)",
+     "answer": [
+      "do"
+     ],
+     "tr": {
+      "es": "Hagamos algo de ejercicio."
+     },
+     "explain": {
+      "es": "do exercise."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ her best at the exam.",
+     "options": [
+      "made",
+      "did",
+      "took"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella hizo lo mejor en el examen."
+     },
+     "explain": {
+      "es": "do your best."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ a lot of money in business.",
+     "options": [
+      "did",
+      "makes",
+      "does"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Gana mucho dinero en los negocios."
+     },
+     "explain": {
+      "es": "make money."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I have to ___ a phone call.",
+     "options": [
+      "make",
+      "do",
+      "take"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Tengo que hacer una llamada."
+     },
+     "explain": {
+      "es": "make a call."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Can you ___ the bed?",
+     "options": [
+      "do",
+      "make",
+      "put"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Puedes hacer la cama?"
+     },
+     "explain": {
+      "es": "make the bed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "say-tell",
+   "icon": "🗣️",
+   "level": "A2",
+   "title": {
+    "es": "say vs. tell y otros verbos"
+   },
+   "intro": {
+    "es": "<p><b>say</b> + lo dicho (says \"hello\", say that…). <b>tell</b> + <b>persona</b> (tell me, tell him). Se dice <b>say something to him</b> / <b>tell him something</b>.</p><ul><li>He <b>said</b> he was tired. / He <b>told</b> me he was tired.</li><li>tell the truth, tell a lie, tell a story, tell the time.</li></ul><p><b>speak</b> un idioma; <b>talk</b> conversar.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "She ___ me she was happy.",
+     "options": [
+      "said",
+      "told",
+      "spoke"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Me dijo que estaba feliz."
+     },
+     "explain": {
+      "es": "tell + persona."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ \"good morning\".",
+     "options": [
+      "said",
+      "told",
+      "talked"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Dijo «buenos días»."
+     },
+     "explain": {
+      "es": "say + palabras."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "Can you ___ me the time? (tell)",
+     "answer": [
+      "tell"
+     ],
+     "tr": {
+      "es": "¿Puedes decirme la hora?"
+     },
+     "explain": {
+      "es": "tell the time."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She never ___ a lie.",
+     "options": [
+      "says",
+      "tells",
+      "speaks"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Ella nunca dice mentiras."
+     },
+     "explain": {
+      "es": "tell a lie."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Do you ___ French?",
+     "options": [
+      "speak",
+      "tell",
+      "say"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Hablas francés?"
+     },
+     "explain": {
+      "es": "speak + idioma."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Please ___ him to come.",
+     "options": [
+      "say",
+      "tell",
+      "speak"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Dile que venga."
+     },
+     "explain": {
+      "es": "tell + persona + to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ goodbye and left.",
+     "options": [
+      "told",
+      "said",
+      "spoke"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Dijo adiós y se fue."
+     },
+     "explain": {
+      "es": "say goodbye."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I ___ him the story yesterday. (tell)",
+     "answer": [
+      "told"
+     ],
+     "tr": {
+      "es": "Le conté la historia ayer."
+     },
+     "explain": {
+      "es": "Pasado: told."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They ___ about the project for hours.",
+     "options": [
+      "talked",
+      "said",
+      "told"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Hablaron del proyecto durante horas."
+     },
+     "explain": {
+      "es": "talk about."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ nothing to me.",
+     "options": [
+      "told",
+      "said",
+      "spoke"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "No me dijo nada."
+     },
+     "explain": {
+      "es": "say nothing to."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Could you ___ me where the station is?",
+     "options": [
+      "say",
+      "tell",
+      "speak"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Podría decirme dónde está la estación?"
+     },
+     "explain": {
+      "es": "tell me where."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ the truth.",
+     "options": [
+      "said",
+      "told",
+      "spoke"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Dijo la verdad."
+     },
+     "explain": {
+      "es": "tell the truth."
+     }
+    }
+   ]
+  },
+  {
+   "id": "false-friends",
+   "icon": "🎭",
+   "level": "B1",
+   "title": {
+    "es": "Falsos amigos (false friends)"
+   },
+   "intro": {
+    "es": "<p>Palabras que se parecen al español pero significan otra cosa:</p><ul><li><b>actually</b> = en realidad (no «actualmente» → <b>currently</b>)</li><li><b>embarrassed</b> = avergonzado (no «embarazada» → <b>pregnant</b>)</li><li><b>assist</b> = ayudar (<b>attend</b> = asistir a un evento)</li><li><b>sensible</b> = sensato (<b>sensitive</b> = sensible)</li><li><b>library</b> = biblioteca (<b>bookstore</b> = librería)</li><li><b>realize</b> = darse cuenta (<b>achieve</b> = realizar una meta)</li></ul>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I'm ___ . It's my first day. (avergonzado)",
+     "options": [
+      "embarrassed",
+      "pregnant",
+      "confused"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Estoy avergonzado."
+     },
+     "explain": {
+      "es": "embarrassed no es embarazada."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ , I don't like coffee. (en realidad)",
+     "options": [
+      "Currently",
+      "Actually",
+      "Actual"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "En realidad, no me gusta el café."
+     },
+     "explain": {
+      "es": "actually = in fact."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She is 7 months ___ . (embarazada)",
+     "answer": [
+      "pregnant"
+     ],
+     "tr": {
+      "es": "Ella está embarazada de 7 meses."
+     },
+     "explain": {
+      "es": "pregnant."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I want to ___ the meeting tomorrow.",
+     "options": [
+      "assist",
+      "attend",
+      "assist to"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Quiero asistir a la reunión mañana."
+     },
+     "explain": {
+      "es": "attend = asistir a."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He is very ___ . He cries at films.",
+     "options": [
+      "sensible",
+      "sensitive",
+      "sensibly"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Es muy sensible. Llora en las películas."
+     },
+     "explain": {
+      "es": "sensitive = sensible."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I need a book. Let's go to the ___ .",
+     "options": [
+      "library",
+      "bookstore",
+      "libre"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Necesito un libro. Vamos a la librería."
+     },
+     "explain": {
+      "es": "bookstore para comprar."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Take a ___ decision.",
+     "options": [
+      "sensible",
+      "sensitive",
+      "sensual"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Toma una decisión sensata."
+     },
+     "explain": {
+      "es": "sensible = razonable."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "She ___ that she had lost her keys. (darse cuenta)",
+     "answer": [
+      "realized",
+      "realised"
+     ],
+     "tr": {
+      "es": "Se dio cuenta de que había perdido las llaves."
+     },
+     "explain": {
+      "es": "realize = darse cuenta."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He wants to ___ his dream.",
+     "options": [
+      "realize",
+      "achieve",
+      "assist"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Quiere realizar su sueño."
+     },
+     "explain": {
+      "es": "achieve = lograr."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I'm ___ living in Quito. (actualmente)",
+     "options": [
+      "actually",
+      "currently",
+      "sensibly"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Actualmente vivo en Quito."
+     },
+     "explain": {
+      "es": "currently."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Sorry, I don't have any ___ . (cambio/monedas)",
+     "options": [
+      "change",
+      "changes",
+      "exchange"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Lo siento, no tengo cambio."
+     },
+     "explain": {
+      "es": "change = monedas/cambio."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "\"Parents\" refers to your ___ .",
+     "options": [
+      "relatives",
+      "father and mother",
+      "cousins"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Padres."
+     },
+     "explain": {
+      "es": "Parents = padre y madre; relatives = parientes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "icon": "❔",
+   "level": "A1",
+   "title": {
+    "es": "Palabras interrogativas y orden"
+   },
+   "intro": {
+    "es": "<p><b>Palabra interrogativa + auxiliar + sujeto + verbo</b>. <b>What</b> do you want? <b>Where</b> does he live? <b>When</b> did she arrive? <b>Why</b>… <b>Who</b>… <b>How</b>…</p><p>No se invierte el verbo como en español: no «Where lives he?». Con <b>be</b>: <b>Where is</b> he?</p><p>La preposición suele ir al final: <b>Who</b> are you talking <b>to</b>?</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ do you live?",
+     "options": [
+      "Where",
+      "Who",
+      "Why"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Dónde vives?"
+     },
+     "explain": {
+      "es": "where = lugar."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ is your teacher? (name)",
+     "options": [
+      "Who",
+      "When",
+      "How"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Quién es tu profesor?"
+     },
+     "explain": {
+      "es": "who = persona."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ old are you?",
+     "answer": [
+      "how"
+     ],
+     "tr": {
+      "es": "¿Cuántos años tienes?"
+     },
+     "explain": {
+      "es": "how old."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where ___ he live?",
+     "options": [
+      "lives",
+      "does",
+      "is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Dónde vive?"
+     },
+     "explain": {
+      "es": "wh + aux + sujeto + infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ did you leave? Because I was tired.",
+     "options": [
+      "Why",
+      "When",
+      "How"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Por qué te fuiste?"
+     },
+     "explain": {
+      "es": "why = razón."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ is the bank? Next to the park.",
+     "options": [
+      "Where",
+      "What",
+      "Who"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Dónde está el banco?"
+     },
+     "explain": {
+      "es": "where."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "___ time is it?",
+     "answer": [
+      "what"
+     ],
+     "tr": {
+      "es": "¿Qué hora es?"
+     },
+     "explain": {
+      "es": "what time."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ are you talking to?",
+     "options": [
+      "Who",
+      "Whom",
+      "Both are possible"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "¿Con quién hablas?"
+     },
+     "explain": {
+      "es": "who/whom; la preposición al final."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ many people came?",
+     "options": [
+      "How",
+      "What",
+      "Which"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Cuánta gente vino?"
+     },
+     "explain": {
+      "es": "how many."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ do you go to the gym? Twice a week.",
+     "options": [
+      "How often",
+      "How long",
+      "How much"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Con qué frecuencia vas al gimnasio?"
+     },
+     "explain": {
+      "es": "how often."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "___ does he want?",
+     "options": [
+      "What",
+      "Who",
+      "Where"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Qué quiere él?"
+     },
+     "explain": {
+      "es": "what."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What ___ this word mean?",
+     "options": [
+      "means",
+      "does",
+      "is"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Qué significa esta palabra?"
+     },
+     "explain": {
+      "es": "wh + do + sujeto + verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frequency",
+   "icon": "⏱️",
+   "level": "A2",
+   "title": {
+    "es": "Adverbios de frecuencia: posición"
+   },
+   "intro": {
+    "es": "<p><b>always, usually, often, sometimes, rarely, never</b> van <b>antes</b> del verbo principal y <b>después</b> de <b>be</b>/auxiliar.</p><ul><li>I <b>always</b> drink coffee.</li><li>She <b>is never</b> late.</li><li>He <b>doesn't usually</b> eat meat.</li></ul><p><b>Sometimes</b> puede ir también al principio o al final. <b>never</b> ya es negativo: no «don't never».</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "I ___ coffee in the morning.",
+     "options": [
+      "drink always",
+      "always drink",
+      "drink always,"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Siempre bebo café por la mañana."
+     },
+     "explain": {
+      "es": "Antes del verbo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She ___ late.",
+     "options": [
+      "is never",
+      "never is",
+      "is not never"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Ella nunca llega tarde."
+     },
+     "explain": {
+      "es": "Después de be."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "He ___ eats meat. (never)",
+     "answer": [
+      "never"
+     ],
+     "tr": {
+      "es": "Él nunca come carne."
+     },
+     "explain": {
+      "es": "Antes del verbo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where is \"often\"? We ___ go to the cinema.",
+     "options": [
+      "often",
+      "often,",
+      "go often"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Vamos a menudo al cine."
+     },
+     "explain": {
+      "es": "Antes del verbo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "They are ___ happy.",
+     "options": [
+      "always",
+      "always,",
+      "always are"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Siempre están felices."
+     },
+     "explain": {
+      "es": "Tras be."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ don't like the cold.",
+     "options": [
+      "don't never",
+      "never",
+      "not never"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Nunca me gusta el frío."
+     },
+     "explain": {
+      "es": "Never ya niega."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "I have ___ been to Paris. (never)",
+     "answer": [
+      "never"
+     ],
+     "tr": {
+      "es": "Nunca he estado en París."
+     },
+     "explain": {
+      "es": "Entre have y participio."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "I ___ walk to work.",
+     "options": [
+      "sometimes",
+      "am sometimes",
+      "sometimes do"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "A veces voy caminando al trabajo."
+     },
+     "explain": {
+      "es": "Los adverbios de frecuencia van <b>antes del verbo principal</b>: I sometimes walk."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He ___ the gym on weekends.",
+     "options": [
+      "usually goes to",
+      "goes usually to",
+      "goes to usually"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Normalmente va al gimnasio los fines de semana."
+     },
+     "explain": {
+      "es": "Antes del verbo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Does he ___ come late?",
+     "options": [
+      "often",
+      "usually",
+      "Both"
+     ],
+     "answer": 2,
+     "tr": {
+      "es": "¿Suele venir tarde?"
+     },
+     "explain": {
+      "es": "Tras do/does, antes del infinitivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "How often ___ you travel?",
+     "options": [
+      "do",
+      "are",
+      "does"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "¿Con qué frecuencia viajas?"
+     },
+     "explain": {
+      "es": "do you."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "She is ___ at home on Sundays.",
+     "options": [
+      "usually",
+      "usualy",
+      "usuallys"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "Normalmente está en casa los domingos."
+     },
+     "explain": {
+      "es": "usually."
+     }
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "icon": "🧱",
+   "level": "B1",
+   "title": {
+    "es": "Voz pasiva básica"
+   },
+   "intro": {
+    "es": "<p><b>be + participio</b>. Se usa cuando el agente no importa o es desconocido. El tiempo lo marca <b>be</b>.</p><ul><li>English <b>is spoken</b> here. (presente)</li><li>The book <b>was written</b> in 1990. (pasado)</li><li>The cake <b>will be made</b> tomorrow.</li></ul><p>Se usa mucho más que la pasiva refleja española («Se habla inglés»). El agente va con <b>by</b>: written <b>by</b> Cervantes.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "English ___ here.",
+     "options": [
+      "speaks",
+      "is spoken",
+      "is speaking"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Aquí se habla inglés."
+     },
+     "explain": {
+      "es": "Pasiva presente: is spoken."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "This house ___ in 1920.",
+     "options": [
+      "built",
+      "was built",
+      "is built"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Esta casa fue construida en 1920."
+     },
+     "explain": {
+      "es": "Pasado: was built."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "The cake ___ made yesterday. (was)",
+     "answer": [
+      "was"
+     ],
+     "tr": {
+      "es": "El pastel se hizo ayer."
+     },
+     "explain": {
+      "es": "Pasado: was."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Don Quixote was written ___ Cervantes.",
+     "options": [
+      "from",
+      "by",
+      "of"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Don Quijote fue escrito por Cervantes."
+     },
+     "explain": {
+      "es": "Agente: by."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Many cars ___ in this factory.",
+     "options": [
+      "is made",
+      "are made",
+      "make"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Se fabrican muchos coches en esta fábrica."
+     },
+     "explain": {
+      "es": "Plural: are made."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The windows ___ every week.",
+     "options": [
+      "clean",
+      "are cleaned",
+      "cleaned"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Las ventanas se limpian cada semana."
+     },
+     "explain": {
+      "es": "Presente pasivo."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "The letter ___ sent tomorrow. (will be)",
+     "answer": [
+      "will be"
+     ],
+     "tr": {
+      "es": "La carta se enviará mañana."
+     },
+     "explain": {
+      "es": "will be + participio."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "My bike ___ yesterday. (They stole it)",
+     "options": [
+      "stole",
+      "was stolen",
+      "is stolen"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Me robaron la bici."
+     },
+     "explain": {
+      "es": "Pasado: was stolen."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The room ___ every day.",
+     "options": [
+      "is cleaning",
+      "is cleaned",
+      "cleans"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "La habitación se limpia a diario."
+     },
+     "explain": {
+      "es": "Pasiva."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The book was ___ by him. (write)",
+     "options": [
+      "wrote",
+      "written",
+      "writed"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Participio de write."
+     },
+     "explain": {
+      "es": "Irregular: written."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Where ___ this film made?",
+     "options": [
+      "is",
+      "was",
+      "did"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿Dónde se hizo esta película?"
+     },
+     "explain": {
+      "es": "Pasado pasivo."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Se venden coches → Cars ___ .",
+     "options": [
+      "sell",
+      "are sold",
+      "sold"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Se venden coches."
+     },
+     "explain": {
+      "es": "Pasiva con be."
+     }
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "icon": "🔗",
+   "level": "B1",
+   "title": {
+    "es": "Oraciones de relativo: who, which, that"
+   },
+   "intro": {
+    "es": "<p><b>who</b> (personas), <b>which</b> (cosas), <b>that</b> (ambos, en definitorias). <b>whose</b> = cuyo. <b>where</b> = donde.</p><ul><li>The man <b>who</b> lives next door is a doctor.</li><li>The book <b>which/that</b> I bought is great.</li><li>The city <b>where</b> I was born is small.</li></ul><p>Con el objeto se puede omitir: The book (<b>that</b>) I bought.</p>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "The woman ___ called you is my boss.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "La mujer que te llamó es mi jefa."
+     },
+     "explain": {
+      "es": "Personas: who."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "This is the car ___ I want to buy.",
+     "options": [
+      "who",
+      "which",
+      "whose"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Este es el coche que quiero comprar."
+     },
+     "explain": {
+      "es": "Cosas: which."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "The city ___ I grew up is small.",
+     "answer": [
+      "where"
+     ],
+     "tr": {
+      "es": "La ciudad donde crecí es pequeña."
+     },
+     "explain": {
+      "es": "Lugar: where."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "That is the girl ___ father is a doctor.",
+     "options": [
+      "who",
+      "whose",
+      "which"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Esa es la chica cuyo padre es médico."
+     },
+     "explain": {
+      "es": "Posesión: whose."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The film ___ we saw was great.",
+     "options": [
+      "that",
+      "who",
+      "where"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "La película que vimos fue genial."
+     },
+     "explain": {
+      "es": "that válido para cosas."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The book ___ I read was great. (pronoun can be omitted)",
+     "options": [
+      "who",
+      "that",
+      "where"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "¿En cuál se puede omitir?"
+     },
+     "explain": {
+      "es": "Solo cuando funciona como objeto."
+     }
+    },
+    {
+     "type": "gap",
+     "q": "People ___ smoke should stop. (who)",
+     "answer": [
+      "who"
+     ],
+     "tr": {
+      "es": "La gente que fuma debería dejarlo."
+     },
+     "explain": {
+      "es": "Personas: who."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "He gave me a book ___ was very old.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "Me dio un libro que era muy viejo."
+     },
+     "explain": {
+      "es": "Cosa: which."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The place ___ we met was a café.",
+     "options": [
+      "where",
+      "who",
+      "whose"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "El lugar donde nos conocimos era un café."
+     },
+     "explain": {
+      "es": "where."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The student ___ passed the exam is happy.",
+     "options": [
+      "who",
+      "whom",
+      "which"
+     ],
+     "answer": 0,
+     "tr": {
+      "es": "El estudiante que aprobó está contento."
+     },
+     "explain": {
+      "es": "who."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The dress ___ she wore was red.",
+     "options": [
+      "who",
+      "that",
+      "where"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "El vestido que llevaba era rojo."
+     },
+     "explain": {
+      "es": "that."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The man ___ car was stolen called the police.",
+     "options": [
+      "who",
+      "whose",
+      "which"
+     ],
+     "answer": 1,
+     "tr": {
+      "es": "El hombre cuyo coche fue robado llamó a la policía."
+     },
+     "explain": {
+      "es": "whose."
+     }
+    }
+   ]
+  }
+ ]
+}

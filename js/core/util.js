@@ -95,7 +95,8 @@
       el.appendChild(b);
     });
   }
-  const BASE_SETS = ['all', 'irregular', 'regular', 'reflexive', 'favorites'].map((v) => [v, t('set.' + v)]);
+  // Englisch hat keine reflexiven Verben → kein Filter „Reflexive“
+  const BASE_SETS = ['all', 'irregular', 'regular', 'reflexive', 'favorites'].filter((v) => v !== 'reflexive' || window.COURSE.id !== 'en').map((v) => [v, t('set.' + v)]);
 
   Object.assign(K, {
     $, esc, t, TENSE, isImp, GROUP, stripAccents, meaning, MIN, DAY,

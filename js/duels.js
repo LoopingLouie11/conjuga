@@ -8,7 +8,7 @@
   'use strict';
   const A = window.App, COURSE = window.COURSE, Sync = window.Sync, I18N = window.I18N, Conj = window.Conj;
   const { esc, $ } = A;
-  const STR = {
+  const STR = I18N.dict({
     en: {
       title: 'Duels', challenge: 'Challenge to a duel', challenged: '{name} challenged you', play: 'Play',
       you: 'You', vs: 'vs {name}', waiting: 'waiting for {name}', waitingYou: 'your turn', won: 'Won', lost: 'Lost', draw: 'Draw',
@@ -21,9 +21,21 @@
       sent: 'Duel sent to {name}. You will see the result here once {name} has played.', seen: 'Dismiss',
       hint: '⚔️ challenges a friend to a 10-question duel.', secs: 's',
     },
-  };
+    es: {
+      title: 'Duelos', challenge: 'Retar a un duelo', challenged: '{name} te ha retado', play: 'Jugar',
+      you: 'Tú', vs: 'contra {name}', waiting: 'esperando a {name}', waitingYou: 'te toca', won: 'Ganado', lost: 'Perdido', draw: 'Empate',
+      winsLine: '🏆 Gana {name}', youWin: '🏆 ¡Has ganado!', youLose: 'Esta vez gana {name}.', itsDraw: '¡Es un empate!',
+      question: 'Pregunta {n}/{total}', check: 'Comprobar', next: 'Siguiente', finish: 'Resultado', close: 'Cerrar', quit: 'Salir',
+      correct: 'Correcto', accent: 'Correcto (ojo con el acento): {x}', wrong: 'Respuesta correcta: {x}', answerPh: 'Escribe la forma',
+      yourScore: 'Tu resultado', score: '{n}/{total} correctas', saving: 'Guardando …', retry: 'Enviar de nuevo', failed: 'No se pudo enviar: {msg}',
+      otherCourse: 'Este duelo es del curso {course}.', switchCourse: 'Cambiar a {course}', creating: 'Creando duelo …',
+      noQuestions: 'No hay suficientes verbos o palabras para un duelo.', recent: 'Duelos recientes', none: 'Aún no hay duelos – toca ⚔️ en la clasificación.',
+      sent: 'Duelo enviado a {name}. Verás el resultado aquí cuando {name} haya jugado.', seen: 'Descartar',
+      hint: '⚔️ reta a un amigo a un duelo de 10 preguntas.', secs: 's',
+    },
+  });
   const tt = (k, v) => {
-    let s = STR.en[k] || k;
+    let s = STR[k] || k;
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };

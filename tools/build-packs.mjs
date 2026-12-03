@@ -1,6 +1,7 @@
 // Baut die Zusatz-Vokabelpakete: data/packs/<kurs>/<paket>.json → js/packs/<kurs>/<paket>.json + index.json
 // Output has English fields only (en/exEn/noteEn); German fields (de/exDe/noteDe) in the es sources are ignored (archived in archive/german-ui).
 // Pakete werden erst geladen, wenn ein Nutzer sie hinzufügt. IDs: pk.<paket>.<slug> (nie ändern – Lernstand hängt daran).
+// Kurs en (Englisch für Spanischsprachige): Zielphrase in "w", spanische Bedeutung in "en", spanische Notiz in "note"; Paketnamen siehe NAMES_ES.
 // Aufruf: node tools/build-packs.mjs
 import fs from 'fs';
 import path from 'path';
@@ -10,6 +11,9 @@ const POS = ['noun', 'verb', 'adj', 'adv', 'prep', 'conj', 'pron', 'num', 'phras
 const LVL = ['A1', 'A2', 'B1', 'B2'];
 const slug = (s) => s.toLowerCase().replace(/^(el\/la|los\/las|el|la|los|las|o|a|os|as|le|les|l'|il|lo|i|gli)\s+/, '').replace(/^l'/, '')
   .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+
+// Paketnamen für den Kurs en (Spanisch); die anderen Kurse nutzen den englischen Namen aus packs.json
+const NAMES_ES = { travel: 'Viajes y aeropuerto', work: 'Trabajo y oficina', kitchen: 'Cocina', health: 'Salud y médico', tech: 'Tecnología e internet', feelings: 'Sentimientos y relaciones', nature: 'Naturaleza y medio ambiente', sport: 'Deporte y fitness', idioms: 'Modismos y refranes', travelphrases: 'Frases para viajar', restaurant: 'En el restaurante', shopping: 'De compras', smalltalk: 'Conversación informal', emergency: 'Emergencias', household: 'Vida cotidiana y hogar', slang: 'Lenguaje coloquial' };
 
 // vorhandener Grundwortschatz je Kurs (Duplikate vermeiden)
 function baseWords(course) {
@@ -21,7 +25,7 @@ function baseWords(course) {
   return set;
 }
 
-for (const course of ['es', 'pt', 'fr', 'it']) {
+for (const course of ['es', 'pt', 'fr', 'it', 'en']) {
   const src = `data/packs/${course}`;
   if (!fs.existsSync(src)) continue;
   const base = baseWords(course), index = [], problems = [];
@@ -37,7 +41,7 @@ for (const course of ['es', 'pt', 'fr', 'it']) {
       const miss = need.filter((k) => !w[k]);
       if (miss.length) { problems.push(`${p.id}: ${w.w || '?'} – fehlt ${miss.join(', ')}`); continue; }
       if (!POS.includes(w.pos) || !LVL.includes(w.lvl)) { problems.push(`${p.id}: ${w.w} – pos/lvl ungültig`); continue; }
-      if (w.pos === 'noun' && !w.g) problems.push(`${p.id}: ${w.w} – Nomen ohne Genus`);
+      if (w.pos === 'noun' && !w.g && course !== 'en') problems.push(`${p.id}: ${w.w} – Nomen ohne Genus`);
       if (base.has(w.w.toLowerCase() + '|' + w.pos)) { problems.push(`${p.id}: ${w.w} – schon im Grundwortschatz, übersprungen`); continue; }
       let id = `pk.${p.id}.${slug(w.w)}`, n = 2;
       while (ids.has(id)) id = `pk.${p.id}.${slug(w.w)}${n++}`;
@@ -51,7 +55,7 @@ for (const course of ['es', 'pt', 'fr', 'it']) {
       out.push(e);
     }
     fs.writeFileSync(`js/packs/${course}/${p.id}.json`, JSON.stringify(out));
-    index.push({ ...p, count: out.length });
+    index.push({ ...p, ...(course === 'en' ? { en: NAMES_ES[p.id] || p.en } : {}), count: out.length });
   }
   fs.writeFileSync(`js/packs/${course}/index.json`, JSON.stringify({ packs: index }));
   console.log(`${course}: ${index.map((p) => `${p.id} ${p.count}`).join(' · ')}`);

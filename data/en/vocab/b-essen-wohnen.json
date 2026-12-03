@@ -1,0 +1,3335 @@
+[
+ {
+  "id": "comida.noun",
+  "w": "the food",
+  "en": "la comida",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The food in Spain is very varied.",
+  "exEn": "La comida en España es muy variada."
+ },
+ {
+  "id": "agua.noun2",
+  "w": "the water",
+  "en": "el agua",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Could you bring me a glass of water, please?",
+  "exEn": "¿Me trae un vaso de agua, por favor?"
+ },
+ {
+  "id": "pan.noun",
+  "w": "the bread",
+  "en": "el pan",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I buy bread every day.",
+  "exEn": "Compro pan todos los días.",
+  "note": "Incontable: «a slice of bread»."
+ },
+ {
+  "id": "leche.noun",
+  "w": "the milk",
+  "en": "la leche",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Do you take your coffee with milk?",
+  "exEn": "¿Tomas el café con leche?"
+ },
+ {
+  "id": "cafe.noun",
+  "w": "the coffee",
+  "en": "el café",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "In the morning I have a coffee.",
+  "exEn": "Por la mañana tomo un café."
+ },
+ {
+  "id": "te.noun",
+  "w": "the tea",
+  "en": "el té",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Would you like a green tea?",
+  "exEn": "¿Quieres un té verde?"
+ },
+ {
+  "id": "vino.noun",
+  "w": "the wine",
+  "en": "el vino",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "This bottle of wine is from La Rioja.",
+  "exEn": "Esta botella de vino es de La Rioja."
+ },
+ {
+  "id": "cerveza.noun",
+  "w": "the beer",
+  "en": "la cerveza",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "It's hot, shall we have a beer?",
+  "exEn": "Hace calor, ¿tomamos una cerveza?"
+ },
+ {
+  "id": "zumo.noun",
+  "w": "the juice",
+  "en": "el zumo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I'd like an orange juice.",
+  "exEn": "Quiero un zumo de naranja."
+ },
+ {
+  "id": "fruta.noun",
+  "w": "the fruit",
+  "en": "la fruta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I eat a lot of fruit.",
+  "exEn": "Como mucha fruta."
+ },
+ {
+  "id": "verdura.noun",
+  "w": "the vegetable",
+  "en": "la verdura",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Vegetables are very healthy.",
+  "exEn": "La verdura es muy sana."
+ },
+ {
+  "id": "carne.noun",
+  "w": "the meat",
+  "en": "la carne",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I don't eat meat.",
+  "exEn": "No como carne."
+ },
+ {
+  "id": "pescado.noun",
+  "w": "the fish (food)",
+  "en": "el pescado",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "We're having fish for dinner today.",
+  "exEn": "Hoy hay pescado para cenar."
+ },
+ {
+  "id": "pollo.noun",
+  "w": "the chicken",
+  "en": "el pollo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The chicken with potatoes is really good.",
+  "exEn": "El pollo con patatas está muy rico."
+ },
+ {
+  "id": "huevo.noun",
+  "w": "the egg",
+  "en": "el huevo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I have two fried eggs for breakfast.",
+  "exEn": "Desayuno dos huevos fritos."
+ },
+ {
+  "id": "queso.noun",
+  "w": "the cheese",
+  "en": "el queso",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I love Manchego cheese.",
+  "exEn": "Me encanta el queso manchego."
+ },
+ {
+  "id": "jamon.noun",
+  "w": "the ham",
+  "en": "el jamón",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "A ham sandwich, please.",
+  "exEn": "Un bocadillo de jamón, por favor."
+ },
+ {
+  "id": "arroz.noun",
+  "w": "the rice",
+  "en": "el arroz",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Paella is made with rice.",
+  "exEn": "La paella se hace con arroz."
+ },
+ {
+  "id": "pasta.noun",
+  "w": "the pasta",
+  "en": "la pasta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The kids want pasta.",
+  "exEn": "Los niños quieren pasta."
+ },
+ {
+  "id": "patata.noun",
+  "w": "the potato",
+  "en": "la patata",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I need a kilo of potatoes.",
+  "exEn": "Necesito un kilo de patatas."
+ },
+ {
+  "id": "manzana.noun",
+  "w": "the apple",
+  "en": "la manzana",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I eat an apple every day.",
+  "exEn": "Me como una manzana cada día."
+ },
+ {
+  "id": "naranja.noun",
+  "w": "the orange",
+  "en": "la naranja",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "These oranges are from Valencia.",
+  "exEn": "Estas naranjas son de Valencia."
+ },
+ {
+  "id": "platano.noun",
+  "w": "the banana",
+  "en": "el plátano",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The banana is my favorite fruit.",
+  "exEn": "El plátano es mi fruta favorita."
+ },
+ {
+  "id": "tomate.noun",
+  "w": "the tomato",
+  "en": "el tomate",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The salad has tomato in it.",
+  "exEn": "La ensalada lleva tomate."
+ },
+ {
+  "id": "ensalada.noun",
+  "w": "the salad",
+  "en": "la ensalada",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I'd like a mixed salad.",
+  "exEn": "Quiero una ensalada mixta."
+ },
+ {
+  "id": "sopa.noun",
+  "w": "the soup",
+  "en": "la sopa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The soup is very hot.",
+  "exEn": "La sopa está muy caliente."
+ },
+ {
+  "id": "desayuno.noun",
+  "w": "the breakfast",
+  "en": "el desayuno",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Breakfast is at eight.",
+  "exEn": "El desayuno es a las ocho."
+ },
+ {
+  "id": "almuerzo.noun",
+  "w": "the lunch",
+  "en": "el almuerzo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Lunch is at two.",
+  "exEn": "El almuerzo es a las dos."
+ },
+ {
+  "id": "cena.noun",
+  "w": "the dinner",
+  "en": "la cena",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Dinner is ready.",
+  "exEn": "La cena está lista."
+ },
+ {
+  "id": "merienda.noun",
+  "w": "the afternoon snack",
+  "en": "la merienda",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The kids have their afternoon snack at six.",
+  "exEn": "Los niños toman la merienda a las seis."
+ },
+ {
+  "id": "restaurante.noun2",
+  "w": "the restaurant",
+  "en": "el restaurante",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Let's go to an Italian restaurant.",
+  "exEn": "Vamos a un restaurante italiano."
+ },
+ {
+  "id": "bar.noun2",
+  "w": "the bar",
+  "en": "el bar",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "See you at the bar on the corner.",
+  "exEn": "Nos vemos en el bar de la esquina."
+ },
+ {
+  "id": "cafeteria.noun2",
+  "w": "the café",
+  "en": "la cafetería",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "We have breakfast at the café.",
+  "exEn": "Desayunamos en la cafetería."
+ },
+ {
+  "id": "camarero.noun",
+  "w": "the waiter",
+  "en": "el camarero",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The waiter brings us the menu.",
+  "exEn": "El camarero nos trae la carta."
+ },
+ {
+  "id": "cocinero.noun",
+  "w": "the cook",
+  "en": "el cocinero",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The cook is making the paella.",
+  "exEn": "El cocinero prepara la paella."
+ },
+ {
+  "id": "menu.noun",
+  "w": "the menu",
+  "en": "el menú",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Do you have a vegetarian menu?",
+  "exEn": "¿Tienen un menú vegetariano?"
+ },
+ {
+  "id": "menu-del-dia.noun",
+  "w": "the set menu of the day",
+  "en": "el menú del día",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The set menu includes a drink and dessert.",
+  "exEn": "El menú del día incluye bebida y postre."
+ },
+ {
+  "id": "plato.noun",
+  "w": "the dish",
+  "en": "el plato",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "This dish is typical of Andalusia.",
+  "exEn": "Este plato es típico de Andalucía."
+ },
+ {
+  "id": "postre.noun",
+  "w": "the dessert",
+  "en": "el postre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "For dessert, I'll have a flan.",
+  "exEn": "De postre, tomo un flan."
+ },
+ {
+  "id": "bebida.noun",
+  "w": "the drink",
+  "en": "la bebida",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "What would you like to drink?",
+  "exEn": "¿Qué bebida quieres?"
+ },
+ {
+  "id": "refresco.noun",
+  "w": "the soda",
+  "en": "el refresco",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Would you like a soda or a juice?",
+  "exEn": "¿Quieres un refresco o un zumo?"
+ },
+ {
+  "id": "cafe-con-leche.noun",
+  "w": "the coffee with milk",
+  "en": "el café con leche",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "A coffee with milk and a piece of toast, please.",
+  "exEn": "Un café con leche y una tostada, por favor."
+ },
+ {
+  "id": "cafe-solo.noun",
+  "w": "the espresso",
+  "en": "el café solo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "After lunch I have an espresso.",
+  "exEn": "Después de comer tomo un café solo."
+ },
+ {
+  "id": "vino-tinto.noun",
+  "w": "the red wine",
+  "en": "el vino tinto",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "With meat, red wine is better.",
+  "exEn": "Con la carne, mejor un vino tinto."
+ },
+ {
+  "id": "hielo.noun2",
+  "w": "the ice",
+  "en": "el hielo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "A soda with ice, please.",
+  "exEn": "Un refresco con hielo, por favor."
+ },
+ {
+  "id": "copa.noun",
+  "w": "the wine glass",
+  "en": "la copa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "She raised her wine glass.",
+  "exEn": "Levantó su copa de vino."
+ },
+ {
+  "id": "azucar.noun",
+  "w": "the sugar",
+  "en": "el azúcar",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Do you take sugar in your coffee?",
+  "exEn": "¿Tomas el café con azúcar?"
+ },
+ {
+  "id": "sal.noun",
+  "w": "the salt",
+  "en": "la sal",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Can you pass me the salt?",
+  "exEn": "¿Me pasas la sal?"
+ },
+ {
+  "id": "pimienta.noun",
+  "w": "the pepper",
+  "en": "la pimienta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The soup needs a little pepper.",
+  "exEn": "A la sopa le falta un poco de pimienta."
+ },
+ {
+  "id": "aceite.noun",
+  "w": "the oil",
+  "en": "el aceite",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "In Spain, people cook with olive oil.",
+  "exEn": "En España se cocina con aceite de oliva."
+ },
+ {
+  "id": "vinagre.noun",
+  "w": "the vinegar",
+  "en": "el vinagre",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Is there any vinegar for the salad?",
+  "exEn": "¿Hay vinagre para la ensalada?"
+ },
+ {
+  "id": "mantequilla.noun",
+  "w": "the butter",
+  "en": "la mantequilla",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I have bread and butter.",
+  "exEn": "Tomo pan con mantequilla."
+ },
+ {
+  "id": "salsa.noun",
+  "w": "the sauce",
+  "en": "la salsa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The sauce is a little spicy.",
+  "exEn": "La salsa está un poco picante."
+ },
+ {
+  "id": "bocadillo.noun",
+  "w": "the sandwich",
+  "en": "el bocadillo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I'm making myself a cheese sandwich.",
+  "exEn": "Me hago un bocadillo de queso."
+ },
+ {
+  "id": "tapa.noun",
+  "w": "the tapa",
+  "en": "la tapa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "They give you a tapa with your beer.",
+  "exEn": "Con la cerveza te ponen una tapa."
+ },
+ {
+  "id": "racion.noun",
+  "w": "the portion",
+  "en": "la ración",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "A portion of fried squid, please.",
+  "exEn": "Una ración de calamares, por favor."
+ },
+ {
+  "id": "aperitivo.noun",
+  "w": "the aperitif",
+  "en": "el aperitivo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "We have an aperitif before lunch.",
+  "exEn": "Tomamos el aperitivo antes de comer."
+ },
+ {
+  "id": "tortilla.noun",
+  "w": "the omelet",
+  "en": "la tortilla",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Spanish potato omelet is a typical dish.",
+  "exEn": "La tortilla de patatas es un plato típico."
+ },
+ {
+  "id": "patatas-fritas.noun",
+  "w": "the French fries",
+  "en": "las patatas fritas",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "A hamburger with fries, please.",
+  "exEn": "Una hamburguesa con patatas fritas, por favor."
+ },
+ {
+  "id": "hamburguesa.noun",
+  "w": "the hamburger",
+  "en": "la hamburguesa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I'd like a hamburger without onion.",
+  "exEn": "Quiero una hamburguesa sin cebolla."
+ },
+ {
+  "id": "pizza.noun",
+  "w": "the pizza",
+  "en": "la pizza",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "We order a pizza for dinner.",
+  "exEn": "Pedimos una pizza para cenar."
+ },
+ {
+  "id": "helado.noun",
+  "w": "the ice cream",
+  "en": "el helado",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The kids want a chocolate ice cream.",
+  "exEn": "Los niños quieren un helado de chocolate."
+ },
+ {
+  "id": "chocolate.noun",
+  "w": "the chocolate",
+  "en": "el chocolate",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I love dark chocolate.",
+  "exEn": "Me encanta el chocolate negro."
+ },
+ {
+  "id": "tarta.noun",
+  "w": "the cake",
+  "en": "la tarta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "We've bought a birthday cake.",
+  "exEn": "Hemos comprado una tarta de cumpleaños."
+ },
+ {
+  "id": "pastel.noun",
+  "w": "the pastry",
+  "en": "el pastel",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "This apple pie is delicious.",
+  "exEn": "Este pastel de manzana está buenísimo."
+ },
+ {
+  "id": "bizcocho.noun",
+  "w": "the sponge cake",
+  "en": "el bizcocho",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Essen & Trinken",
+  "ex": "My mother makes a lemon sponge cake.",
+  "exEn": "Mi madre hace un bizcocho de limón."
+ },
+ {
+  "id": "galleta.noun",
+  "w": "the cookie",
+  "en": "la galleta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The kids are eating cookies.",
+  "exEn": "Los niños comen galletas."
+ },
+ {
+  "id": "caramelo.noun",
+  "w": "the candy",
+  "en": "el caramelo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The boy wants a piece of candy.",
+  "exEn": "El niño quiere un caramelo."
+ },
+ {
+  "id": "yogur.noun",
+  "w": "the yogurt",
+  "en": "el yogur",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I have yogurt with fruit for breakfast.",
+  "exEn": "Desayuno un yogur con fruta."
+ },
+ {
+  "id": "cereales.noun",
+  "w": "the cereal",
+  "en": "los cereales",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "My son has cereal with milk for breakfast.",
+  "exEn": "Mi hijo desayuna cereales con leche."
+ },
+ {
+  "id": "tostada.noun",
+  "w": "the toast",
+  "en": "la tostada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I have toast with tomato for breakfast.",
+  "exEn": "Desayuno una tostada con tomate."
+ },
+ {
+  "id": "mermelada.noun",
+  "w": "the jam",
+  "en": "la mermelada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I like toast with jam.",
+  "exEn": "Me gustan las tostadas con mermelada."
+ },
+ {
+  "id": "miel.noun",
+  "w": "the honey",
+  "en": "la miel",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I take my tea with honey.",
+  "exEn": "Tomo el té con miel."
+ },
+ {
+  "id": "nata.noun",
+  "w": "the cream",
+  "en": "la nata",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Strawberries and cream are delicious.",
+  "exEn": "Las fresas con nata están riquísimas."
+ },
+ {
+  "id": "harina.noun",
+  "w": "the flour",
+  "en": "la harina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "For the cake you need flour and eggs.",
+  "exEn": "Para la tarta necesitas harina y huevos."
+ },
+ {
+  "id": "cebolla.noun",
+  "w": "the onion",
+  "en": "la cebolla",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Cut the onion into small pieces.",
+  "exEn": "Corta la cebolla en trozos pequeños."
+ },
+ {
+  "id": "ajo.noun",
+  "w": "the garlic",
+  "en": "el ajo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "This sauce has a lot of garlic.",
+  "exEn": "Esta salsa lleva mucho ajo."
+ },
+ {
+  "id": "lechuga.noun",
+  "w": "the lettuce",
+  "en": "la lechuga",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Wash the lettuce well.",
+  "exEn": "Lava bien la lechuga."
+ },
+ {
+  "id": "zanahoria.noun",
+  "w": "the carrot",
+  "en": "la zanahoria",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I'm buying carrots for the soup.",
+  "exEn": "Compro zanahorias para la sopa."
+ },
+ {
+  "id": "pimiento.noun",
+  "w": "the bell pepper",
+  "en": "el pimiento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I like red bell peppers.",
+  "exEn": "Me gustan los pimientos rojos."
+ },
+ {
+  "id": "pepino.noun",
+  "w": "the cucumber",
+  "en": "el pepino",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Gazpacho has cucumber in it.",
+  "exEn": "El gazpacho lleva pepino."
+ },
+ {
+  "id": "champinon.noun",
+  "w": "the mushroom",
+  "en": "el champiñón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "A pizza with mushrooms, please.",
+  "exEn": "Una pizza con champiñones, por favor."
+ },
+ {
+  "id": "maiz.noun",
+  "w": "the corn",
+  "en": "el maíz",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The salad has corn and tuna.",
+  "exEn": "La ensalada lleva maíz y atún."
+ },
+ {
+  "id": "guisante.noun",
+  "w": "the pea",
+  "en": "el guisante",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The kids don't eat peas.",
+  "exEn": "Los niños no comen guisantes."
+ },
+ {
+  "id": "lenteja.noun",
+  "w": "the lentil",
+  "en": "la lenteja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Today we're having lentils.",
+  "exEn": "Hoy comemos lentejas."
+ },
+ {
+  "id": "aceituna.noun",
+  "w": "the olive",
+  "en": "la aceituna",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "They bring us some olives with our beer.",
+  "exEn": "Con la cerveza nos ponen unas aceitunas."
+ },
+ {
+  "id": "limon.noun",
+  "w": "the lemon",
+  "en": "el limón",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "A tea with lemon, please.",
+  "exEn": "Un té con limón, por favor."
+ },
+ {
+  "id": "fresa.noun",
+  "w": "the strawberry",
+  "en": "la fresa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The strawberries are very sweet.",
+  "exEn": "Las fresas están muy dulces."
+ },
+ {
+  "id": "uva.noun",
+  "w": "the grape",
+  "en": "la uva",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "On New Year's Eve we eat twelve grapes.",
+  "exEn": "En Nochevieja comemos doce uvas."
+ },
+ {
+  "id": "pera.noun",
+  "w": "the pear",
+  "en": "la pera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "This pear is ripe.",
+  "exEn": "Esta pera está madura."
+ },
+ {
+  "id": "melocoton.noun",
+  "w": "the peach",
+  "en": "el melocotón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "We buy peaches at the market.",
+  "exEn": "Compramos melocotones en el mercado."
+ },
+ {
+  "id": "cereza.noun",
+  "w": "the cherry",
+  "en": "la cereza",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The cherries are very red.",
+  "exEn": "Las cerezas están muy rojas."
+ },
+ {
+  "id": "sandia.noun",
+  "w": "the watermelon",
+  "en": "la sandía",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "In summer we eat a lot of watermelon.",
+  "exEn": "En verano comemos mucha sandía."
+ },
+ {
+  "id": "melon.noun",
+  "w": "the melon",
+  "en": "el melón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The melon is very sweet.",
+  "exEn": "El melón está muy dulce."
+ },
+ {
+  "id": "pina.noun",
+  "w": "the pineapple",
+  "en": "la piña",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Do you like pizza with pineapple?",
+  "exEn": "¿Te gusta la pizza con piña?"
+ },
+ {
+  "id": "cerdo.noun2",
+  "w": "the pork",
+  "en": "el cerdo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I don't eat pork.",
+  "exEn": "No como carne de cerdo."
+ },
+ {
+  "id": "ternera.noun",
+  "w": "the beef",
+  "en": "la ternera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I'll have a beef steak.",
+  "exEn": "Pido un filete de ternera."
+ },
+ {
+  "id": "filete.noun",
+  "w": "the steak",
+  "en": "el filete",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "How would you like your steak?",
+  "exEn": "¿Cómo quiere el filete?"
+ },
+ {
+  "id": "salchicha.noun",
+  "w": "the sausage",
+  "en": "la salchicha",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The kids are eating sausages.",
+  "exEn": "Los niños comen salchichas."
+ },
+ {
+  "id": "chorizo.noun",
+  "w": "the chorizo",
+  "en": "el chorizo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "A chorizo sandwich, please.",
+  "exEn": "Un bocadillo de chorizo, por favor."
+ },
+ {
+  "id": "atun.noun",
+  "w": "the tuna",
+  "en": "el atún",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "A salad with tuna, please.",
+  "exEn": "Una ensalada con atún, por favor."
+ },
+ {
+  "id": "gamba.noun",
+  "w": "the shrimp",
+  "en": "la gamba",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Grilled shrimp are delicious.",
+  "exEn": "Las gambas a la plancha están riquísimas."
+ },
+ {
+  "id": "marisco.noun",
+  "w": "the seafood",
+  "en": "el marisco",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "In Galicia people eat a lot of seafood.",
+  "exEn": "En Galicia se come mucho marisco."
+ },
+ {
+  "id": "sabor.noun",
+  "w": "the flavor",
+  "en": "el sabor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "This ice cream has a very strange flavor.",
+  "exEn": "Este helado tiene un sabor muy raro."
+ },
+ {
+  "id": "hambre.noun",
+  "w": "the hunger",
+  "en": "el hambre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I'm really hungry.",
+  "exEn": "Tengo mucha hambre."
+ },
+ {
+  "id": "sed.noun",
+  "w": "the thirst",
+  "en": "la sed",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Are you thirsty? There's water in the fridge.",
+  "exEn": "¿Tienes sed? Hay agua en la nevera."
+ },
+ {
+  "id": "trozo.noun",
+  "w": "the piece",
+  "en": "el trozo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Would you like a piece of cake?",
+  "exEn": "¿Quieres un trozo de tarta?"
+ },
+ {
+  "id": "propina.noun",
+  "w": "the tip",
+  "en": "la propina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "We leave the waiter a tip.",
+  "exEn": "Dejamos una propina al camarero."
+ },
+ {
+  "id": "reserva.noun2",
+  "w": "the reservation",
+  "en": "la reserva",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "We have a reservation for four people.",
+  "exEn": "Tenemos una reserva para cuatro personas."
+ },
+ {
+  "id": "rico-a.adj",
+  "w": "delicious",
+  "en": "rico/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "This soup is so good!",
+  "exEn": "¡Qué rica está la sopa!"
+ },
+ {
+  "id": "picante.adj",
+  "w": "spicy",
+  "en": "picante",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "This sauce is very spicy.",
+  "exEn": "Esta salsa es muy picante."
+ },
+ {
+  "id": "dulce.adj",
+  "w": "sweet",
+  "en": "dulce",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "I don't like sweet things.",
+  "exEn": "No me gustan las cosas dulces."
+ },
+ {
+  "id": "salado-a.adj",
+  "w": "salty",
+  "en": "salado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The soup is too salty.",
+  "exEn": "La sopa está demasiado salada."
+ },
+ {
+  "id": "amargo-a.adj",
+  "w": "bitter",
+  "en": "amargo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Black coffee is a little bitter.",
+  "exEn": "El café solo es un poco amargo."
+ },
+ {
+  "id": "acido-a.adj",
+  "w": "sour",
+  "en": "ácido/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Essen & Trinken",
+  "ex": "This lemon is very sour.",
+  "exEn": "Este limón es muy ácido."
+ },
+ {
+  "id": "fresco-a.adj",
+  "w": "fresh",
+  "en": "fresco/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "The fish is very fresh today.",
+  "exEn": "El pescado está muy fresco hoy."
+ },
+ {
+  "id": "maduro-a.adj",
+  "w": "ripe",
+  "en": "maduro/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The bananas aren't ripe yet.",
+  "exEn": "Los plátanos todavía no están maduros."
+ },
+ {
+  "id": "crudo-a.adj",
+  "w": "raw",
+  "en": "crudo/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Essen & Trinken",
+  "ex": "I don't like raw fish.",
+  "exEn": "No me gusta el pescado crudo."
+ },
+ {
+  "id": "lleno-a.adj",
+  "w": "full",
+  "en": "lleno/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "I don't want dessert, I'm full.",
+  "exEn": "No quiero postre, estoy lleno."
+ },
+ {
+  "id": "casero-a.adj",
+  "w": "homemade",
+  "en": "casero/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "The cake is homemade.",
+  "exEn": "La tarta es casera."
+ },
+ {
+  "id": "vegetariano-a.adj",
+  "w": "vegetarian",
+  "en": "vegetariano/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "My sister is a vegetarian.",
+  "exEn": "Mi hermana es vegetariana."
+ },
+ {
+  "id": "integral.adj",
+  "w": "whole-grain",
+  "en": "integral",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Essen & Trinken",
+  "ex": "I prefer whole-wheat bread.",
+  "exEn": "Prefiero el pan integral."
+ },
+ {
+  "id": "cuenta-por-favor.phrase",
+  "w": "the check, please",
+  "en": "la cuenta, por favor",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Excuse me, the check, please.",
+  "exEn": "Perdone, la cuenta, por favor."
+ },
+ {
+  "id": "que-aproveche.phrase",
+  "w": "Enjoy your meal!",
+  "en": "¡Que aproveche!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Here's your paella. Enjoy your meal!",
+  "exEn": "Aquí tienen la paella. ¡Que aproveche!"
+ },
+ {
+  "id": "salud.phrase",
+  "w": "Cheers!",
+  "en": "¡Salud!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "We raise our glasses and say: Cheers!",
+  "exEn": "Levantamos las copas y decimos: ¡Salud!"
+ },
+ {
+  "id": "una-mesa-para-dos.phrase",
+  "w": "a table for two",
+  "en": "una mesa para dos",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Good evening, do you have a table for two?",
+  "exEn": "Buenas noches, ¿tienen una mesa para dos?"
+ },
+ {
+  "id": "para-llevar.phrase",
+  "w": "to go (takeout)",
+  "en": "para llevar",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "Two coffees to go, please.",
+  "exEn": "Dos cafés para llevar, por favor."
+ },
+ {
+  "id": "que-me-recomienda.phrase",
+  "w": "What do you recommend?",
+  "en": "¿Qué me recomienda?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "What do you recommend for dessert?",
+  "exEn": "¿Qué me recomienda de postre?"
+ },
+ {
+  "id": "de-primero-de-segundo.phrase",
+  "w": "as a first course / as a main course",
+  "en": "de primero / de segundo",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Essen & Trinken",
+  "ex": "For the first course, soup; for the main course, fish.",
+  "exEn": "De primero, sopa; de segundo, pescado."
+ },
+ {
+  "id": "con-gas-sin-gas.phrase",
+  "w": "sparkling / still",
+  "en": "con gas / sin gas",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Essen & Trinken",
+  "ex": "Would you like your water sparkling or still?",
+  "exEn": "¿El agua, con gas o sin gas?"
+ },
+ {
+  "id": "poco-hecho-muy-hecho.phrase",
+  "w": "rare / well done",
+  "en": "poco hecho / muy hecho",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Essen & Trinken",
+  "ex": "I'd like my steak rare.",
+  "exEn": "Quiero el filete poco hecho."
+ },
+ {
+  "id": "sin-gluten.phrase",
+  "w": "gluten-free",
+  "en": "sin gluten",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Essen & Trinken",
+  "ex": "Do you have gluten-free bread?",
+  "exEn": "¿Tienen pan sin gluten?"
+ },
+ {
+  "id": "dinero.noun",
+  "w": "the money",
+  "en": "el dinero",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I don't have much money on me.",
+  "exEn": "No llevo mucho dinero.",
+  "note": "Incontable: «money is…»."
+ },
+ {
+  "id": "euro.noun",
+  "w": "the euro",
+  "en": "el euro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "That's five euros.",
+  "exEn": "Son cinco euros."
+ },
+ {
+  "id": "centimo.noun",
+  "w": "the cent",
+  "en": "el céntimo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "It costs ninety cents.",
+  "exEn": "Cuesta noventa céntimos."
+ },
+ {
+  "id": "precio.noun",
+  "w": "the price",
+  "en": "el precio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "The price is very high.",
+  "exEn": "El precio es muy alto."
+ },
+ {
+  "id": "caro-a.adj",
+  "w": "expensive",
+  "en": "caro/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "This restaurant is very expensive.",
+  "exEn": "Este restaurante es muy caro."
+ },
+ {
+  "id": "barato-a.adj",
+  "w": "cheap",
+  "en": "barato/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "Fruit at the market is cheaper.",
+  "exEn": "La fruta del mercado es más barata."
+ },
+ {
+  "id": "gratis.adj",
+  "w": "free (of charge)",
+  "en": "gratis",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Admission is free.",
+  "exEn": "La entrada es gratis."
+ },
+ {
+  "id": "cerrado-a.adj",
+  "w": "closed",
+  "en": "cerrado/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "On Sundays the stores are closed.",
+  "exEn": "Los domingos las tiendas están cerradas."
+ },
+ {
+  "id": "cuanto-cuesta.phrase",
+  "w": "How much is it?",
+  "en": "¿Cuánto cuesta?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "How much is this T-shirt?",
+  "exEn": "¿Cuánto cuesta esta camiseta?"
+ },
+ {
+  "id": "algo-mas.phrase",
+  "w": "Anything else?",
+  "en": "¿Algo más?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "—Anything else? —No, that's all, thanks.",
+  "exEn": "—¿Algo más? —No, nada más, gracias."
+ },
+ {
+  "id": "me-pone.phrase",
+  "w": "Can I have...?",
+  "en": "¿Me pone…?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Can I have a kilo of oranges?",
+  "exEn": "¿Me pone un kilo de naranjas?"
+ },
+ {
+  "id": "se-puede-pagar-con-tarjeta.phrase",
+  "w": "Can I pay by card?",
+  "en": "¿Se puede pagar con tarjeta?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "Excuse me, can I pay by card here?",
+  "exEn": "Perdone, ¿se puede pagar con tarjeta aquí?"
+ },
+ {
+  "id": "solo-estoy-mirando.phrase",
+  "w": "I'm just looking.",
+  "en": "Solo estoy mirando.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "No, thanks, I'm just looking.",
+  "exEn": "No, gracias, solo estoy mirando."
+ },
+ {
+  "id": "en-efectivo.phrase",
+  "w": "in cash",
+  "en": "en efectivo",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I prefer to pay in cash.",
+  "exEn": "Prefiero pagar en efectivo."
+ },
+ {
+  "id": "tienda.noun2",
+  "w": "the store",
+  "en": "la tienda",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "There's a new store on my street.",
+  "exEn": "Hay una tienda nueva en mi calle."
+ },
+ {
+  "id": "supermercado.noun2",
+  "w": "the supermarket",
+  "en": "el supermercado",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "The supermarket closes at nine.",
+  "exEn": "El supermercado cierra a las nueve."
+ },
+ {
+  "id": "mercado.noun2",
+  "w": "the market",
+  "en": "el mercado",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I buy fruit at the market.",
+  "exEn": "Compro la fruta en el mercado."
+ },
+ {
+  "id": "panaderia.noun2",
+  "w": "the bakery",
+  "en": "la panadería",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "The bakery opens at seven.",
+  "exEn": "La panadería abre a las siete."
+ },
+ {
+  "id": "carniceria.noun",
+  "w": "the butcher shop",
+  "en": "la carnicería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I buy meat at the butcher shop.",
+  "exEn": "Compro la carne en la carnicería."
+ },
+ {
+  "id": "pescaderia.noun",
+  "w": "the fish market",
+  "en": "la pescadería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "There's fresh fish at the fish market.",
+  "exEn": "En la pescadería hay pescado fresco."
+ },
+ {
+  "id": "fruteria.noun",
+  "w": "the fruit and vegetable store",
+  "en": "la frutería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "The fruit store on the corner has good oranges.",
+  "exEn": "La frutería de la esquina tiene buenas naranjas."
+ },
+ {
+  "id": "libreria.noun2",
+  "w": "the bookstore",
+  "en": "la librería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I bought this book at the bookstore.",
+  "exEn": "Compré este libro en la librería."
+ },
+ {
+  "id": "zapateria.noun",
+  "w": "the shoe store",
+  "en": "la zapatería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "There's a sale at this shoe store.",
+  "exEn": "En esta zapatería hay rebajas."
+ },
+ {
+  "id": "centro-comercial.noun2",
+  "w": "the shopping mall",
+  "en": "el centro comercial",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "On Saturday we're going to the mall.",
+  "exEn": "El sábado vamos al centro comercial."
+ },
+ {
+  "id": "quiosco.noun2",
+  "w": "the newsstand",
+  "en": "el quiosco",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I buy the newspaper at the newsstand.",
+  "exEn": "Compro el periódico en el quiosco."
+ },
+ {
+  "id": "estanco.noun",
+  "w": "the tobacco shop",
+  "en": "el estanco",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "They sell stamps at the tobacco shop.",
+  "exEn": "En el estanco venden sellos."
+ },
+ {
+  "id": "banco.noun2",
+  "w": "the bank",
+  "en": "el banco",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "The bank opens at eight thirty.",
+  "exEn": "El banco abre a las ocho y media."
+ },
+ {
+  "id": "cajero-automatico.noun2",
+  "w": "the ATM",
+  "en": "el cajero automático",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Where is there an ATM?",
+  "exEn": "¿Dónde hay un cajero automático?"
+ },
+ {
+  "id": "cuenta.noun",
+  "w": "the account",
+  "en": "la cuenta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I want to open a bank account.",
+  "exEn": "Quiero abrir una cuenta en el banco."
+ },
+ {
+  "id": "tarjeta.noun",
+  "w": "the card",
+  "en": "la tarjeta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I've lost my credit card.",
+  "exEn": "He perdido mi tarjeta de crédito."
+ },
+ {
+  "id": "billete.noun2",
+  "w": "the bill",
+  "en": "el billete",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I only have a fifty-euro bill.",
+  "exEn": "Solo tengo un billete de cincuenta euros."
+ },
+ {
+  "id": "moneda.noun",
+  "w": "the coin",
+  "en": "la moneda",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I don't have any coins for the machine.",
+  "exEn": "No tengo monedas para la máquina."
+ },
+ {
+  "id": "cambio.noun",
+  "w": "the change",
+  "en": "el cambio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Here's your change.",
+  "exEn": "Aquí tiene el cambio."
+ },
+ {
+  "id": "caja.noun",
+  "w": "the register",
+  "en": "la caja",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "Please pay at the register.",
+  "exEn": "Pague en la caja, por favor."
+ },
+ {
+  "id": "tique.noun",
+  "w": "the receipt",
+  "en": "el tique",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Can I have the receipt, please?",
+  "exEn": "¿Me da el tique, por favor?"
+ },
+ {
+  "id": "cliente.noun2",
+  "w": "the customer",
+  "en": "el/la cliente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "There are a lot of customers in the store.",
+  "exEn": "Hay muchos clientes en la tienda."
+ },
+ {
+  "id": "dependiente.noun",
+  "w": "the salesclerk",
+  "en": "el/la dependiente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "The salesclerk helps me find my size.",
+  "exEn": "El dependiente me ayuda a buscar mi talla."
+ },
+ {
+  "id": "vendedor.noun",
+  "w": "the vendor",
+  "en": "el vendedor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "The vendor at the market is very nice.",
+  "exEn": "El vendedor del mercado es muy simpático."
+ },
+ {
+  "id": "oferta.noun",
+  "w": "the offer",
+  "en": "la oferta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Tomatoes are on sale today.",
+  "exEn": "Hoy los tomates están de oferta."
+ },
+ {
+  "id": "rebajas.noun",
+  "w": "the sales",
+  "en": "las rebajas",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "In January all the stores have sales.",
+  "exEn": "En enero hay rebajas en todas las tiendas."
+ },
+ {
+  "id": "descuento.noun",
+  "w": "the discount",
+  "en": "el descuento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Is there a student discount?",
+  "exEn": "¿Hay descuento para estudiantes?"
+ },
+ {
+  "id": "escaparate.noun",
+  "w": "the store window",
+  "en": "el escaparate",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I like the dress in the window.",
+  "exEn": "Me gusta el vestido del escaparate."
+ },
+ {
+  "id": "marca.noun",
+  "w": "the brand",
+  "en": "la marca",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "What brand is your phone?",
+  "exEn": "¿De qué marca es tu móvil?"
+ },
+ {
+  "id": "calidad.noun",
+  "w": "the quality",
+  "en": "la calidad",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "This fabric is good quality.",
+  "exEn": "Esta tela es de buena calidad."
+ },
+ {
+  "id": "cola.noun2",
+  "w": "the line (of people)",
+  "en": "la cola",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "There's a long line at the register.",
+  "exEn": "Hay una cola larga en la caja."
+ },
+ {
+  "id": "horario.noun2",
+  "w": "the opening hours",
+  "en": "el horario",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "What are the store's opening hours?",
+  "exEn": "¿Cuál es el horario de la tienda?"
+ },
+ {
+  "id": "compra.noun",
+  "w": "the shopping",
+  "en": "la compra",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I do the grocery shopping on Saturdays.",
+  "exEn": "Hago la compra los sábados."
+ },
+ {
+  "id": "lista-de-la-compra.noun",
+  "w": "the shopping list",
+  "en": "la lista de la compra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Have you written the shopping list?",
+  "exEn": "¿Has escrito la lista de la compra?"
+ },
+ {
+  "id": "bolsa.noun",
+  "w": "the bag",
+  "en": "la bolsa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "Do you need a bag?",
+  "exEn": "¿Necesita una bolsa?"
+ },
+ {
+  "id": "carro.noun",
+  "w": "the shopping cart",
+  "en": "el carro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Grab a cart, we're buying a lot.",
+  "exEn": "Coge un carro, que compramos mucho."
+ },
+ {
+  "id": "cesta.noun",
+  "w": "the basket",
+  "en": "la cesta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Put the oranges in the basket.",
+  "exEn": "Pon las naranjas en la cesta."
+ },
+ {
+  "id": "regalo.noun2",
+  "w": "the gift",
+  "en": "el regalo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I'm looking for a gift for my mother.",
+  "exEn": "Busco un regalo para mi madre."
+ },
+ {
+  "id": "pedido.noun",
+  "w": "the order",
+  "en": "el pedido",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "The order arrives tomorrow.",
+  "exEn": "El pedido llega mañana."
+ },
+ {
+  "id": "devolucion.noun",
+  "w": "the return",
+  "en": "la devolución",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "For a return you need the receipt.",
+  "exEn": "Para una devolución necesita el tique."
+ },
+ {
+  "id": "garantia.noun",
+  "w": "the warranty",
+  "en": "la garantía",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "The computer has a two-year warranty.",
+  "exEn": "El ordenador tiene dos años de garantía."
+ },
+ {
+  "id": "gasto.noun",
+  "w": "the expense",
+  "en": "el gasto",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "We have a lot of expenses this month.",
+  "exEn": "Este mes tenemos muchos gastos."
+ },
+ {
+  "id": "kilo.noun",
+  "w": "the kilo",
+  "en": "el kilo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "A kilo of tomatoes, please.",
+  "exEn": "Un kilo de tomates, por favor."
+ },
+ {
+  "id": "medio-kilo.phrase",
+  "w": "half a kilo",
+  "en": "medio kilo",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "Give me half a kilo of strawberries.",
+  "exEn": "Póngame medio kilo de fresas."
+ },
+ {
+  "id": "gramo.noun",
+  "w": "the gram",
+  "en": "el gramo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "Two hundred grams of ham, please.",
+  "exEn": "Doscientos gramos de jamón, por favor."
+ },
+ {
+  "id": "litro.noun",
+  "w": "the liter",
+  "en": "el litro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I buy two liters of milk.",
+  "exEn": "Compro dos litros de leche."
+ },
+ {
+  "id": "docena.noun",
+  "w": "the dozen",
+  "en": "la docena",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "A dozen eggs, please.",
+  "exEn": "Una docena de huevos, por favor."
+ },
+ {
+  "id": "botella.noun",
+  "w": "the bottle",
+  "en": "la botella",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Einkaufen & Geld",
+  "ex": "A bottle of water, please.",
+  "exEn": "Una botella de agua, por favor."
+ },
+ {
+  "id": "lata.noun",
+  "w": "the can",
+  "en": "la lata",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "I buy two cans of tuna.",
+  "exEn": "Compro dos latas de atún."
+ },
+ {
+  "id": "paquete.noun",
+  "w": "the package",
+  "en": "el paquete",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "A package of rice, please.",
+  "exEn": "Un paquete de arroz, por favor."
+ },
+ {
+  "id": "bote.noun",
+  "w": "the jar",
+  "en": "el bote",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "I need a jar of jam.",
+  "exEn": "Necesito un bote de mermelada."
+ },
+ {
+  "id": "carton.noun",
+  "w": "the carton",
+  "en": "el cartón",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "A carton of milk, please.",
+  "exEn": "Un cartón de leche, por favor."
+ },
+ {
+  "id": "barra-de-pan.noun",
+  "w": "the baguette",
+  "en": "la barra de pan",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Einkaufen & Geld",
+  "ex": "A baguette, please.",
+  "exEn": "Una barra de pan, por favor."
+ },
+ {
+  "id": "loncha.noun",
+  "w": "the slice",
+  "en": "la loncha",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Einkaufen & Geld",
+  "ex": "Four slices of cheese, please.",
+  "exEn": "Cuatro lonchas de queso, por favor."
+ },
+ {
+  "id": "casa.noun",
+  "w": "the house",
+  "en": "la casa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "My house has a small garden.",
+  "exEn": "Mi casa tiene un jardín pequeño."
+ },
+ {
+  "id": "en-casa.phrase",
+  "w": "at home",
+  "en": "en casa",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Today I'm staying at home.",
+  "exEn": "Hoy me quedo en casa."
+ },
+ {
+  "id": "piso.noun",
+  "w": "the apartment",
+  "en": "el piso",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "I live in an apartment downtown.",
+  "exEn": "Vivo en un piso en el centro."
+ },
+ {
+  "id": "edificio.noun2",
+  "w": "the building",
+  "en": "el edificio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "I live in a six-story building.",
+  "exEn": "Vivo en un edificio de seis plantas."
+ },
+ {
+  "id": "habitacion.noun2",
+  "w": "the room",
+  "en": "la habitación",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The apartment has three bedrooms.",
+  "exEn": "El piso tiene tres habitaciones."
+ },
+ {
+  "id": "dormitorio.noun",
+  "w": "the bedroom",
+  "en": "el dormitorio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The bedroom is very quiet.",
+  "exEn": "El dormitorio es muy tranquilo."
+ },
+ {
+  "id": "salon.noun",
+  "w": "the living room",
+  "en": "el salón",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "We watch TV in the living room.",
+  "exEn": "Vemos la tele en el salón."
+ },
+ {
+  "id": "cocina.noun",
+  "w": "the kitchen",
+  "en": "la cocina",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The kitchen is small but practical.",
+  "exEn": "La cocina es pequeña pero práctica."
+ },
+ {
+  "id": "bano.noun",
+  "w": "the bathroom",
+  "en": "el baño",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Where's the bathroom, please?",
+  "exEn": "¿Dónde está el baño, por favor?"
+ },
+ {
+  "id": "comedor.noun",
+  "w": "the dining room",
+  "en": "el comedor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "On Sundays we eat in the dining room.",
+  "exEn": "Los domingos comemos en el comedor."
+ },
+ {
+  "id": "pasillo.noun2",
+  "w": "the hallway",
+  "en": "el pasillo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The bathroom is at the end of the hallway.",
+  "exEn": "El baño está al final del pasillo."
+ },
+ {
+  "id": "terraza.noun",
+  "w": "the terrace",
+  "en": "la terraza",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "We have breakfast on the terrace.",
+  "exEn": "Desayunamos en la terraza."
+ },
+ {
+  "id": "balcon.noun",
+  "w": "the balcony",
+  "en": "el balcón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "I have flowers on the balcony.",
+  "exEn": "Tengo flores en el balcón."
+ },
+ {
+  "id": "jardin.noun",
+  "w": "the yard",
+  "en": "el jardín",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The kids play in the yard.",
+  "exEn": "Los niños juegan en el jardín."
+ },
+ {
+  "id": "garaje.noun",
+  "w": "the garage",
+  "en": "el garaje",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The car is in the garage.",
+  "exEn": "El coche está en el garaje."
+ },
+ {
+  "id": "piscina.noun2",
+  "w": "the swimming pool",
+  "en": "la piscina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The housing complex has a pool.",
+  "exEn": "La urbanización tiene piscina."
+ },
+ {
+  "id": "puerta.noun",
+  "w": "the door",
+  "en": "la puerta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Close the door, please.",
+  "exEn": "Cierra la puerta, por favor."
+ },
+ {
+  "id": "ventana.noun",
+  "w": "the window",
+  "en": "la ventana",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Open the window, it's hot.",
+  "exEn": "Abre la ventana, hace calor."
+ },
+ {
+  "id": "pared.noun",
+  "w": "the wall",
+  "en": "la pared",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "There's a painting on the wall.",
+  "exEn": "Hay un cuadro en la pared."
+ },
+ {
+  "id": "suelo.noun",
+  "w": "the floor",
+  "en": "el suelo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The kitchen floor is wet.",
+  "exEn": "El suelo de la cocina está mojado."
+ },
+ {
+  "id": "techo.noun",
+  "w": "the ceiling",
+  "en": "el techo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The lamp hangs from the ceiling.",
+  "exEn": "La lámpara cuelga del techo."
+ },
+ {
+  "id": "escalera.noun",
+  "w": "the stairs",
+  "en": "la escalera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "We go up the stairs.",
+  "exEn": "Subimos por la escalera."
+ },
+ {
+  "id": "ascensor.noun",
+  "w": "the elevator",
+  "en": "el ascensor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The elevator isn't working.",
+  "exEn": "El ascensor no funciona."
+ },
+ {
+  "id": "planta-baja.noun",
+  "w": "the ground floor",
+  "en": "la planta baja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The store is on the ground floor.",
+  "exEn": "La tienda está en la planta baja."
+ },
+ {
+  "id": "chimenea.noun",
+  "w": "the fireplace",
+  "en": "la chimenea",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "In winter we light the fireplace.",
+  "exEn": "En invierno encendemos la chimenea."
+ },
+ {
+  "id": "alquiler.noun",
+  "w": "the rent",
+  "en": "el alquiler",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The rent is eight hundred euros.",
+  "exEn": "El alquiler es de ochocientos euros."
+ },
+ {
+  "id": "dueno.noun",
+  "w": "the owner",
+  "en": "el dueño",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "The owner of the apartment lives in Madrid.",
+  "exEn": "El dueño del piso vive en Madrid."
+ },
+ {
+  "id": "mudanza.noun",
+  "w": "the move",
+  "en": "la mudanza",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "The move is next Saturday.",
+  "exEn": "La mudanza es el próximo sábado."
+ },
+ {
+  "id": "mueble.noun",
+  "w": "the piece of furniture",
+  "en": "el mueble",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The furniture is made of wood.",
+  "exEn": "Los muebles son de madera."
+ },
+ {
+  "id": "mesa.noun",
+  "w": "the table",
+  "en": "la mesa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "We set the table for dinner.",
+  "exEn": "Ponemos la mesa para cenar."
+ },
+ {
+  "id": "silla.noun",
+  "w": "the chair",
+  "en": "la silla",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "There are six chairs in the dining room.",
+  "exEn": "Hay seis sillas en el comedor."
+ },
+ {
+  "id": "cama.noun",
+  "w": "the bed",
+  "en": "la cama",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "I go to bed at eleven.",
+  "exEn": "Me voy a la cama a las once."
+ },
+ {
+  "id": "sofa.noun",
+  "w": "the couch",
+  "en": "el sofá",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The cat sleeps on the couch.",
+  "exEn": "El gato duerme en el sofá."
+ },
+ {
+  "id": "sillon.noun",
+  "w": "the armchair",
+  "en": "el sillón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "My grandfather reads in his armchair.",
+  "exEn": "Mi abuelo lee en su sillón."
+ },
+ {
+  "id": "armario.noun",
+  "w": "the closet",
+  "en": "el armario",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The clothes are in the closet.",
+  "exEn": "La ropa está en el armario."
+ },
+ {
+  "id": "estanteria.noun",
+  "w": "the bookcase",
+  "en": "la estantería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The books are on the bookcase.",
+  "exEn": "Los libros están en la estantería."
+ },
+ {
+  "id": "cajon.noun",
+  "w": "the drawer",
+  "en": "el cajón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The spoons are in the top drawer.",
+  "exEn": "Las cucharas están en el primer cajón."
+ },
+ {
+  "id": "escritorio.noun",
+  "w": "the desk",
+  "en": "el escritorio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "I work at the desk in my room.",
+  "exEn": "Trabajo en el escritorio de mi habitación."
+ },
+ {
+  "id": "mesilla.noun",
+  "w": "the nightstand",
+  "en": "la mesilla",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "The alarm clock is on the nightstand.",
+  "exEn": "El despertador está en la mesilla."
+ },
+ {
+  "id": "lampara.noun",
+  "w": "the lamp",
+  "en": "la lámpara",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Turn on the lamp, please.",
+  "exEn": "Enciende la lámpara, por favor."
+ },
+ {
+  "id": "alfombra.noun",
+  "w": "the rug",
+  "en": "la alfombra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "There's a red rug in the living room.",
+  "exEn": "Hay una alfombra roja en el salón."
+ },
+ {
+  "id": "cortina.noun",
+  "w": "the curtain",
+  "en": "la cortina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Close the curtains, it's very sunny.",
+  "exEn": "Cierra las cortinas, hay mucho sol."
+ },
+ {
+  "id": "cuadro.noun",
+  "w": "the painting",
+  "en": "el cuadro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "This painting is my grandmother's.",
+  "exEn": "Este cuadro es de mi abuela."
+ },
+ {
+  "id": "espejo.noun",
+  "w": "the mirror",
+  "en": "el espejo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "There's a big mirror in the bathroom.",
+  "exEn": "Hay un espejo grande en el baño."
+ },
+ {
+  "id": "almohada.noun",
+  "w": "the pillow",
+  "en": "la almohada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "This pillow is too hard.",
+  "exEn": "Esta almohada es demasiado dura."
+ },
+ {
+  "id": "manta.noun",
+  "w": "the blanket",
+  "en": "la manta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "I need another blanket, I'm cold.",
+  "exEn": "Necesito otra manta, tengo frío."
+ },
+ {
+  "id": "sabana.noun",
+  "w": "the sheet",
+  "en": "la sábana",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "I change the sheets every week.",
+  "exEn": "Cambio las sábanas cada semana."
+ },
+ {
+  "id": "nevera.noun",
+  "w": "the fridge",
+  "en": "la nevera",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The milk is in the fridge.",
+  "exEn": "La leche está en la nevera."
+ },
+ {
+  "id": "horno.noun",
+  "w": "the oven",
+  "en": "el horno",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The pizza is in the oven.",
+  "exEn": "La pizza está en el horno."
+ },
+ {
+  "id": "microondas.noun",
+  "w": "the microwave",
+  "en": "el microondas",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Heat the milk in the microwave.",
+  "exEn": "Calienta la leche en el microondas."
+ },
+ {
+  "id": "lavavajillas.noun",
+  "w": "the dishwasher",
+  "en": "el lavavajillas",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "Put the dishes in the dishwasher.",
+  "exEn": "Pon los platos en el lavavajillas."
+ },
+ {
+  "id": "lavadora.noun",
+  "w": "the washing machine",
+  "en": "la lavadora",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "In Spain, the washing machine is usually in the kitchen.",
+  "exEn": "En España, la lavadora suele estar en la cocina."
+ },
+ {
+  "id": "fregadero.noun",
+  "w": "the sink",
+  "en": "el fregadero",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "There are dirty dishes in the sink.",
+  "exEn": "Hay platos sucios en el fregadero."
+ },
+ {
+  "id": "sarten.noun",
+  "w": "the frying pan",
+  "en": "la sartén",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Heat the oil in the frying pan.",
+  "exEn": "Calienta el aceite en la sartén."
+ },
+ {
+  "id": "olla.noun",
+  "w": "the pot",
+  "en": "la olla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The soup is in the pot.",
+  "exEn": "La sopa está en la olla."
+ },
+ {
+  "id": "cuchillo.noun",
+  "w": "the knife",
+  "en": "el cuchillo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "This knife doesn't cut well.",
+  "exEn": "Este cuchillo no corta bien.",
+  "note": "Plural: knives. La «k» no se pronuncia: /naɪf/."
+ },
+ {
+  "id": "tenedor.noun",
+  "w": "the fork",
+  "en": "el tenedor",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "I'm missing a fork.",
+  "exEn": "Me falta un tenedor."
+ },
+ {
+  "id": "cuchara.noun",
+  "w": "the spoon",
+  "en": "la cuchara",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "I need a spoon for the soup.",
+  "exEn": "Necesito una cuchara para la sopa."
+ },
+ {
+  "id": "cucharilla.noun",
+  "w": "the teaspoon",
+  "en": "la cucharilla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Could you bring me a teaspoon for my coffee?",
+  "exEn": "¿Me trae una cucharilla para el café?"
+ },
+ {
+  "id": "vaso.noun",
+  "w": "the glass",
+  "en": "el vaso",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Put the glasses on the table.",
+  "exEn": "Pon los vasos en la mesa."
+ },
+ {
+  "id": "taza.noun",
+  "w": "the cup",
+  "en": "la taza",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "I have a cup of tea.",
+  "exEn": "Tomo una taza de té."
+ },
+ {
+  "id": "servilleta.noun",
+  "w": "the napkin",
+  "en": "la servilleta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Could I have a napkin, please?",
+  "exEn": "¿Me da una servilleta, por favor?"
+ },
+ {
+  "id": "mantel.noun",
+  "w": "the tablecloth",
+  "en": "el mantel",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "The tablecloth is clean.",
+  "exEn": "El mantel está limpio."
+ },
+ {
+  "id": "ducha.noun",
+  "w": "the shower",
+  "en": "la ducha",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The bathroom has a shower and a bathtub.",
+  "exEn": "El baño tiene ducha y bañera."
+ },
+ {
+  "id": "banera.noun",
+  "w": "the bathtub",
+  "en": "la bañera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The bathtub is full of water.",
+  "exEn": "La bañera está llena de agua."
+ },
+ {
+  "id": "lavabo.noun",
+  "w": "the bathroom sink",
+  "en": "el lavabo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Wash your hands in the sink.",
+  "exEn": "Lávate las manos en el lavabo."
+ },
+ {
+  "id": "vater.noun",
+  "w": "the toilet",
+  "en": "el váter",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "The toilet is next to the shower.",
+  "exEn": "El váter está al lado de la ducha."
+ },
+ {
+  "id": "toalla.noun",
+  "w": "the towel",
+  "en": "la toalla",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The clean towels are in the closet.",
+  "exEn": "Las toallas limpias están en el armario."
+ },
+ {
+  "id": "jabon.noun",
+  "w": "the soap",
+  "en": "el jabón",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "There's no soap in the bathroom.",
+  "exEn": "No hay jabón en el baño."
+ },
+ {
+  "id": "champu.noun",
+  "w": "the shampoo",
+  "en": "el champú",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "This shampoo smells really good.",
+  "exEn": "Este champú huele muy bien."
+ },
+ {
+  "id": "papel-higienico.noun",
+  "w": "the toilet paper",
+  "en": "el papel higiénico",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Buy some toilet paper, please.",
+  "exEn": "Compra papel higiénico, por favor."
+ },
+ {
+  "id": "luz.noun",
+  "w": "the light",
+  "en": "la luz",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Turn off the light when you leave.",
+  "exEn": "Apaga la luz al salir."
+ },
+ {
+  "id": "calefaccion.noun",
+  "w": "the heating",
+  "en": "la calefacción",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Turn on the heat, it's cold.",
+  "exEn": "Pon la calefacción, hace frío."
+ },
+ {
+  "id": "aire-acondicionado.noun",
+  "w": "the air conditioning",
+  "en": "el aire acondicionado",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "In summer we need the air conditioning.",
+  "exEn": "En verano necesitamos el aire acondicionado."
+ },
+ {
+  "id": "grifo.noun",
+  "w": "the faucet",
+  "en": "el grifo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Turn off the faucet, please.",
+  "exEn": "Cierra el grifo, por favor."
+ },
+ {
+  "id": "enchufe.noun",
+  "w": "the outlet",
+  "en": "el enchufe",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "There's no outlet near the bed.",
+  "exEn": "No hay ningún enchufe cerca de la cama."
+ },
+ {
+  "id": "basura.noun2",
+  "w": "the trash",
+  "en": "la basura",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "Take out the trash, please.",
+  "exEn": "Saca la basura, por favor."
+ },
+ {
+  "id": "limpieza.noun",
+  "w": "the cleaning",
+  "en": "la limpieza",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "On Saturdays we do the cleaning.",
+  "exEn": "Los sábados hacemos la limpieza."
+ },
+ {
+  "id": "aspiradora.noun",
+  "w": "the vacuum cleaner",
+  "en": "la aspiradora",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "I vacuum on Mondays.",
+  "exEn": "Paso la aspiradora los lunes."
+ },
+ {
+  "id": "plancha.noun",
+  "w": "the iron",
+  "en": "la plancha",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "Where's the iron? I have to do some ironing.",
+  "exEn": "¿Dónde está la plancha? Tengo que planchar."
+ },
+ {
+  "id": "escoba.noun",
+  "w": "the broom",
+  "en": "la escoba",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "The broom is behind the door.",
+  "exEn": "La escoba está detrás de la puerta."
+ },
+ {
+  "id": "timbre.noun",
+  "w": "the doorbell",
+  "en": "el timbre",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "Someone is ringing the doorbell.",
+  "exEn": "Alguien toca el timbre."
+ },
+ {
+  "id": "buzon.noun",
+  "w": "the mailbox",
+  "en": "el buzón",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "There's a letter in the mailbox.",
+  "exEn": "Hay una carta en el buzón."
+ },
+ {
+  "id": "limpio-a.adj",
+  "w": "clean",
+  "en": "limpio/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "The kitchen is clean.",
+  "exEn": "La cocina está limpia."
+ },
+ {
+  "id": "sucio-a.adj",
+  "w": "dirty",
+  "en": "sucio/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Haus & Wohnen",
+  "ex": "Your room is very dirty.",
+  "exEn": "Tu habitación está muy sucia."
+ },
+ {
+  "id": "ordenado-a.adj",
+  "w": "tidy",
+  "en": "ordenado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Haus & Wohnen",
+  "ex": "My room is always tidy.",
+  "exEn": "Mi habitación siempre está ordenada."
+ },
+ {
+  "id": "luminoso-a.adj",
+  "w": "bright",
+  "en": "luminoso/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "The living room is very bright.",
+  "exEn": "El salón es muy luminoso."
+ },
+ {
+  "id": "amueblado-a.adj",
+  "w": "furnished",
+  "en": "amueblado/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "I'm looking for a furnished apartment.",
+  "exEn": "Busco un piso amueblado."
+ },
+ {
+  "id": "exterior.adj",
+  "w": "facing the street",
+  "en": "exterior",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Haus & Wohnen",
+  "ex": "I'm looking for a street-facing apartment with a balcony.",
+  "exEn": "Busco un piso exterior con balcón."
+ },
+ {
+  "id": "cosa.noun",
+  "w": "the thing",
+  "en": "la cosa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "What is this thing?",
+  "exEn": "¿Qué es esta cosa?"
+ },
+ {
+  "id": "llave.noun2",
+  "w": "the key",
+  "en": "la llave",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "I can't find my house keys.",
+  "exEn": "No encuentro las llaves de casa."
+ },
+ {
+  "id": "ordenador.noun2",
+  "w": "the computer",
+  "en": "el ordenador",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "I work on the computer all day.",
+  "exEn": "Trabajo con el ordenador todo el día."
+ },
+ {
+  "id": "portatil.noun2",
+  "w": "the laptop",
+  "en": "el portátil",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "I work on my laptop on the train.",
+  "exEn": "Trabajo con mi portátil en el tren."
+ },
+ {
+  "id": "cargador.noun2",
+  "w": "the charger",
+  "en": "el cargador",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "Do you have a phone charger?",
+  "exEn": "¿Tienes un cargador para el móvil?"
+ },
+ {
+  "id": "bateria.noun2",
+  "w": "the battery",
+  "en": "la batería",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "The laptop battery doesn't last long.",
+  "exEn": "La batería del portátil dura poco."
+ },
+ {
+  "id": "cable.noun",
+  "w": "the cable",
+  "en": "el cable",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "This cable is too short.",
+  "exEn": "Este cable es demasiado corto."
+ },
+ {
+  "id": "television.noun2",
+  "w": "the TV",
+  "en": "la televisión",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "The TV is in the living room.",
+  "exEn": "La televisión está en el salón."
+ },
+ {
+  "id": "mando.noun",
+  "w": "the remote control",
+  "en": "el mando",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "Where's the TV remote?",
+  "exEn": "¿Dónde está el mando de la tele?"
+ },
+ {
+  "id": "radio.noun2",
+  "w": "the radio",
+  "en": "la radio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "I listen to the radio in the car.",
+  "exEn": "Escucho la radio en el coche."
+ },
+ {
+  "id": "camara.noun2",
+  "w": "the camera",
+  "en": "la cámara",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "This camera takes very good pictures.",
+  "exEn": "Esta cámara hace fotos muy buenas."
+ },
+ {
+  "id": "auriculares.noun2",
+  "w": "the headphones",
+  "en": "los auriculares",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "I listen to music with my headphones.",
+  "exEn": "Escucho música con los auriculares."
+ },
+ {
+  "id": "despertador.noun",
+  "w": "the alarm clock",
+  "en": "el despertador",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "My alarm clock goes off at seven.",
+  "exEn": "Mi despertador suena a las siete."
+ },
+ {
+  "id": "maleta.noun2",
+  "w": "the suitcase",
+  "en": "la maleta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "My suitcase weighs twenty kilos.",
+  "exEn": "Mi maleta pesa veinte kilos."
+ },
+ {
+  "id": "panuelo.noun",
+  "w": "the tissue",
+  "en": "el pañuelo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "Do you have a tissue? I have a cold.",
+  "exEn": "¿Tienes un pañuelo? Estoy resfriado."
+ },
+ {
+  "id": "libro.noun2",
+  "w": "the book",
+  "en": "el libro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "I'm reading a very interesting book.",
+  "exEn": "Estoy leyendo un libro muy interesante."
+ },
+ {
+  "id": "periodico.noun2",
+  "w": "the newspaper",
+  "en": "el periódico",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "My father reads the newspaper every morning.",
+  "exEn": "Mi padre lee el periódico cada mañana."
+ },
+ {
+  "id": "revista.noun2",
+  "w": "the magazine",
+  "en": "la revista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "I'm buying a magazine for the trip.",
+  "exEn": "Compro una revista para el viaje."
+ },
+ {
+  "id": "boligrafo.noun2",
+  "w": "the pen",
+  "en": "el bolígrafo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "Can I borrow a pen?",
+  "exEn": "¿Me dejas un bolígrafo?"
+ },
+ {
+  "id": "lapiz.noun2",
+  "w": "the pencil",
+  "en": "el lápiz",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "Write your name in pencil.",
+  "exEn": "Escribe tu nombre con lápiz."
+ },
+ {
+  "id": "papel.noun",
+  "w": "the paper",
+  "en": "el papel",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "I need a sheet of paper.",
+  "exEn": "Necesito una hoja de papel."
+ },
+ {
+  "id": "cuaderno.noun2",
+  "w": "the notebook",
+  "en": "el cuaderno",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "I write the new words in my notebook.",
+  "exEn": "Escribo las palabras nuevas en el cuaderno."
+ },
+ {
+  "id": "agenda.noun",
+  "w": "the planner",
+  "en": "la agenda",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "I write the appointment down in my planner.",
+  "exEn": "Apunto la cita en mi agenda."
+ },
+ {
+  "id": "tijeras.noun",
+  "w": "the scissors",
+  "en": "las tijeras",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "Where are the scissors?",
+  "exEn": "¿Dónde están las tijeras?"
+ },
+ {
+  "id": "foto.noun3",
+  "w": "the photo",
+  "en": "la foto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "Look at this photo from my vacation.",
+  "exEn": "Mira esta foto de mis vacaciones."
+ },
+ {
+  "id": "juguete.noun",
+  "w": "the toy",
+  "en": "el juguete",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "The kids have lots of toys.",
+  "exEn": "Los niños tienen muchos juguetes."
+ },
+ {
+  "id": "pelota.noun",
+  "w": "the ball",
+  "en": "la pelota",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Gegenstände",
+  "ex": "The dog is playing with the ball.",
+  "exEn": "El perro juega con la pelota."
+ },
+ {
+  "id": "vela.noun",
+  "w": "the candle",
+  "en": "la vela",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "The cake has thirty candles.",
+  "exEn": "La tarta tiene treinta velas."
+ },
+ {
+  "id": "mechero.noun",
+  "w": "the lighter",
+  "en": "el mechero",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "Do you have a lighter for the candles?",
+  "exEn": "¿Tienes un mechero para las velas?"
+ },
+ {
+  "id": "linterna.noun",
+  "w": "the flashlight",
+  "en": "la linterna",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "The power's out; we need a flashlight.",
+  "exEn": "No hay luz; necesitamos una linterna."
+ },
+ {
+  "id": "bombilla.noun",
+  "w": "the light bulb",
+  "en": "la bombilla",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "The light bulb needs to be changed.",
+  "exEn": "Hay que cambiar la bombilla."
+ },
+ {
+  "id": "cepillo-de-dientes.noun",
+  "w": "the toothbrush",
+  "en": "el cepillo de dientes",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "Don't forget your toothbrush.",
+  "exEn": "No olvides el cepillo de dientes."
+ },
+ {
+  "id": "pasta-de-dientes.noun",
+  "w": "the toothpaste",
+  "en": "la pasta de dientes",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "We've run out of toothpaste.",
+  "exEn": "Se ha acabado la pasta de dientes."
+ },
+ {
+  "id": "peine.noun",
+  "w": "the comb",
+  "en": "el peine",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "Have you seen my comb?",
+  "exEn": "¿Has visto mi peine?"
+ },
+ {
+  "id": "secador.noun",
+  "w": "the hair dryer",
+  "en": "el secador",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "The hotel has a hair dryer.",
+  "exEn": "El hotel tiene secador de pelo."
+ },
+ {
+  "id": "herramienta.noun",
+  "w": "the tool",
+  "en": "la herramienta",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "The tools are in the garage.",
+  "exEn": "Las herramientas están en el garaje."
+ },
+ {
+  "id": "martillo.noun",
+  "w": "the hammer",
+  "en": "el martillo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "I need a hammer to hang the picture.",
+  "exEn": "Necesito un martillo para colgar el cuadro."
+ },
+ {
+  "id": "destornillador.noun",
+  "w": "the screwdriver",
+  "en": "el destornillador",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "Do you have a small screwdriver?",
+  "exEn": "¿Tienes un destornillador pequeño?"
+ },
+ {
+  "id": "clavo.noun",
+  "w": "the nail",
+  "en": "el clavo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "There's a nail in the wall.",
+  "exEn": "Hay un clavo en la pared."
+ },
+ {
+  "id": "cuerda.noun",
+  "w": "the rope",
+  "en": "la cuerda",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "Tie the box with a rope.",
+  "exEn": "Ata la caja con una cuerda."
+ },
+ {
+  "id": "objeto.noun",
+  "w": "the object",
+  "en": "el objeto",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "Don't leave valuables in the car.",
+  "exEn": "No dejes objetos de valor en el coche."
+ },
+ {
+  "id": "plastico.noun",
+  "w": "the plastic",
+  "en": "el plástico",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "This bottle is made of plastic.",
+  "exEn": "Esta botella es de plástico."
+ },
+ {
+  "id": "madera.noun",
+  "w": "the wood",
+  "en": "la madera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gegenstände",
+  "ex": "The table is made of wood.",
+  "exEn": "La mesa es de madera."
+ },
+ {
+  "id": "metal.noun",
+  "w": "the metal",
+  "en": "el metal",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gegenstände",
+  "ex": "This chair is made of metal.",
+  "exEn": "Esta silla es de metal."
+ }
+]

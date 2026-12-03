@@ -9,7 +9,7 @@
   'use strict';
   const A = window.App, COURSE = window.COURSE, I18N = window.I18N;
   const { esc } = A;
-  const STR = {
+  const STR = I18N.dict({
     en: {
       title: 'Badges', earned: '{n} of {total} earned',
       streak3: '3-day streak', streak7: 'A week in a row', streak30: '30-day streak',
@@ -19,8 +19,17 @@
       duelWin1: 'First win', duelWin5: '5 duel wins',
       reading3: 'Bookworm', dialogues3: 'Dialogue pro', speaking20: 'Speaker',
     },
-  };
-  const nm = (id) => STR.en[id] || id;
+    es: {
+      title: 'Insignias', earned: '{n} de {total} conseguidas',
+      streak3: 'Racha de 3 días', streak7: 'Una semana seguida', streak30: 'Racha de 30 días',
+      answers100: '100 respuestas', answers1000: '1000 respuestas', answers5000: '5000 respuestas',
+      vocab50: '50 palabras', vocab250: '250 palabras', vocab1000: '1000 palabras',
+      lessonFirst: 'Primera lección', lessons10: '10 lecciones', lessonsA1: 'Todas las lecciones A1',
+      duelWin1: 'Primera victoria', duelWin5: '5 duelos ganados',
+      reading3: 'Ratón de biblioteca', dialogues3: 'Experto en diálogos', speaking20: 'Conversador',
+    },
+  });
+  const nm = (id) => STR[id] || id;
   const tt = (k, v) => nm(k).replace(/\{(\w+)\}/g, (m, x) => (v && x in v ? v[x] : m));
 
   // id, Emoji, Gewicht (für „wichtigste“), Messwert, Ziel

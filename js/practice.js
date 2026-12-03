@@ -106,7 +106,7 @@
     mb.className = 'mode-more' + (extra ? ' on' : '');
     mb.setAttribute('aria-haspopup', 'listbox');
     mb.setAttribute('aria-expanded', modeMenuOpen);
-    mb.innerHTML = `${esc(extra ? extra[1] : 'More')} <span aria-hidden="true">▾</span>`;
+    mb.innerHTML = `${esc(extra ? extra[1] : t('practice.more'))} <span aria-hidden="true">▾</span>`;
     mb.addEventListener('click', (e) => { e.stopPropagation(); modeMenuOpen = !modeMenuOpen; renderPracticeSeg(); });
     seg.appendChild(mb);
     if (modeMenuOpen) {
@@ -334,13 +334,15 @@
     const c = conj(verb), reg = conjugate(verb, {}, { naive: true });
     const forms = c.tenses[tense], naive = reg.tenses[tense];
     const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
-    const lastWord = (f) => f.split(' ').pop();
+    // Englisch: bei Partikelverben („sit down“) ist das Verbwort nicht das letzte Wort
+    const kPart = window.COURSE.id === 'en' ? Math.max(0, verb.trim().split(/\s+/).length - 1) : 0;
+    const lastWord = (f) => { const w = f.split(' '); return w.length > kPart ? w[w.length - 1 - kPart] : w[w.length - 1]; };
     let rows = '';
     if (COMPOUND_TENSES.has(tense)) {
       forms.forEach((f, i) => {
         if (f == null) return;
-        const words = f.split(' '), part = words.pop(), nPart = lastWord(naive[i]);
-        rows += `<tr class="${i === person ? 'cur' : ''}"><td class="p">${esc(labels[i])}</td><td><span class="ce">${esc(words.join(' '))}</span> ${markForm(part, nPart, 0)}</td></tr>`;
+        const words = f.split(' '), tail = kPart && words.length > kPart ? words.splice(words.length - kPart) : [], part = words.pop(), nPart = lastWord(naive[i]);
+        rows += `<tr class="${i === person ? 'cur' : ''}"><td class="p">${esc(labels[i])}</td><td><span class="ce">${esc(words.join(' '))}</span> ${markForm(part, nPart, 0)}${tail.length ? ' <span class="ce">' + esc(tail.join(' ')) + '</span>' : ''}</td></tr>`;
       });
     } else {
       // Endungslänge aus dem Grundmuster: gemeinsamer Anfang aller (letzten) Wörter = Stamm

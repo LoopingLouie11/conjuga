@@ -9,13 +9,22 @@
   const A = window.App, Conj = window.Conj, COURSE = window.COURSE;
   const { esc } = A;
   const SECONDS = 60;
-  const STR = {
-    label: 'Race', title: 'Time race', intro: '{s} seconds – type as many verb forms as you can. Press Enter for the next one.',
-    best: 'Your best', noBest: 'No score yet', start: 'Start', again: 'Race again', skip: 'Skip', go: 'Go', placeholder: 'Answer',
-    score: 'Score', newBest: 'New personal best!', result: 'Your score', runs: '{n} runs', friendsBest: 'Best scores of your friends',
-    you: 'you', wrongWas: 'It was', correct: 'correct', wrong: 'wrong', accuracy: 'Accuracy', noTenses: 'No verbs available for your settings.',
-    review: 'Back to review',
-  };
+  const STR = window.I18N.dict({
+    en: {
+      label: 'Race', title: 'Time race', intro: '{s} seconds – type as many verb forms as you can. Press Enter for the next one.',
+      best: 'Your best', noBest: 'No score yet', start: 'Start', again: 'Race again', skip: 'Skip', go: 'Go', placeholder: 'Answer',
+      score: 'Score', newBest: 'New personal best!', result: 'Your score', runs: '{n} runs', friendsBest: 'Best scores of your friends',
+      you: 'you', wrongWas: 'It was', correct: 'correct', wrong: 'wrong', accuracy: 'Accuracy', noTenses: 'No verbs available for your settings.',
+      review: 'Back to review',
+    },
+    es: {
+      label: 'Carrera', title: 'Carrera contrarreloj', intro: '{s} segundos – escribe todas las formas verbales que puedas. Pulsa Intro para la siguiente.',
+      best: 'Tu mejor marca', noBest: 'Aún sin puntuación', start: 'Empezar', again: 'Correr de nuevo', skip: 'Omitir', go: 'Ir', placeholder: 'Respuesta',
+      score: 'Puntos', newBest: '¡Nuevo récord personal!', result: 'Tu puntuación', runs: '{n} carreras', friendsBest: 'Mejores marcas de tus amigos',
+      you: 'tú', wrongWas: 'Era', correct: 'correctas', wrong: 'incorrectas', accuracy: 'Precisión', noTenses: 'No hay verbos disponibles con tus ajustes.',
+      review: 'Volver al repaso',
+    },
+  });
   const MS = SECONDS * 1000;
 
   const st = { phase: 'start', score: 0, wrong: 0, q: null, t0: 0, timer: 0, last: '', recent: [], flash: null, newBest: false };

@@ -13,16 +13,21 @@
 
   const TXT = {
     en: { lessons: 'Lessons', reading: 'Read', dialogues: 'Dialogues', speaking: 'Speak', title: 'Learn' },
+    es: { lessons: 'Lecciones', reading: 'Leer', dialogues: 'Diálogos', speaking: 'Hablar', title: 'Aprender' },
   };
-  const mk = (dict) => (k, v) => {
-    let s = dict.en[k];
-    if (s == null) s = k;
-    if (v) for (const [a, b] of Object.entries(v)) s = s.split('{' + a + '}').join(b);
-    return s;
+  // Modul-Wörterbuch { en: {...}, es: {...} } → (key, vars) => Text der Oberflächensprache
+  const mk = (dict) => {
+    const flat = dict.en ? I.dict(dict) : dict; // schon aufgelöstes Wörterbuch (I18N.dict) oder { en, es }
+    return (k, v) => {
+      let s = flat[k];
+      if (s == null) s = k;
+      if (v) for (const [a, b] of Object.entries(v)) s = s.split('{' + a + '}').join(b);
+      return s;
+    };
   };
   const tx = mk(TXT);
-  // Mehrsprachiges Feld { en, de } → Text der Oberflächensprache
-  const L = (o) => (o == null ? '' : typeof o === 'string' ? o : o.en || o.de || '');
+  // Mehrsprachiges Feld { en, es, de } → Text der Oberflächensprache
+  const L = I.tx;
 
   const mods = {};
   const ORDER = ['lessons', 'reading', 'dialogues', 'speaking'];

@@ -1,6 +1,6 @@
 // Prüft js/lessons/<kurs>.json gegen docs/lessons.md. Aufruf: node tools/check-lessons.mjs [kurs]
 import fs from 'fs';
-const courses = process.argv[2] ? [process.argv[2]] : ['es', 'pt', 'fr', 'it'];
+const courses = process.argv[2] ? [process.argv[2]] : ['es', 'pt', 'fr', 'it', 'en'];
 let bad = 0;
 for (const c of courses) {
   const f = `js/lessons/${c}.json`;
@@ -11,7 +11,8 @@ for (const c of courses) {
     const w = `${c}/${l.id}`;
     if (!l.id || ids.has(l.id)) p.push(`${w}: id fehlt/doppelt`); ids.add(l.id);
     if (!['A1', 'A2', 'B1', 'B2'].includes(l.level)) p.push(`${w}: level`);
-    for (const k of ['title', 'intro']) { if (!l[k]?.en) p.push(`${w}: ${k}.en fehlt`); }
+    const tk = c === 'en' ? 'es' : 'en'; // Kurs en: Übersetzungen auf Spanisch
+    for (const k of ['title', 'intro']) { if (!l[k]?.[tk]) p.push(`${w}: ${k}.${tk} fehlt`); }
     if (!Array.isArray(l.exercises) || l.exercises.length < 8) p.push(`${w}: zu wenige Übungen`);
     (l.exercises || []).forEach((e, i) => {
       ex++;

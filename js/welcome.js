@@ -8,7 +8,7 @@
   const A = window.App, COURSE = window.COURSE, I18N = window.I18N;
   const KEY = 'conjuga:welcome';
   const esc = A.esc;
-  const STR = {
+  const STR = I18N.dict({
     en: {
       hi: 'Hi {user}!', hello: 'Welcome to él ías!', sub: 'Three quick questions, then you’re off.',
       lang: 'Which language do you want to learn?', langSub: 'You can switch any time later.',
@@ -18,13 +18,22 @@
       step1: 'In Safari, tap Share', step2: 'Choose “Add to Home Screen”',
       next: 'Next', done: 'Let’s go', back: 'Back',
     },
-  };
+    es: {
+      hi: '¡Hola {user}!', hello: '¡Bienvenido a él ías!', sub: 'Tres preguntas rápidas y ya está.',
+      lang: '¿Qué idioma quieres aprender?', langSub: 'Puedes cambiarlo cuando quieras.',
+      goal: '¿Cuánto quieres practicar al día?', goalSub: 'Respuestas al día – elige un objetivo que te venga bien.',
+      goalHint: { 10: 'relajado', 20: 'constante', 30: 'ambicioso', 50: 'intenso' },
+      a2hs: 'Añádela a tu pantalla de inicio', a2hsSub: 'Así él ías se abre como una app de verdad – incluso sin conexión.',
+      step1: 'En Safari, toca Compartir', step2: 'Elige “Añadir a pantalla de inicio”',
+      next: 'Siguiente', done: 'Vamos', back: 'Atrás',
+    },
+  });
   const tt = (k, v) => {
-    let s = STR.en[k];
+    let s = STR[k];
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };
-  const goalHints = () => STR.en.goalHint;
+  const goalHints = () => STR.goalHint;
   const standalone = () => (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
 
   function seen() { try { return !!localStorage.getItem(KEY); } catch (e) { return true; } }
@@ -60,7 +69,7 @@
         return `<div class="wl-ic">🌍</div><h2>${esc(tt('lang'))}</h2><p>${esc(tt('langSub'))}</p>
           <div class="wl-grid">${COURSE.ORDER.map((id) => {
             const c = COURSE.ALL[id];
-            return `<button type="button" class="wl-opt wl-flag ${id === course ? 'on' : ''}" data-course="${id}"><span>${c.flag}</span><b>${esc(c.en)}</b><small>${esc(c.name)}</small></button>`;
+            return `<button type="button" class="wl-opt wl-flag ${id === course ? 'on' : ''}" data-course="${id}"><span>${c.flag}</span><b>${esc(I18N.courseName(id))}</b><small>${esc(I18N.courseSub(id))}</small></button>`;
           }).join('')}</div>`;
       }
       if (step === 'goal') {

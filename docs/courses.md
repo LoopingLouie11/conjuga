@@ -1,4 +1,4 @@
-# Sprachkurse (Spanisch, Portugiesisch, Französisch, Italienisch)
+# Sprachkurse (Spanisch, Portugiesisch, Französisch, Italienisch, Englisch)
 
 Die App besteht aus einem gemeinsamen Kern (`js/core/`, `js/app.js` und Ansichts-Module, `js/vocab.js`, `js/sync.js`, `js/i18n.js`) und einem
 **Sprachpaket pro Kurs**. Beim Start wird nur das Paket des gewählten Kurses geladen (`js/course.js`).
@@ -9,6 +9,11 @@ Die App besteht aus einem gemeinsamen Kern (`js/core/`, `js/app.js` und Ansichts
 | `pt` Portugiesisch (Brasilien) | `js/pt/…` | nur Englisch | pt-BR |
 | `fr` Französisch | `js/fr/…` | nur Englisch | fr-FR |
 | `it` Italienisch | `js/it/…` | nur Englisch | it-IT |
+| `en` Englisch (für Spanischsprachige) | `js/en/…` | **Spanisch** (`ui: 'es'`) | en-US |
+
+**Kurs `en`:** Felder `en` in verbs/vocab/packs enthalten die **spanische** Bedeutung; Lektionen, Lesetexte und Dialoge
+nutzen den Übersetzungsschlüssel `"es"` (gelesen über `I18N.tx`). Oberflächentexte: `DICT.es` in `js/i18n.js` bzw.
+spanische Blöcke in den Modulen; Kategorienamen: `data/vocab-cats/es.json`.
 
 Jedes neue Paket besteht aus vier Dateien in `js/<kurs>/`:
 `verbs.js`, `conjugate.js`, `grammar.js`, `vocab-data.js` (erzeugt). Texte darin sind **Englisch**.

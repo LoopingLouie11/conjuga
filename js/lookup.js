@@ -11,12 +11,19 @@
   const norm = (s) => String(s).toLowerCase().replace(/[’`´]/g, "'");
   const strip = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const L = (o) => (o == null ? '' : typeof o === 'string' ? o : o.en || o.de || '');
+  const L = window.I18N.tx;
   const tokenRe = /[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*(?:-[\p{L}\p{M}]+)*/gu;
-  const T = { none: 'No translation available', add: '+ Add to my words', added: '✓ Added', listen: 'Listen', close: 'Close' };
+  const TT = window.I18N.dict({
+    en: { none: 'No translation available', add: '+ Add to my words', added: '✓ Added', listen: 'Listen', close: 'Close',
+      inf: 'Infinitive', part: 'Past participle', ger: 'Gerund / present participle', also: 'also: ' },
+    es: { none: 'No hay traducción disponible', add: '+ Añadir a mis palabras', added: '✓ Añadida', listen: 'Escuchar', close: 'Cerrar',
+      inf: 'Infinitivo', part: 'Participio pasado', ger: 'Gerundio / participio presente', also: 'también: ' },
+  });
+  const T = TT;
 
   // ——— Vokabel-Index ———
   const ART = /^(?:el\/la|los\/las|o\/a|os\/as|le\/la|il\/lo|il\/la|i\/gli|l'|el|la|los|las|o|a|os|as|um|uma|le|les|il|lo|i|gli|un|una|une|un')\s*/;
+  const ART_EN = /^(?:the|an|to|a)\s+/;
   let VI = null, VIsig = '';
   function keysOf(es) {
     const out = [];
@@ -25,8 +32,11 @@
       part = norm(part.trim());
       if (!part) continue;
       let p = part;
-      if (/\s|'/.test(p)) p = p.replace(ART, '');
-      p = p.replace(/^(?:se|s')\s*/, (m) => (/\p{L}/u.test(p.slice(m.length)) ? '' : m)).trim();
+      if (LANG() === 'en') p = p.replace(ART_EN, '').trim();
+      else {
+        if (/\s|'/.test(p)) p = p.replace(ART, '');
+        p = p.replace(/^(?:se|s')\s*/, (m) => (/\p{L}/u.test(p.slice(m.length)) ? '' : m)).trim();
+      }
       if (!p || /\s/.test(p)) continue;
       const m = /^(\p{L}+)\/(\p{L}{1,3})$/u.exec(p);
       if (m) {
@@ -61,6 +71,7 @@
     es: [['ces', 'z'], ['es', ''], ['s', ''], ['as', 'o'], ['a', 'o'], ['ona', 'ón'], ['ora', 'or']],
     pt: [['ões', 'ão'], ['ães', 'ão'], ['ais', 'al'], ['eis', 'el'], ['óis', 'ol'], ['is', 'il'], ['ns', 'm'], ['es', ''], ['s', ''], ['as', 'o'], ['a', 'o'], ['ora', 'or']],
     fr: [['aux', 'al'], ['x', ''], ['s', ''], ['ée', 'é'], ['euse', 'eur'], ['trice', 'teur'], ['ère', 'er'], ['ive', 'if'], ['elle', 'el'], ['ienne', 'ien'], ['enne', 'en'], ['onne', 'on'], ['e', '']],
+    en: [['ies', 'y'], ['ves', 'f'], ['es', ''], ['s', ''], ['ied', 'y'], ['ed', ''], ['ed', 'e'], ['ing', ''], ['ing', 'e'], ['ier', 'y'], ['er', ''], ['est', ''], ['ly', ''], ['nning', 'n'], ['tting', 't'], ['pping', 'p'], ['gging', 'g'], ['bbing', 'b'], ['dding', 'd']],
     it: [['chi', 'co'], ['ghi', 'go'], ['che', 'ca'], ['ghe', 'ga'], ['ii', 'io'], ['i', 'o'], ['i', 'e'], ['e', 'a'], ['e', 'o'], ['a', 'o'], ['essa', 'e'], ['trice', 'tore']],
   };
   function reductions(c) {
@@ -135,9 +146,9 @@
       let g = byVerb.find((x) => x.verb === r.verb);
       if (!g) byVerb.push((g = { verb: r.verb, labels: [] }));
       let lab;
-      if (r.kind === 'inf') lab = 'Infinitive';
-      else if (r.kind === 'part') lab = 'Past participle';
-      else if (r.kind === 'ger') lab = 'Gerund / present participle';
+      if (r.kind === 'inf') lab = T.inf;
+      else if (r.kind === 'part') lab = T.part;
+      else if (r.kind === 'ger') lab = T.ger;
       else {
         const tn = C.TENSES.find((x) => x.id === r.tense);
         const pers = r.kind === 'imp' ? (C.IMP_PERSONS || C.PERSONS_SHORT) : (C.PERSONS_SHORT || C.PERSONS);
@@ -181,7 +192,7 @@
         const r = { text: trOf(w), sub: norm(w.es) === c ? '' : w.es, add: { es: w.es.replace(/\s*\(.*?\)/g, ''), en: trOf(w) }, src: 'vocab' };
         if (recs && !recs.some((x) => x.kind === 'inf' && norm(x.verb) === norm(w.es.replace(/^se\s+/, '')))) {
           const v = verbHit(recs, c);
-          r.sub = (r.sub ? r.sub + ' · ' : '') + 'also: ' + v.text.split('  /  ')[0] + (v.sub ? ' (' + v.sub.split(' / ')[0] + ')' : '');
+          r.sub = (r.sub ? r.sub + ' · ' : '') + T.also + v.text.split('  /  ')[0] + (v.sub ? ' (' + v.sub.split(' / ')[0] + ')' : '');
         }
         return r;
       }
@@ -195,7 +206,7 @@
         // „casas“: Nomen im Plural (casa) ist wahrscheinlicher als eine Verbform von „casarse“
         if (red && (red.pos === 'noun' || red.pos === 'adj') && recs.every((x) => x.kind === 'f')) {
           const r = redHit();
-          r.sub += ' · also: ' + v.text.split('  /  ')[0] + (v.sub ? ' (' + v.sub.split(' / ')[0] + ')' : '');
+          r.sub += ' · ' + T.also + v.text.split('  /  ')[0] + (v.sub ? ' (' + v.sub.split(' / ')[0] + ')' : '');
           return r;
         }
         return v;

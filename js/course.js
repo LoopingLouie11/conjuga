@@ -1,6 +1,6 @@
 /*
  * Kurse (Zielsprachen). Bestimmt, welches Sprachpaket geladen wird, wo der Lernstand liegt
- * (die Oberfläche ist immer Englisch). Muss vor i18n.js geladen werden.
+ * (Oberfläche Englisch; beim Kurs „en“ Spanisch, Feld ui). Muss vor i18n.js geladen werden.
  * Spanisch behält seinen bisherigen Speicherschlüssel conjuga:v1 – nie ändern!
  */
 (function (root) {
@@ -48,8 +48,19 @@
         'settings.accentHint': '“Lenient” accepts <i>parlo</i> instead of <i>parlò</i> as correct, but points out the accent mistake.',
       },
     },
+    // Englisch für Spanischsprachige: Oberfläche und alle Übersetzungen auf Spanisch (ui: 'es').
+    // Felder "en" in verbs/vocab/packs enthalten hier die spanische Bedeutung;
+    // Lektionen/Lesetexte/Dialoge haben Schlüssel "es" (siehe docs/courses.md).
+    en: {
+      id: 'en', name: 'English', en: 'English', es: 'Inglés', ui: 'es', flag: '🇺🇸', speech: 'en-US',
+      label: 'English – para hispanohablantes',
+      storeKey: 'conjuga:en:v1',
+      files: ['js/en/verbs.js', 'js/en/conjugate.js', 'js/en/grammar.js'],
+      vocabFile: 'js/en/vocab-data.js',
+      strings: {},
+    },
   };
-  const ORDER = ['es', 'pt', 'fr', 'it'];
+  const ORDER = ['es', 'pt', 'fr', 'it', 'en'];
 
   let id = null, vocabP = null;
   try { id = localStorage.getItem(KEY); } catch (e) { /* kein Speicher */ }

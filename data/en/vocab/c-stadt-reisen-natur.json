@@ -1,0 +1,3040 @@
+[
+ {
+  "id": "ciudad.noun",
+  "w": "the city",
+  "en": "la ciudad",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "Madrid is a very big city.",
+  "exEn": "Madrid es una ciudad muy grande."
+ },
+ {
+  "id": "calle.noun",
+  "w": "the street",
+  "en": "la calle",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I live on a quiet street.",
+  "exEn": "Vivo en una calle tranquila."
+ },
+ {
+  "id": "coche.noun",
+  "w": "the car",
+  "en": "el coche",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "My car is in the garage.",
+  "exEn": "Mi coche está en el garaje."
+ },
+ {
+  "id": "autobus.noun",
+  "w": "the bus",
+  "en": "el autobús",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The bus arrives at eight.",
+  "exEn": "El autobús llega a las ocho."
+ },
+ {
+  "id": "tren.noun",
+  "w": "the train",
+  "en": "el tren",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The train to Seville leaves at ten.",
+  "exEn": "El tren para Sevilla sale a las diez."
+ },
+ {
+  "id": "metro.noun",
+  "w": "the subway",
+  "en": "el metro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I take the subway to work.",
+  "exEn": "Voy al trabajo en metro."
+ },
+ {
+  "id": "avion.noun",
+  "w": "the plane",
+  "en": "el avión",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I prefer to travel by plane.",
+  "exEn": "Prefiero viajar en avión."
+ },
+ {
+  "id": "taxi.noun",
+  "w": "the taxi",
+  "en": "el taxi",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "We're taking a taxi to the hotel.",
+  "exEn": "Vamos al hotel en taxi."
+ },
+ {
+  "id": "bicicleta.noun",
+  "w": "the bike",
+  "en": "la bicicleta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I ride my bike to the university.",
+  "exEn": "Voy a la universidad en bicicleta."
+ },
+ {
+  "id": "moto.noun",
+  "w": "the motorcycle",
+  "en": "la moto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "My brother has a red motorcycle.",
+  "exEn": "Mi hermano tiene una moto roja."
+ },
+ {
+  "id": "barco.noun",
+  "w": "the boat",
+  "en": "el barco",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "We went to the island by boat.",
+  "exEn": "Fuimos a la isla en barco."
+ },
+ {
+  "id": "a-pie.phrase",
+  "w": "on foot",
+  "en": "a pie",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I walk to school.",
+  "exEn": "Voy al colegio a pie."
+ },
+ {
+  "id": "parada.noun",
+  "w": "the stop",
+  "en": "la parada",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The bus stop is across the street.",
+  "exEn": "La parada del autobús está enfrente."
+ },
+ {
+  "id": "plaza.noun",
+  "w": "the square",
+  "en": "la plaza",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "See you in the main square.",
+  "exEn": "Nos vemos en la plaza mayor."
+ },
+ {
+  "id": "parque.noun",
+  "w": "the park",
+  "en": "el parque",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The kids play in the park.",
+  "exEn": "Los niños juegan en el parque."
+ },
+ {
+  "id": "centro.noun",
+  "w": "the downtown area",
+  "en": "el centro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "We live downtown.",
+  "exEn": "Vivimos en el centro de la ciudad."
+ },
+ {
+  "id": "barrio.noun",
+  "w": "the neighborhood",
+  "en": "el barrio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "My neighborhood is very quiet.",
+  "exEn": "Mi barrio es muy tranquilo."
+ },
+ {
+  "id": "pueblo.noun",
+  "w": "the village",
+  "en": "el pueblo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "My grandparents live in a small village.",
+  "exEn": "Mis abuelos viven en un pueblo pequeño."
+ },
+ {
+  "id": "museo.noun",
+  "w": "the museum",
+  "en": "el museo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The museum is closed on Mondays.",
+  "exEn": "El museo está cerrado los lunes."
+ },
+ {
+  "id": "cine.noun",
+  "w": "the movie theater",
+  "en": "el cine",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "Shall we go to the movies tonight?",
+  "exEn": "¿Vamos al cine esta noche?"
+ },
+ {
+  "id": "biblioteca.noun",
+  "w": "the library",
+  "en": "la biblioteca",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I study at the library in the afternoon.",
+  "exEn": "Estudio en la biblioteca por la tarde.",
+  "note": "Falso amigo: «library» es biblioteca; «bookstore» es librería."
+ },
+ {
+  "id": "iglesia.noun",
+  "w": "the church",
+  "en": "la iglesia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The church is on the square.",
+  "exEn": "La iglesia está en la plaza."
+ },
+ {
+  "id": "policia.noun",
+  "w": "the police",
+  "en": "la policía",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "Call the police, please.",
+  "exEn": "Llama a la policía, por favor.",
+  "note": "Lleva verbo en plural: «the police are…»."
+ },
+ {
+  "id": "a-la-derecha.phrase",
+  "w": "to the right",
+  "en": "a la derecha",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The bathroom is on the right.",
+  "exEn": "El baño está a la derecha."
+ },
+ {
+  "id": "a-la-izquierda.phrase",
+  "w": "to the left",
+  "en": "a la izquierda",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "Turn left at the traffic light.",
+  "exEn": "Gira a la izquierda en el semáforo."
+ },
+ {
+  "id": "todo-recto.phrase",
+  "w": "straight ahead",
+  "en": "todo recto",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "Go straight ahead until you reach the square.",
+  "exEn": "Siga todo recto hasta la plaza."
+ },
+ {
+  "id": "cerca-de.adv",
+  "w": "close",
+  "en": "cerca (de)",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The hotel is close to the beach.",
+  "exEn": "El hotel está cerca de la playa."
+ },
+ {
+  "id": "lejos-de.adv",
+  "w": "far",
+  "en": "lejos (de)",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The station is far from here.",
+  "exEn": "La estación está lejos de aquí."
+ },
+ {
+  "id": "al-lado-de.phrase",
+  "w": "next to",
+  "en": "al lado (de)",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The bank is next to the movie theater.",
+  "exEn": "El banco está al lado del cine."
+ },
+ {
+  "id": "delante-de.adv",
+  "w": "in front of",
+  "en": "delante (de)",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I'll wait for you in front of the museum.",
+  "exEn": "Te espero delante del museo."
+ },
+ {
+  "id": "detras-de.adv",
+  "w": "behind",
+  "en": "detrás (de)",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The park is behind the church.",
+  "exEn": "El parque está detrás de la iglesia."
+ },
+ {
+  "id": "enfrente-de.adv",
+  "w": "across from",
+  "en": "enfrente (de)",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The pharmacy is across from the bank.",
+  "exEn": "La farmacia está enfrente del banco."
+ },
+ {
+  "id": "al-final-de-la-calle.phrase",
+  "w": "at the end of the street",
+  "en": "al final de la calle",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "My house is at the end of the street.",
+  "exEn": "Mi casa está al final de la calle."
+ },
+ {
+  "id": "esquina.noun",
+  "w": "the corner",
+  "en": "la esquina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "There's a bar on the corner.",
+  "exEn": "Hay un bar en la esquina."
+ },
+ {
+  "id": "semaforo.noun",
+  "w": "the traffic light",
+  "en": "el semáforo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The light is red.",
+  "exEn": "El semáforo está en rojo."
+ },
+ {
+  "id": "cruce.noun",
+  "w": "the intersection",
+  "en": "el cruce",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "There's been an accident at the intersection.",
+  "exEn": "Ha habido un accidente en el cruce."
+ },
+ {
+  "id": "rotonda.noun",
+  "w": "the roundabout",
+  "en": "la rotonda",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "At the roundabout, take the second exit.",
+  "exEn": "En la rotonda, toma la segunda salida."
+ },
+ {
+  "id": "paso-de-peatones.noun",
+  "w": "the crosswalk",
+  "en": "el paso de peatones",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "Cross the street at the crosswalk.",
+  "exEn": "Cruza la calle por el paso de peatones."
+ },
+ {
+  "id": "acera.noun",
+  "w": "the sidewalk",
+  "en": "la acera",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The children walk on the sidewalk.",
+  "exEn": "Los niños caminan por la acera."
+ },
+ {
+  "id": "peaton.noun",
+  "w": "the pedestrian",
+  "en": "el peatón",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "This street is for pedestrians only.",
+  "exEn": "Esta calle es solo para peatones."
+ },
+ {
+  "id": "zona-peatonal.noun",
+  "w": "the pedestrian zone",
+  "en": "la zona peatonal",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The stores are in the pedestrian zone.",
+  "exEn": "Las tiendas están en la zona peatonal."
+ },
+ {
+  "id": "avenida.noun",
+  "w": "the avenue",
+  "en": "la avenida",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The hotel is on the main avenue.",
+  "exEn": "El hotel está en la avenida principal."
+ },
+ {
+  "id": "carretera.noun",
+  "w": "the road",
+  "en": "la carretera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The road to the coast is very beautiful.",
+  "exEn": "La carretera a la costa es muy bonita."
+ },
+ {
+  "id": "autopista.noun",
+  "w": "the highway",
+  "en": "la autopista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "It took us two hours on the highway.",
+  "exEn": "Tardamos dos horas por la autopista."
+ },
+ {
+  "id": "trafico.noun",
+  "w": "the traffic",
+  "en": "el tráfico",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "There's a lot of traffic in the morning.",
+  "exEn": "Hay mucho tráfico por la mañana."
+ },
+ {
+  "id": "atasco.noun",
+  "w": "the traffic jam",
+  "en": "el atasco",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I'm late because of a traffic jam.",
+  "exEn": "Llego tarde por un atasco."
+ },
+ {
+  "id": "aparcamiento.noun",
+  "w": "the parking lot",
+  "en": "el aparcamiento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "There's no parking downtown.",
+  "exEn": "No hay aparcamiento en el centro."
+ },
+ {
+  "id": "gasolinera.noun",
+  "w": "the gas station",
+  "en": "la gasolinera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "There's a gas station two kilometers away.",
+  "exEn": "Hay una gasolinera a dos kilómetros."
+ },
+ {
+  "id": "camion.noun",
+  "w": "the truck",
+  "en": "el camión",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The truck can't enter the city center.",
+  "exEn": "El camión no puede entrar en el centro."
+ },
+ {
+  "id": "linea.noun",
+  "w": "the line",
+  "en": "la línea",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "Take subway line two.",
+  "exEn": "Coge la línea dos del metro."
+ },
+ {
+  "id": "conductor.noun",
+  "w": "the driver",
+  "en": "el conductor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The bus driver is very friendly.",
+  "exEn": "El conductor del autobús es muy amable."
+ },
+ {
+  "id": "puente.noun",
+  "w": "the bridge",
+  "en": "el puente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "We walk across the bridge.",
+  "exEn": "Cruzamos el puente a pie."
+ },
+ {
+  "id": "ayuntamiento.noun",
+  "w": "the city hall",
+  "en": "el ayuntamiento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "City hall is on the main square.",
+  "exEn": "El ayuntamiento está en la plaza mayor."
+ },
+ {
+  "id": "oficina-de-correos.noun",
+  "w": "the post office",
+  "en": "la oficina de correos",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "Where is the post office?",
+  "exEn": "¿Dónde está la oficina de correos?"
+ },
+ {
+  "id": "teatro.noun",
+  "w": "the theater",
+  "en": "el teatro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "Tonight we're going to the theater.",
+  "exEn": "Esta noche vamos al teatro."
+ },
+ {
+  "id": "estadio.noun",
+  "w": "the stadium",
+  "en": "el estadio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "The stadium is full of people.",
+  "exEn": "El estadio está lleno de gente."
+ },
+ {
+  "id": "torre.noun",
+  "w": "the tower",
+  "en": "la torre",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "From the tower you can see the whole city.",
+  "exEn": "Desde la torre se ve toda la ciudad."
+ },
+ {
+  "id": "fuente.noun",
+  "w": "the fountain",
+  "en": "la fuente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Stadt & Verkehr",
+  "ex": "There's a fountain in the middle of the square.",
+  "exEn": "Hay una fuente en el centro de la plaza."
+ },
+ {
+  "id": "entrada.noun",
+  "w": "the entrance",
+  "en": "la entrada",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The museum entrance is on the left.",
+  "exEn": "La entrada del museo está a la izquierda."
+ },
+ {
+  "id": "casco-antiguo.noun",
+  "w": "the old town",
+  "en": "el casco antiguo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "The old town has very narrow streets.",
+  "exEn": "El casco antiguo tiene calles muy estrechas."
+ },
+ {
+  "id": "afueras.noun",
+  "w": "the outskirts",
+  "en": "las afueras",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "They live on the outskirts of Madrid.",
+  "exEn": "Viven en las afueras de Madrid."
+ },
+ {
+  "id": "rascacielos.noun",
+  "w": "the skyscraper",
+  "en": "el rascacielos",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "New York has a lot of skyscrapers.",
+  "exEn": "Nueva York tiene muchos rascacielos."
+ },
+ {
+  "id": "comisaria.noun",
+  "w": "the police station",
+  "en": "la comisaría",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "You have to go to the police station.",
+  "exEn": "Tienes que ir a la comisaría."
+ },
+ {
+  "id": "senal.noun",
+  "w": "the sign",
+  "en": "la señal",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I didn't see the stop sign.",
+  "exEn": "No he visto la señal de stop."
+ },
+ {
+  "id": "carril-bici.noun",
+  "w": "the bike lane",
+  "en": "el carril bici",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "There are lots of bike lanes in my city.",
+  "exEn": "En mi ciudad hay muchos carriles bici."
+ },
+ {
+  "id": "transporte-publico.noun",
+  "w": "the public transportation",
+  "en": "el transporte público",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Stadt & Verkehr",
+  "ex": "I use public transportation every day.",
+  "exEn": "Uso el transporte público todos los días."
+ },
+ {
+  "id": "vacaciones.noun",
+  "w": "the vacation",
+  "en": "las vacaciones",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "Where are you going on vacation?",
+  "exEn": "¿Adónde vas de vacaciones?",
+  "note": "En inglés de EE. UU. se usa en singular: «a vacation». «Holidays» son los días festivos."
+ },
+ {
+  "id": "de-vacaciones.phrase",
+  "w": "on vacation",
+  "en": "de vacaciones",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "We're on vacation in Majorca.",
+  "exEn": "Estamos de vacaciones en Mallorca."
+ },
+ {
+  "id": "viaje.noun",
+  "w": "the trip",
+  "en": "el viaje",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "The trip to Italy was fantastic.",
+  "exEn": "El viaje a Italia fue fantástico."
+ },
+ {
+  "id": "buen-viaje.phrase",
+  "w": "Have a good trip!",
+  "en": "¡Buen viaje!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "Have a good trip and see you soon!",
+  "exEn": "¡Buen viaje y hasta pronto!"
+ },
+ {
+  "id": "hotel.noun",
+  "w": "the hotel",
+  "en": "el hotel",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "The hotel is very close to the beach.",
+  "exEn": "El hotel está muy cerca de la playa."
+ },
+ {
+  "id": "aeropuerto.noun",
+  "w": "the airport",
+  "en": "el aeropuerto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "We arrive at the airport at six.",
+  "exEn": "Llegamos al aeropuerto a las seis."
+ },
+ {
+  "id": "vuelo.noun",
+  "w": "the flight",
+  "en": "el vuelo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "The flight to Berlin takes three hours.",
+  "exEn": "El vuelo a Berlín dura tres horas."
+ },
+ {
+  "id": "estacion.noun",
+  "w": "the station",
+  "en": "la estación",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "The train station is downtown.",
+  "exEn": "La estación de tren está en el centro."
+ },
+ {
+  "id": "pasaporte.noun",
+  "w": "the passport",
+  "en": "el pasaporte",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "Don't forget your passport.",
+  "exEn": "No olvides el pasaporte."
+ },
+ {
+  "id": "mapa.noun",
+  "w": "the map",
+  "en": "el mapa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "Do you have a map of the city?",
+  "exEn": "¿Tienes un mapa de la ciudad?"
+ },
+ {
+  "id": "turista.noun",
+  "w": "the tourist",
+  "en": "el/la turista",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "In summer there are a lot of tourists.",
+  "exEn": "En verano hay muchos turistas."
+ },
+ {
+  "id": "salida.noun",
+  "w": "the departure",
+  "en": "la salida",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Reisen",
+  "ex": "The train departs at nine.",
+  "exEn": "La salida del tren es a las nueve."
+ },
+ {
+  "id": "llegada.noun",
+  "w": "the arrival",
+  "en": "la llegada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "The flight arrives at three.",
+  "exEn": "La llegada del vuelo es a las tres."
+ },
+ {
+  "id": "equipaje.noun",
+  "w": "the luggage",
+  "en": "el equipaje",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "My luggage hasn't arrived.",
+  "exEn": "Mi equipaje no ha llegado.",
+  "note": "Incontable: «a piece of luggage»."
+ },
+ {
+  "id": "equipaje-de-mano.noun",
+  "w": "the carry-on luggage",
+  "en": "el equipaje de mano",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "I only have carry-on luggage.",
+  "exEn": "Solo llevo equipaje de mano."
+ },
+ {
+  "id": "recepcion.noun",
+  "w": "the front desk",
+  "en": "la recepción",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Leave the key at the front desk.",
+  "exEn": "Deja la llave en la recepción."
+ },
+ {
+  "id": "habitacion-doble.noun",
+  "w": "the double room",
+  "en": "la habitación doble",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "We'd like a double room for two nights.",
+  "exEn": "Queremos una habitación doble para dos noches."
+ },
+ {
+  "id": "habitacion-individual.noun",
+  "w": "the single room",
+  "en": "la habitación individual",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "How much is a single room?",
+  "exEn": "¿Cuánto cuesta una habitación individual?"
+ },
+ {
+  "id": "con-desayuno-incluido.phrase",
+  "w": "breakfast included",
+  "en": "con desayuno incluido",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Does the room price include breakfast?",
+  "exEn": "¿El precio de la habitación es con desayuno incluido?"
+ },
+ {
+  "id": "de-ida-y-vuelta.phrase",
+  "w": "round-trip, return",
+  "en": "de ida y vuelta",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "A round-trip ticket, please.",
+  "exEn": "Un billete de ida y vuelta, por favor."
+ },
+ {
+  "id": "retraso.noun",
+  "w": "the delay",
+  "en": "el retraso",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "The train is twenty minutes late.",
+  "exEn": "El tren tiene veinte minutos de retraso."
+ },
+ {
+  "id": "asiento.noun",
+  "w": "the seat",
+  "en": "el asiento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "My seat is number twelve.",
+  "exEn": "Mi asiento es el número doce."
+ },
+ {
+  "id": "frontera.noun",
+  "w": "the border",
+  "en": "la frontera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "We cross the border into France.",
+  "exEn": "Cruzamos la frontera con Francia."
+ },
+ {
+  "id": "extranjero.noun",
+  "w": "abroad",
+  "en": "el extranjero",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "This summer we're traveling abroad.",
+  "exEn": "Este verano viajamos al extranjero."
+ },
+ {
+  "id": "agencia-de-viajes.noun",
+  "w": "the travel agency",
+  "en": "la agencia de viajes",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "We booked the trip through a travel agency.",
+  "exEn": "Reservamos el viaje en una agencia de viajes."
+ },
+ {
+  "id": "oficina-de-turismo.noun",
+  "w": "the tourist information office",
+  "en": "la oficina de turismo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Ask for a map at the tourist office.",
+  "exEn": "Pide un mapa en la oficina de turismo."
+ },
+ {
+  "id": "turismo.noun",
+  "w": "the tourism",
+  "en": "el turismo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Tourism is very important in Spain.",
+  "exEn": "El turismo es muy importante en España."
+ },
+ {
+  "id": "excursion.noun",
+  "w": "the day trip",
+  "en": "la excursión",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Tomorrow we're taking a day trip to Toledo.",
+  "exEn": "Mañana hacemos una excursión a Toledo."
+ },
+ {
+  "id": "monumento.noun",
+  "w": "the monument",
+  "en": "el monumento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "The Alhambra is a very famous monument.",
+  "exEn": "La Alhambra es un monumento muy famoso."
+ },
+ {
+  "id": "castillo.noun",
+  "w": "the castle",
+  "en": "el castillo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "The castle is at the top of the hill.",
+  "exEn": "El castillo está en lo alto de la colina."
+ },
+ {
+  "id": "catedral.noun",
+  "w": "the cathedral",
+  "en": "la catedral",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "The cathedral in Burgos is impressive.",
+  "exEn": "La catedral de Burgos es impresionante."
+ },
+ {
+  "id": "palacio.noun",
+  "w": "the palace",
+  "en": "el palacio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "We visited the Royal Palace in Madrid.",
+  "exEn": "Visitamos el Palacio Real de Madrid."
+ },
+ {
+  "id": "guia.noun",
+  "w": "the guidebook",
+  "en": "la guía",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "According to the guidebook, the museum is free.",
+  "exEn": "Según la guía, el museo es gratis."
+ },
+ {
+  "id": "recuerdo.noun",
+  "w": "the souvenir",
+  "en": "el recuerdo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "I bought a souvenir for my mother.",
+  "exEn": "Compré un recuerdo para mi madre."
+ },
+ {
+  "id": "camping.noun",
+  "w": "the campground",
+  "en": "el camping",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "We spent a week at a campground.",
+  "exEn": "Pasamos una semana en un camping."
+ },
+ {
+  "id": "crema-solar.noun",
+  "w": "the sunscreen",
+  "en": "la crema solar",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Don't forget the sunscreen.",
+  "exEn": "No olvides la crema solar."
+ },
+ {
+  "id": "gafas-de-sol.noun",
+  "w": "the sunglasses",
+  "en": "las gafas de sol",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "Where are my sunglasses?",
+  "exEn": "¿Dónde están mis gafas de sol?"
+ },
+ {
+  "id": "carne-de-identidad.noun",
+  "w": "the ID card",
+  "en": "el carné de identidad",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Reisen",
+  "ex": "You need your ID card to travel.",
+  "exEn": "Necesitas el carné de identidad para viajar."
+ },
+ {
+  "id": "visado.noun",
+  "w": "the visa",
+  "en": "el visado",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "To go to that country you need a visa.",
+  "exEn": "Para ir a ese país necesitas un visado."
+ },
+ {
+  "id": "aduana.noun",
+  "w": "the customs",
+  "en": "la aduana",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We have to go through customs.",
+  "exEn": "Tenemos que pasar por la aduana."
+ },
+ {
+  "id": "tarjeta-de-embarque.noun",
+  "w": "the boarding pass",
+  "en": "la tarjeta de embarque",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "Please show your boarding pass.",
+  "exEn": "Enseñe su tarjeta de embarque, por favor."
+ },
+ {
+  "id": "puerta-de-embarque.noun",
+  "w": "the gate",
+  "en": "la puerta de embarque",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "The boarding gate is B12.",
+  "exEn": "La puerta de embarque es la B12."
+ },
+ {
+  "id": "anden.noun",
+  "w": "the platform",
+  "en": "el andén",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "The train leaves from platform four.",
+  "exEn": "El tren sale del andén cuatro."
+ },
+ {
+  "id": "via.noun",
+  "w": "the track",
+  "en": "la vía",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "The train is on track two.",
+  "exEn": "El tren está en la vía dos."
+ },
+ {
+  "id": "taquilla.noun",
+  "w": "the ticket office",
+  "en": "la taquilla",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We buy the tickets at the box office.",
+  "exEn": "Compramos las entradas en la taquilla."
+ },
+ {
+  "id": "consigna.noun",
+  "w": "the baggage storage",
+  "en": "la consigna",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We leave our suitcases at the baggage storage.",
+  "exEn": "Dejamos las maletas en la consigna."
+ },
+ {
+  "id": "alojamiento.noun",
+  "w": "the accommodation",
+  "en": "el alojamiento",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We already have accommodation for the trip.",
+  "exEn": "Ya tenemos alojamiento para el viaje."
+ },
+ {
+  "id": "albergue.noun",
+  "w": "the hostel",
+  "en": "el albergue",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We sleep in a cheap hostel.",
+  "exEn": "Dormimos en un albergue barato."
+ },
+ {
+  "id": "media-pension.noun",
+  "w": "the half board",
+  "en": "la media pensión",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "The price includes half board.",
+  "exEn": "El precio incluye media pensión."
+ },
+ {
+  "id": "destino.noun",
+  "w": "the destination",
+  "en": "el destino",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "The Canary Islands are a very popular destination.",
+  "exEn": "Canarias es un destino muy popular."
+ },
+ {
+  "id": "visita-guiada.noun",
+  "w": "the guided tour",
+  "en": "la visita guiada",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "The guided tour starts at eleven.",
+  "exEn": "La visita guiada empieza a las once."
+ },
+ {
+  "id": "ruinas.noun",
+  "w": "the ruins",
+  "en": "las ruinas",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We visited the Roman ruins of Mérida.",
+  "exEn": "Visitamos las ruinas romanas de Mérida."
+ },
+ {
+  "id": "crucero.noun",
+  "w": "the cruise",
+  "en": "el crucero",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "We went on a cruise around the Mediterranean.",
+  "exEn": "Hicimos un crucero por el Mediterráneo."
+ },
+ {
+  "id": "seguro-de-viaje.noun",
+  "w": "the travel insurance",
+  "en": "el seguro de viaje",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Reisen",
+  "ex": "Do you have travel insurance?",
+  "exEn": "¿Tienes seguro de viaje?"
+ },
+ {
+  "id": "tiempo.noun",
+  "w": "the weather",
+  "en": "el tiempo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "What's the weather like today?",
+  "exEn": "¿Qué tiempo hace hoy?"
+ },
+ {
+  "id": "hace-buen-tiempo.phrase",
+  "w": "the weather is nice",
+  "en": "hace buen tiempo",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "The weather is nice today.",
+  "exEn": "Hoy hace buen tiempo."
+ },
+ {
+  "id": "hace-mal-tiempo.phrase",
+  "w": "the weather is bad",
+  "en": "hace mal tiempo",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "In November the weather is bad.",
+  "exEn": "En noviembre hace mal tiempo."
+ },
+ {
+  "id": "hace-calor.phrase",
+  "w": "it's hot",
+  "en": "hace calor",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "In August it's very hot.",
+  "exEn": "En agosto hace mucho calor."
+ },
+ {
+  "id": "hace-frio.phrase",
+  "w": "it's cold",
+  "en": "hace frío",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "It's cold, put on your coat.",
+  "exEn": "Hace frío, ponte el abrigo."
+ },
+ {
+  "id": "hace-sol.phrase",
+  "w": "it's sunny",
+  "en": "hace sol",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "It's sunny today and there are no clouds.",
+  "exEn": "Hoy hace sol y no hay nubes."
+ },
+ {
+  "id": "hace-viento.phrase",
+  "w": "it's windy",
+  "en": "hace viento",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "It's very windy at the beach.",
+  "exEn": "En la playa hace mucho viento."
+ },
+ {
+  "id": "esta-nublado.phrase",
+  "w": "it's cloudy",
+  "en": "está nublado",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "It's cloudy today.",
+  "exEn": "Hoy está nublado."
+ },
+ {
+  "id": "sol.noun",
+  "w": "the sun",
+  "en": "el sol",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "The sun is very strong today.",
+  "exEn": "El sol está muy fuerte hoy."
+ },
+ {
+  "id": "lluvia.noun",
+  "w": "the rain",
+  "en": "la lluvia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "I like the sound of the rain.",
+  "exEn": "Me gusta el ruido de la lluvia."
+ },
+ {
+  "id": "nieve.noun",
+  "w": "the snow",
+  "en": "la nieve",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "The children are playing in the snow.",
+  "exEn": "Los niños juegan en la nieve."
+ },
+ {
+  "id": "viento.noun",
+  "w": "the wind",
+  "en": "el viento",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "The wind is very cold.",
+  "exEn": "El viento es muy frío."
+ },
+ {
+  "id": "nube.noun",
+  "w": "the cloud",
+  "en": "la nube",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "There are a lot of clouds in the sky.",
+  "exEn": "Hay muchas nubes en el cielo."
+ },
+ {
+  "id": "cielo.noun",
+  "w": "the sky",
+  "en": "el cielo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "The sky is blue.",
+  "exEn": "El cielo está azul."
+ },
+ {
+  "id": "calor.noun",
+  "w": "the heat",
+  "en": "el calor",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "I don't like the heat.",
+  "exEn": "No me gusta el calor."
+ },
+ {
+  "id": "frio.noun",
+  "w": "the cold",
+  "en": "el frío",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "I can't stand the cold.",
+  "exEn": "No soporto el frío."
+ },
+ {
+  "id": "primavera.noun",
+  "w": "the spring",
+  "en": "la primavera",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "In spring there are lots of flowers.",
+  "exEn": "En primavera hay muchas flores."
+ },
+ {
+  "id": "verano.noun",
+  "w": "the summer",
+  "en": "el verano",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "In summer we go to the beach.",
+  "exEn": "En verano vamos a la playa."
+ },
+ {
+  "id": "otono.noun",
+  "w": "the fall",
+  "en": "el otoño",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "It rains a lot in the fall.",
+  "exEn": "En otoño llueve mucho."
+ },
+ {
+  "id": "invierno.noun",
+  "w": "the winter",
+  "en": "el invierno",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "Winter in Berlin is very cold.",
+  "exEn": "El invierno en Berlín es muy frío."
+ },
+ {
+  "id": "mar.noun",
+  "w": "the sea",
+  "en": "el mar",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "I love swimming in the sea.",
+  "exEn": "Me encanta nadar en el mar."
+ },
+ {
+  "id": "playa.noun",
+  "w": "the beach",
+  "en": "la playa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "We spend the day at the beach.",
+  "exEn": "Pasamos el día en la playa."
+ },
+ {
+  "id": "montana.noun",
+  "w": "the mountain",
+  "en": "la montaña",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "In summer we go to the mountains.",
+  "exEn": "En verano vamos a la montaña."
+ },
+ {
+  "id": "rio.noun",
+  "w": "the river",
+  "en": "el río",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "The Ebro River is very long.",
+  "exEn": "El río Ebro es muy largo."
+ },
+ {
+  "id": "lago.noun",
+  "w": "the lake",
+  "en": "el lago",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "We swim in the lake.",
+  "exEn": "Nadamos en el lago."
+ },
+ {
+  "id": "campo.noun",
+  "w": "the countryside",
+  "en": "el campo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "On weekends we go to the countryside.",
+  "exEn": "Los fines de semana vamos al campo."
+ },
+ {
+  "id": "arbol.noun",
+  "w": "the tree",
+  "en": "el árbol",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "There's a huge tree in the garden.",
+  "exEn": "Hay un árbol enorme en el jardín."
+ },
+ {
+  "id": "flor.noun",
+  "w": "the flower",
+  "en": "la flor",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "These flowers are for you.",
+  "exEn": "Estas flores son para ti."
+ },
+ {
+  "id": "luna.noun",
+  "w": "the moon",
+  "en": "la luna",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "There's a full moon tonight.",
+  "exEn": "Esta noche hay luna llena."
+ },
+ {
+  "id": "estrella.noun",
+  "w": "the star",
+  "en": "la estrella",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Natur & Wetter",
+  "ex": "In the countryside you can see lots of stars.",
+  "exEn": "En el campo se ven muchas estrellas."
+ },
+ {
+  "id": "soleado-a.adj",
+  "w": "sunny",
+  "en": "soleado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "Tomorrow will be a sunny day.",
+  "exEn": "Mañana será un día soleado."
+ },
+ {
+  "id": "lluvioso-a.adj",
+  "w": "rainy",
+  "en": "lluvioso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "It was a very rainy weekend.",
+  "exEn": "Fue un fin de semana muy lluvioso."
+ },
+ {
+  "id": "humedo-a.adj",
+  "w": "humid",
+  "en": "húmedo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "The climate in Galicia is very humid.",
+  "exEn": "El clima de Galicia es muy húmedo."
+ },
+ {
+  "id": "seco-a.adj",
+  "w": "dry",
+  "en": "seco/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "Summer in Castile is very dry.",
+  "exEn": "El verano en Castilla es muy seco."
+ },
+ {
+  "id": "tormenta.noun",
+  "w": "the storm",
+  "en": "la tormenta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "There was a very strong storm last night.",
+  "exEn": "Anoche hubo una tormenta muy fuerte."
+ },
+ {
+  "id": "niebla.noun",
+  "w": "the fog",
+  "en": "la niebla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "There's a lot of fog on the road.",
+  "exEn": "Hay mucha niebla en la carretera."
+ },
+ {
+  "id": "temperatura.noun",
+  "w": "the temperature",
+  "en": "la temperatura",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "Today the temperature is twenty degrees.",
+  "exEn": "Hoy la temperatura es de veinte grados."
+ },
+ {
+  "id": "grado.noun",
+  "w": "the degree",
+  "en": "el grado",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "It's thirty degrees.",
+  "exEn": "Estamos a treinta grados."
+ },
+ {
+  "id": "clima.noun",
+  "w": "the climate",
+  "en": "el clima",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "I like the climate in Andalusia.",
+  "exEn": "Me gusta el clima de Andalucía."
+ },
+ {
+  "id": "naturaleza.noun",
+  "w": "the nature",
+  "en": "la naturaleza",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "I love being in touch with nature.",
+  "exEn": "Me encanta estar en contacto con la naturaleza."
+ },
+ {
+  "id": "paisaje.noun",
+  "w": "the landscape",
+  "en": "el paisaje",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "The landscape in Asturias is very green.",
+  "exEn": "El paisaje de Asturias es muy verde."
+ },
+ {
+  "id": "bosque.noun",
+  "w": "the woods",
+  "en": "el bosque",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "We go for a walk in the woods.",
+  "exEn": "Paseamos por el bosque."
+ },
+ {
+  "id": "isla.noun",
+  "w": "the island",
+  "en": "la isla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "Majorca is a very touristy island.",
+  "exEn": "Mallorca es una isla muy turística."
+ },
+ {
+  "id": "costa.noun",
+  "w": "the coast",
+  "en": "la costa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "We spend the summer on the coast.",
+  "exEn": "Pasamos el verano en la costa."
+ },
+ {
+  "id": "desierto.noun",
+  "w": "the desert",
+  "en": "el desierto",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "It almost never rains in the desert.",
+  "exEn": "En el desierto casi nunca llueve."
+ },
+ {
+  "id": "arena.noun",
+  "w": "the sand",
+  "en": "la arena",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "The sand on this beach is white.",
+  "exEn": "La arena de esta playa es blanca."
+ },
+ {
+  "id": "ola.noun",
+  "w": "the wave",
+  "en": "la ola",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "The waves are very big today.",
+  "exEn": "Hoy las olas son muy grandes."
+ },
+ {
+  "id": "piedra.noun",
+  "w": "the stone",
+  "en": "la piedra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "The castle is made of stone.",
+  "exEn": "El castillo es de piedra."
+ },
+ {
+  "id": "tierra.noun",
+  "w": "the earth",
+  "en": "la tierra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "The ground is wet from the rain.",
+  "exEn": "La tierra está mojada por la lluvia."
+ },
+ {
+  "id": "hoja.noun",
+  "w": "the leaf",
+  "en": "la hoja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "In the fall the leaves fall.",
+  "exEn": "En otoño caen las hojas.",
+  "note": "Plural: leaves."
+ },
+ {
+  "id": "hierba.noun",
+  "w": "the grass",
+  "en": "la hierba",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "We sit on the grass.",
+  "exEn": "Nos sentamos en la hierba."
+ },
+ {
+  "id": "aire.noun",
+  "w": "the air",
+  "en": "el aire",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "In the mountains the air is clean.",
+  "exEn": "En la montaña el aire es limpio."
+ },
+ {
+  "id": "fuego.noun",
+  "w": "the fire",
+  "en": "el fuego",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Natur & Wetter",
+  "ex": "We make a fire on the beach.",
+  "exEn": "Hacemos un fuego en la playa."
+ },
+ {
+  "id": "caluroso-a.adj",
+  "w": "warm",
+  "en": "caluroso/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "It's a very warm day today.",
+  "exEn": "Hoy hace un día muy caluroso."
+ },
+ {
+  "id": "templado-a.adj",
+  "w": "mild",
+  "en": "templado/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "The Canary Islands have a mild climate.",
+  "exEn": "Canarias tiene un clima templado."
+ },
+ {
+  "id": "pronostico-del-tiempo.noun",
+  "w": "the weather forecast",
+  "en": "el pronóstico del tiempo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "According to the weather forecast, it's going to rain tomorrow.",
+  "exEn": "Según el pronóstico del tiempo, mañana llueve."
+ },
+ {
+  "id": "rayo.noun",
+  "w": "the lightning",
+  "en": "el rayo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "Lightning struck the tree.",
+  "exEn": "Un rayo cayó sobre el árbol."
+ },
+ {
+  "id": "trueno.noun",
+  "w": "the thunder",
+  "en": "el trueno",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "The thunder scares the dog.",
+  "exEn": "Los truenos asustan al perro."
+ },
+ {
+  "id": "arcoiris.noun",
+  "w": "the rainbow",
+  "en": "el arcoíris",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "After the rain, a rainbow came out.",
+  "exEn": "Después de la lluvia salió un arcoíris."
+ },
+ {
+  "id": "puesta-de-sol.noun",
+  "w": "the sunset",
+  "en": "la puesta de sol",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "The sunset at the beach is beautiful.",
+  "exEn": "La puesta de sol en la playa es preciosa."
+ },
+ {
+  "id": "valle.noun",
+  "w": "the valley",
+  "en": "el valle",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "The village is in a green valley.",
+  "exEn": "El pueblo está en un valle verde."
+ },
+ {
+  "id": "colina.noun",
+  "w": "the hill",
+  "en": "la colina",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "We climb the hill to see the city.",
+  "exEn": "Subimos a la colina para ver la ciudad."
+ },
+ {
+  "id": "selva.noun",
+  "w": "the jungle",
+  "en": "la selva",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "Many animals live in the jungle.",
+  "exEn": "En la selva viven muchos animales."
+ },
+ {
+  "id": "cueva.noun",
+  "w": "the cave",
+  "en": "la cueva",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "We visited a cave with ancient paintings.",
+  "exEn": "Visitamos una cueva con pinturas antiguas."
+ },
+ {
+  "id": "volcan.noun",
+  "w": "the volcano",
+  "en": "el volcán",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "El Teide is a volcano on Tenerife.",
+  "exEn": "El Teide es un volcán de Tenerife."
+ },
+ {
+  "id": "medio-ambiente.noun",
+  "w": "the environment",
+  "en": "el medio ambiente",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "We have to protect the environment.",
+  "exEn": "Tenemos que proteger el medio ambiente."
+ },
+ {
+  "id": "contaminacion.noun",
+  "w": "the pollution",
+  "en": "la contaminación",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "Air pollution is a problem.",
+  "exEn": "La contaminación del aire es un problema."
+ },
+ {
+  "id": "cambio-climatico.noun",
+  "w": "the climate change",
+  "en": "el cambio climático",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "Climate change affects the whole world.",
+  "exEn": "El cambio climático afecta a todo el mundo."
+ },
+ {
+  "id": "reciclaje.noun",
+  "w": "the recycling",
+  "en": "el reciclaje",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "Recycling is very important.",
+  "exEn": "El reciclaje es muy importante."
+ },
+ {
+  "id": "sequia.noun",
+  "w": "the drought",
+  "en": "la sequía",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Natur & Wetter",
+  "ex": "This year there's a drought in the south.",
+  "exEn": "Este año hay sequía en el sur."
+ },
+ {
+  "id": "animal.noun",
+  "w": "the animal",
+  "en": "el animal",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "What's your favorite animal?",
+  "exEn": "¿Cuál es tu animal favorito?"
+ },
+ {
+  "id": "perro.noun",
+  "w": "the dog",
+  "en": "el perro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "My dog's name is Toby.",
+  "exEn": "Mi perro se llama Toby."
+ },
+ {
+  "id": "gato.noun",
+  "w": "the cat",
+  "en": "el gato",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "The cat is sleeping on the couch.",
+  "exEn": "El gato duerme en el sofá."
+ },
+ {
+  "id": "pajaro.noun",
+  "w": "the bird",
+  "en": "el pájaro",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "There's a bird in the tree.",
+  "exEn": "Hay un pájaro en el árbol."
+ },
+ {
+  "id": "pez.noun",
+  "w": "the fish",
+  "en": "el pez",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "I have two goldfish.",
+  "exEn": "Tengo dos peces rojos.",
+  "note": "Plural: fish (igual que el singular)."
+ },
+ {
+  "id": "caballo.noun",
+  "w": "the horse",
+  "en": "el caballo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "My sister rides horses.",
+  "exEn": "Mi hermana monta a caballo."
+ },
+ {
+  "id": "vaca.noun",
+  "w": "the cow",
+  "en": "la vaca",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "Cows eat grass.",
+  "exEn": "Las vacas comen hierba."
+ },
+ {
+  "id": "zoo.noun",
+  "w": "the zoo",
+  "en": "el zoo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Tiere",
+  "ex": "On Sunday we're going to the zoo.",
+  "exEn": "El domingo vamos al zoo."
+ },
+ {
+  "id": "mascota.noun",
+  "w": "the pet",
+  "en": "la mascota",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "Do you have any pets?",
+  "exEn": "¿Tienes alguna mascota?"
+ },
+ {
+  "id": "oveja.noun",
+  "w": "the sheep",
+  "en": "la oveja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The sheep are in the field.",
+  "exEn": "Las ovejas están en el campo.",
+  "note": "Plural: sheep (igual que el singular)."
+ },
+ {
+  "id": "cabra.noun",
+  "w": "the goat",
+  "en": "la cabra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "This cheese is made from goat's milk.",
+  "exEn": "Este queso es de leche de cabra."
+ },
+ {
+  "id": "gallina.noun",
+  "w": "the hen",
+  "en": "la gallina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "Hens lay eggs.",
+  "exEn": "Las gallinas ponen huevos."
+ },
+ {
+  "id": "pato.noun",
+  "w": "the duck",
+  "en": "el pato",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "There are ducks on the lake.",
+  "exEn": "Hay patos en el lago."
+ },
+ {
+  "id": "conejo.noun",
+  "w": "the rabbit",
+  "en": "el conejo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "My daughter has a white rabbit.",
+  "exEn": "Mi hija tiene un conejo blanco."
+ },
+ {
+  "id": "raton.noun",
+  "w": "the mouse",
+  "en": "el ratón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The cat is chasing the mouse.",
+  "exEn": "El gato persigue al ratón.",
+  "note": "Plural irregular: mice. También es el «mouse» del ordenador."
+ },
+ {
+  "id": "burro.noun",
+  "w": "the donkey",
+  "en": "el burro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The donkey carries the load.",
+  "exEn": "El burro lleva la carga."
+ },
+ {
+  "id": "toro.noun",
+  "w": "the bull",
+  "en": "el toro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The bull is a symbol of Spain.",
+  "exEn": "El toro es un símbolo de España."
+ },
+ {
+  "id": "granja.noun",
+  "w": "the farm",
+  "en": "la granja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "My aunt and uncle have a farm with animals.",
+  "exEn": "Mis tíos tienen una granja con animales."
+ },
+ {
+  "id": "leon.noun",
+  "w": "the lion",
+  "en": "el león",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The lion is the king of the jungle.",
+  "exEn": "El león es el rey de la selva."
+ },
+ {
+  "id": "tigre.noun",
+  "w": "the tiger",
+  "en": "el tigre",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The tiger has black stripes.",
+  "exEn": "El tigre tiene rayas negras."
+ },
+ {
+  "id": "elefante.noun",
+  "w": "the elephant",
+  "en": "el elefante",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The elephant is a huge animal.",
+  "exEn": "El elefante es un animal enorme."
+ },
+ {
+  "id": "mono.noun",
+  "w": "the monkey",
+  "en": "el mono",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "Monkeys eat bananas.",
+  "exEn": "Los monos comen plátanos."
+ },
+ {
+  "id": "oso.noun",
+  "w": "the bear",
+  "en": "el oso",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "There are still bears in the Pyrenees.",
+  "exEn": "En los Pirineos todavía hay osos."
+ },
+ {
+  "id": "jirafa.noun",
+  "w": "the giraffe",
+  "en": "la jirafa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The giraffe has a very long neck.",
+  "exEn": "La jirafa tiene el cuello muy largo."
+ },
+ {
+  "id": "serpiente.noun",
+  "w": "the snake",
+  "en": "la serpiente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "I'm afraid of snakes.",
+  "exEn": "Tengo miedo de las serpientes."
+ },
+ {
+  "id": "delfin.noun",
+  "w": "the dolphin",
+  "en": "el delfín",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "We saw dolphins from the boat.",
+  "exEn": "Vimos delfines desde el barco."
+ },
+ {
+  "id": "tortuga.noun",
+  "w": "the turtle",
+  "en": "la tortuga",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "The turtle walks very slowly.",
+  "exEn": "La tortuga camina muy despacio."
+ },
+ {
+  "id": "mosca.noun",
+  "w": "the fly",
+  "en": "la mosca",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "There's a fly in the soup.",
+  "exEn": "Hay una mosca en la sopa."
+ },
+ {
+  "id": "mosquito.noun",
+  "w": "the mosquito",
+  "en": "el mosquito",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "A mosquito bit me.",
+  "exEn": "Me ha picado un mosquito."
+ },
+ {
+  "id": "abeja.noun",
+  "w": "the bee",
+  "en": "la abeja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "Bees make honey.",
+  "exEn": "Las abejas hacen miel."
+ },
+ {
+  "id": "mariposa.noun",
+  "w": "the butterfly",
+  "en": "la mariposa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "There's a butterfly on the flower.",
+  "exEn": "Hay una mariposa en la flor."
+ },
+ {
+  "id": "arana.noun",
+  "w": "the spider",
+  "en": "la araña",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Tiere",
+  "ex": "There's a spider in the bathroom.",
+  "exEn": "Hay una araña en el baño."
+ },
+ {
+  "id": "gallo.noun",
+  "w": "the rooster",
+  "en": "el gallo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "The rooster crows in the morning.",
+  "exEn": "El gallo canta por la mañana."
+ },
+ {
+  "id": "lobo.noun",
+  "w": "the wolf",
+  "en": "el lobo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "The wolf lives in the forest.",
+  "exEn": "El lobo vive en el bosque."
+ },
+ {
+  "id": "zorro.noun",
+  "w": "the fox",
+  "en": "el zorro",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "A fox got into the farm.",
+  "exEn": "Un zorro entró en la granja."
+ },
+ {
+  "id": "ciervo.noun",
+  "w": "the deer",
+  "en": "el ciervo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "We saw a deer in the forest.",
+  "exEn": "Vimos un ciervo en el bosque."
+ },
+ {
+  "id": "ardilla.noun",
+  "w": "the squirrel",
+  "en": "la ardilla",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "The squirrel climbs the tree.",
+  "exEn": "La ardilla sube al árbol."
+ },
+ {
+  "id": "ballena.noun",
+  "w": "the whale",
+  "en": "la ballena",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "The whale is the largest animal in the world.",
+  "exEn": "La ballena es el animal más grande del mundo."
+ },
+ {
+  "id": "tiburon.noun",
+  "w": "the shark",
+  "en": "el tiburón",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "There are no sharks at this beach.",
+  "exEn": "En esta playa no hay tiburones."
+ },
+ {
+  "id": "rana.noun",
+  "w": "the frog",
+  "en": "la rana",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "There are lots of frogs in the river.",
+  "exEn": "Hay muchas ranas en el río."
+ },
+ {
+  "id": "insecto.noun",
+  "w": "the insect",
+  "en": "el insecto",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "In summer there are lots of insects.",
+  "exEn": "En verano hay muchos insectos."
+ },
+ {
+  "id": "hormiga.noun",
+  "w": "the ant",
+  "en": "la hormiga",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "There are ants in the kitchen.",
+  "exEn": "Hay hormigas en la cocina."
+ },
+ {
+  "id": "caracol.noun",
+  "w": "the snail",
+  "en": "el caracol",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "After the rain, the snails come out.",
+  "exEn": "Después de la lluvia salen los caracoles."
+ },
+ {
+  "id": "aguila.noun",
+  "w": "the eagle",
+  "en": "el águila",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "The eagle flies very high.",
+  "exEn": "El águila vuela muy alto."
+ },
+ {
+  "id": "loro.noun",
+  "w": "the parrot",
+  "en": "el loro",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "Our parrot talks a little.",
+  "exEn": "Nuestro loro habla un poco."
+ },
+ {
+  "id": "camello.noun",
+  "w": "the camel",
+  "en": "el camello",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "In the desert we travel by camel.",
+  "exEn": "En el desierto viajamos en camello."
+ },
+ {
+  "id": "pinguino.noun",
+  "w": "the penguin",
+  "en": "el pingüino",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "Penguins live in cold places.",
+  "exEn": "Los pingüinos viven en lugares fríos."
+ },
+ {
+  "id": "pata.noun",
+  "w": "the paw",
+  "en": "la pata",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Tiere",
+  "ex": "The dog has an injured paw.",
+  "exEn": "El perro tiene una pata herida."
+ },
+ {
+  "id": "pais.noun",
+  "w": "the country",
+  "en": "el país",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Spain is a very diverse country.",
+  "exEn": "España es un país muy diverso."
+ },
+ {
+  "id": "mundo.noun",
+  "w": "the world",
+  "en": "el mundo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "I want to travel all over the world.",
+  "exEn": "Quiero viajar por todo el mundo."
+ },
+ {
+  "id": "de-donde-eres.phrase",
+  "w": "Where are you from?",
+  "en": "¿De dónde eres?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "—Where are you from? —I'm from Austria.",
+  "exEn": "—¿De dónde eres? —Soy de Austria."
+ },
+ {
+  "id": "capital.noun",
+  "w": "the capital",
+  "en": "la capital",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Madrid is the capital of Spain.",
+  "exEn": "Madrid es la capital de España."
+ },
+ {
+  "id": "espana.noun",
+  "w": "Spain",
+  "en": "España",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "I've lived in Spain since 2020.",
+  "exEn": "Vivo en España desde 2020."
+ },
+ {
+  "id": "alemania.noun",
+  "w": "Germany",
+  "en": "Alemania",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "I'm from Germany.",
+  "exEn": "Soy de Alemania."
+ },
+ {
+  "id": "austria.noun",
+  "w": "Austria",
+  "en": "Austria",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Vienna is the capital of Austria.",
+  "exEn": "Viena es la capital de Austria."
+ },
+ {
+  "id": "suiza.noun",
+  "w": "Switzerland",
+  "en": "Suiza",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Four languages are spoken in Switzerland.",
+  "exEn": "En Suiza se hablan cuatro idiomas."
+ },
+ {
+  "id": "francia.noun",
+  "w": "France",
+  "en": "Francia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "France is north of Spain.",
+  "exEn": "Francia está al norte de España."
+ },
+ {
+  "id": "italia.noun",
+  "w": "Italy",
+  "en": "Italia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "This summer we're going to Italy.",
+  "exEn": "Este verano vamos a Italia."
+ },
+ {
+  "id": "portugal.noun",
+  "w": "Portugal",
+  "en": "Portugal",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Portugal is west of Spain.",
+  "exEn": "Portugal está al oeste de España."
+ },
+ {
+  "id": "inglaterra.noun",
+  "w": "England",
+  "en": "Inglaterra",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "My cousin is studying in England.",
+  "exEn": "Mi prima estudia en Inglaterra."
+ },
+ {
+  "id": "estados-unidos.noun",
+  "w": "the United States",
+  "en": "los Estados Unidos",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "My uncle lives in the United States.",
+  "exEn": "Mi tío vive en los Estados Unidos."
+ },
+ {
+  "id": "mexico.noun",
+  "w": "Mexico",
+  "en": "México",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Spanish is spoken in Mexico.",
+  "exEn": "En México se habla español."
+ },
+ {
+  "id": "argentina.noun",
+  "w": "Argentina",
+  "en": "Argentina",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Argentina is famous for the tango.",
+  "exEn": "Argentina es famosa por el tango."
+ },
+ {
+  "id": "colombia.noun",
+  "w": "Colombia",
+  "en": "Colombia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Colombia produces excellent coffee.",
+  "exEn": "Colombia produce un café excelente."
+ },
+ {
+  "id": "europa.noun",
+  "w": "Europe",
+  "en": "Europa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Spain is in southern Europe.",
+  "exEn": "España está en el sur de Europa."
+ },
+ {
+  "id": "america.noun",
+  "w": "America",
+  "en": "América",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Columbus reached America in 1492.",
+  "exEn": "Colón llegó a América en 1492."
+ },
+ {
+  "id": "espanol-espanola.adj",
+  "w": "Spanish",
+  "en": "español/española",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "My girlfriend is Spanish.",
+  "exEn": "Mi novia es española."
+ },
+ {
+  "id": "aleman-alemana.adj",
+  "w": "German",
+  "en": "alemán/alemana",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "I'm German, from Hamburg.",
+  "exEn": "Soy alemán, de Hamburgo."
+ },
+ {
+  "id": "austriaco-a.adj",
+  "w": "Austrian",
+  "en": "austriaco/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "My teacher is Austrian.",
+  "exEn": "Mi profesora es austriaca."
+ },
+ {
+  "id": "suizo-a.adj",
+  "w": "Swiss",
+  "en": "suizo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Swiss chocolate is very famous.",
+  "exEn": "El chocolate suizo es muy famoso."
+ },
+ {
+  "id": "frances-francesa.adj",
+  "w": "French",
+  "en": "francés/francesa",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "I love French food.",
+  "exEn": "Me encanta la comida francesa."
+ },
+ {
+  "id": "italiano-a.adj",
+  "w": "Italian",
+  "en": "italiano/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "My neighbor is Italian.",
+  "exEn": "Mi vecino es italiano."
+ },
+ {
+  "id": "ingles-inglesa.adj",
+  "w": "English",
+  "en": "inglés/inglesa",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "I have an English friend.",
+  "exEn": "Tengo un amigo inglés."
+ },
+ {
+  "id": "mexicano-a.adj",
+  "w": "Mexican",
+  "en": "mexicano/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "Mexican food is spicy.",
+  "exEn": "La comida mexicana es picante."
+ },
+ {
+  "id": "norte.noun",
+  "w": "the north",
+  "en": "el norte",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Bilbao is in the north of Spain.",
+  "exEn": "Bilbao está en el norte de España."
+ },
+ {
+  "id": "sur.noun",
+  "w": "the south",
+  "en": "el sur",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "It's very hot in the south.",
+  "exEn": "En el sur hace mucho calor."
+ },
+ {
+  "id": "este.noun",
+  "w": "the east",
+  "en": "el este",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Valencia is in the east of Spain.",
+  "exEn": "Valencia está en el este de España."
+ },
+ {
+  "id": "oeste.noun",
+  "w": "the west",
+  "en": "el oeste",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "The sun sets in the west.",
+  "exEn": "El sol se pone por el oeste."
+ },
+ {
+  "id": "continente.noun",
+  "w": "the continent",
+  "en": "el continente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Asia is the largest continent.",
+  "exEn": "Asia es el continente más grande."
+ },
+ {
+  "id": "region.noun",
+  "w": "the region",
+  "en": "la región",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Andalusia is a very touristy region.",
+  "exEn": "Andalucía es una región muy turística."
+ },
+ {
+  "id": "nacionalidad.noun",
+  "w": "the nationality",
+  "en": "la nacionalidad",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "What's your nationality?",
+  "exEn": "¿Cuál es tu nacionalidad?"
+ },
+ {
+  "id": "reino-unido.noun",
+  "w": "the United Kingdom",
+  "en": "el Reino Unido",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "London is the capital of the United Kingdom.",
+  "exEn": "Londres es la capital del Reino Unido."
+ },
+ {
+  "id": "chile.noun",
+  "w": "Chile",
+  "en": "Chile",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Chile is a very long country.",
+  "exEn": "Chile es un país muy largo."
+ },
+ {
+  "id": "peru.noun",
+  "w": "Peru",
+  "en": "Perú",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Machu Picchu is in Peru.",
+  "exEn": "Machu Picchu está en Perú."
+ },
+ {
+  "id": "cuba.noun",
+  "w": "Cuba",
+  "en": "Cuba",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Cuba is an island in the Caribbean.",
+  "exEn": "Cuba es una isla del Caribe."
+ },
+ {
+  "id": "venezuela.noun",
+  "w": "Venezuela",
+  "en": "Venezuela",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Venezuela is in the north of South America.",
+  "exEn": "Venezuela está en el norte de Sudamérica."
+ },
+ {
+  "id": "brasil.noun",
+  "w": "Brazil",
+  "en": "Brasil",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Portuguese is spoken in Brazil.",
+  "exEn": "En Brasil se habla portugués."
+ },
+ {
+  "id": "china.noun",
+  "w": "China",
+  "en": "China",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "China has a lot of inhabitants.",
+  "exEn": "China tiene muchos habitantes."
+ },
+ {
+  "id": "japon.noun",
+  "w": "Japan",
+  "en": "Japón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "I want to travel to Japan.",
+  "exEn": "Quiero viajar a Japón."
+ },
+ {
+  "id": "rusia.noun",
+  "w": "Russia",
+  "en": "Rusia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Russia is the largest country in the world.",
+  "exEn": "Rusia es el país más grande del mundo."
+ },
+ {
+  "id": "grecia.noun",
+  "w": "Greece",
+  "en": "Grecia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "We spent our vacation in Greece.",
+  "exEn": "Pasamos las vacaciones en Grecia."
+ },
+ {
+  "id": "marruecos.noun",
+  "w": "Morocco",
+  "en": "Marruecos",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Morocco is very close to Spain.",
+  "exEn": "Marruecos está muy cerca de España."
+ },
+ {
+  "id": "latinoamerica.noun",
+  "w": "Latin America",
+  "en": "Latinoamérica",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "In Latin America, Spanish and Portuguese are spoken.",
+  "exEn": "En Latinoamérica se habla español y portugués."
+ },
+ {
+  "id": "africa.noun",
+  "w": "Africa",
+  "en": "África",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Egypt is in North Africa.",
+  "exEn": "Egipto está en el norte de África."
+ },
+ {
+  "id": "asia.noun",
+  "w": "Asia",
+  "en": "Asia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Japan is in Asia.",
+  "exEn": "Japón está en Asia."
+ },
+ {
+  "id": "mar-mediterraneo.noun",
+  "w": "the Mediterranean Sea",
+  "en": "el mar Mediterráneo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Barcelona is on the Mediterranean Sea.",
+  "exEn": "Barcelona está junto al mar Mediterráneo."
+ },
+ {
+  "id": "estadounidense.adj",
+  "w": "American",
+  "en": "estadounidense",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "My roommate is American.",
+  "exEn": "Mi compañero de piso es estadounidense."
+ },
+ {
+  "id": "argentino-a.adj",
+  "w": "Argentine",
+  "en": "argentino/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Argentine beef is very good.",
+  "exEn": "La carne argentina es muy buena."
+ },
+ {
+  "id": "colombiano-a.adj",
+  "w": "Colombian",
+  "en": "colombiano/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "My best friend is Colombian.",
+  "exEn": "Mi mejor amiga es colombiana."
+ },
+ {
+  "id": "portugues-portuguesa.adj",
+  "w": "Portuguese",
+  "en": "portugués/portuguesa",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Lisbon is a Portuguese city.",
+  "exEn": "Lisboa es una ciudad portuguesa."
+ },
+ {
+  "id": "chino-a.adj",
+  "w": "Chinese",
+  "en": "chino/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Tonight we're having dinner at a Chinese restaurant.",
+  "exEn": "Esta noche cenamos en un restaurante chino."
+ },
+ {
+  "id": "japones-japonesa.adj",
+  "w": "Japanese",
+  "en": "japonés/japonesa",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "I really like Japanese food.",
+  "exEn": "Me gusta mucho la comida japonesa."
+ },
+ {
+  "id": "ruso-a.adj",
+  "w": "Russian",
+  "en": "ruso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "I have a Russian classmate.",
+  "exEn": "Tengo una compañera rusa."
+ },
+ {
+  "id": "britanico-a.adj",
+  "w": "British",
+  "en": "británico/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "Many British tourists visit Málaga.",
+  "exEn": "Muchos turistas británicos visitan Málaga."
+ },
+ {
+  "id": "europeo-a.adj",
+  "w": "European",
+  "en": "europeo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "I have a lot of European friends.",
+  "exEn": "Tengo muchos amigos europeos."
+ },
+ {
+  "id": "latinoamericano-a.adj",
+  "w": "Latin American",
+  "en": "latinoamericano/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "I love Latin American music.",
+  "exEn": "Me encanta la música latinoamericana."
+ },
+ {
+  "id": "extranjero-a.adj",
+  "w": "foreign",
+  "en": "extranjero/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Länder & Orte",
+  "ex": "There are many foreign students in my class.",
+  "exEn": "En mi clase hay muchos estudiantes extranjeros."
+ },
+ {
+  "id": "paises-bajos.noun",
+  "w": "the Netherlands",
+  "en": "los Países Bajos",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Länder & Orte",
+  "ex": "Amsterdam is the capital of the Netherlands.",
+  "exEn": "Ámsterdam es la capital de los Países Bajos."
+ },
+ {
+  "id": "oceania.noun",
+  "w": "Oceania",
+  "en": "Oceanía",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Länder & Orte",
+  "ex": "Australia is in Oceania.",
+  "exEn": "Australia está en Oceanía."
+ },
+ {
+  "id": "provincia.noun",
+  "w": "the province",
+  "en": "la provincia",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Länder & Orte",
+  "ex": "Spain has fifty provinces.",
+  "exEn": "España tiene cincuenta provincias."
+ },
+ {
+  "id": "comunidad-autonoma.noun",
+  "w": "the autonomous community",
+  "en": "la comunidad autónoma",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Länder & Orte",
+  "ex": "Catalonia is an autonomous community.",
+  "exEn": "Cataluña es una comunidad autónoma."
+ },
+ {
+  "id": "habitante.noun",
+  "w": "the inhabitant",
+  "en": "el/la habitante",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Länder & Orte",
+  "ex": "Madrid has more than three million inhabitants.",
+  "exEn": "Madrid tiene más de tres millones de habitantes."
+ },
+ {
+  "id": "sitio.noun",
+  "w": "the place",
+  "en": "el sitio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Länder & Orte",
+  "ex": "It's a really nice place to live.",
+  "exEn": "Es un sitio muy bonito para vivir."
+ }
+]

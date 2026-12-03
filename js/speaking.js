@@ -10,7 +10,7 @@
   const I = window.I18N;
   const U = window.Learn.util;
 
-  const TXT = {
+  const TXT = I18N.dict({
     en: {
       title: 'Say the sentence', listen: 'Listen', slow: 'Slow', next: 'Next', skip: 'Another sentence', tapMic: 'Tap to speak',
       listening: 'Listening … speak now', processing: 'One moment …',
@@ -23,7 +23,19 @@
       unsupported: 'This browser cannot recognise speech. On iPhone it works in Safari (also as a Home Screen app); Siri and Dictation must be enabled in iOS Settings. On Android use Chrome. You can still listen to the sentences and repeat them aloud.',
       empty: 'There are no sentences to practise for this course yet.',
     },
-  };
+    es: {
+      title: 'Di la frase', listen: 'Escuchar', slow: 'Lento', next: 'Siguiente', skip: 'Otra frase', tapMic: 'Toca para hablar',
+      listening: 'Escuchando … habla ahora', processing: 'Un momento …',
+      score: '{pct} % correcto', good: '¡Bien dicho!', retry: 'Casi – inténtalo de nuevo.', heard: 'Se oyó:',
+      stats: 'Intentos: {tries} · buenos: {good}', retryBtn: 'Hablar de nuevo',
+      noSpeech: 'No oí nada. Toca de nuevo y habla un poco más alto.',
+      denied: 'Sin acceso al micrófono ni al reconocimiento de voz. Permítelo en los ajustes de tu dispositivo o navegador.',
+      audio: 'No se encontró ningún micrófono.', network: 'El reconocimiento de voz necesita conexión a internet.', other: 'El reconocimiento de voz no funcionó. Inténtalo de nuevo.',
+      unsupportedT: 'Reconocimiento de voz no disponible',
+      unsupported: 'Este navegador no puede reconocer la voz. En iPhone funciona en Safari (también como app en la pantalla de inicio); Siri y el dictado deben estar activados en los ajustes de iOS. En Android usa Chrome. Aun así puedes escuchar las frases y repetirlas en voz alta.',
+      empty: 'Todavía no hay frases para practicar en este curso.',
+    },
+  });
   const t = U.mk(TXT);
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const tokenRe = /[\p{L}\p{M}\p{N}]+(?:['’-][\p{L}\p{M}\p{N}]+)*/gu;

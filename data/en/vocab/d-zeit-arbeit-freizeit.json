@@ -1,0 +1,2522 @@
+[
+ {
+  "id": "lunes.noun",
+  "w": "Monday",
+  "en": "el lunes",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "On Monday I'm starting a new course.",
+  "exEn": "El lunes empiezo un curso nuevo."
+ },
+ {
+  "id": "martes.noun",
+  "w": "Tuesday",
+  "en": "el martes",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "On Tuesdays I have dance class.",
+  "exEn": "Los martes tengo clase de baile."
+ },
+ {
+  "id": "miercoles.noun",
+  "w": "Wednesday",
+  "en": "el miércoles",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "On Wednesday we're going to the movies.",
+  "exEn": "El miércoles vamos al cine."
+ },
+ {
+  "id": "jueves.noun",
+  "w": "Thursday",
+  "en": "el jueves",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "On Thursday I have a meeting.",
+  "exEn": "El jueves tengo una reunión."
+ },
+ {
+  "id": "viernes.noun",
+  "w": "Friday",
+  "en": "el viernes",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It's finally Friday!",
+  "exEn": "¡Por fin es viernes!"
+ },
+ {
+  "id": "sabado.noun",
+  "w": "Saturday",
+  "en": "el sábado",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "On Saturday we're going to the market.",
+  "exEn": "El sábado vamos al mercado."
+ },
+ {
+  "id": "domingo.noun",
+  "w": "Sunday",
+  "en": "el domingo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "On Sundays we have lunch with my family.",
+  "exEn": "Los domingos comemos con mi familia."
+ },
+ {
+  "id": "dia.noun",
+  "w": "the day",
+  "en": "el día",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Today is a very nice day.",
+  "exEn": "Hoy es un día muy bonito."
+ },
+ {
+  "id": "semana.noun",
+  "w": "the week",
+  "en": "la semana",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I work five days a week.",
+  "exEn": "Trabajo cinco días a la semana."
+ },
+ {
+  "id": "mes.noun",
+  "w": "the month",
+  "en": "el mes",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "This month I'm working a lot.",
+  "exEn": "Este mes trabajo mucho."
+ },
+ {
+  "id": "ano.noun",
+  "w": "the year",
+  "en": "el año",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I'm thirty years old.",
+  "exEn": "Tengo treinta años."
+ },
+ {
+  "id": "fin-de-semana.noun",
+  "w": "the weekend",
+  "en": "el fin de semana",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "This weekend we're going to the mountains.",
+  "exEn": "Este fin de semana vamos a la montaña."
+ },
+ {
+  "id": "hora.noun",
+  "w": "the hour",
+  "en": "la hora",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "The movie is two hours long.",
+  "exEn": "La película dura dos horas."
+ },
+ {
+  "id": "minuto.noun",
+  "w": "the minute",
+  "en": "el minuto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Wait a minute, please.",
+  "exEn": "Espera un minuto, por favor."
+ },
+ {
+  "id": "segundo.noun",
+  "w": "the second",
+  "en": "el segundo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "I'll only be a second.",
+  "exEn": "Solo tardo un segundo."
+ },
+ {
+  "id": "enero.noun",
+  "w": "January",
+  "en": "enero",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "My birthday is in January.",
+  "exEn": "Mi cumpleaños es en enero."
+ },
+ {
+  "id": "febrero.noun",
+  "w": "February",
+  "en": "febrero",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "In February it's very cold.",
+  "exEn": "En febrero hace mucho frío."
+ },
+ {
+  "id": "marzo.noun",
+  "w": "March",
+  "en": "marzo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Spring begins in March.",
+  "exEn": "La primavera empieza en marzo."
+ },
+ {
+  "id": "abril.noun",
+  "w": "April",
+  "en": "abril",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It rains a lot in April.",
+  "exEn": "En abril llueve mucho."
+ },
+ {
+  "id": "mayo.noun",
+  "w": "May",
+  "en": "mayo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "See you in early May.",
+  "exEn": "Nos vemos a principios de mayo."
+ },
+ {
+  "id": "junio.noun",
+  "w": "June",
+  "en": "junio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "The course ends in June.",
+  "exEn": "El curso termina en junio."
+ },
+ {
+  "id": "julio.noun",
+  "w": "July",
+  "en": "julio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "In July we go to the beach.",
+  "exEn": "En julio vamos a la playa."
+ },
+ {
+  "id": "agosto.noun",
+  "w": "August",
+  "en": "agosto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "In August a lot of stores close.",
+  "exEn": "En agosto muchas tiendas cierran."
+ },
+ {
+  "id": "septiembre.noun",
+  "w": "September",
+  "en": "septiembre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Classes start in September.",
+  "exEn": "Las clases empiezan en septiembre."
+ },
+ {
+  "id": "octubre.noun",
+  "w": "October",
+  "en": "octubre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Today is October twelfth.",
+  "exEn": "Hoy es el doce de octubre."
+ },
+ {
+  "id": "noviembre.noun",
+  "w": "November",
+  "en": "noviembre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "In November the days are short.",
+  "exEn": "En noviembre los días son cortos."
+ },
+ {
+  "id": "diciembre.noun",
+  "w": "December",
+  "en": "diciembre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Christmas is in December.",
+  "exEn": "La Navidad es en diciembre."
+ },
+ {
+  "id": "manana.noun",
+  "w": "the morning",
+  "en": "la mañana",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "In the morning I drink coffee.",
+  "exEn": "Por la mañana bebo café."
+ },
+ {
+  "id": "tarde.noun",
+  "w": "the afternoon",
+  "en": "la tarde",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "In the afternoon I go to the gym.",
+  "exEn": "Por la tarde voy al gimnasio."
+ },
+ {
+  "id": "noche.noun",
+  "w": "the night",
+  "en": "la noche",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "At night I watch TV.",
+  "exEn": "Por la noche veo la tele."
+ },
+ {
+  "id": "mediodia.noun",
+  "w": "noon",
+  "en": "el mediodía",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "We have lunch at noon.",
+  "exEn": "Comemos al mediodía."
+ },
+ {
+  "id": "medianoche.noun",
+  "w": "midnight",
+  "en": "la medianoche",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "The party ends at midnight.",
+  "exEn": "La fiesta termina a medianoche."
+ },
+ {
+  "id": "hoy.adv",
+  "w": "today",
+  "en": "hoy",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "The weather is nice today.",
+  "exEn": "Hoy hace buen tiempo."
+ },
+ {
+  "id": "ayer.adv",
+  "w": "yesterday",
+  "en": "ayer",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Yesterday I went to the doctor.",
+  "exEn": "Ayer fui al médico."
+ },
+ {
+  "id": "manana.adv",
+  "w": "tomorrow",
+  "en": "mañana",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Tomorrow I have an exam.",
+  "exEn": "Mañana tengo un examen."
+ },
+ {
+  "id": "pasado-manana.adv",
+  "w": "the day after tomorrow",
+  "en": "pasado mañana",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "The day after tomorrow is my birthday.",
+  "exEn": "Pasado mañana es mi cumpleaños."
+ },
+ {
+  "id": "anteayer.adv",
+  "w": "the day before yesterday",
+  "en": "anteayer",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "My sister arrived the day before yesterday.",
+  "exEn": "Anteayer llegó mi hermana."
+ },
+ {
+  "id": "ahora.adv",
+  "w": "now",
+  "en": "ahora",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I don't have time now.",
+  "exEn": "Ahora no tengo tiempo."
+ },
+ {
+  "id": "pronto.adv",
+  "w": "soon",
+  "en": "pronto",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Vacation starts soon.",
+  "exEn": "Las vacaciones empiezan pronto."
+ },
+ {
+  "id": "tarde.adv",
+  "w": "late",
+  "en": "tarde",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I'm getting home late today.",
+  "exEn": "Hoy llego tarde a casa."
+ },
+ {
+  "id": "temprano.adv",
+  "w": "early",
+  "en": "temprano",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I get up early every day.",
+  "exEn": "Me levanto temprano todos los días."
+ },
+ {
+  "id": "siempre.adv",
+  "w": "always",
+  "en": "siempre",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I always have breakfast at eight.",
+  "exEn": "Siempre desayuno a las ocho."
+ },
+ {
+  "id": "nunca.adv",
+  "w": "never",
+  "en": "nunca",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I never watch television.",
+  "exEn": "Nunca veo la televisión."
+ },
+ {
+  "id": "luego.adv",
+  "w": "later",
+  "en": "luego",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I'll call you later, okay?",
+  "exEn": "Te llamo luego, ¿vale?"
+ },
+ {
+  "id": "despues.adv",
+  "w": "afterwards",
+  "en": "después",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "First I eat and then I study.",
+  "exEn": "Primero como y después estudio."
+ },
+ {
+  "id": "antes.adv",
+  "w": "before",
+  "en": "antes",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "I used to live in Madrid.",
+  "exEn": "Antes vivía en Madrid."
+ },
+ {
+  "id": "todavia.adv",
+  "w": "yet",
+  "en": "todavía",
+  "pos": "adv",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "I haven't finished yet.",
+  "exEn": "Todavía no he terminado."
+ },
+ {
+  "id": "ya.adv",
+  "w": "already",
+  "en": "ya",
+  "pos": "adv",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It's already ten o'clock.",
+  "exEn": "Ya son las diez."
+ },
+ {
+  "id": "de-vez-en-cuando.phrase",
+  "w": "from time to time",
+  "en": "de vez en cuando",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "I go to the movies from time to time.",
+  "exEn": "Voy al cine de vez en cuando."
+ },
+ {
+  "id": "todos-los-dias.phrase",
+  "w": "every day",
+  "en": "todos los días",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "I study Spanish every day.",
+  "exEn": "Estudio español todos los días."
+ },
+ {
+  "id": "semana-que-viene.phrase",
+  "w": "next week",
+  "en": "la semana que viene",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Next week I'm going to Seville.",
+  "exEn": "La semana que viene voy a Sevilla."
+ },
+ {
+  "id": "ano-pasado.phrase",
+  "w": "last year",
+  "en": "el año pasado",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Last year I was in Mexico.",
+  "exEn": "El año pasado estuve en México."
+ },
+ {
+  "id": "hace-dos-anos.phrase",
+  "w": "two years ago",
+  "en": "hace dos años",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "I arrived in Spain two years ago.",
+  "exEn": "Llegué a España hace dos años."
+ },
+ {
+  "id": "proximo-a.adj",
+  "w": "next",
+  "en": "próximo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "Next month I start working.",
+  "exEn": "El próximo mes empiezo a trabajar."
+ },
+ {
+  "id": "que-hora-es.phrase",
+  "w": "What time is it?",
+  "en": "¿Qué hora es?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Excuse me, what time is it?",
+  "exEn": "Perdona, ¿qué hora es?"
+ },
+ {
+  "id": "es-la-una.phrase",
+  "w": "it's one o'clock",
+  "en": "es la una",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It's one thirty.",
+  "exEn": "Es la una y media."
+ },
+ {
+  "id": "son-las-tres.phrase",
+  "w": "it's three o'clock",
+  "en": "son las tres",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It's already three in the afternoon.",
+  "exEn": "Ya son las tres de la tarde."
+ },
+ {
+  "id": "a-que-hora.phrase",
+  "w": "At what time?",
+  "en": "¿A qué hora?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "What time does the movie start?",
+  "exEn": "¿A qué hora empieza la película?"
+ },
+ {
+  "id": "y-media.phrase",
+  "w": "half past",
+  "en": "y media",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It's five thirty.",
+  "exEn": "Son las cinco y media."
+ },
+ {
+  "id": "y-cuarto.phrase",
+  "w": "quarter past",
+  "en": "y cuarto",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Let's meet at quarter past two.",
+  "exEn": "Quedamos a las dos y cuarto."
+ },
+ {
+  "id": "menos-cuarto.phrase",
+  "w": "quarter to",
+  "en": "menos cuarto",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "It's quarter to nine.",
+  "exEn": "Son las nueve menos cuarto."
+ },
+ {
+  "id": "en-punto.phrase",
+  "w": "o'clock sharp",
+  "en": "en punto",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "Class starts at eight o'clock sharp.",
+  "exEn": "La clase empieza a las ocho en punto."
+ },
+ {
+  "id": "que-dia-es-hoy.phrase",
+  "w": "What day is it today?",
+  "en": "¿Qué día es hoy?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Hey, what day is it today?",
+  "exEn": "Oye, ¿qué día es hoy?"
+ },
+ {
+  "id": "fecha.noun",
+  "w": "the date",
+  "en": "la fecha",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "What's today's date?",
+  "exEn": "¿Cuál es la fecha de hoy?"
+ },
+ {
+  "id": "calendario.noun",
+  "w": "the calendar",
+  "en": "el calendario",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "I write the appointment down on the calendar.",
+  "exEn": "Apunto la cita en el calendario."
+ },
+ {
+  "id": "momento.noun",
+  "w": "the moment",
+  "en": "el momento",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zeit & Kalender",
+  "ex": "Wait a moment, please.",
+  "exEn": "Espera un momento, por favor."
+ },
+ {
+  "id": "siglo.noun",
+  "w": "the century",
+  "en": "el siglo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Zeit & Kalender",
+  "ex": "This building is from the 15th century.",
+  "exEn": "Este edificio es del siglo XV."
+ },
+ {
+  "id": "futuro.noun",
+  "w": "the future",
+  "en": "el futuro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zeit & Kalender",
+  "ex": "What plans do you have for the future?",
+  "exEn": "¿Qué planes tienes para el futuro?"
+ },
+ {
+  "id": "cero.num",
+  "w": "zero",
+  "en": "cero",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "It's zero degrees today.",
+  "exEn": "Hoy estamos a cero grados."
+ },
+ {
+  "id": "uno.num",
+  "w": "one",
+  "en": "uno",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "\"How many children do you have?\" \"Just one.\"",
+  "exEn": "—¿Cuántos hijos tenéis? —Solo uno."
+ },
+ {
+  "id": "dos.num",
+  "w": "two",
+  "en": "dos",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I have two cats.",
+  "exEn": "Tengo dos gatos."
+ },
+ {
+  "id": "tres.num",
+  "w": "three",
+  "en": "tres",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My son is three years old.",
+  "exEn": "Mi hijo tiene tres años."
+ },
+ {
+  "id": "cuatro.num",
+  "w": "four",
+  "en": "cuatro",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "There are four of us in my family.",
+  "exEn": "Somos cuatro en mi familia."
+ },
+ {
+  "id": "cinco.num",
+  "w": "five",
+  "en": "cinco",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "Class starts at five.",
+  "exEn": "La clase empieza a las cinco."
+ },
+ {
+  "id": "seis.num",
+  "w": "six",
+  "en": "seis",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I need six eggs.",
+  "exEn": "Necesito seis huevos."
+ },
+ {
+  "id": "siete.num",
+  "w": "seven",
+  "en": "siete",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The week has seven days.",
+  "exEn": "La semana tiene siete días."
+ },
+ {
+  "id": "ocho.num",
+  "w": "eight",
+  "en": "ocho",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I work eight hours a day.",
+  "exEn": "Trabajo ocho horas al día."
+ },
+ {
+  "id": "nueve.num",
+  "w": "nine",
+  "en": "nueve",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The train leaves at nine.",
+  "exEn": "El tren sale a las nueve."
+ },
+ {
+  "id": "diez.num",
+  "w": "ten",
+  "en": "diez",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "That's ten euros, please.",
+  "exEn": "Son diez euros, por favor."
+ },
+ {
+  "id": "once.num",
+  "w": "eleven",
+  "en": "once",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "A soccer team has eleven players.",
+  "exEn": "Un equipo de fútbol tiene once jugadores."
+ },
+ {
+  "id": "doce.num",
+  "w": "twelve",
+  "en": "doce",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The year has twelve months.",
+  "exEn": "El año tiene doce meses."
+ },
+ {
+  "id": "trece.num",
+  "w": "thirteen",
+  "en": "trece",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My daughter is thirteen years old.",
+  "exEn": "Mi hija tiene trece años."
+ },
+ {
+  "id": "catorce.num",
+  "w": "fourteen",
+  "en": "catorce",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I live at number fourteen.",
+  "exEn": "Vivo en el número catorce."
+ },
+ {
+  "id": "quince.num",
+  "w": "fifteen",
+  "en": "quince",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I'll be there in fifteen minutes.",
+  "exEn": "Llego en quince minutos."
+ },
+ {
+  "id": "dieciseis.num",
+  "w": "sixteen",
+  "en": "dieciséis",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "There are sixteen students in class.",
+  "exEn": "Hay dieciséis alumnos en clase."
+ },
+ {
+  "id": "diecisiete.num",
+  "w": "seventeen",
+  "en": "diecisiete",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My brother is seventeen years old.",
+  "exEn": "Mi hermano tiene diecisiete años."
+ },
+ {
+  "id": "dieciocho.num",
+  "w": "eighteen",
+  "en": "dieciocho",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "At eighteen you're an adult.",
+  "exEn": "Con dieciocho años eres mayor de edad."
+ },
+ {
+  "id": "diecinueve.num",
+  "w": "nineteen",
+  "en": "diecinueve",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The book costs nineteen euros.",
+  "exEn": "El libro cuesta diecinueve euros."
+ },
+ {
+  "id": "veinte.num",
+  "w": "twenty",
+  "en": "veinte",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I have a twenty-minute break.",
+  "exEn": "Tengo veinte minutos de descanso."
+ },
+ {
+  "id": "veintiuno.num",
+  "w": "twenty-one",
+  "en": "veintiuno",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I'm twenty-one years old.",
+  "exEn": "Tengo veintiún años."
+ },
+ {
+  "id": "treinta.num",
+  "w": "thirty",
+  "en": "treinta",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "April has thirty days.",
+  "exEn": "Abril tiene treinta días."
+ },
+ {
+  "id": "cuarenta.num",
+  "w": "forty",
+  "en": "cuarenta",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My mother is forty-five years old.",
+  "exEn": "Mi madre tiene cuarenta y cinco años."
+ },
+ {
+  "id": "cincuenta.num",
+  "w": "fifty",
+  "en": "cincuenta",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "That's fifty euros in total.",
+  "exEn": "Son cincuenta euros en total."
+ },
+ {
+  "id": "sesenta.num",
+  "w": "sixty",
+  "en": "sesenta",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "An hour has sixty minutes.",
+  "exEn": "Una hora tiene sesenta minutos."
+ },
+ {
+  "id": "setenta.num",
+  "w": "seventy",
+  "en": "setenta",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My grandfather is seventy years old.",
+  "exEn": "Mi abuelo tiene setenta años."
+ },
+ {
+  "id": "ochenta.num",
+  "w": "eighty",
+  "en": "ochenta",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I love music from the eighties.",
+  "exEn": "Me encanta la música de los ochenta."
+ },
+ {
+  "id": "noventa.num",
+  "w": "ninety",
+  "en": "noventa",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My grandmother is ninety years old.",
+  "exEn": "Mi abuela tiene noventa años."
+ },
+ {
+  "id": "cien.num",
+  "w": "one hundred",
+  "en": "cien",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "There are a hundred people in the room.",
+  "exEn": "Hay cien personas en la sala."
+ },
+ {
+  "id": "doscientos-as.num",
+  "w": "two hundred",
+  "en": "doscientos/as",
+  "pos": "num",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "The book has two hundred pages.",
+  "exEn": "El libro tiene doscientas páginas."
+ },
+ {
+  "id": "quinientos-as.num",
+  "w": "five hundred",
+  "en": "quinientos/as",
+  "pos": "num",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "I pay five hundred euros in rent.",
+  "exEn": "Pago quinientos euros de alquiler."
+ },
+ {
+  "id": "mil.num",
+  "w": "one thousand",
+  "en": "mil",
+  "pos": "num",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The city has ten thousand inhabitants.",
+  "exEn": "La ciudad tiene diez mil habitantes."
+ },
+ {
+  "id": "millon.noun",
+  "w": "the million",
+  "en": "el millón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "Madrid has more than three million inhabitants.",
+  "exEn": "Madrid tiene más de tres millones de habitantes."
+ },
+ {
+  "id": "mitad.noun",
+  "w": "the half",
+  "en": "la mitad",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "I want half of the pizza.",
+  "exEn": "Quiero la mitad de la pizza."
+ },
+ {
+  "id": "primero-a.adj",
+  "w": "first",
+  "en": "primero/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "It's my first trip to Spain.",
+  "exEn": "Es mi primer viaje a España."
+ },
+ {
+  "id": "segundo-a.adj",
+  "w": "second",
+  "en": "segundo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I live on the second floor.",
+  "exEn": "Vivo en el segundo piso."
+ },
+ {
+  "id": "tercero-a.adj",
+  "w": "third",
+  "en": "tercero/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "It's the third time I've come.",
+  "exEn": "Es la tercera vez que vengo."
+ },
+ {
+  "id": "cuarto-a.adj",
+  "w": "fourth",
+  "en": "cuarto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "My office is on the fourth floor.",
+  "exEn": "Mi oficina está en el cuarto piso."
+ },
+ {
+  "id": "quinto-a.adj",
+  "w": "fifth",
+  "en": "quinto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "It's the fifth day of rain.",
+  "exEn": "Es el quinto día de lluvia."
+ },
+ {
+  "id": "sexto-a.adj",
+  "w": "sixth",
+  "en": "sexto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "My son is in sixth grade.",
+  "exEn": "Mi hijo está en sexto de primaria."
+ },
+ {
+  "id": "septimo-a.adj",
+  "w": "seventh",
+  "en": "séptimo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "We live on the seventh floor.",
+  "exEn": "Vivimos en el séptimo piso."
+ },
+ {
+  "id": "octavo-a.adj",
+  "w": "eighth",
+  "en": "octavo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "Our team finished in eighth place.",
+  "exEn": "Nuestro equipo terminó en octavo lugar."
+ },
+ {
+  "id": "noveno-a.adj",
+  "w": "ninth",
+  "en": "noveno/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "It's the ninth edition of the festival.",
+  "exEn": "Es la novena edición del festival."
+ },
+ {
+  "id": "decimo-a.adj",
+  "w": "tenth",
+  "en": "décimo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "Today we're celebrating the tenth anniversary.",
+  "exEn": "Hoy celebramos el décimo aniversario."
+ },
+ {
+  "id": "color.noun",
+  "w": "the color",
+  "en": "el color",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "What color is your car?",
+  "exEn": "¿De qué color es tu coche?"
+ },
+ {
+  "id": "rojo-a.adj",
+  "w": "red",
+  "en": "rojo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I like the red dress.",
+  "exEn": "Me gusta el vestido rojo."
+ },
+ {
+  "id": "azul.adj",
+  "w": "blue",
+  "en": "azul",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The sky is very blue today.",
+  "exEn": "Hoy el cielo está muy azul."
+ },
+ {
+  "id": "amarillo-a.adj",
+  "w": "yellow",
+  "en": "amarillo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I love yellow flowers.",
+  "exEn": "Me encantan las flores amarillas."
+ },
+ {
+  "id": "verde.adj",
+  "w": "green",
+  "en": "verde",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "My favorite color is green.",
+  "exEn": "Mi color favorito es el verde."
+ },
+ {
+  "id": "negro-a.adj",
+  "w": "black",
+  "en": "negro/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I'm wearing black pants.",
+  "exEn": "Llevo unos pantalones negros."
+ },
+ {
+  "id": "blanco-a.adj",
+  "w": "white",
+  "en": "blanco/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I want a white shirt.",
+  "exEn": "Quiero una camisa blanca."
+ },
+ {
+  "id": "gris.adj",
+  "w": "gray",
+  "en": "gris",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "The sky is gray today.",
+  "exEn": "Hoy el cielo está gris."
+ },
+ {
+  "id": "marron.adj",
+  "w": "brown",
+  "en": "marrón",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Zahlen & Farben",
+  "ex": "I have brown eyes.",
+  "exEn": "Tengo los ojos marrones."
+ },
+ {
+  "id": "naranja.adj",
+  "w": "orange",
+  "en": "naranja",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "She has an orange backpack.",
+  "exEn": "Tiene una mochila naranja."
+ },
+ {
+  "id": "rosa.adj",
+  "w": "pink",
+  "en": "rosa",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "My daughter wants a pink bike.",
+  "exEn": "Mi hija quiere una bici rosa."
+ },
+ {
+  "id": "morado-a.adj",
+  "w": "purple",
+  "en": "morado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "She's wearing a purple scarf.",
+  "exEn": "Lleva una bufanda morada."
+ },
+ {
+  "id": "claro-a.adj",
+  "w": "light",
+  "en": "claro/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "I prefer light blue.",
+  "exEn": "Prefiero el azul claro."
+ },
+ {
+  "id": "oscuro-a.adj",
+  "w": "dark",
+  "en": "oscuro/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Zahlen & Farben",
+  "ex": "He has dark hair.",
+  "exEn": "Tiene el pelo oscuro."
+ },
+ {
+  "id": "trabajo.noun",
+  "w": "the job",
+  "en": "el trabajo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Arbeit & Beruf",
+  "ex": "My job is very interesting.",
+  "exEn": "Mi trabajo es muy interesante."
+ },
+ {
+  "id": "empresa.noun",
+  "w": "the company",
+  "en": "la empresa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Arbeit & Beruf",
+  "ex": "I work at a small company.",
+  "exEn": "Trabajo en una empresa pequeña."
+ },
+ {
+  "id": "oficina.noun",
+  "w": "the office",
+  "en": "la oficina",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Arbeit & Beruf",
+  "ex": "I get to the office at nine.",
+  "exEn": "Llego a la oficina a las nueve."
+ },
+ {
+  "id": "jefe-la-jefa.noun",
+  "w": "the boss",
+  "en": "el jefe / la jefa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Arbeit & Beruf",
+  "ex": "My boss is very nice.",
+  "exEn": "Mi jefa es muy simpática."
+ },
+ {
+  "id": "profesion.noun",
+  "w": "the profession",
+  "en": "la profesión",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Arbeit & Beruf",
+  "ex": "What's your profession?",
+  "exEn": "¿Cuál es tu profesión?"
+ },
+ {
+  "id": "sueldo.noun",
+  "w": "the salary",
+  "en": "el sueldo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The salary isn't bad.",
+  "exEn": "El sueldo no está mal."
+ },
+ {
+  "id": "contrato.noun",
+  "w": "the contract",
+  "en": "el contrato",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "Tomorrow I'm signing the contract.",
+  "exEn": "Mañana firmo el contrato."
+ },
+ {
+  "id": "entrevista.noun",
+  "w": "the interview",
+  "en": "la entrevista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "On Monday I have a job interview.",
+  "exEn": "El lunes tengo una entrevista de trabajo."
+ },
+ {
+  "id": "curriculum.noun",
+  "w": "the résumé",
+  "en": "el currículum",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "I'll send you my résumé by email.",
+  "exEn": "Te envío mi currículum por correo."
+ },
+ {
+  "id": "experiencia.noun",
+  "w": "the experience",
+  "en": "la experiencia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "I have experience in sales.",
+  "exEn": "Tengo experiencia en ventas."
+ },
+ {
+  "id": "puesto-de-trabajo.noun",
+  "w": "the position",
+  "en": "el puesto de trabajo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "I'm applying for the secretary position.",
+  "exEn": "Solicito el puesto de secretaria."
+ },
+ {
+  "id": "oferta-de-trabajo.noun",
+  "w": "the job offer",
+  "en": "la oferta de trabajo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "I read the job postings online.",
+  "exEn": "Leo las ofertas de trabajo en internet."
+ },
+ {
+  "id": "solicitud.noun",
+  "w": "the application",
+  "en": "la solicitud",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "I'm sending the application today.",
+  "exEn": "Envío la solicitud hoy mismo."
+ },
+ {
+  "id": "fabrica.noun",
+  "w": "the factory",
+  "en": "la fábrica",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "My father works at a car factory.",
+  "exEn": "Mi padre trabaja en una fábrica de coches."
+ },
+ {
+  "id": "negocio.noun",
+  "w": "the business",
+  "en": "el negocio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "My brother has his own business.",
+  "exEn": "Mi hermano tiene un negocio propio."
+ },
+ {
+  "id": "descanso.noun",
+  "w": "the break",
+  "en": "el descanso",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "We take a ten-minute break.",
+  "exEn": "Hacemos un descanso de diez minutos."
+ },
+ {
+  "id": "dia-libre.noun",
+  "w": "the day off",
+  "en": "el día libre",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "Tomorrow is my day off.",
+  "exEn": "Mañana es mi día libre."
+ },
+ {
+  "id": "jornada.noun",
+  "w": "the workday",
+  "en": "la jornada",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "I work full-time.",
+  "exEn": "Trabajo a jornada completa."
+ },
+ {
+  "id": "paro.noun",
+  "w": "the unemployment",
+  "en": "el paro",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "My neighbor is unemployed.",
+  "exEn": "Mi vecino está en el paro."
+ },
+ {
+  "id": "jubilado-a.adj",
+  "w": "retired",
+  "en": "jubilado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "My grandfather is retired.",
+  "exEn": "Mi abuelo está jubilado."
+ },
+ {
+  "id": "abogado-la-abogada.noun",
+  "w": "the lawyer",
+  "en": "el abogado / la abogada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "I need to talk to a lawyer.",
+  "exEn": "Necesito hablar con un abogado."
+ },
+ {
+  "id": "ingeniero-la-ingeniera.noun",
+  "w": "the engineer",
+  "en": "el ingeniero / la ingeniera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "My girlfriend is an engineer.",
+  "exEn": "Mi novia es ingeniera."
+ },
+ {
+  "id": "periodista.noun",
+  "w": "the journalist",
+  "en": "el/la periodista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The journalist writes for a newspaper.",
+  "exEn": "La periodista escribe para un periódico."
+ },
+ {
+  "id": "taxista.noun",
+  "w": "the taxi driver",
+  "en": "el/la taxista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The taxi driver knows the city well.",
+  "exEn": "El taxista conoce bien la ciudad."
+ },
+ {
+  "id": "secretario-la-secretaria.noun",
+  "w": "the secretary",
+  "en": "el secretario / la secretaria",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The secretary answers the phone.",
+  "exEn": "La secretaria contesta el teléfono."
+ },
+ {
+  "id": "arquitecto-la-arquitecta.noun",
+  "w": "the architect",
+  "en": "el arquitecto / la arquitecta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "My cousin is an architect.",
+  "exEn": "Mi primo es arquitecto."
+ },
+ {
+  "id": "empleado-la-empleada.noun",
+  "w": "the employee",
+  "en": "el empleado / la empleada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The company has a hundred employees.",
+  "exEn": "La empresa tiene cien empleados."
+ },
+ {
+  "id": "trabajador-la-trabajadora.noun",
+  "w": "the worker",
+  "en": "el trabajador / la trabajadora",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The workers have a break at eleven.",
+  "exEn": "Los trabajadores tienen descanso a las once."
+ },
+ {
+  "id": "bombero-la-bombera.noun",
+  "w": "the firefighter",
+  "en": "el bombero / la bombera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "When I was little, I wanted to be a firefighter.",
+  "exEn": "De pequeño quería ser bombero."
+ },
+ {
+  "id": "peluquero-la-peluquera.noun",
+  "w": "the hairdresser",
+  "en": "el peluquero / la peluquera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "My hairdresser cuts hair really well.",
+  "exEn": "Mi peluquera corta muy bien el pelo."
+ },
+ {
+  "id": "mecanico-la-mecanica.noun",
+  "w": "the mechanic",
+  "en": "el mecánico / la mecánica",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The mechanic fixes my car.",
+  "exEn": "El mecánico arregla mi coche."
+ },
+ {
+  "id": "recepcionista.noun",
+  "w": "the receptionist",
+  "en": "el/la recepcionista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Arbeit & Beruf",
+  "ex": "The receptionist gives us the key.",
+  "exEn": "La recepcionista nos da la llave."
+ },
+ {
+  "id": "empresario-la-empresaria.noun",
+  "w": "the businessman",
+  "en": "el empresario / la empresaria",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "My father is a businessman.",
+  "exEn": "Mi padre es empresario."
+ },
+ {
+  "id": "funcionario-la-funcionaria.noun",
+  "w": "the civil servant",
+  "en": "el funcionario / la funcionaria",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Arbeit & Beruf",
+  "ex": "My mother is a civil servant.",
+  "exEn": "Mi madre es funcionaria."
+ },
+ {
+  "id": "escuela.noun",
+  "w": "the school",
+  "en": "la escuela",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "My kids take the bus to school.",
+  "exEn": "Mis hijos van a la escuela en autobús."
+ },
+ {
+  "id": "instituto.noun",
+  "w": "the high school",
+  "en": "el instituto",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "My daughter goes to high school.",
+  "exEn": "Mi hija estudia en el instituto."
+ },
+ {
+  "id": "universidad.noun",
+  "w": "the university",
+  "en": "la universidad",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "My brother studies at the University of Salamanca.",
+  "exEn": "Mi hermano estudia en la Universidad de Salamanca."
+ },
+ {
+  "id": "clase.noun",
+  "w": "the class",
+  "en": "la clase",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "Spanish class is a lot of fun.",
+  "exEn": "La clase de español es muy divertida."
+ },
+ {
+  "id": "aula.noun",
+  "w": "the classroom",
+  "en": "el aula",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "The classroom is on the first floor.",
+  "exEn": "El aula está en el primer piso."
+ },
+ {
+  "id": "estudiante.noun",
+  "w": "the student",
+  "en": "el/la estudiante",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "I'm a law student.",
+  "exEn": "Soy estudiante de Derecho."
+ },
+ {
+  "id": "profesor-la-profesora.noun",
+  "w": "the teacher",
+  "en": "el profesor / la profesora",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "My Spanish teacher is from Valencia.",
+  "exEn": "Mi profesor de español es de Valencia."
+ },
+ {
+  "id": "maestro-la-maestra.noun",
+  "w": "the elementary school teacher",
+  "en": "el maestro / la maestra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "The teacher reads a story to the children.",
+  "exEn": "La maestra lee un cuento a los niños."
+ },
+ {
+  "id": "director-la-directora.noun",
+  "w": "the principal",
+  "en": "el director / la directora",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "The school principal is very serious.",
+  "exEn": "El director del colegio es muy serio."
+ },
+ {
+  "id": "examen.noun",
+  "w": "the exam",
+  "en": "el examen",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "Tomorrow I have an English exam.",
+  "exEn": "Mañana tengo un examen de inglés."
+ },
+ {
+  "id": "nota.noun",
+  "w": "the grade",
+  "en": "la nota",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "I got a good grade on the exam.",
+  "exEn": "Saqué una buena nota en el examen."
+ },
+ {
+  "id": "deberes.noun",
+  "w": "the homework",
+  "en": "los deberes",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "First I do my homework.",
+  "exEn": "Primero hago los deberes."
+ },
+ {
+  "id": "asignatura.noun",
+  "w": "the school subject",
+  "en": "la asignatura",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "What's your favorite subject?",
+  "exEn": "¿Cuál es tu asignatura favorita?"
+ },
+ {
+  "id": "matematicas.noun",
+  "w": "the math",
+  "en": "las matemáticas",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "Math is hard for me.",
+  "exEn": "Las matemáticas son difíciles para mí."
+ },
+ {
+  "id": "historia.noun",
+  "w": "the history",
+  "en": "la historia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "I'm very interested in the history of Spain.",
+  "exEn": "Me interesa mucho la historia de España."
+ },
+ {
+  "id": "fisica.noun",
+  "w": "the physics",
+  "en": "la física",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "I have a physics exam.",
+  "exEn": "Tengo un examen de física."
+ },
+ {
+  "id": "quimica.noun",
+  "w": "the chemistry",
+  "en": "la química",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "Chemistry is my favorite subject.",
+  "exEn": "La química es mi asignatura favorita."
+ },
+ {
+  "id": "biologia.noun",
+  "w": "the biology",
+  "en": "la biología",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "My sister is studying biology in Granada.",
+  "exEn": "Mi hermana estudia Biología en Granada."
+ },
+ {
+  "id": "geografia.noun",
+  "w": "the geography",
+  "en": "la geografía",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "In geography we're studying the rivers of Europe.",
+  "exEn": "En geografía estudiamos los ríos de Europa."
+ },
+ {
+  "id": "educacion-fisica.noun",
+  "w": "PE",
+  "en": "la educación física",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "Today we have PE.",
+  "exEn": "Hoy tenemos educación física."
+ },
+ {
+  "id": "leccion.noun",
+  "w": "the lesson",
+  "en": "la lección",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "Today we're starting lesson five.",
+  "exEn": "Hoy empezamos la lección cinco."
+ },
+ {
+  "id": "ejercicio.noun",
+  "w": "the exercise",
+  "en": "el ejercicio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "Do exercise two, please.",
+  "exEn": "Haced el ejercicio dos, por favor."
+ },
+ {
+  "id": "error.noun",
+  "w": "the mistake",
+  "en": "el error",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "We all make mistakes.",
+  "exEn": "Todos cometemos errores."
+ },
+ {
+  "id": "goma.noun",
+  "w": "the eraser",
+  "en": "la goma",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "Do you have an eraser?",
+  "exEn": "¿Tienes una goma de borrar?"
+ },
+ {
+  "id": "pizarra.noun",
+  "w": "the board",
+  "en": "la pizarra",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "The teacher writes on the board.",
+  "exEn": "El profesor escribe en la pizarra."
+ },
+ {
+  "id": "curso.noun",
+  "w": "the course",
+  "en": "el curso",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Schule & Studium",
+  "ex": "I'm taking a Spanish course in Málaga.",
+  "exEn": "Hago un curso de español en Málaga."
+ },
+ {
+  "id": "recreo.noun",
+  "w": "the recess",
+  "en": "el recreo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "The kids play at recess.",
+  "exEn": "Los niños juegan en el recreo."
+ },
+ {
+  "id": "carrera.noun",
+  "w": "the major",
+  "en": "la carrera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Schule & Studium",
+  "ex": "She chose a major in biology.",
+  "exEn": "Eligió la carrera de biología."
+ },
+ {
+  "id": "beca.noun",
+  "w": "the scholarship",
+  "en": "la beca",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Schule & Studium",
+  "ex": "I have a scholarship to study in Madrid.",
+  "exEn": "Tengo una beca para estudiar en Madrid."
+ },
+ {
+  "id": "bachillerato.noun",
+  "w": "the upper secondary school",
+  "en": "el bachillerato",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Schule & Studium",
+  "ex": "My son is doing his bachillerato.",
+  "exEn": "Mi hijo está haciendo el bachillerato."
+ },
+ {
+  "id": "tiempo-libre.noun",
+  "w": "the free time",
+  "en": "el tiempo libre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "What do you do in your free time?",
+  "exEn": "¿Qué haces en tu tiempo libre?"
+ },
+ {
+  "id": "hobby.noun",
+  "w": "the hobby",
+  "en": "el hobby",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "Reading is my favorite hobby.",
+  "exEn": "Leer es mi hobby favorito."
+ },
+ {
+  "id": "deporte.noun",
+  "w": "the sport",
+  "en": "el deporte",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "What sport do you play?",
+  "exEn": "¿Qué deporte practicas?"
+ },
+ {
+  "id": "futbol.noun",
+  "w": "the soccer",
+  "en": "el fútbol",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "On Sundays we watch soccer.",
+  "exEn": "Los domingos vemos el fútbol."
+ },
+ {
+  "id": "baloncesto.noun",
+  "w": "the basketball",
+  "en": "el baloncesto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "I play basketball with my friends.",
+  "exEn": "Juego al baloncesto con mis amigos."
+ },
+ {
+  "id": "tenis.noun",
+  "w": "the tennis",
+  "en": "el tenis",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "My brother plays tennis really well.",
+  "exEn": "Mi hermano juega muy bien al tenis."
+ },
+ {
+  "id": "natacion.noun",
+  "w": "the swimming",
+  "en": "la natación",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "Swimming is good for your back.",
+  "exEn": "La natación es buena para la espalda."
+ },
+ {
+  "id": "ciclismo.noun",
+  "w": "the cycling",
+  "en": "el ciclismo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "Cycling is very popular in Spain.",
+  "exEn": "El ciclismo es muy popular en España."
+ },
+ {
+  "id": "esqui.noun",
+  "w": "the skiing",
+  "en": "el esquí",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "In winter we go skiing.",
+  "exEn": "En invierno practicamos esquí."
+ },
+ {
+  "id": "partido.noun",
+  "w": "the match",
+  "en": "el partido",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "Tonight there is an important match.",
+  "exEn": "Esta noche hay un partido importante."
+ },
+ {
+  "id": "equipo.noun",
+  "w": "the team",
+  "en": "el equipo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "What's your favorite team?",
+  "exEn": "¿Cuál es tu equipo favorito?"
+ },
+ {
+  "id": "gol.noun",
+  "w": "the goal",
+  "en": "el gol",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "What a beautiful goal!",
+  "exEn": "¡Qué gol tan bonito!"
+ },
+ {
+  "id": "jugador-la-jugadora.noun",
+  "w": "the player",
+  "en": "el jugador / la jugadora",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "He's the best player on the team.",
+  "exEn": "Es el mejor jugador del equipo."
+ },
+ {
+  "id": "gimnasio.noun",
+  "w": "the gym",
+  "en": "el gimnasio",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "I go to the gym three times a week.",
+  "exEn": "Voy al gimnasio tres veces por semana."
+ },
+ {
+  "id": "entrenamiento.noun",
+  "w": "the practice",
+  "en": "el entrenamiento",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Freizeit & Sport",
+  "ex": "Practice is on Tuesdays and Thursdays.",
+  "exEn": "El entrenamiento es los martes y jueves."
+ },
+ {
+  "id": "premio.noun",
+  "w": "the prize",
+  "en": "el premio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "He won first prize.",
+  "exEn": "Ganó el primer premio."
+ },
+ {
+  "id": "aficionado-la-aficionada.noun",
+  "w": "the fan",
+  "en": "el aficionado / la aficionada",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Freizeit & Sport",
+  "ex": "The fans are singing in the stadium.",
+  "exEn": "Los aficionados cantan en el estadio."
+ },
+ {
+  "id": "musica.noun",
+  "w": "the music",
+  "en": "la música",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "What music do you like?",
+  "exEn": "¿Qué música te gusta?"
+ },
+ {
+  "id": "cancion.noun",
+  "w": "the song",
+  "en": "la canción",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "This song is beautiful.",
+  "exEn": "Esta canción es preciosa."
+ },
+ {
+  "id": "concierto.noun",
+  "w": "the concert",
+  "en": "el concierto",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "On Saturday we're going to a concert.",
+  "exEn": "El sábado vamos a un concierto."
+ },
+ {
+  "id": "grupo.noun",
+  "w": "the band",
+  "en": "el grupo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "Do you know this band?",
+  "exEn": "¿Conoces este grupo de música?"
+ },
+ {
+  "id": "guitarra.noun",
+  "w": "the guitar",
+  "en": "la guitarra",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "I've played the guitar since I was a kid.",
+  "exEn": "Toco la guitarra desde niño."
+ },
+ {
+  "id": "cantante.noun",
+  "w": "the singer",
+  "en": "el/la cantante",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "Shakira is a very famous singer.",
+  "exEn": "Shakira es una cantante muy famosa."
+ },
+ {
+  "id": "pelicula.noun",
+  "w": "the movie",
+  "en": "la película",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "It's a really funny movie.",
+  "exEn": "Es una película muy divertida."
+ },
+ {
+  "id": "exposicion.noun",
+  "w": "the exhibit",
+  "en": "la exposición",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "There's a Picasso exhibit at the museum.",
+  "exEn": "Hay una exposición de Picasso en el museo."
+ },
+ {
+  "id": "arte.noun",
+  "w": "the art",
+  "en": "el arte",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "I'm very interested in modern art.",
+  "exEn": "Me interesa mucho el arte moderno."
+ },
+ {
+  "id": "artista.noun",
+  "w": "the artist",
+  "en": "el/la artista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "Frida Kahlo was a great artist.",
+  "exEn": "Frida Kahlo fue una gran artista."
+ },
+ {
+  "id": "novela.noun",
+  "w": "the novel",
+  "en": "la novela",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "I'm reading a really good novel.",
+  "exEn": "Estoy leyendo una novela muy buena."
+ },
+ {
+  "id": "fiesta.noun",
+  "w": "the party",
+  "en": "la fiesta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "On Saturday there's a party at my place.",
+  "exEn": "El sábado hay una fiesta en mi casa."
+ },
+ {
+  "id": "navidad.noun",
+  "w": "Christmas",
+  "en": "la Navidad",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "At Christmas we eat with the whole family.",
+  "exEn": "En Navidad comemos con toda la familia."
+ },
+ {
+  "id": "nochevieja.noun",
+  "w": "New Year's Eve",
+  "en": "la Nochevieja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "On New Year's Eve we eat twelve grapes.",
+  "exEn": "En Nochevieja comemos doce uvas."
+ },
+ {
+  "id": "semana-santa.noun",
+  "w": "Holy Week",
+  "en": "la Semana Santa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "During Holy Week there are many processions.",
+  "exEn": "En Semana Santa hay muchas procesiones."
+ },
+ {
+  "id": "baile.noun",
+  "w": "the dance",
+  "en": "el baile",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "Flamenco is a typical dance from Andalusia.",
+  "exEn": "El flamenco es un baile típico de Andalucía."
+ },
+ {
+  "id": "discoteca.noun",
+  "w": "the club",
+  "en": "la discoteca",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "On Saturdays we go to the club.",
+  "exEn": "Los sábados vamos a la discoteca."
+ },
+ {
+  "id": "paseo.noun",
+  "w": "the walk",
+  "en": "el paseo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "We take a walk in the park.",
+  "exEn": "Damos un paseo por el parque."
+ },
+ {
+  "id": "juego.noun",
+  "w": "the game",
+  "en": "el juego",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "This game is for the whole family.",
+  "exEn": "Este juego es para toda la familia."
+ },
+ {
+  "id": "ajedrez.noun",
+  "w": "the chess",
+  "en": "el ajedrez",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "My grandfather plays chess.",
+  "exEn": "Mi abuelo juega al ajedrez."
+ },
+ {
+  "id": "feliz-cumpleanos.phrase",
+  "w": "Happy birthday!",
+  "en": "¡Feliz cumpleaños!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "Happy birthday, Ana! How old are you turning?",
+  "exEn": "¡Feliz cumpleaños, Ana! ¿Cuántos años cumples?"
+ },
+ {
+  "id": "feliz-navidad.phrase",
+  "w": "Merry Christmas!",
+  "en": "¡Feliz Navidad!",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Freizeit & Sport",
+  "ex": "Merry Christmas and a Happy New Year!",
+  "exEn": "¡Feliz Navidad y próspero Año Nuevo!"
+ },
+ {
+  "id": "que-lo-pases-bien.phrase",
+  "w": "Have a good time!",
+  "en": "¡Que lo pases bien!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Freizeit & Sport",
+  "ex": "Have fun at the party!",
+  "exEn": "¡Que lo pases bien en la fiesta!"
+ },
+ {
+  "id": "tableta.noun",
+  "w": "the tablet",
+  "en": "la tableta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "The kids watch cartoons on the tablet.",
+  "exEn": "Los niños ven dibujos en la tableta."
+ },
+ {
+  "id": "internet.noun",
+  "w": "the internet",
+  "en": "internet",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Medien & Technik",
+  "ex": "I look up the information on the internet.",
+  "exEn": "Busco la información en internet."
+ },
+ {
+  "id": "pagina-web.noun",
+  "w": "the website",
+  "en": "la página web",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "The hotel's website is very clear.",
+  "exEn": "La página web del hotel es muy clara."
+ },
+ {
+  "id": "aplicacion.noun",
+  "w": "the app",
+  "en": "la aplicación",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "Download the app on your phone.",
+  "exEn": "Descarga la aplicación en tu móvil."
+ },
+ {
+  "id": "contrasena.noun",
+  "w": "the password",
+  "en": "la contraseña",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "The password must have at least eight characters.",
+  "exEn": "La contraseña debe tener al menos ocho caracteres."
+ },
+ {
+  "id": "wifi.noun",
+  "w": "the Wi-Fi",
+  "en": "el wifi",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Medien & Technik",
+  "ex": "What's the Wi-Fi password?",
+  "exEn": "¿Cuál es la contraseña del wifi?"
+ },
+ {
+  "id": "pantalla.noun",
+  "w": "the screen",
+  "en": "la pantalla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "The phone screen is cracked.",
+  "exEn": "La pantalla del móvil está rota."
+ },
+ {
+  "id": "teclado.noun",
+  "w": "the keyboard",
+  "en": "el teclado",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "This keyboard doesn't have the letter ñ.",
+  "exEn": "Este teclado no tiene la letra ñ."
+ },
+ {
+  "id": "impresora.noun",
+  "w": "the printer",
+  "en": "la impresora",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "The printer is out of paper.",
+  "exEn": "La impresora no tiene papel."
+ },
+ {
+  "id": "archivo.noun",
+  "w": "the file",
+  "en": "el archivo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Medien & Technik",
+  "ex": "Save the file before closing.",
+  "exEn": "Guarda el archivo antes de cerrar."
+ },
+ {
+  "id": "enlace.noun",
+  "w": "the link",
+  "en": "el enlace",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Medien & Technik",
+  "ex": "I'll send you the link by email.",
+  "exEn": "Te mando el enlace por correo."
+ },
+ {
+  "id": "usuario-la-usuaria.noun",
+  "w": "the user",
+  "en": "el usuario / la usuaria",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Medien & Technik",
+  "ex": "Type your username.",
+  "exEn": "Escribe tu nombre de usuario."
+ },
+ {
+  "id": "serie.noun",
+  "w": "the series",
+  "en": "la serie",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Medien & Technik",
+  "ex": "I'm watching a really good series.",
+  "exEn": "Estoy viendo una serie muy buena."
+ },
+ {
+  "id": "programa.noun",
+  "w": "the show",
+  "en": "el programa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "It's my favorite TV show.",
+  "exEn": "Es mi programa de televisión favorito."
+ },
+ {
+  "id": "canal.noun",
+  "w": "the channel",
+  "en": "el canal",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "Change the channel, please.",
+  "exEn": "Cambia de canal, por favor."
+ },
+ {
+  "id": "anuncio.noun",
+  "w": "the commercial",
+  "en": "el anuncio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "There are too many commercials on TV.",
+  "exEn": "Hay demasiados anuncios en la tele."
+ },
+ {
+  "id": "video.noun",
+  "w": "the video",
+  "en": "el vídeo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Medien & Technik",
+  "ex": "Watch this video, it's really funny.",
+  "exEn": "Mira este vídeo, es muy gracioso."
+ },
+ {
+  "id": "videojuego.noun",
+  "w": "the video game",
+  "en": "el videojuego",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "My son plays video games all day.",
+  "exEn": "Mi hijo juega a los videojuegos todo el día."
+ },
+ {
+  "id": "tecnologia.noun",
+  "w": "the technology",
+  "en": "la tecnología",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Medien & Technik",
+  "ex": "Technology changes very fast.",
+  "exEn": "La tecnología cambia muy rápido."
+ },
+ {
+  "id": "digital.adj",
+  "w": "digital",
+  "en": "digital",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Medien & Technik",
+  "ex": "I read the newspaper in its digital version.",
+  "exEn": "Leo el periódico en versión digital."
+ },
+ {
+  "id": "en-linea.phrase",
+  "w": "online",
+  "en": "en línea",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Medien & Technik",
+  "ex": "You can buy the tickets online.",
+  "exEn": "Puedes comprar las entradas en línea."
+ }
+]

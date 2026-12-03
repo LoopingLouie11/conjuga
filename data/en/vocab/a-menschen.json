@@ -1,0 +1,3056 @@
+[
+ {
+  "id": "familia.noun",
+  "w": "the family",
+  "en": "la familia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My family is very big.",
+  "exEn": "Mi familia es muy grande."
+ },
+ {
+  "id": "padre.noun",
+  "w": "the father",
+  "en": "el padre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My father works at a bank.",
+  "exEn": "Mi padre trabaja en un banco."
+ },
+ {
+  "id": "madre.noun",
+  "w": "the mother",
+  "en": "la madre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My mother's name is Carmen.",
+  "exEn": "Mi madre se llama Carmen."
+ },
+ {
+  "id": "padres.noun",
+  "w": "the parents",
+  "en": "los padres",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My parents live in Seville.",
+  "exEn": "Mis padres viven en Sevilla."
+ },
+ {
+  "id": "hermano.noun",
+  "w": "the brother",
+  "en": "el hermano",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "I have an older brother.",
+  "exEn": "Tengo un hermano mayor."
+ },
+ {
+  "id": "hermana.noun",
+  "w": "the sister",
+  "en": "la hermana",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My sister studies medicine.",
+  "exEn": "Mi hermana estudia Medicina."
+ },
+ {
+  "id": "hijo.noun",
+  "w": "the son",
+  "en": "el hijo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "His son is five years old.",
+  "exEn": "Su hijo tiene cinco años."
+ },
+ {
+  "id": "hija.noun",
+  "w": "the daughter",
+  "en": "la hija",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Our daughter lives in London.",
+  "exEn": "Nuestra hija vive en Londres."
+ },
+ {
+  "id": "abuelo.noun",
+  "w": "the grandfather",
+  "en": "el abuelo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My grandfather is eighty years old.",
+  "exEn": "Mi abuelo tiene ochenta años."
+ },
+ {
+  "id": "abuela.noun",
+  "w": "the grandma",
+  "en": "la abuela",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Grandma cooks very well.",
+  "exEn": "La abuela cocina muy bien."
+ },
+ {
+  "id": "tio.noun",
+  "w": "the uncle",
+  "en": "el tío",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My uncle lives in Mexico.",
+  "exEn": "Mi tío vive en México."
+ },
+ {
+  "id": "tia.noun",
+  "w": "the aunt",
+  "en": "la tía",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My aunt has a clothing store.",
+  "exEn": "Mi tía tiene una tienda de ropa."
+ },
+ {
+  "id": "primo.noun",
+  "w": "the cousin",
+  "en": "el primo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My cousin Juan is a lot of fun.",
+  "exEn": "Mi primo Juan es muy divertido."
+ },
+ {
+  "id": "sobrino.noun",
+  "w": "the nephew",
+  "en": "el sobrino",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My nephew is three years old.",
+  "exEn": "Mi sobrino tiene tres años."
+ },
+ {
+  "id": "sobrina.noun",
+  "w": "the niece",
+  "en": "la sobrina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My niece can already read.",
+  "exEn": "Mi sobrina ya sabe leer."
+ },
+ {
+  "id": "nieto.noun",
+  "w": "the grandson",
+  "en": "el nieto",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "Grandma is playing with her grandson.",
+  "exEn": "La abuela juega con su nieto."
+ },
+ {
+  "id": "nieta.noun",
+  "w": "the granddaughter",
+  "en": "la nieta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "Her granddaughter studies in Madrid.",
+  "exEn": "Su nieta estudia en Madrid."
+ },
+ {
+  "id": "marido.noun",
+  "w": "the husband",
+  "en": "el marido",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My husband is a teacher.",
+  "exEn": "Mi marido es profesor."
+ },
+ {
+  "id": "mujer.noun",
+  "w": "the woman",
+  "en": "la mujer",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "That woman is my Spanish teacher.",
+  "exEn": "Esa mujer es mi profesora de español.",
+  "note": "Plural irregular: women (se pronuncia /ˈwɪmɪn/)."
+ },
+ {
+  "id": "esposa.noun",
+  "w": "the wife",
+  "en": "la esposa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "Let me introduce you to my wife, Laura.",
+  "exEn": "Te presento a mi esposa, Laura.",
+  "note": "Plural: wives."
+ },
+ {
+  "id": "hombre.noun",
+  "w": "the man",
+  "en": "el hombre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "That man is my neighbor.",
+  "exEn": "Ese hombre es mi vecino.",
+  "note": "Plural irregular: men (se pronuncia /men/)."
+ },
+ {
+  "id": "nino.noun",
+  "w": "the boy",
+  "en": "el niño",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "The boy is playing in the park.",
+  "exEn": "El niño juega en el parque."
+ },
+ {
+  "id": "nina.noun",
+  "w": "the girl",
+  "en": "la niña",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "The girl has long hair.",
+  "exEn": "La niña tiene el pelo largo."
+ },
+ {
+  "id": "bebe.noun",
+  "w": "the baby",
+  "en": "el bebé",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "The baby sleeps a lot.",
+  "exEn": "El bebé duerme mucho."
+ },
+ {
+  "id": "persona.noun",
+  "w": "the person",
+  "en": "la persona",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "He's a very kind person.",
+  "exEn": "Es una persona muy amable.",
+  "note": "El plural habitual es people, no «persons»."
+ },
+ {
+  "id": "gente.noun",
+  "w": "people",
+  "en": "la gente",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "There are a lot of people in the street.",
+  "exEn": "Hay mucha gente en la calle.",
+  "note": "People es plural: se dice «people are», no «people is»."
+ },
+ {
+  "id": "amigo.noun",
+  "w": "the friend",
+  "en": "el amigo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My friend Pablo lives near here.",
+  "exEn": "Mi amigo Pablo vive cerca de aquí."
+ },
+ {
+  "id": "novio.noun",
+  "w": "the boyfriend",
+  "en": "el novio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My sister is going out with her boyfriend.",
+  "exEn": "Mi hermana sale con su novio."
+ },
+ {
+  "id": "novia.noun",
+  "w": "the girlfriend",
+  "en": "la novia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "Let me introduce you to my girlfriend, Elena.",
+  "exEn": "Te presento a mi novia, Elena."
+ },
+ {
+  "id": "pareja.noun",
+  "w": "the partner",
+  "en": "la pareja",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "I live with my partner in Madrid.",
+  "exEn": "Vivo con mi pareja en Madrid."
+ },
+ {
+  "id": "vecino.noun",
+  "w": "the neighbor",
+  "en": "el vecino",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My neighbor is very nice.",
+  "exEn": "Mi vecino es muy simpático."
+ },
+ {
+  "id": "companero.noun",
+  "w": "the colleague",
+  "en": "el compañero",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My coworker is from Chile.",
+  "exEn": "Mi compañero de trabajo es de Chile."
+ },
+ {
+  "id": "joven.noun",
+  "w": "the young person",
+  "en": "el/la joven",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "Young people go out a lot on weekends.",
+  "exEn": "Los jóvenes salen mucho los fines de semana."
+ },
+ {
+  "id": "adulto.noun",
+  "w": "the adult",
+  "en": "el adulto",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "Admission for adults costs ten euros.",
+  "exEn": "La entrada para adultos cuesta diez euros."
+ },
+ {
+  "id": "adolescente.noun",
+  "w": "the teenager",
+  "en": "el/la adolescente",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "Teenagers need a lot of sleep.",
+  "exEn": "Los adolescentes necesitan dormir mucho."
+ },
+ {
+  "id": "senor.noun",
+  "w": "Mr.",
+  "en": "el señor",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Mr. García isn't in the office.",
+  "exEn": "El señor García no está en la oficina."
+ },
+ {
+  "id": "senora.noun",
+  "w": "Mrs.",
+  "en": "la señora",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Mrs. López is my neighbor.",
+  "exEn": "La señora López es mi vecina."
+ },
+ {
+  "id": "anciano.noun",
+  "w": "the old man",
+  "en": "el anciano",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "The old man walks in the park every morning.",
+  "exEn": "El anciano pasea por el parque cada mañana."
+ },
+ {
+  "id": "pariente.noun",
+  "w": "the relative",
+  "en": "el pariente",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "I have relatives in Argentina.",
+  "exEn": "Tengo parientes en Argentina."
+ },
+ {
+  "id": "suegro.noun",
+  "w": "the father-in-law",
+  "en": "el suegro",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "My father-in-law is from Granada.",
+  "exEn": "Mi suegro es de Granada."
+ },
+ {
+  "id": "suegra.noun",
+  "w": "the mother-in-law",
+  "en": "la suegra",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "On Sundays we have lunch with my mother-in-law.",
+  "exEn": "Los domingos comemos con mi suegra."
+ },
+ {
+  "id": "cunado.noun",
+  "w": "the brother-in-law",
+  "en": "el cuñado",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "My brother-in-law works in a restaurant.",
+  "exEn": "Mi cuñado trabaja en un restaurante."
+ },
+ {
+  "id": "gemelos.noun",
+  "w": "the twins",
+  "en": "los gemelos",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "My cousins are twins.",
+  "exEn": "Mis primas son gemelas."
+ },
+ {
+  "id": "nombre.noun",
+  "w": "the name",
+  "en": "el nombre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "What's your name?",
+  "exEn": "¿Cuál es tu nombre?"
+ },
+ {
+  "id": "apellido.noun",
+  "w": "the last name",
+  "en": "el apellido",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My last name is Martínez.",
+  "exEn": "Mi apellido es Martínez."
+ },
+ {
+  "id": "edad.noun",
+  "w": "the age",
+  "en": "la edad",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "How old is your son?",
+  "exEn": "¿Qué edad tiene tu hijo?"
+ },
+ {
+  "id": "vida.noun",
+  "w": "the life",
+  "en": "la vida",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Life in the village is peaceful.",
+  "exEn": "La vida en el pueblo es tranquila.",
+  "note": "Plural: lives (suena /laɪvz/)."
+ },
+ {
+  "id": "cumpleanos.noun",
+  "w": "the birthday",
+  "en": "el cumpleaños",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Happy birthday, Ana!",
+  "exEn": "¡Feliz cumpleaños, Ana!"
+ },
+ {
+  "id": "nacimiento.noun",
+  "w": "the birth",
+  "en": "el nacimiento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "We're celebrating the birth of my niece.",
+  "exEn": "Celebramos el nacimiento de mi sobrina."
+ },
+ {
+  "id": "boda.noun",
+  "w": "the wedding",
+  "en": "la boda",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "The wedding is in June.",
+  "exEn": "La boda es en junio."
+ },
+ {
+  "id": "matrimonio.noun",
+  "w": "the married couple",
+  "en": "el matrimonio",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "My parents have been married for thirty years.",
+  "exEn": "Mis padres llevan treinta años de matrimonio."
+ },
+ {
+  "id": "divorcio.noun",
+  "w": "the divorce",
+  "en": "el divorcio",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "After the divorce, he moved to Valencia.",
+  "exEn": "Después del divorcio se mudó a Valencia."
+ },
+ {
+  "id": "infancia.noun",
+  "w": "the childhood",
+  "en": "la infancia",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "I had a very happy childhood.",
+  "exEn": "Tuve una infancia muy feliz."
+ },
+ {
+  "id": "juventud.noun",
+  "w": "the youth",
+  "en": "la juventud",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "In my youth, I traveled a lot.",
+  "exEn": "En mi juventud viajé mucho."
+ },
+ {
+  "id": "muerte.noun",
+  "w": "the death",
+  "en": "la muerte",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "His grandfather's death was very sad.",
+  "exEn": "La muerte de su abuelo fue muy triste."
+ },
+ {
+  "id": "relacion.noun",
+  "w": "the relationship",
+  "en": "la relación",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "I have a very good relationship with my parents.",
+  "exEn": "Tengo muy buena relación con mis padres."
+ },
+ {
+  "id": "estado-civil.noun",
+  "w": "the marital status",
+  "en": "el estado civil",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "What is your marital status?",
+  "exEn": "¿Cuál es su estado civil?"
+ },
+ {
+  "id": "soltero-a.adj",
+  "w": "single",
+  "en": "soltero/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My brother is still single.",
+  "exEn": "Mi hermano todavía es soltero."
+ },
+ {
+  "id": "casado-a.adj",
+  "w": "married",
+  "en": "casado/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "My parents have been married since 1990.",
+  "exEn": "Mis padres están casados desde 1990."
+ },
+ {
+  "id": "divorciado-a.adj",
+  "w": "divorced",
+  "en": "divorciado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My uncle is divorced.",
+  "exEn": "Mi tío está divorciado."
+ },
+ {
+  "id": "viudo-a.adj",
+  "w": "widowed",
+  "en": "viudo/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Familie & Personen",
+  "ex": "My grandmother has been a widow for years.",
+  "exEn": "Mi abuela es viuda desde hace años."
+ },
+ {
+  "id": "embarazada.adj",
+  "w": "pregnant",
+  "en": "embarazada",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My sister is pregnant.",
+  "exEn": "Mi hermana está embarazada.",
+  "note": "Falso amigo: «embarrassed» significa avergonzado, no embarazada."
+ },
+ {
+  "id": "mayor.adj",
+  "w": "older",
+  "en": "mayor",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My older brother lives in Berlin.",
+  "exEn": "Mi hermano mayor vive en Berlín."
+ },
+ {
+  "id": "menor.adj",
+  "w": "younger",
+  "en": "menor",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Familie & Personen",
+  "ex": "My younger sister is fifteen.",
+  "exEn": "Mi hermana menor tiene quince años."
+ },
+ {
+  "id": "joven.adj",
+  "w": "young",
+  "en": "joven",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Familie & Personen",
+  "ex": "Your mother is very young.",
+  "exEn": "Tu madre es muy joven."
+ },
+ {
+  "id": "cuerpo.noun",
+  "w": "the body",
+  "en": "el cuerpo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Exercise is good for the body.",
+  "exEn": "El deporte es bueno para el cuerpo."
+ },
+ {
+  "id": "cabeza.noun",
+  "w": "the head",
+  "en": "la cabeza",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My head hurts.",
+  "exEn": "Me duele la cabeza."
+ },
+ {
+  "id": "pelo.noun",
+  "w": "the hair",
+  "en": "el pelo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "She has long blond hair.",
+  "exEn": "Tiene el pelo rubio y largo."
+ },
+ {
+  "id": "cara.noun",
+  "w": "the face",
+  "en": "la cara",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Wash your face before bed.",
+  "exEn": "Lávate la cara antes de dormir."
+ },
+ {
+  "id": "ojo.noun",
+  "w": "the eye",
+  "en": "el ojo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My daughter has blue eyes.",
+  "exEn": "Mi hija tiene los ojos azules."
+ },
+ {
+  "id": "nariz.noun",
+  "w": "the nose",
+  "en": "la nariz",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My nose is red from the cold.",
+  "exEn": "Tengo la nariz roja por el frío."
+ },
+ {
+  "id": "boca.noun",
+  "w": "the mouth",
+  "en": "la boca",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Open your mouth, please.",
+  "exEn": "Abra la boca, por favor."
+ },
+ {
+  "id": "diente.noun",
+  "w": "the tooth",
+  "en": "el diente",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I brush my teeth after eating.",
+  "exEn": "Me lavo los dientes después de comer.",
+  "note": "Plural irregular: teeth."
+ },
+ {
+  "id": "muela.noun",
+  "w": "the molar",
+  "en": "la muela",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I have a toothache.",
+  "exEn": "Me duele una muela."
+ },
+ {
+  "id": "oreja.noun",
+  "w": "the ear",
+  "en": "la oreja",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "The dog has really big ears.",
+  "exEn": "El perro tiene las orejas muy grandes."
+ },
+ {
+  "id": "oido.noun",
+  "w": "the inner ear",
+  "en": "el oído",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "The boy has an earache.",
+  "exEn": "Al niño le duele el oído."
+ },
+ {
+  "id": "labio.noun",
+  "w": "the lip",
+  "en": "el labio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "My lips are very dry.",
+  "exEn": "Tengo los labios muy secos."
+ },
+ {
+  "id": "lengua.noun",
+  "w": "the tongue",
+  "en": "la lengua",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Stick out your tongue, please.",
+  "exEn": "Saque la lengua, por favor."
+ },
+ {
+  "id": "frente.noun",
+  "w": "the forehead",
+  "en": "la frente",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Your forehead is very hot.",
+  "exEn": "Tienes la frente muy caliente."
+ },
+ {
+  "id": "cuello.noun",
+  "w": "the neck",
+  "en": "el cuello",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm wearing a scarf around my neck.",
+  "exEn": "Llevo una bufanda alrededor del cuello."
+ },
+ {
+  "id": "garganta.noun",
+  "w": "the throat",
+  "en": "la garganta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I have a sore throat.",
+  "exEn": "Me duele la garganta."
+ },
+ {
+  "id": "hombro.noun",
+  "w": "the shoulder",
+  "en": "el hombro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "She carries her backpack on one shoulder.",
+  "exEn": "Lleva la mochila en un hombro."
+ },
+ {
+  "id": "brazo.noun",
+  "w": "the arm",
+  "en": "el brazo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "He broke his arm skiing.",
+  "exEn": "Se rompió el brazo esquiando."
+ },
+ {
+  "id": "codo.noun",
+  "w": "the elbow",
+  "en": "el codo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I bumped my elbow.",
+  "exEn": "Me di un golpe en el codo."
+ },
+ {
+  "id": "muneca.noun",
+  "w": "the wrist",
+  "en": "la muñeca",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I wear my watch on my left wrist.",
+  "exEn": "Llevo el reloj en la muñeca izquierda."
+ },
+ {
+  "id": "mano.noun",
+  "w": "the hand",
+  "en": "la mano",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Wash your hands before eating.",
+  "exEn": "Lávate las manos antes de comer."
+ },
+ {
+  "id": "dedo.noun",
+  "w": "the finger",
+  "en": "el dedo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I cut my finger with a knife.",
+  "exEn": "Me he cortado el dedo con un cuchillo."
+ },
+ {
+  "id": "una.noun",
+  "w": "the fingernail",
+  "en": "la uña",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I bite my fingernails when I'm nervous.",
+  "exEn": "Me muerdo las uñas cuando estoy nervioso."
+ },
+ {
+  "id": "pecho.noun",
+  "w": "the chest",
+  "en": "el pecho",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I feel a pain in my chest.",
+  "exEn": "Siento un dolor en el pecho."
+ },
+ {
+  "id": "espalda.noun",
+  "w": "the back",
+  "en": "la espalda",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I have back pain.",
+  "exEn": "Tengo dolor de espalda."
+ },
+ {
+  "id": "estomago.noun",
+  "w": "the stomach",
+  "en": "el estómago",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My stomach hurts.",
+  "exEn": "Me duele el estómago."
+ },
+ {
+  "id": "barriga.noun",
+  "w": "the tummy",
+  "en": "la barriga",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "The baby has a tummy ache.",
+  "exEn": "Al bebé le duele la barriga."
+ },
+ {
+  "id": "pierna.noun",
+  "w": "the leg",
+  "en": "la pierna",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My legs hurt after running.",
+  "exEn": "Me duelen las piernas después de correr."
+ },
+ {
+  "id": "rodilla.noun",
+  "w": "the knee",
+  "en": "la rodilla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I fell and hurt my knee.",
+  "exEn": "Me caí y me hice daño en la rodilla."
+ },
+ {
+  "id": "tobillo.noun",
+  "w": "the ankle",
+  "en": "el tobillo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I twisted my ankle playing soccer.",
+  "exEn": "Me torcí el tobillo jugando al fútbol."
+ },
+ {
+  "id": "pie.noun",
+  "w": "the foot",
+  "en": "el pie",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I walk to work.",
+  "exEn": "Voy al trabajo a pie.",
+  "note": "Plural irregular: feet."
+ },
+ {
+  "id": "corazon.noun",
+  "w": "the heart",
+  "en": "el corazón",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My grandmother has a big heart.",
+  "exEn": "Mi abuela tiene un gran corazón."
+ },
+ {
+  "id": "sangre.noun",
+  "w": "the blood",
+  "en": "la sangre",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "He lost a lot of blood in the accident.",
+  "exEn": "Perdió mucha sangre en el accidente."
+ },
+ {
+  "id": "piel.noun",
+  "w": "the skin",
+  "en": "la piel",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Your skin is very soft.",
+  "exEn": "Tienes la piel muy suave."
+ },
+ {
+  "id": "hueso.noun",
+  "w": "the bone",
+  "en": "el hueso",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "He broke a bone in his foot.",
+  "exEn": "Se ha roto un hueso del pie."
+ },
+ {
+  "id": "salud.noun",
+  "w": "the health",
+  "en": "la salud",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Smoking is bad for your health.",
+  "exEn": "Fumar es malo para la salud."
+ },
+ {
+  "id": "sano-a.adj",
+  "w": "healthy",
+  "en": "sano/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Eating fruit is very healthy.",
+  "exEn": "Comer fruta es muy sano."
+ },
+ {
+  "id": "enfermo-a.adj",
+  "w": "sick",
+  "en": "enfermo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm not going to class today because I'm sick.",
+  "exEn": "Hoy no voy a clase porque estoy enfermo."
+ },
+ {
+  "id": "cansado-a.adj",
+  "w": "tired",
+  "en": "cansado/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm very tired after work.",
+  "exEn": "Estoy muy cansada después del trabajo."
+ },
+ {
+  "id": "sueno.noun",
+  "w": "the sleep",
+  "en": "el sueño",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm really sleepy.",
+  "exEn": "Tengo mucho sueño."
+ },
+ {
+  "id": "estres.noun",
+  "w": "the stress",
+  "en": "el estrés",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm under a lot of stress at work.",
+  "exEn": "Tengo mucho estrés en el trabajo."
+ },
+ {
+  "id": "medico.noun",
+  "w": "the doctor",
+  "en": "el médico",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I have to go to the doctor.",
+  "exEn": "Tengo que ir al médico."
+ },
+ {
+  "id": "enfermero.noun",
+  "w": "the nurse",
+  "en": "el enfermero",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "The nurse takes my temperature.",
+  "exEn": "El enfermero me toma la temperatura."
+ },
+ {
+  "id": "dentista.noun",
+  "w": "the dentist",
+  "en": "el/la dentista",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Tomorrow I have an appointment with the dentist.",
+  "exEn": "Mañana tengo cita con el dentista."
+ },
+ {
+  "id": "paciente.noun",
+  "w": "the patient",
+  "en": "el/la paciente",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "The patient is in the waiting room.",
+  "exEn": "La paciente está en la sala de espera."
+ },
+ {
+  "id": "cita.noun",
+  "w": "the appointment",
+  "en": "la cita",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'd like to make an appointment with the doctor.",
+  "exEn": "Quiero pedir cita con el médico."
+ },
+ {
+  "id": "consulta.noun",
+  "w": "the doctor's office",
+  "en": "la consulta",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "The doctor's office opens at nine.",
+  "exEn": "La consulta abre a las nueve."
+ },
+ {
+  "id": "centro-de-salud.noun",
+  "w": "the health center",
+  "en": "el centro de salud",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm going to the health center in the morning.",
+  "exEn": "Voy al centro de salud por la mañana."
+ },
+ {
+  "id": "hospital.noun2",
+  "w": "the hospital",
+  "en": "el hospital",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My grandfather is in the hospital.",
+  "exEn": "Mi abuelo está en el hospital."
+ },
+ {
+  "id": "urgencias.noun",
+  "w": "the ER",
+  "en": "las urgencias",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Last night they took him to the ER.",
+  "exEn": "Anoche lo llevaron a urgencias."
+ },
+ {
+  "id": "ambulancia.noun",
+  "w": "the ambulance",
+  "en": "la ambulancia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Call an ambulance!",
+  "exEn": "¡Llamad a una ambulancia!"
+ },
+ {
+  "id": "farmacia.noun2",
+  "w": "the pharmacy",
+  "en": "la farmacia",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Is there a pharmacy near here?",
+  "exEn": "¿Hay una farmacia cerca de aquí?"
+ },
+ {
+  "id": "medicamento.noun",
+  "w": "the medication",
+  "en": "el medicamento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Take this medication after eating.",
+  "exEn": "Tome este medicamento después de comer."
+ },
+ {
+  "id": "medicina.noun",
+  "w": "the medicine",
+  "en": "la medicina",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Have you taken your medicine yet?",
+  "exEn": "¿Ya has tomado la medicina?"
+ },
+ {
+  "id": "pastilla.noun",
+  "w": "the pill",
+  "en": "la pastilla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Take a pill for your headache.",
+  "exEn": "Tómate una pastilla para el dolor de cabeza."
+ },
+ {
+  "id": "receta.noun",
+  "w": "the prescription",
+  "en": "la receta",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "You need a prescription for this medication.",
+  "exEn": "Necesitas receta para este medicamento."
+ },
+ {
+  "id": "tirita.noun",
+  "w": "the Band-Aid",
+  "en": "la tirita",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Do you have a Band-Aid? I cut myself.",
+  "exEn": "¿Tienes una tirita? Me he cortado."
+ },
+ {
+  "id": "vacuna.noun",
+  "w": "the vaccine",
+  "en": "la vacuna",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Have you gotten the vaccine yet?",
+  "exEn": "¿Ya te has puesto la vacuna?"
+ },
+ {
+  "id": "analisis.noun",
+  "w": "the test",
+  "en": "el análisis",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Tomorrow I'm having a blood test.",
+  "exEn": "Mañana me hacen un análisis de sangre."
+ },
+ {
+  "id": "seguro-medico.noun",
+  "w": "the health insurance",
+  "en": "el seguro médico",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "Do you have health insurance?",
+  "exEn": "¿Tiene usted seguro médico?"
+ },
+ {
+  "id": "enfermedad.noun",
+  "w": "the disease",
+  "en": "la enfermedad",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "It's an uncommon disease.",
+  "exEn": "Es una enfermedad poco común."
+ },
+ {
+  "id": "dolor.noun",
+  "w": "the pain",
+  "en": "el dolor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I have a very bad pain in my back.",
+  "exEn": "Tengo un dolor muy fuerte en la espalda."
+ },
+ {
+  "id": "dolor-de-cabeza.noun",
+  "w": "the headache",
+  "en": "el dolor de cabeza",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I've had a headache since yesterday.",
+  "exEn": "Tengo dolor de cabeza desde ayer."
+ },
+ {
+  "id": "sintoma.noun",
+  "w": "the symptom",
+  "en": "el síntoma",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "What symptoms do you have?",
+  "exEn": "¿Qué síntomas tiene usted?"
+ },
+ {
+  "id": "fiebre.noun",
+  "w": "the fever",
+  "en": "la fiebre",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "The child has a fever.",
+  "exEn": "El niño tiene fiebre."
+ },
+ {
+  "id": "gripe.noun",
+  "w": "the flu",
+  "en": "la gripe",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm in bed with the flu.",
+  "exEn": "Estoy en la cama con gripe."
+ },
+ {
+  "id": "resfriado.noun",
+  "w": "the cold (illness)",
+  "en": "el resfriado",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I have a really bad cold.",
+  "exEn": "Tengo un resfriado muy fuerte."
+ },
+ {
+  "id": "estar-resfriado-a.phrase",
+  "w": "to have a cold",
+  "en": "estar resfriado/a",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm not going to the party because I have a cold.",
+  "exEn": "No voy a la fiesta porque estoy resfriada."
+ },
+ {
+  "id": "tos.noun",
+  "w": "the cough",
+  "en": "la tos",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I've had a cough for a week.",
+  "exEn": "Tengo tos desde hace una semana."
+ },
+ {
+  "id": "alergia.noun",
+  "w": "the allergy",
+  "en": "la alergia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "I'm allergic to pollen.",
+  "exEn": "Tengo alergia al polen."
+ },
+ {
+  "id": "herida.noun",
+  "w": "the wound",
+  "en": "la herida",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "You have to clean the wound well.",
+  "exEn": "Tienes que limpiar bien la herida."
+ },
+ {
+  "id": "mareo.noun",
+  "w": "the dizziness",
+  "en": "el mareo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Körper & Gesundheit",
+  "ex": "I get seasick when I travel by boat.",
+  "exEn": "Tengo mareos cuando viajo en barco."
+ },
+ {
+  "id": "me-duele-me-duelen.phrase",
+  "w": "My ... hurts",
+  "en": "me duele / me duelen",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "My feet really hurt.",
+  "exEn": "Me duelen mucho los pies."
+ },
+ {
+  "id": "que-te-pasa.phrase",
+  "w": "What's the matter?",
+  "en": "¿Qué te pasa?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Körper & Gesundheit",
+  "ex": "What's wrong? You don't look well.",
+  "exEn": "¿Qué te pasa? Tienes mala cara."
+ },
+ {
+  "id": "que-te-mejores.phrase",
+  "w": "Get well soon!",
+  "en": "¡Que te mejores!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Körper & Gesundheit",
+  "ex": "Get well soon, Marta!",
+  "exEn": "¡Que te mejores pronto, Marta!"
+ },
+ {
+  "id": "ropa.noun",
+  "w": "the clothes",
+  "en": "la ropa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "At home I wear comfortable clothes.",
+  "exEn": "En casa llevo ropa cómoda."
+ },
+ {
+  "id": "camisa.noun",
+  "w": "the shirt",
+  "en": "la camisa",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "He's wearing a white shirt.",
+  "exEn": "Lleva una camisa blanca."
+ },
+ {
+  "id": "camiseta.noun",
+  "w": "the T-shirt",
+  "en": "la camiseta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "In summer I always wear a T-shirt.",
+  "exEn": "En verano siempre llevo camiseta."
+ },
+ {
+  "id": "pantalones.noun",
+  "w": "the pants",
+  "en": "los pantalones",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "These pants are too big for me.",
+  "exEn": "Estos pantalones me quedan grandes."
+ },
+ {
+  "id": "vaqueros.noun",
+  "w": "the jeans",
+  "en": "los vaqueros",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "I put on some jeans and a T-shirt.",
+  "exEn": "Me pongo unos vaqueros y una camiseta."
+ },
+ {
+  "id": "falda.noun",
+  "w": "the skirt",
+  "en": "la falda",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "My sister is wearing a red skirt.",
+  "exEn": "Mi hermana lleva una falda roja."
+ },
+ {
+  "id": "vestido.noun",
+  "w": "the dress",
+  "en": "el vestido",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "This dress is perfect for the wedding.",
+  "exEn": "Este vestido es perfecto para la boda."
+ },
+ {
+  "id": "chaqueta.noun",
+  "w": "the jacket",
+  "en": "la chaqueta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "Take your jacket, it's cold.",
+  "exEn": "Coge la chaqueta, hace frío."
+ },
+ {
+  "id": "abrigo.noun",
+  "w": "the coat",
+  "en": "el abrigo",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "In winter I need a coat.",
+  "exEn": "En invierno necesito un abrigo."
+ },
+ {
+  "id": "jersey.noun",
+  "w": "the sweater",
+  "en": "el jersey",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "This sweater is made of wool.",
+  "exEn": "Este jersey es de lana."
+ },
+ {
+  "id": "sudadera.noun",
+  "w": "the sweatshirt",
+  "en": "la sudadera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "I'm wearing a hooded sweatshirt.",
+  "exEn": "Llevo una sudadera con capucha."
+ },
+ {
+  "id": "zapato.noun",
+  "w": "the shoe",
+  "en": "el zapato",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "I bought some black shoes.",
+  "exEn": "Me he comprado unos zapatos negros."
+ },
+ {
+  "id": "zapatilla.noun",
+  "w": "the sneaker",
+  "en": "la zapatilla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "I put on my sneakers to go running.",
+  "exEn": "Me pongo las zapatillas para correr."
+ },
+ {
+  "id": "bota.noun",
+  "w": "the boot",
+  "en": "la bota",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "In winter I wear boots.",
+  "exEn": "En invierno llevo botas."
+ },
+ {
+  "id": "sandalia.noun",
+  "w": "the sandal",
+  "en": "la sandalia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "At the beach I wear sandals.",
+  "exEn": "En la playa llevo sandalias."
+ },
+ {
+  "id": "calcetin.noun",
+  "w": "the sock",
+  "en": "el calcetín",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "I have a hole in my sock.",
+  "exEn": "Tengo un agujero en el calcetín."
+ },
+ {
+  "id": "ropa-interior.noun",
+  "w": "the underwear",
+  "en": "la ropa interior",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Put some underwear in the suitcase.",
+  "exEn": "Mete ropa interior en la maleta."
+ },
+ {
+  "id": "pijama.noun",
+  "w": "the pajamas",
+  "en": "el pijama",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "The kids already have their pajamas on.",
+  "exEn": "Los niños ya llevan el pijama."
+ },
+ {
+  "id": "banador.noun",
+  "w": "the swimsuit",
+  "en": "el bañador",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Don't forget your swimsuit for the pool.",
+  "exEn": "No olvides el bañador para la piscina."
+ },
+ {
+  "id": "traje.noun",
+  "w": "the suit",
+  "en": "el traje",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "He's wearing a gray suit to the wedding.",
+  "exEn": "Lleva un traje gris a la boda."
+ },
+ {
+  "id": "corbata.noun",
+  "w": "the tie",
+  "en": "la corbata",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "My father wears a tie at work.",
+  "exEn": "Mi padre lleva corbata en el trabajo."
+ },
+ {
+  "id": "cinturon.noun",
+  "w": "the belt",
+  "en": "el cinturón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "This belt is too small for me.",
+  "exEn": "Este cinturón me queda pequeño."
+ },
+ {
+  "id": "sombrero.noun",
+  "w": "the hat",
+  "en": "el sombrero",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "My grandfather always wears a hat.",
+  "exEn": "Mi abuelo siempre lleva sombrero."
+ },
+ {
+  "id": "gorra.noun",
+  "w": "the cap",
+  "en": "la gorra",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Put on your cap, it's really sunny.",
+  "exEn": "Ponte la gorra, hace mucho sol."
+ },
+ {
+  "id": "gorro.noun",
+  "w": "the beanie",
+  "en": "el gorro",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "In this cold I need a hat.",
+  "exEn": "Con este frío necesito un gorro."
+ },
+ {
+  "id": "bufanda.noun",
+  "w": "the scarf",
+  "en": "la bufanda",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "I'm putting on my scarf because it's cold.",
+  "exEn": "Me pongo la bufanda porque hace frío."
+ },
+ {
+  "id": "guante.noun",
+  "w": "the glove",
+  "en": "el guante",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Where are my gloves?",
+  "exEn": "¿Dónde están mis guantes?"
+ },
+ {
+  "id": "bolso.noun",
+  "w": "the purse",
+  "en": "el bolso",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "The keys are in my purse.",
+  "exEn": "Las llaves están en mi bolso."
+ },
+ {
+  "id": "mochila.noun2",
+  "w": "the backpack",
+  "en": "la mochila",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "I carry my books in my backpack.",
+  "exEn": "Llevo los libros en la mochila."
+ },
+ {
+  "id": "cartera.noun",
+  "w": "the wallet",
+  "en": "la cartera",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "I've lost my wallet.",
+  "exEn": "He perdido la cartera."
+ },
+ {
+  "id": "bolsillo.noun",
+  "w": "the pocket",
+  "en": "el bolsillo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "My cell phone is in my pocket.",
+  "exEn": "Tengo el móvil en el bolsillo."
+ },
+ {
+  "id": "gafas.noun",
+  "w": "the glasses",
+  "en": "las gafas",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "I can't see well without my glasses.",
+  "exEn": "Sin gafas no veo bien."
+ },
+ {
+  "id": "reloj.noun",
+  "w": "the watch",
+  "en": "el reloj",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kleidung",
+  "ex": "My watch doesn't work.",
+  "exEn": "Mi reloj no funciona."
+ },
+ {
+  "id": "anillo.noun",
+  "w": "the ring",
+  "en": "el anillo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "She's wearing a gold ring.",
+  "exEn": "Lleva un anillo de oro."
+ },
+ {
+  "id": "collar.noun",
+  "w": "the necklace",
+  "en": "el collar",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "I gave my mother a necklace.",
+  "exEn": "Le regalé un collar a mi madre."
+ },
+ {
+  "id": "pendiente.noun",
+  "w": "the earring",
+  "en": "el pendiente",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "What pretty earrings you're wearing!",
+  "exEn": "¡Qué pendientes tan bonitos llevas!"
+ },
+ {
+  "id": "paraguas.noun",
+  "w": "the umbrella",
+  "en": "el paraguas",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Take the umbrella, it's going to rain.",
+  "exEn": "Coge el paraguas, va a llover."
+ },
+ {
+  "id": "boton.noun",
+  "w": "the button",
+  "en": "el botón",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "A button fell off my shirt.",
+  "exEn": "Se me ha caído un botón de la camisa."
+ },
+ {
+  "id": "manga.noun",
+  "w": "the sleeve",
+  "en": "la manga",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "I'm looking for a short-sleeved shirt.",
+  "exEn": "Busco una camisa de manga corta."
+ },
+ {
+  "id": "talla.noun",
+  "w": "the size",
+  "en": "la talla",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Do you have this skirt in a size 38?",
+  "exEn": "¿Tiene esta falda en la talla 38?"
+ },
+ {
+  "id": "numero.noun",
+  "w": "the shoe size",
+  "en": "el número",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "What's your shoe size?",
+  "exEn": "¿Qué número de zapato tienes?"
+ },
+ {
+  "id": "probador.noun",
+  "w": "the fitting room",
+  "en": "el probador",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "Where are the fitting rooms?",
+  "exEn": "¿Dónde están los probadores?"
+ },
+ {
+  "id": "moda.noun",
+  "w": "the fashion",
+  "en": "la moda",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "This color is in fashion.",
+  "exEn": "Este color está de moda."
+ },
+ {
+  "id": "algodon.noun",
+  "w": "the cotton",
+  "en": "el algodón",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "This T-shirt is made of cotton.",
+  "exEn": "Esta camiseta es de algodón."
+ },
+ {
+  "id": "lana.noun",
+  "w": "the wool",
+  "en": "la lana",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "My grandmother made me a wool scarf.",
+  "exEn": "Mi abuela me hizo una bufanda de lana."
+ },
+ {
+  "id": "cuero.noun",
+  "w": "the leather",
+  "en": "el cuero",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "I have a leather jacket.",
+  "exEn": "Tengo una chaqueta de cuero."
+ },
+ {
+  "id": "seda.noun",
+  "w": "the silk",
+  "en": "la seda",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "It's a silk tie.",
+  "exEn": "Es una corbata de seda."
+ },
+ {
+  "id": "comodo-a.adj",
+  "w": "comfortable",
+  "en": "cómodo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "These shoes are very comfortable.",
+  "exEn": "Estos zapatos son muy cómodos.",
+  "note": "Pronunciación: /ˈkʌmftərbəl/; la «o» central casi no se oye."
+ },
+ {
+  "id": "elegante.adj",
+  "w": "elegant",
+  "en": "elegante",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "You look so elegant today!",
+  "exEn": "¡Qué elegante vas hoy!"
+ },
+ {
+  "id": "ajustado-a.adj",
+  "w": "tight",
+  "en": "ajustado/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "These jeans are too tight.",
+  "exEn": "Estos vaqueros son demasiado ajustados."
+ },
+ {
+  "id": "de-rayas.phrase",
+  "w": "striped",
+  "en": "de rayas",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Kleidung",
+  "ex": "He's wearing a striped shirt.",
+  "exEn": "Lleva una camisa de rayas."
+ },
+ {
+  "id": "te-queda-bien.phrase",
+  "w": "it looks good on you, it fits you",
+  "en": "te queda bien",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Kleidung",
+  "ex": "That jacket looks really good on you.",
+  "exEn": "Esa chaqueta te queda muy bien."
+ },
+ {
+  "id": "contento-a.adj",
+  "w": "happy",
+  "en": "contento/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm very happy with my new job.",
+  "exEn": "Estoy muy contento con mi nuevo trabajo."
+ },
+ {
+  "id": "triste.adj",
+  "w": "sad",
+  "en": "triste",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm a little sad today.",
+  "exEn": "Hoy estoy un poco triste."
+ },
+ {
+  "id": "alegre.adj",
+  "w": "cheerful",
+  "en": "alegre",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "My grandmother is a very cheerful person.",
+  "exEn": "Mi abuela es una persona muy alegre."
+ },
+ {
+  "id": "enfadado-a.adj",
+  "w": "angry",
+  "en": "enfadado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "Why are you angry with me?",
+  "exEn": "¿Por qué estás enfadado conmigo?"
+ },
+ {
+  "id": "nervioso-a.adj",
+  "w": "nervous",
+  "en": "nervioso/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm nervous before the exam.",
+  "exEn": "Estoy nerviosa antes del examen."
+ },
+ {
+  "id": "tranquilo-a.adj",
+  "w": "relaxed",
+  "en": "tranquilo/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Relax, it's no big deal.",
+  "exEn": "Tranquilo, no pasa nada."
+ },
+ {
+  "id": "preocupado-a.adj",
+  "w": "worried",
+  "en": "preocupado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "My mother is worried about me.",
+  "exEn": "Mi madre está preocupada por mí."
+ },
+ {
+  "id": "aburrido-a.adj",
+  "w": "bored",
+  "en": "aburrido/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "The kids are bored at home.",
+  "exEn": "Los niños están aburridos en casa."
+ },
+ {
+  "id": "sorprendido-a.adj",
+  "w": "surprised",
+  "en": "sorprendido/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm surprised by the news.",
+  "exEn": "Estoy sorprendido por la noticia."
+ },
+ {
+  "id": "asustado-a.adj",
+  "w": "scared",
+  "en": "asustado/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "The boy is scared of the storm.",
+  "exEn": "El niño está asustado por la tormenta."
+ },
+ {
+  "id": "enamorado-a.adj",
+  "w": "in love",
+  "en": "enamorado/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "Pablo is in love with Lucía.",
+  "exEn": "Pablo está enamorado de Lucía."
+ },
+ {
+  "id": "celoso-a.adj",
+  "w": "jealous",
+  "en": "celoso/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "My boyfriend is very jealous.",
+  "exEn": "Mi novio es muy celoso."
+ },
+ {
+  "id": "harto-a.adj",
+  "w": "sick of",
+  "en": "harto/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm sick of waiting.",
+  "exEn": "Estoy harto de esperar."
+ },
+ {
+  "id": "orgulloso-a.adj",
+  "w": "proud",
+  "en": "orgulloso/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm very proud of you.",
+  "exEn": "Estoy muy orgullosa de ti."
+ },
+ {
+  "id": "simpatico-a.adj",
+  "w": "nice",
+  "en": "simpático/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Your brother is very nice.",
+  "exEn": "Tu hermano es muy simpático.",
+  "note": "Falso amigo: «sympathetic» significa comprensivo, no simpático."
+ },
+ {
+  "id": "antipatico-a.adj",
+  "w": "unfriendly",
+  "en": "antipático/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "The waiter was very unfriendly.",
+  "exEn": "El camarero fue muy antipático."
+ },
+ {
+  "id": "amable.adj",
+  "w": "friendly",
+  "en": "amable",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "The receptionist is very friendly.",
+  "exEn": "La recepcionista es muy amable."
+ },
+ {
+  "id": "inteligente.adj",
+  "w": "intelligent",
+  "en": "inteligente",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "She's a very intelligent girl.",
+  "exEn": "Es una chica muy inteligente."
+ },
+ {
+  "id": "listo-a.adj",
+  "w": "smart",
+  "en": "listo/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "Your son is very smart.",
+  "exEn": "Tu hijo es muy listo."
+ },
+ {
+  "id": "tonto-a.adj",
+  "w": "silly",
+  "en": "tonto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "How silly of me! I forgot my keys.",
+  "exEn": "¡Qué tonto soy! He olvidado las llaves."
+ },
+ {
+  "id": "divertido-a.adj",
+  "w": "fun",
+  "en": "divertido/a",
+  "pos": "adj",
+  "lvl": "A1",
+  "topic": "Gefühle & Charakter",
+  "ex": "My uncle is a lot of fun.",
+  "exEn": "Mi tío es muy divertido."
+ },
+ {
+  "id": "gracioso-a.adj",
+  "w": "funny",
+  "en": "gracioso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "What a funny joke!",
+  "exEn": "¡Qué chiste tan gracioso!"
+ },
+ {
+  "id": "serio-a.adj",
+  "w": "serious",
+  "en": "serio/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "My boss is a very serious person.",
+  "exEn": "Mi jefe es una persona muy seria."
+ },
+ {
+  "id": "timido-a.adj",
+  "w": "shy",
+  "en": "tímido/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "As a child, he was very shy.",
+  "exEn": "De niño era muy tímido."
+ },
+ {
+  "id": "sociable.adj",
+  "w": "sociable",
+  "en": "sociable",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "Marta is very sociable and has lots of friends.",
+  "exEn": "Marta es muy sociable y tiene muchos amigos."
+ },
+ {
+  "id": "abierto-a.adj",
+  "w": "open",
+  "en": "abierto/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "She's a very open person.",
+  "exEn": "Es una persona muy abierta."
+ },
+ {
+  "id": "carinoso-a.adj",
+  "w": "affectionate",
+  "en": "cariñoso/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "My grandmother is very affectionate.",
+  "exEn": "Mi abuela es muy cariñosa."
+ },
+ {
+  "id": "trabajador-a.adj",
+  "w": "hardworking",
+  "en": "trabajador/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "My father is very hardworking.",
+  "exEn": "Mi padre es muy trabajador."
+ },
+ {
+  "id": "vago-a.adj",
+  "w": "lazy",
+  "en": "vago/a",
+  "pos": "adj",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "My brother is a bit lazy.",
+  "exEn": "Mi hermano es un poco vago."
+ },
+ {
+  "id": "generoso-a.adj",
+  "w": "generous",
+  "en": "generoso/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "My grandfather is very generous with everyone.",
+  "exEn": "Mi abuelo es muy generoso con todos."
+ },
+ {
+  "id": "egoista.adj",
+  "w": "selfish",
+  "en": "egoísta",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Don't be so selfish.",
+  "exEn": "No seas tan egoísta."
+ },
+ {
+  "id": "educado-a.adj",
+  "w": "polite",
+  "en": "educado/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Your children are very polite.",
+  "exEn": "Tus hijos son muy educados."
+ },
+ {
+  "id": "maleducado-a.adj",
+  "w": "rude",
+  "en": "maleducado/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "That boy is very rude.",
+  "exEn": "Ese chico es muy maleducado."
+ },
+ {
+  "id": "paciente.adj",
+  "w": "patient",
+  "en": "paciente",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "You have to be patient with children.",
+  "exEn": "Hay que ser paciente con los niños."
+ },
+ {
+  "id": "responsable.adj",
+  "w": "responsible",
+  "en": "responsable",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Ana is very responsible at work.",
+  "exEn": "Ana es muy responsable en su trabajo."
+ },
+ {
+  "id": "sincero-a.adj",
+  "w": "honest",
+  "en": "sincero/a",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm going to be honest with you.",
+  "exEn": "Te voy a ser sincero."
+ },
+ {
+  "id": "valiente.adj",
+  "w": "brave",
+  "en": "valiente",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Firefighters are very brave.",
+  "exEn": "Los bomberos son muy valientes."
+ },
+ {
+  "id": "optimista.adj",
+  "w": "optimistic",
+  "en": "optimista",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm optimistic: everything is going to turn out fine.",
+  "exEn": "Soy optimista: todo va a salir bien."
+ },
+ {
+  "id": "pesimista.adj",
+  "w": "pessimistic",
+  "en": "pesimista",
+  "pos": "adj",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Don't be so pessimistic.",
+  "exEn": "No seas tan pesimista."
+ },
+ {
+  "id": "amor.noun",
+  "w": "the love",
+  "en": "el amor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "Love changes everything.",
+  "exEn": "El amor lo cambia todo."
+ },
+ {
+  "id": "alegria.noun",
+  "w": "the joy",
+  "en": "la alegría",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "It's so nice to see you!",
+  "exEn": "¡Qué alegría verte!"
+ },
+ {
+  "id": "tristeza.noun",
+  "w": "the sadness",
+  "en": "la tristeza",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "The news makes me very sad.",
+  "exEn": "Siento mucha tristeza por la noticia."
+ },
+ {
+  "id": "felicidad.noun",
+  "w": "the happiness",
+  "en": "la felicidad",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "Money can't buy happiness.",
+  "exEn": "El dinero no da la felicidad."
+ },
+ {
+  "id": "suerte.noun",
+  "w": "the luck",
+  "en": "la suerte",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "Good luck on the exam!",
+  "exEn": "¡Buena suerte en el examen!"
+ },
+ {
+  "id": "miedo.noun",
+  "w": "the fear",
+  "en": "el miedo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm afraid of dogs.",
+  "exEn": "Tengo miedo a los perros."
+ },
+ {
+  "id": "verguenza.noun",
+  "w": "the shame",
+  "en": "la vergüenza",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm embarrassed to speak in public.",
+  "exEn": "Me da vergüenza hablar en público."
+ },
+ {
+  "id": "sorpresa.noun",
+  "w": "the surprise",
+  "en": "la sorpresa",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "What a surprise to see you here!",
+  "exEn": "¡Qué sorpresa verte aquí!"
+ },
+ {
+  "id": "humor.noun",
+  "w": "the mood",
+  "en": "el humor",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "I'm in a good mood today.",
+  "exEn": "Hoy estoy de buen humor."
+ },
+ {
+  "id": "sentimiento.noun",
+  "w": "the feeling",
+  "en": "el sentimiento",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "It's not easy to talk about feelings.",
+  "exEn": "No es fácil hablar de los sentimientos."
+ },
+ {
+  "id": "emocion.noun",
+  "w": "the emotion",
+  "en": "la emoción",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "How exciting! Tomorrow we're going on vacation.",
+  "exEn": "¡Qué emoción! Mañana nos vamos de vacaciones."
+ },
+ {
+  "id": "confianza.noun",
+  "w": "the trust",
+  "en": "la confianza",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "I trust her a lot.",
+  "exEn": "Tengo mucha confianza en ella."
+ },
+ {
+  "id": "paciencia.noun",
+  "w": "the patience",
+  "en": "la paciencia",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "You have to be patient with children.",
+  "exEn": "Con los niños hay que tener paciencia."
+ },
+ {
+  "id": "caracter.noun",
+  "w": "the personality",
+  "en": "el carácter",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "My sister has a strong personality.",
+  "exEn": "Mi hermana tiene mucho carácter."
+ },
+ {
+  "id": "rabia.noun",
+  "w": "the anger",
+  "en": "la rabia",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Gefühle & Charakter",
+  "ex": "How annoying! We missed the train.",
+  "exEn": "¡Qué rabia! Hemos perdido el tren."
+ },
+ {
+  "id": "tener-ganas-de.phrase",
+  "w": "to feel like (doing)",
+  "en": "tener ganas de",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "I really can't wait to see you.",
+  "exEn": "Tengo muchas ganas de verte."
+ },
+ {
+  "id": "que-pena.phrase",
+  "w": "What a shame!",
+  "en": "¡Qué pena!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Gefühle & Charakter",
+  "ex": "You can't come? What a shame!",
+  "exEn": "¿No puedes venir? ¡Qué pena!"
+ },
+ {
+  "id": "palabra.noun",
+  "w": "the word",
+  "en": "la palabra",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "I don't understand this word.",
+  "exEn": "No entiendo esta palabra."
+ },
+ {
+  "id": "frase.noun",
+  "w": "the sentence",
+  "en": "la frase",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Write a sentence with this word.",
+  "exEn": "Escribe una frase con esta palabra."
+ },
+ {
+  "id": "pregunta.noun",
+  "w": "the question",
+  "en": "la pregunta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Can I ask a question?",
+  "exEn": "¿Puedo hacer una pregunta?"
+ },
+ {
+  "id": "respuesta.noun",
+  "w": "the answer",
+  "en": "la respuesta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "I don't know the answer.",
+  "exEn": "No sé la respuesta."
+ },
+ {
+  "id": "idioma.noun",
+  "w": "the language",
+  "en": "el idioma",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "What languages do you speak?",
+  "exEn": "¿Qué idiomas hablas?"
+ },
+ {
+  "id": "conversacion.noun",
+  "w": "the conversation",
+  "en": "la conversación",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "We had a very interesting conversation.",
+  "exEn": "Tuvimos una conversación muy interesante."
+ },
+ {
+  "id": "mensaje.noun",
+  "w": "the text",
+  "en": "el mensaje",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "I'll text you later.",
+  "exEn": "Luego te mando un mensaje."
+ },
+ {
+  "id": "telefono.noun",
+  "w": "the phone",
+  "en": "el teléfono",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "What's your phone number?",
+  "exEn": "¿Cuál es tu número de teléfono?"
+ },
+ {
+  "id": "movil.noun",
+  "w": "the cell phone",
+  "en": "el móvil",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Call me on my cell.",
+  "exEn": "Llámame al móvil."
+ },
+ {
+  "id": "llamada.noun",
+  "w": "the call",
+  "en": "la llamada",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I have a missed call from my mother.",
+  "exEn": "Tengo una llamada perdida de mi madre."
+ },
+ {
+  "id": "correo-electronico.noun",
+  "w": "the email",
+  "en": "el correo electrónico",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "I'll send you the details by email.",
+  "exEn": "Te envío los datos por correo electrónico."
+ },
+ {
+  "id": "carta.noun",
+  "w": "the letter",
+  "en": "la carta",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "My grandmother still writes letters.",
+  "exEn": "Mi abuela todavía escribe cartas."
+ },
+ {
+  "id": "sobre.noun",
+  "w": "the envelope",
+  "en": "el sobre",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Put the letter in the envelope.",
+  "exEn": "Pon la carta en el sobre."
+ },
+ {
+  "id": "sello.noun",
+  "w": "the stamp",
+  "en": "el sello",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I need a stamp for this letter.",
+  "exEn": "Necesito un sello para esta carta."
+ },
+ {
+  "id": "postal.noun2",
+  "w": "the postcard",
+  "en": "la postal",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I'll send you a postcard from Seville.",
+  "exEn": "Os mando una postal desde Sevilla."
+ },
+ {
+  "id": "direccion.noun2",
+  "w": "the address",
+  "en": "la dirección",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Can you give me your address?",
+  "exEn": "¿Me das tu dirección?"
+ },
+ {
+  "id": "noticia.noun",
+  "w": "the news",
+  "en": "la noticia",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I have some good news for you.",
+  "exEn": "Tengo una buena noticia para ti.",
+  "note": "Incontable: «the news is…» (verbo en singular)."
+ },
+ {
+  "id": "informacion.noun",
+  "w": "the information",
+  "en": "la información",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "I need more information about the course.",
+  "exEn": "Necesito más información sobre el curso.",
+  "note": "Incontable: no existe «informations»."
+ },
+ {
+  "id": "saludo.noun",
+  "w": "the greeting",
+  "en": "el saludo",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Say hi to your family for me.",
+  "exEn": "Dale un saludo a tu familia."
+ },
+ {
+  "id": "opinion.noun",
+  "w": "the opinion",
+  "en": "la opinión",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "In my opinion, it's a good idea.",
+  "exEn": "En mi opinión, es una buena idea."
+ },
+ {
+  "id": "idea.noun",
+  "w": "the idea",
+  "en": "la idea",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "What a good idea!",
+  "exEn": "¡Qué buena idea!"
+ },
+ {
+  "id": "tema.noun",
+  "w": "the subject",
+  "en": "el tema",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Let's change the subject.",
+  "exEn": "Vamos a cambiar de tema."
+ },
+ {
+  "id": "verdad.noun",
+  "w": "the truth",
+  "en": "la verdad",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Tell me the truth.",
+  "exEn": "Dime la verdad."
+ },
+ {
+  "id": "mentira.noun",
+  "w": "the lie",
+  "en": "la mentira",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "That's a lie.",
+  "exEn": "Eso es mentira."
+ },
+ {
+  "id": "secreto.noun",
+  "w": "the secret",
+  "en": "el secreto",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Can you keep a secret?",
+  "exEn": "¿Sabes guardar un secreto?"
+ },
+ {
+  "id": "chiste.noun",
+  "w": "the joke",
+  "en": "el chiste",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "My father always tells bad jokes.",
+  "exEn": "Mi padre siempre cuenta chistes malos."
+ },
+ {
+  "id": "consejo.noun",
+  "w": "the advice",
+  "en": "el consejo",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kommunikation",
+  "ex": "Can you give me some advice?",
+  "exEn": "¿Me das un consejo?",
+  "note": "Incontable: no existe «advices»; se dice «a piece of advice»."
+ },
+ {
+  "id": "discusion.noun",
+  "w": "the argument",
+  "en": "la discusión",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kommunikation",
+  "ex": "They had a big argument.",
+  "exEn": "Tuvieron una discusión muy fuerte."
+ },
+ {
+  "id": "reunion.noun",
+  "w": "the meeting",
+  "en": "la reunión",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I have a meeting at ten.",
+  "exEn": "Tengo una reunión a las diez."
+ },
+ {
+  "id": "invitacion.noun",
+  "w": "the invitation",
+  "en": "la invitación",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Thanks for the invitation.",
+  "exEn": "Gracias por la invitación."
+ },
+ {
+  "id": "redes-sociales.noun",
+  "w": "the social media",
+  "en": "las redes sociales",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I spend too much time on social media.",
+  "exEn": "Paso demasiado tiempo en las redes sociales."
+ },
+ {
+  "id": "acento.noun",
+  "w": "the accent",
+  "en": "el acento",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "You have a really nice accent.",
+  "exEn": "Tienes un acento muy bonito."
+ },
+ {
+  "id": "pronunciacion.noun",
+  "w": "the pronunciation",
+  "en": "la pronunciación",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Your pronunciation is very good.",
+  "exEn": "Tu pronunciación es muy buena."
+ },
+ {
+  "id": "vocabulario.noun",
+  "w": "the vocabulary",
+  "en": "el vocabulario",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "I learn vocabulary every day.",
+  "exEn": "Aprendo vocabulario todos los días."
+ },
+ {
+  "id": "gramatica.noun",
+  "w": "the grammar",
+  "en": "la gramática",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Spanish grammar isn't that difficult.",
+  "exEn": "La gramática española no es tan difícil."
+ },
+ {
+  "id": "diccionario.noun",
+  "w": "the dictionary",
+  "en": "el diccionario",
+  "pos": "noun",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Look up the word in the dictionary.",
+  "exEn": "Busca la palabra en el diccionario."
+ },
+ {
+  "id": "significado.noun",
+  "w": "the meaning",
+  "en": "el significado",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kommunikation",
+  "ex": "What's the meaning of this word?",
+  "exEn": "¿Cuál es el significado de esta palabra?"
+ },
+ {
+  "id": "traduccion.noun",
+  "w": "the translation",
+  "en": "la traducción",
+  "pos": "noun",
+  "lvl": "B1",
+  "topic": "Kommunikation",
+  "ex": "This translation isn't correct.",
+  "exEn": "Esta traducción no es correcta."
+ },
+ {
+  "id": "silencio.noun",
+  "w": "the silence",
+  "en": "el silencio",
+  "pos": "noun",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Quiet, please!",
+  "exEn": "¡Silencio, por favor!"
+ },
+ {
+  "id": "como-estas.phrase",
+  "w": "How are you?",
+  "en": "¿Cómo estás?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Hi, Pedro! How are you?",
+  "exEn": "¡Hola, Pedro! ¿Cómo estás?"
+ },
+ {
+  "id": "mucho-gusto.phrase",
+  "w": "nice to meet you",
+  "en": "mucho gusto",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "My name is Ana. Nice to meet you.",
+  "exEn": "Me llamo Ana. Mucho gusto."
+ },
+ {
+  "id": "por-favor.phrase",
+  "w": "please",
+  "en": "por favor",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "A coffee, please.",
+  "exEn": "Un café, por favor."
+ },
+ {
+  "id": "gracias.phrase",
+  "w": "thank you",
+  "en": "gracias",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Thank you so much for your help.",
+  "exEn": "Muchas gracias por tu ayuda."
+ },
+ {
+  "id": "de-nada.phrase",
+  "w": "you're welcome",
+  "en": "de nada",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "—Thank you. —You're welcome.",
+  "exEn": "—Gracias. —De nada."
+ },
+ {
+  "id": "perdon.phrase",
+  "w": "excuse me",
+  "en": "perdón",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Excuse me, where's the bathroom?",
+  "exEn": "Perdón, ¿dónde está el baño?"
+ },
+ {
+  "id": "lo-siento.phrase",
+  "w": "I'm sorry",
+  "en": "lo siento",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "I'm sorry, I can't go.",
+  "exEn": "Lo siento, no puedo ir."
+ },
+ {
+  "id": "de-acuerdo.phrase",
+  "w": "agreed",
+  "en": "de acuerdo",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "—Shall we meet at eight? —OK.",
+  "exEn": "—¿Nos vemos a las ocho? —De acuerdo."
+ },
+ {
+  "id": "vale.other",
+  "w": "OK",
+  "en": "vale",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "—Shall we go to the movies? —OK!",
+  "exEn": "—¿Vamos al cine? —¡Vale!"
+ },
+ {
+  "id": "claro.other",
+  "w": "of course",
+  "en": "claro",
+  "pos": "other",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Of course! I'll help you with your suitcase.",
+  "exEn": "¡Claro! Te ayudo con la maleta."
+ },
+ {
+  "id": "como-se-dice.phrase",
+  "w": "How do you say ...?",
+  "en": "¿Cómo se dice...?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Excuse me, how do you say this in Spanish?",
+  "exEn": "Perdona, ¿cómo se dice esto en español?"
+ },
+ {
+  "id": "que-significa.phrase",
+  "w": "What does ... mean?",
+  "en": "¿Qué significa...?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "What does this word mean?",
+  "exEn": "¿Qué significa esta palabra?"
+ },
+ {
+  "id": "puedes-repetir-por-favor.phrase",
+  "w": "Can you repeat that, please?",
+  "en": "¿Puedes repetir, por favor?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Sorry, I didn't hear you. Can you repeat that, please?",
+  "exEn": "Perdón, no te he oído. ¿Puedes repetir, por favor?"
+ },
+ {
+  "id": "mas-despacio.phrase",
+  "w": "more slowly",
+  "en": "más despacio",
+  "pos": "phrase",
+  "lvl": "A1",
+  "topic": "Kommunikation",
+  "ex": "Can you speak more slowly, please?",
+  "exEn": "¿Puede hablar más despacio, por favor?"
+ },
+ {
+  "id": "digame.phrase",
+  "w": "Hello?",
+  "en": "¿Dígame?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "—Hello? —Hi, it's Juan.",
+  "exEn": "—¿Dígame? —Hola, soy Juan."
+ },
+ {
+  "id": "en-serio.phrase",
+  "w": "Really?",
+  "en": "¿En serio?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "topic": "Kommunikation",
+  "ex": "Seriously? I can't believe it!",
+  "exEn": "¿En serio? ¡No me lo creo!"
+ },
+ {
+  "id": "por-cierto.phrase",
+  "w": "by the way",
+  "en": "por cierto",
+  "pos": "phrase",
+  "lvl": "B1",
+  "topic": "Kommunikation",
+  "ex": "By the way, have you talked to Ana?",
+  "exEn": "Por cierto, ¿has hablado con Ana?"
+ }
+]

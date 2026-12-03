@@ -7,10 +7,16 @@
   'use strict';
   const A = window.App, COURSE = window.COURSE, I18N = window.I18N;
   const { esc, $ } = A;
-  const STR = {
-    title: 'Word of the day', add: '+ Add to my words', inDeck: '✓ in your deck', added: '✓ Added', listen: 'Listen',
-    loading: 'Loading …', fail: 'Could not load the word. Check your connection.',
-  };
+  const STR = I18N.dict({
+    en: {
+      title: 'Word of the day', add: '+ Add to my words', inDeck: '✓ in your deck', added: '✓ Added', listen: 'Listen',
+      loading: 'Loading …', fail: 'Could not load the word. Check your connection.',
+    },
+    es: {
+      title: 'Palabra del día', add: '+ Añadir a mis palabras', inDeck: '✓ ya en tu mazo', added: '✓ Añadida', listen: 'Escuchar',
+      loading: 'Cargando …', fail: 'No se pudo cargar la palabra. Revisa tu conexión.',
+    },
+  });
   const POS_OK = new Set(['noun', 'verb', 'phrase']);
   const LVL_OK = new Set(['A2', 'B1', 'B2']);
   const PACK_DIR = 'js/packs/' + COURSE.id + '/';

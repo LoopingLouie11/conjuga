@@ -10,7 +10,7 @@
   const U = window.Learn.util;
   const { L } = U;
 
-  const TXT = {
+  const TXT = I18N.dict({
     en: {
       loading: 'Loading dialogues …', error: 'Could not load the dialogues.', retry: 'Try again', empty: 'There are no dialogues for this course yet.',
       progress: '{done} of {total} dialogues completed', lines: '{n} lines',
@@ -19,7 +19,15 @@
       result: '{ok} of {n} right first time', great: 'Well done!', again: 'Worth another go.',
       replay: 'Play again', toList: 'Back to list', nextD: 'Next dialogue', best: 'Best result: {pct}%',
     },
-  };
+    es: {
+      loading: 'Cargando diálogos …', error: 'No se pudieron cargar los diálogos.', retry: 'Reintentar', empty: 'Todavía no hay diálogos para este curso.',
+      progress: '{done} de {total} diálogos completados', lines: '{n} líneas',
+      start: 'Empezar diálogo', you: 'Tú', pick: '¿Qué dices?', tapTr: 'Toca un globo para ver la traducción.',
+      wrong: 'Casi.', why: '¿Por qué?', tryAgain: 'Inténtalo de nuevo.', right: '¡Correcto!',
+      result: '{ok} de {n} acertadas a la primera', great: '¡Bien hecho!', again: 'Vale la pena intentarlo otra vez.',
+      replay: 'Repetir', toList: 'Volver a la lista', nextD: 'Siguiente diálogo', best: 'Mejor resultado: {pct} %',
+    },
+  });
   const t = U.mk(TXT);
 
   let data = null, failed = false;

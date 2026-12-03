@@ -7,9 +7,9 @@
  */
 (function () {
   'use strict';
-  const A = window.App, COURSE = window.COURSE, Sync = window.Sync;
+  const A = window.App, COURSE = window.COURSE, Sync = window.Sync, I18N = window.I18N;
   const { esc, $ } = A;
-  const STR = {
+  const STR = I18N.dict({
     en: {
       friends: 'Friends', week: 'Week', today: 'today', you: 'you', noFriends: 'No other users yet – invite your friends!',
       profile: 'Profile', displayName: 'Display name', inRanking: 'Show me in the ranking', photo: 'Change photo', removePhoto: 'Remove photo',
@@ -27,14 +27,35 @@
       signIn: 'Sign in', noFriends2: 'You are the only one here so far. Friends are invited by the admin and then show up here.', photoCard: 'Profile photo',
       appearance: 'Appearance', modeSystem: 'System', modeLight: 'Light', modeDark: 'Dark', themeGroup: 'Color theme',
       appErrors: 'App errors ({n})', clear: 'Clear', noErrors: 'No errors reported.', clearConfirm: 'Clear all error reports?',
-      photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share',
+      photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share', raceBest: 'Race best',
     },
-  };
+    es: {
+      friends: 'Amigos', week: 'Semana', today: 'hoy', you: 'tú', noFriends: 'Aún no hay otros usuarios – ¡invita a tus amigos!',
+      profile: 'Perfil', displayName: 'Nombre visible', inRanking: 'Mostrarme en la clasificación', photo: 'Cambiar foto', removePhoto: 'Quitar foto',
+      admin: 'Invitar amigos', namePh: 'nombre (a–z, 0–9)', invite: 'Invitar', inviteFor: 'Enlace de invitación para {name}:',
+      share: 'Compartir', copy: 'Copiar', copied: 'Copiado ✓', newCode: 'Código nuevo', remove: 'Quitar',
+      removeConfirm: '¿Quitar el acceso de “{name}”? Su progreso se queda en el servidor.',
+      newCodeConfirm: '¿Crear un código nuevo para “{name}”? El enlace anterior dejará de funcionar.',
+      never: 'nunca', lastActive: 'última vez {when}', loadFail: 'No se pudo cargar: {msg}', todayLine: 'hoy',
+      inviteText: 'Aprende idiomas conmigo en él ías:',
+      guest: 'Invitado', signInCta: 'Inicia sesión para sincronizar y unirte a tus amigos', signInHint: 'Tu progreso solo se guarda en este dispositivo.',
+      editName: 'Editar nombre visible', namePh2: 'Tu nombre', allBadges: 'Todas las insignias', noBadges: 'Aún no hay insignias – una racha de 3 días es la primera.',
+      goalAria: 'Objetivo diario: {n} de {goal}', streakAria: 'Racha de {n} días', course: 'Cambiar de curso', loading: 'Cargando …', retry: 'Reintentar',
+      ranking: 'Esta semana', lastWeek: 'Semana pasada', answers: 'respuestas', days: 'días activos', words: 'palabras nuevas', lessons: 'lecciones', rank: 'Puesto {n} de {total}',
+      weeklyEmpty: 'Practica esta semana – tu resumen aparecerá aquí el próximo lunes.', friendsSignedOut: 'Inicia sesión para ver a tus amigos, la clasificación semanal y retarlos a duelos.',
+      signIn: 'Iniciar sesión', noFriends2: 'Por ahora eres el único aquí. El administrador invita a los amigos y luego aparecen aquí.', photoCard: 'Foto de perfil',
+      appearance: 'Apariencia', modeSystem: 'Sistema', modeLight: 'Claro', modeDark: 'Oscuro', themeGroup: 'Tema de color',
+      appErrors: 'Errores de la app ({n})', clear: 'Borrar', noErrors: 'No hay errores registrados.', clearConfirm: '¿Borrar todos los informes de errores?',
+      photoHint: 'Tus amigos ven tu foto y tu nombre en la clasificación.', share2: 'Compartir', raceBest: 'Mejor carrera',
+    },
+  });
   const tt = (k, v) => {
-    let s = STR.en[k] || k;
+    let s = STR[k] || k;
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };
+
+  const THEME_ES = { terracotta: 'Terracota', ocean: 'Océano', forest: 'Bosque', lavender: 'Lavanda', mono: 'Mono', sunset: 'Atardecer' };
 
   let me = null;        // { user, admin, profile }
   let friends = null;   // Antwort von /api/friends
@@ -204,7 +225,7 @@
       const c = dark ? d : l;
       return `<button type="button" class="theme-swatch${id === cur ? ' on' : ''}" role="radio" aria-checked="${id === cur}" data-theme-id="${id}">
         <span class="sw-prev" style="background:${c[0]}"><span class="sw-card" style="background:${c[1]}"><i style="background:${c[2]}"></i></span><span class="sw-dot" style="background:${c[2]}"></span><span class="sw-check" aria-hidden="true">✓</span></span>
-        <span class="sw-name">${esc(name)}</span></button>`;
+        <span class="sw-name">${esc(I18N.lang === 'es' ? THEME_ES[id] || name : name)}</span></button>`;
     }).join('')}</div>
       <div class="segmented" id="modeSegAp" role="radiogroup">${T.MODES.map((m) => `<button type="button" role="radio" aria-checked="${m === mode}" class="${m === mode ? 'on' : ''}" data-mode-id="${m}">${esc(tt('mode' + m[0].toUpperCase() + m.slice(1)))}</button>`).join('')}</div>`;
     el.querySelectorAll('[data-theme-id]').forEach((b) => b.addEventListener('click', () => { T.setTheme(b.dataset.themeId); renderAppearance(); }));
@@ -222,7 +243,7 @@
   function raceLine(f) {
     const mine = f.me && A.allStats().race ? A.allStats().race.best : 0;
     const b = Math.max(mine || 0, ((f.courses || {})[COURSE.id] || {}).raceBest || 0);
-    return b ? ` · <span class="race-badge" title="Race best (${esc(COURSE.name)})">⏱ ${b}</span>` : '';
+    return b ? ` · <span class="race-badge" title="${esc(tt('raceBest'))} (${esc(COURSE.name)})">⏱ ${b}</span>` : '';
   }
   function renderFriends() {
     if (window.GroupGoal && friends) window.GroupGoal.update(friends);
@@ -272,7 +293,7 @@
     const box = $('#errLog');
     if (!box) return;
     const list = await Sync.request('admin/errors');
-    const when = (t) => new Date(t * 1000).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+    const when = (t) => new Date(t * 1000).toLocaleString(I18N.lang === 'es' ? I18N.locale : [], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
     box.innerHTML = `<div class="err-head"><b>${esc(tt('appErrors', { n: list.length }))}</b>${list.length ? `<button class="btn ghost small danger-text" id="errClear">${esc(tt('clear'))}</button>` : ''}</div>
       ${list.length ? `<ul class="err-list">${list.map((e) => `<li><details><summary><small>${esc(when(e.t))} · ${esc(e.user)} · ${esc(e.course || '')}</small>
         <span class="err-msg">${esc(e.message)}</span><small>${esc(e.source || '')}${e.line ? ':' + e.line : ''}</small></summary>

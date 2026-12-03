@@ -24,6 +24,10 @@
       'les.placeholder': 'Answer', 'les.score': '{ok} of {total} correct', 'les.passed': 'Lesson completed!', 'les.failed': 'You need at least 80% to complete it.',
       'les.best': 'Best score: {pct}%', 'les.retry': 'Retry', 'les.list': 'Back to list', 'les.nextLesson': 'Next lesson', 'les.step': 'Exercise {i} of {n}',
       'nav.back': 'Back',
+      'nav.course': 'Course',
+      'practice.more': 'More',
+      'motiv.today': 'Today', 'motiv.duels': 'Duels', 'motiv.duel': 'Duel', 'motiv.lastWeek': 'Last week', 'motiv.recap': 'Recap',
+      'motiv.group': 'Group goal', 'motiv.wotd': 'Word of the day', 'motiv.word': 'Word', 'motiv.friends': 'Friends today',
       'nav.settings': 'Settings',
       'common.done': 'Done',
       'common.all': 'All',
@@ -256,6 +260,259 @@
       'vocab.stats.mastered': 'very well',
       'vocab.stats.summary': '{n} words in total · {nw} still new · {del} deleted',
     },
+    es: {
+      'app.description': 'Aprende inglés con amigos – sin conexión.',
+      'lang.native': 'Español',
+      'lang.spanish': 'Inglés',
+      'course.title': 'Estoy aprendiendo',
+      'course.hint': 'Cada idioma guarda su propio progreso.',
+
+      'tab.practice': 'Practicar', 'tab.vocab': 'Vocabulario', 'tab.grammar': 'Gramática', 'tab.stats': 'Perfil', 'tab.lessons': 'Aprender',
+      'view.practice': 'Practicar', 'view.vocab': 'Vocabulario', 'view.verbs': 'Verbos', 'view.detail': 'Conjugación', 'view.grammar': 'Gramática', 'view.stats': 'Perfil', 'view.lessons': 'Aprender',
+      'les.progress': '{done} de {total} lecciones completadas', 'les.exercises': '{n} ejercicios', 'les.new': 'Nueva', 'les.refresh': 'Repasar', 'les.due': 'Pendiente',
+      'les.refreshOk': '¡Muy bien! Próximo repaso en {d} días.', 'les.refreshBad': 'Todavía no del todo – te lo preguntaremos de nuevo en {d} días.',
+      'les.start': 'Empezar', 'les.loading': 'Cargando lecciones …', 'les.error': 'No se pudieron cargar las lecciones.', 'les.retryLoad': 'Reintentar',
+      'les.empty': 'Todavía no hay lecciones para este curso.', 'les.check': 'Comprobar', 'les.next': 'Siguiente', 'les.finish': 'Resultados',
+      'les.ok': '¡Correcto!', 'les.accent': 'Correcto – cuidado con los acentos.', 'les.wrong': 'Casi.', 'les.solution': 'Solución:',
+      'les.placeholder': 'Respuesta', 'les.score': '{ok} de {total} correctas', 'les.passed': '¡Lección completada!', 'les.failed': 'Necesitas al menos un 80 % para completarla.',
+      'les.best': 'Mejor resultado: {pct} %', 'les.retry': 'Repetir', 'les.list': 'Volver a la lista', 'les.nextLesson': 'Siguiente lección', 'les.step': 'Ejercicio {i} de {n}',
+      'nav.back': 'Atrás',
+      'nav.course': 'Curso',
+      'practice.more': 'Más',
+      'motiv.today': 'Hoy', 'motiv.duels': 'Duelos', 'motiv.duel': 'Duelo', 'motiv.lastWeek': 'Semana pasada', 'motiv.recap': 'Resumen',
+      'motiv.group': 'Objetivo del grupo', 'motiv.wotd': 'Palabra del día', 'motiv.word': 'Palabra', 'motiv.friends': 'Amigos hoy',
+      'nav.settings': 'Ajustes',
+      'common.done': 'Listo',
+      'common.all': 'Todo',
+
+      'time.soon': 'en breve',
+      'time.inMinutes': 'en {n} minutos',
+      'time.inHour': 'en 1 hora',
+      'time.inHours': 'en {n} horas',
+      'time.tomorrow': 'mañana',
+      'time.inDays': 'en {n} días',
+      'time.inMonths': 'en {n} meses',
+      'time.againSoon': 'de nuevo en breve',
+      'time.today': 'hoy',
+      'time.justNow': 'ahora mismo',
+      'time.minAgo': 'hace {n} min',
+      'time.hAgo': 'hace {n} h',
+
+      'practice.only': 'Solo:',
+      'practice.clearFilter': 'Quitar filtro',
+      'practice.reveal': 'Mostrar respuesta',
+      'practice.check': 'Comprobar',
+      'practice.next': 'Siguiente',
+      'practice.srs': 'Repaso',
+      'practice.free': 'Libre',
+      'practice.srsInfo': '{due} pendientes · {n} nuevas hoy',
+      'practice.allDone': 'Todo hecho 🎉',
+      'practice.nothingDue': 'Hoy no hay nada más pendiente.',
+      'practice.nextReview': ' Próximo repaso {when}.',
+      'practice.moreNew': '10 formas nuevas más',
+      'practice.noVerbs': 'Sin verbos',
+      'practice.noVerbsHint': 'Marca verbos como favoritos con ☆ en “Verbos” o elige otro conjunto de verbos.',
+      'practice.badge.new': 'Nueva', 'practice.badge.review': 'Repaso', 'practice.badge.again': 'Otra vez',
+      'practice.placeholder': 'Escribe la forma',
+      'practice.reflNote': 'Reflexivo – incluye el pronombre',
+      'practice.reflNoteShort': 'Reflexivo – incluye el pronombre',
+      'practice.streakTitle': 'Días seguidos con el objetivo diario cumplido',
+      'fb.goalReached': '🎯 ¡Objetivo diario cumplido!',
+      'fb.nextReview': 'Próximo repaso: {when}',
+      'fb.almost': 'Casi – ',
+      'fb.accentWrong': 'Acento incorrecto: ',
+      'fb.correctIs': 'lo correcto es',
+      'fb.solution': 'Respuesta:',
+      'fb.wrong': 'Casi.',
+      'fb.correct': 'Correcto:',
+      'fb.perfect': '¡Perfecto! Las {n} correctas.',
+      'fb.nOfM': '{n} de {m} correctas',
+
+      'settings.title': 'Ajustes de práctica',
+      'settings.tenses': 'Tiempos verbales',
+      'settings.basic': 'Básicos',
+      'settings.persons': 'Personas',
+      'settings.verbs': 'Verbos',
+      'settings.review': 'Repaso',
+      'settings.dailyGoal': 'Objetivo diario (respuestas al día)',
+      'settings.newPerDay': 'Formas nuevas al día',
+      'settings.reviewHint': 'En el modo “Repaso” primero salen las formas pendientes y luego las nuevas. Las respuestas incorrectas vuelven a los pocos minutos y las correctas con intervalos crecientes (1 → 2–3 → 6 → 15 días …).',
+      'settings.freeMode': 'Pregunta en “Práctica libre”',
+      'settings.accents': 'Acentos',
+      'settings.accentHint': 'El inglés no lleva acentos ortográficos.',
+      'settings.single': 'Una forma', 'settings.table': 'Tabla completa',
+      'settings.lenient': 'Tolerante', 'settings.strict': 'Estricto',
+      'settings.groupsPrefix': 'Casos especiales',
+      'set.all': 'Todos', 'set.irregular': 'Irregulares', 'set.regular': 'Regulares', 'set.reflexive': 'Reflexivos', 'set.favorites': '★ Favoritos',
+
+      'verbs.search': 'Buscar verbos (inglés o español)',
+      'verbs.notInList': 'No está en la lista – se conjuga según las reglas',
+      'verbs.irrShort': 'irreg.',
+      'verbs.noFavorites': 'Aún no hay favoritos. Abre un verbo y toca ☆.',
+      'verbs.notFound': 'No se encontró ningún verbo.',
+      'detail.favorite': 'Favorito',
+      'detail.practice': 'Practicar este verbo',
+      'detail.legend': '<span class="irr">Rojo</span> = se desvía del patrón básico',
+      'detail.participle': 'Participio pasado:',
+      'detail.gerund': 'Forma -ing:',
+      'detail.irregular': 'irregular',
+      'detail.regular': 'regular',
+      'detail.unknown': 'Este verbo no está en la lista y se conjugó con las reglas generales. Puede que falten formas irregulares.',
+
+      'grammar.tenses': 'Tiempos',
+      'grammar.groups': 'Casos especiales',
+      'grammar.verbs': 'Verbos',
+      'grammar.form': 'Formación:',
+      'grammar.use': 'Uso:',
+      'grammar.signal': 'Palabras clave:',
+      'grammar.groupsInTense': 'Casos especiales en este tiempo',
+      'grammar.practiceTense': 'Practicar este tiempo',
+      'grammar.groupsHint': 'Verbos con las mismas particularidades. Toca un verbo para ver su conjugación completa. <span class="irr">Rojo</span> = se desvía del patrón básico.',
+      'grammar.verbCount1': '1 verbo',
+      'grammar.verbCount': '{n} verbos',
+      'grammar.allVerbs': 'Todos los verbos de este grupo',
+      'grammar.practiceGroup': 'Practicar este grupo',
+
+      'prof.overview': 'Resumen', 'prof.friends': 'Amigos', 'prof.settings': 'Ajustes',
+
+      'prof.startPractice': 'Empezar a practicar',
+      'prof.goals': 'Objetivos', 'prof.dailyGoal': 'Objetivo diario (respuestas al día)', 'prof.newPerDay': 'Formas nuevas al día', 'prof.moreSettings': 'Más ajustes de práctica',
+      'prof.account': 'Cuenta y sincronización', 'prof.danger': 'Zona de peligro',
+
+      'stats.answers': 'respuestas',
+      'stats.correct': 'correctas',
+      'stats.best': 'mejor racha',
+      'stats.byTense': 'Por tiempo verbal',
+      'an.title': 'Análisis de errores', 'an.intro': 'Aquí es donde más fallas (conjugación, todos los dispositivos):',
+      'an.none': 'Aún no hay puntos débiles destacables – ¡sigue así!',
+      'an.tense': 'Tiempo', 'an.person': 'Persona', 'an.group': 'Caso especial', 'an.verb': 'Verbo',
+      'an.rate': '{p} % mal · {w} de {n}', 'an.practice': 'Practicar ›',
+      'an.accent': '{n}× solo fallaba el acento – cuidado con las tildes.',
+      'stats.mistakes': 'Errores más frecuentes',
+      'stats.empty': 'Aún no hay datos – ¡empieza en la pestaña “Practicar”!',
+
+      'stats.reset': 'Reiniciar estadísticas',
+      'stats.resetConfirmSync': '¿Borrar todas las estadísticas en todos los dispositivos conectados?',
+      'stats.resetConfirm': '¿Borrar todas las estadísticas?',
+      'stats.review': 'Repaso',
+      'stats.dueNow': 'pendientes ahora',
+      'stats.inReview': 'en repaso',
+      'stats.solid': 'sólidas',
+      'stats.next7': 'Pendientes en los próximos 7 días',
+      'stats.last14': 'Respuestas en los últimos 14 días',
+      'stats.srsHint': '🔥 {n} días seguidos · Verde = objetivo diario ({goal}) cumplido · “sólidas” = intervalo ≥ 3 semanas',
+
+      'sync.intro': 'Guarda tu progreso en el servidor de él ías y lo mantiene sincronizado entre tus dispositivos (p. ej. iPhone y Mac). Introduce tu código de acceso:',
+      'sync.connect': 'Iniciar sesión',
+      'sync.connected': '✓ Sesión iniciada como {user}',
+      'sync.syncing': 'Sincronizando …',
+      'sync.lastSync': 'Última sincronización: {when}',
+      'sync.never': 'Aún sin sincronizar',
+      'sync.devices': 'Dispositivos',
+      'sync.thisDevice': 'este dispositivo',
+      'sync.device': 'Dispositivo',
+      'sync.now': 'Sincronizar ahora',
+      'sync.disconnect': 'Cerrar sesión',
+      'sync.asFile': 'Como archivo',
+      'sync.export': 'Exportar',
+      'sync.import': 'Importar',
+      'sync.needToken': 'Primero introduce tu código de acceso.',
+      'sync.connecting': 'Iniciando sesión …',
+      'sync.disconnectConfirm': '¿Cerrar sesión en este dispositivo? Tu progreso se conserva aquí y en el servidor.',
+      'sync.importOk': 'Importación correcta. Tu progreso se ha combinado.',
+      'sync.importFail': 'Error al importar: {msg}',
+      'sync.invalidFile': 'Archivo no válido',
+      'sync.fileName': 'conjuga-backup',
+      'sync.shareTitle': 'copia de seguridad de él ías',
+      'sync.err.offline': 'No se puede conectar con el servidor (¿sin conexión?)',
+      'sync.err.status': 'Error del servidor {status}',
+      'sync.err.code': 'Código de acceso no válido',
+      'sync.showCode': 'Mostrar código de acceso',
+      'sync.codeHint': 'Lo necesitas, p. ej., para la app en la pantalla de inicio o para otro dispositivo:',
+      'sync.switchUser': 'Este dispositivo aún guarda el progreso de “{from}”. ¿Empezar de cero para “{to}”? (Los datos de “{from}” se quedan en el servidor.)',
+
+      'sync.loginFail': 'Error al iniciar sesión: {msg}',
+
+      'pos.noun': 'Sustantivo', 'pos.verb': 'Verbo', 'pos.adj': 'Adjetivo', 'pos.adv': 'Adverbio', 'pos.prep': 'Preposición',
+      'pos.conj': 'Conjunción', 'pos.pron': 'Pronombre', 'pos.num': 'Número', 'pos.phrase': 'Expresión', 'pos.other': 'Otro',
+      'posg.noun': 'Sustantivos', 'posg.verb': 'Verbos', 'posg.adj': 'Adjetivos', 'posg.adv': 'Adverbios', 'posg.phrase': 'Expresiones', 'posg.small': 'Palabras pequeñas',
+      'status.new': 'Nueva', 'status.learning': 'Aprendiendo', 'status.known': 'Aprendida', 'status.mastered': 'La sé muy bien', 'status.deleted': 'Eliminada',
+      'status.masteredShort': 'Muy bien',
+      'gender.m': 'masculino', 'gender.f': 'femenino', 'gender.mf': 'masculino/femenino', 'gender.both': 'ambos',
+      'vocab.title': 'Vocabulario', 'vocab.loading': 'Cargando vocabulario …', 'vocab.loadFail': 'No se pudo cargar el vocabulario.',
+      'vocab.learn': 'Aprender',
+      'vocab.list': 'Lista de palabras',
+      'vocab.speakFailed': '¿Sin sonido? Revisa el interruptor de silencio del iPhone. Mejor voz: Ajustes › Accesibilidad › Contenido leído › Voces › Inglés.',
+      'vocab.speakUnsupported': 'Este navegador no admite la salida de voz.',
+      'ctable.title': 'Todas las formas', 'ctable.ending': 'terminación', 'ctable.irregular': 'irregular',
+      'vocab.cats': 'Categorías',
+      'vocab.catsHint': 'Toca una categoría para aprender solo esas palabras.',
+      'vocab.catWords': '{n} palabras',
+      'vocab.catDue': '{n} pendientes',
+      'vocab.only': 'Solo',
+      'vocab.deleted': 'Eliminada',
+      'vocab.undo': 'Deshacer',
+      'vocab.allPos': 'Todos los tipos de palabra',
+      'vocab.nTopics': '{n} temas',
+      'vocab.allTopics': 'todos los temas',
+      'vocab.dir.esde': 'EN → ES', 'vocab.dir.dees': 'ES → EN', 'vocab.dir.mixed': 'mixto', 'vocab.dir.mixedSeg': 'Mixto',
+      'vocab.ov.again': 'OTRA VEZ', 'vocab.ov.know': 'LA SÉ', 'vocab.ov.master': 'MUY BIEN', 'vocab.ov.delete': 'ELIMINAR',
+      'vocab.badge.new': 'Nueva', 'vocab.badge.due': 'Repaso', 'vocab.badge.again': 'Otra vez',
+      'vocab.viewConj': 'Ver conjugación',
+      'vocab.speak': 'Pronunciar',
+      'vocab.tapToReveal': 'Toca para ver',
+      'vocab.wellDone': '¡Bien hecho! 🎉',
+      'vocab.cardsRound1': '1 tarjeta en esta ronda. ',
+      'vocab.cardsRound': '{n} tarjetas en esta ronda. ',
+      'vocab.moreNew': '10 palabras nuevas más',
+      'vocab.noMoreNew': 'No quedan palabras nuevas en esta selección.',
+      'vocab.undoLast': '↶ Deshacer última tarjeta',
+      'vocab.reviews1': '1 repaso',
+      'vocab.reviews': '{n} repasos',
+      'vocab.nNew': '{n} nuevas',
+      'vocab.change': 'Cambiar',
+      'vocab.again': 'No la sé', 'vocab.delete': 'Eliminar', 'vocab.master': 'Muy bien', 'vocab.know': 'La sé',
+      'vocab.packs': 'Paquetes extra', 'vocab.packsHint': 'Más vocabulario temático avanzado (A2–B2) además del vocabulario básico. Los paquetes añadidos aparecen como su propia categoría y en tus repasos.',
+      'vocab.packAdd': '+ Añadir', 'vocab.packRemove': 'Quitar', 'vocab.packRemoveConfirm': '¿Quitar este paquete? Tu progreso con estas palabras se conserva si lo vuelves a añadir.',
+      'vocab.search': 'Buscar (inglés o español)',
+      'vocab.addWord': '＋ Añadir tu propia palabra',
+      'vocab.bulk': 'Marcar las {n} nuevas como “muy bien”',
+      'vocab.bulkConfirm': '¿Marcar {n} palabras nuevas como “la sé muy bien”? Solo volverán a salir en unos 6 meses.',
+      'vocab.noWords': 'No se encontraron palabras.',
+      'vocab.showMore': 'Mostrar {n} más (quedan {m})',
+      'vocab.direction': 'Dirección',
+      'vocab.newPerDay': 'Palabras nuevas al día',
+      'vocab.newHint': '“Muy bien” y “Eliminar” en palabras nuevas no cuentan – así puedes descartar rápido las palabras que ya sabes.',
+      'vocab.pos': 'Tipos de palabra',
+      'vocab.level': 'Nivel',
+      'vocab.topics': 'Temas',
+      'vocab.selection': 'Nada seleccionado = todo. {n} palabras en tu selección.',
+      'vocab.pronunciation': 'Pronunciación',
+      'vocab.speakTap': 'Solo al tocar', 'vocab.speakAuto': 'Automática',
+      'vocab.progress': 'Progreso',
+      'vocab.reset': 'Reiniciar progreso de vocabulario',
+      'vocab.resetConfirm': '¿Borrar todo el progreso de vocabulario (en todos los dispositivos conectados)? Tus propias palabras se conservan.',
+      'vocab.info.new': 'Aún no aprendida',
+      'vocab.info.deleted': 'Eliminada – no se preguntará',
+      'vocab.info.learning': 'Aprendiendo ahora',
+      'vocab.info.next': 'Próximo repaso {when} · intervalo {n} días',
+      'vocab.info.counts': ' · sabida {r}×, fallada {w}×',
+      'vocab.relearn': 'Aprender de nuevo', 'vocab.restore': 'Restaurar',
+      'vocab.edit': 'Editar', 'vocab.remove': 'Quitar palabra',
+      'vocab.removeConfirm': '¿Quitar esta palabra definitivamente?',
+      'vocab.editTitle': 'Editar palabra', 'vocab.customTitle': 'Tu propia palabra',
+      'vocab.f.es': 'Inglés', 'vocab.f.native': 'Español',
+      'vocab.f.esPh': 'p. ej. the beach', 'vocab.f.nativePh': 'p. ej. la playa',
+      'vocab.f.pos': 'Tipo de palabra', 'vocab.f.gender': 'Género (sustantivos)',
+      'vocab.f.ex': 'Frase de ejemplo (opcional)', 'vocab.f.exPh': 'p. ej. Let’s go to the beach.',
+      'vocab.f.exTr': 'Traducción del ejemplo (opcional)', 'vocab.f.note': 'Nota (opcional)',
+      'vocab.save': 'Guardar', 'vocab.add': 'Añadir',
+      'vocab.fillBoth': 'Rellena el inglés y el español.',
+      'vocab.dup': '“{es}” ({tr}) ya está en la lista. Toca otra vez para añadirla de todos modos.',
+      'vocab.added': 'Palabra añadida – saldrá como palabra nueva',
+      'vocab.stats.mastered': 'muy bien',
+      'vocab.stats.summary': '{n} palabras en total · {nw} aún nuevas · {del} eliminadas',
+    },
   };
 
   // Topic names. The keys are the stable internal topic ids used in the vocabulary data and in stored filters.
@@ -288,26 +545,92 @@
     'Eigene Wörter': 'My words',
   };
 
+  const TOPICS_ES = {
+    'Familie & Personen': 'Familia y personas',
+    'Körper & Gesundheit': 'Cuerpo y salud',
+    'Kleidung': 'Ropa',
+    'Gefühle & Charakter': 'Sentimientos y carácter',
+    'Kommunikation': 'Comunicación',
+    'Essen & Trinken': 'Comida y bebida',
+    'Einkaufen & Geld': 'Compras y dinero',
+    'Haus & Wohnen': 'Casa y vivienda',
+    'Gegenstände': 'Objetos',
+    'Stadt & Verkehr': 'Ciudad y transporte',
+    'Reisen': 'Viajes',
+    'Natur & Wetter': 'Naturaleza y clima',
+    'Tiere': 'Animales',
+    'Länder & Orte': 'Países y lugares',
+    'Zeit & Kalender': 'Tiempo y calendario',
+    'Zahlen & Farben': 'Números y colores',
+    'Arbeit & Beruf': 'Trabajo y profesiones',
+    'Schule & Studium': 'Escuela y estudios',
+    'Freizeit & Sport': 'Ocio y deporte',
+    'Medien & Technik': 'Medios y tecnología',
+    'Eigenschaften': 'Descripciones',
+    'Adverbien': 'Adverbios',
+    'Kleine Wörter': 'Palabras pequeñas',
+    'Redewendungen': 'Expresiones',
+    'Verben': 'Verbos',
+    'Eigene Wörter': 'Mis palabras',
+  };
+
   const COURSE = root.COURSE || { id: 'es', en: 'Spanish', strings: {} };
+  // UI language: English; for course "en" (English for Spanish speakers) Spanish.
+  const LANG = COURSE.ui === 'es' ? 'es' : 'en';
+
+  function fill(s, vars) {
+    return vars ? s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m)) : s;
+  }
 
   function t(key, vars) {
     let s = COURSE.strings[key];
+    if (s == null && LANG === 'es') s = DICT.es[key];
     if (s == null) s = DICT.en[key];
     if (s == null) return key;
     // The English texts say "Spanish" – for other courses insert the language of the course
-    if (COURSE.id !== 'es') s = s.replace(/Spanish/g, COURSE.en).replace(/\bES\b/g, COURSE.id.toUpperCase());
-    if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
-    return s;
+    if (LANG === 'en' && COURSE.id !== 'es') s = s.replace(/Spanish/g, COURSE.en).replace(/\bES\b/g, COURSE.id.toUpperCase());
+    return fill(s, vars);
   }
 
-  // Translation field: the English text; the fallback (the learner's own words store their translation in `de`)
+  // Module-local plain dictionary: dict({ en: {...}, es: {...} }) → active-language object (Spanish keys override English)
+  const dict = (d) => Object.assign({}, d.en, LANG === 'es' ? d.es : null);
+
+  // Module-local dictionaries: mk({ en: {...}, es: {...} }) → (key, vars) => text; .dict() = active dictionary.
+  // Missing Spanish keys fall back to English.
+  function mk(dicts) {
+    const cur = () => Object.assign({}, dicts.en, LANG === 'es' ? dicts.es : null);
+    const f = (key, vars) => {
+      let s = LANG === 'es' && dicts.es && dicts.es[key] != null ? dicts.es[key] : dicts.en[key];
+      if (s == null) s = key;
+      return fill(s, vars);
+    };
+    f.dict = cur;
+    return f;
+  }
+
+  // Content object { en, es, de } → text in the UI language ('' when nothing fits)
+  const tx = (o) => (o == null ? '' : typeof o === 'string' ? o : o[LANG] || o.en || o.de || '');
+
+  // Course names in the UI language (course ids → Spanish names for the Spanish UI)
+  const CNAME_ES = { es: 'Español', pt: 'Portugués', fr: 'Francés', it: 'Italiano', en: 'Inglés' };
+  const courseName = (id) => {
+    const c = (COURSE.ALL || {})[id];
+    return LANG === 'es' ? CNAME_ES[id] || (c && c.name) || id : c ? c.en : id;
+  };
+  // Second line in course pickers: the course label when it has one, else the native name
+  const courseSub = (id) => {
+    const c = (COURSE.ALL || {})[id];
+    return c ? c.label || c.name : id;
+  };
+
+  // Translation field: the English text (course en: the Spanish text); the fallback (the learner's own words store their translation in `de`)
   const pick = (de, en) => en || de;
-  const topic = (name) => TOPICS[name] || name;
+  const topic = (name) => (LANG === 'es' && TOPICS_ES[name]) || TOPICS[name] || name;
 
   // Static texts in index.html (data-i18n, data-i18n-html, data-i18n-placeholder, data-i18n-aria, data-i18n-content)
   function apply(scope) {
     const r = scope || document;
-    if (!scope) document.documentElement.lang = 'en';
+    if (!scope) document.documentElement.lang = LANG;
     r.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
     r.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
     r.querySelectorAll('[data-i18n-placeholder]').forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
@@ -315,5 +638,5 @@
     r.querySelectorAll('[data-i18n-content]').forEach((el) => { el.setAttribute('content', t(el.dataset.i18nContent)); });
   }
 
-  root.I18N = { lang: 'en', locale: 'en-US', t, apply, pick, topic };
+  root.I18N = { lang: LANG, locale: LANG === 'es' ? 'es-ES' : 'en-US', t, apply, pick, topic, mk, tx, dict, courseName, courseSub };
 })(typeof self !== 'undefined' ? self : this);

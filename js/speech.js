@@ -21,6 +21,7 @@
     'pt-BR': /Luciana|Felipe|Google/,
     'fr-FR': /Thomas|Amélie|Amelie|Audrey|Google/,
     'it-IT': /Alice|Luca|Federica|Google/,
+    'en-US': /Samantha|Alex|Ava|Google US/,
   };
   let voice = null;
   function pickVoice() {

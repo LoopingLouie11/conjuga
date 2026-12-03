@@ -8,11 +8,17 @@
   const A = window.App, COURSE = window.COURSE;
   const { esc, $ } = A;
   const PER_USER = 500;
-  const STR = {
-    title: 'Group goal', together: 'Together: {n} / {goal} this week', reached: 'Group goal reached – great teamwork!',
-    left: '{n} to go', chip: 'Group goal', mine: 'you',
-  };
-  const fmt = (n) => Number(n).toLocaleString('en-US');
+  const STR = window.I18N.dict({
+    en: {
+      title: 'Group goal', together: 'Together: {n} / {goal} this week', reached: 'Group goal reached – great teamwork!',
+      left: '{n} to go', chip: 'Group goal', mine: 'you',
+    },
+    es: {
+      title: 'Objetivo del grupo', together: 'Juntos: {n} / {goal} esta semana', reached: '¡Objetivo del grupo cumplido – buen trabajo en equipo!',
+      left: 'faltan {n}', chip: 'Objetivo del grupo', mine: 'tú',
+    },
+  });
+  const fmt = (n) => Number(n).toLocaleString(window.I18N.locale);
   let last = null; // zuletzt geladene Freundesliste
 
   function weekDays() {

@@ -1,0 +1,2028 @@
+{
+ "dialogues": [
+  {
+   "id": "order-coffee",
+   "level": "A1",
+   "icon": "☕",
+   "title": {
+    "es": "Pedir un café"
+   },
+   "roles": {
+    "A": {
+     "es": "Barista"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Hi! What can I get you?",
+     "tr": {
+      "es": "¡Hola! ¿Qué te sirvo?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "My name is Pedro.",
+       "ok": false,
+       "tr": {
+        "es": "Me llamo Pedro."
+       },
+       "why": {
+        "es": "Te preguntan qué quieres, no tu nombre."
+       }
+      },
+      {
+       "text": "I'm tired.",
+       "ok": false,
+       "tr": {
+        "es": "Estoy cansado."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      },
+      {
+       "text": "A medium latte, please.",
+       "ok": true,
+       "tr": {
+        "es": "Un latte mediano, por favor."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sure. Would you like something to eat?",
+     "tr": {
+      "es": "Claro. ¿Quieres algo de comer?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, a blueberry muffin, please.",
+       "ok": true,
+       "tr": {
+        "es": "Sí, un muffin de arándanos, por favor."
+       }
+      },
+      {
+       "text": "Yes, the coffee is cold.",
+       "ok": false,
+       "tr": {
+        "es": "Sí, el café está frío."
+       },
+       "why": {
+        "es": "El café aún no ha llegado."
+       }
+      },
+      {
+       "text": "No thanks, goodbye.",
+       "ok": false,
+       "tr": {
+        "es": "No, gracias, adiós."
+       },
+       "why": {
+        "es": "Todavía no te vas: falta pagar y recibir el café."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Here you go. That's six dollars and fifty cents.",
+     "tr": {
+      "es": "Aquí tienes. Son seis dólares con cincuenta."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'm twenty years old.",
+       "ok": false,
+       "tr": {
+        "es": "Tengo veinte años."
+       },
+       "why": {
+        "es": "Confundes el precio con tu edad."
+       }
+      },
+      {
+       "text": "Here you go. Thank you, have a nice day!",
+       "ok": true,
+       "tr": {
+        "es": "Toma. ¡Gracias, que tengas un buen día!"
+       }
+      },
+      {
+       "text": "Where is the bathroom? I have no money.",
+       "ok": false,
+       "tr": {
+        "es": "¿Dónde está el baño? No tengo dinero."
+       },
+       "why": {
+        "es": "No tiene sentido: tienes que pagar."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grocery-store",
+   "level": "A1",
+   "icon": "🛒",
+   "title": {
+    "es": "En el supermercado"
+   },
+   "roles": {
+    "A": {
+     "es": "Cajero"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Hello! Did you find everything you need?",
+     "tr": {
+      "es": "¡Hola! ¿Encontró todo lo que necesitaba?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, thank you.",
+       "ok": true,
+       "tr": {
+        "es": "Sí, gracias."
+       }
+      },
+      {
+       "text": "I'm a student.",
+       "ok": false,
+       "tr": {
+        "es": "Soy estudiante."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      },
+      {
+       "text": "It is raining.",
+       "ok": false,
+       "tr": {
+        "es": "Está lloviendo."
+       },
+       "why": {
+        "es": "No tiene relación con la pregunta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Great. Do you want a bag?",
+     "tr": {
+      "es": "Perfecto. ¿Quiere una bolsa?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, I have a cat.",
+       "ok": false,
+       "tr": {
+        "es": "Sí, tengo un gato."
+       },
+       "why": {
+        "es": "No tiene sentido como respuesta."
+       }
+      },
+      {
+       "text": "No, I have my own bag.",
+       "ok": true,
+       "tr": {
+        "es": "No, traigo mi propia bolsa."
+       }
+      },
+      {
+       "text": "Tomorrow, please.",
+       "ok": false,
+       "tr": {
+        "es": "Mañana, por favor."
+       },
+       "why": {
+        "es": "La pregunta no se refiere al tiempo."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "That's twelve dollars and forty cents. Cash or card?",
+     "tr": {
+      "es": "Son doce dólares con cuarenta. ¿Efectivo o tarjeta?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Card, please.",
+       "ok": true,
+       "tr": {
+        "es": "Con tarjeta, por favor."
+       }
+      },
+      {
+       "text": "Blue, please.",
+       "ok": false,
+       "tr": {
+        "es": "Azul, por favor."
+       },
+       "why": {
+        "es": "No se pregunta por un color."
+       }
+      },
+      {
+       "text": "I like apples.",
+       "ok": false,
+       "tr": {
+        "es": "Me gustan las manzanas."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "directions-station",
+   "level": "A1",
+   "icon": "🧭",
+   "title": {
+    "es": "Cómo llegar a la estación"
+   },
+   "roles": {
+    "A": {
+     "es": "Peatón"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Excuse me, where is the train station?",
+       "ok": true,
+       "tr": {
+        "es": "Disculpe, ¿dónde está la estación de tren?"
+       }
+      },
+      {
+       "text": "Excuse me, I like trains.",
+       "ok": false,
+       "tr": {
+        "es": "Disculpe, me gustan los trenes."
+       },
+       "why": {
+        "es": "No preguntas cómo llegar."
+       }
+      },
+      {
+       "text": "Goodbye, see you.",
+       "ok": false,
+       "tr": {
+        "es": "Adiós, hasta luego."
+       },
+       "why": {
+        "es": "Aún no has preguntado nada."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Go straight for two blocks, then turn left.",
+     "tr": {
+      "es": "Siga derecho dos cuadras y luego gire a la izquierda."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Is it far from here?",
+       "ok": true,
+       "tr": {
+        "es": "¿Está lejos de aquí?"
+       }
+      },
+      {
+       "text": "I am Spanish.",
+       "ok": false,
+       "tr": {
+        "es": "Soy español."
+       },
+       "why": {
+        "es": "No sirve para saber la distancia."
+       }
+      },
+      {
+       "text": "Two coffees, please.",
+       "ok": false,
+       "tr": {
+        "es": "Dos cafés, por favor."
+       },
+       "why": {
+        "es": "Aquí no estás pidiendo café."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "No, it's about five minutes on foot.",
+     "tr": {
+      "es": "No, está a unos cinco minutos a pie."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'm sorry, I'm hungry.",
+       "ok": false,
+       "tr": {
+        "es": "Lo siento, tengo hambre."
+       },
+       "why": {
+        "es": "No tiene relación con la respuesta."
+       }
+      },
+      {
+       "text": "It's cold today.",
+       "ok": false,
+       "tr": {
+        "es": "Hace frío hoy."
+       },
+       "why": {
+        "es": "No agradece la ayuda."
+       }
+      },
+      {
+       "text": "Thank you very much for your help!",
+       "ok": true,
+       "tr": {
+        "es": "¡Muchas gracias por su ayuda!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "You're welcome. Have a good day!",
+     "tr": {
+      "es": "De nada. ¡Que tenga un buen día!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hotel-checkin",
+   "level": "A1",
+   "icon": "🏨",
+   "title": {
+    "es": "Registrarse en el hotel"
+   },
+   "roles": {
+    "A": {
+     "es": "Recepcionista"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Good evening. Welcome to the Maple Hotel.",
+     "tr": {
+      "es": "Buenas noches. Bienvenido al Hotel Maple."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Good evening. I have a reservation.",
+       "ok": true,
+       "tr": {
+        "es": "Buenas noches. Tengo una reservación."
+       }
+      },
+      {
+       "text": "Good morning. I want a taxi.",
+       "ok": false,
+       "tr": {
+        "es": "Buenos días. Quiero un taxi."
+       },
+       "why": {
+        "es": "Es de noche, y no vienes por un taxi."
+       }
+      },
+      {
+       "text": "I'm hungry.",
+       "ok": false,
+       "tr": {
+        "es": "Tengo hambre."
+       },
+       "why": {
+        "es": "No tiene sentido para registrarte."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "What's your name, please?",
+     "tr": {
+      "es": "¿Su nombre, por favor?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, thank you.",
+       "ok": false,
+       "tr": {
+        "es": "Sí, gracias."
+       },
+       "why": {
+        "es": "Te preguntan el nombre."
+       }
+      },
+      {
+       "text": "My name is Laura Smith.",
+       "ok": true,
+       "tr": {
+        "es": "Me llamo Laura Smith."
+       }
+      },
+      {
+       "text": "I live in Spain.",
+       "ok": false,
+       "tr": {
+        "es": "Vivo en España."
+       },
+       "why": {
+        "es": "No te preguntaron dónde vives."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Here is your key. You're in room 305, on the third floor.",
+     "tr": {
+      "es": "Aquí tiene su llave. Está en la habitación 305, en el tercer piso."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "What time is breakfast?",
+       "ok": true,
+       "tr": {
+        "es": "¿A qué hora es el desayuno?"
+       }
+      },
+      {
+       "text": "I like the number three.",
+       "ok": false,
+       "tr": {
+        "es": "Me gusta el número tres."
+       },
+       "why": {
+        "es": "No es una pregunta útil."
+       }
+      },
+      {
+       "text": "Where is my car?",
+       "ok": false,
+       "tr": {
+        "es": "¿Dónde está mi coche?"
+       },
+       "why": {
+        "es": "No mencionaste ningún coche."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Breakfast is from seven to ten, in the restaurant.",
+     "tr": {
+      "es": "El desayuno es de siete a diez, en el restaurante."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Great, thank you. Good night!",
+       "ok": true,
+       "tr": {
+        "es": "Perfecto, gracias. ¡Buenas noches!"
+       }
+      },
+      {
+       "text": "No, I don't want a room.",
+       "ok": false,
+       "tr": {
+        "es": "No, no quiero una habitación."
+       },
+       "why": {
+        "es": "Ya tienes una reservación."
+       }
+      },
+      {
+       "text": "Hello again!",
+       "ok": false,
+       "tr": {
+        "es": "¡Hola otra vez!"
+       },
+       "why": {
+        "es": "Ya te saludaste; es momento de despedirte."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clothes-shop",
+   "level": "A2",
+   "icon": "👕",
+   "title": {
+    "es": "En la tienda de ropa"
+   },
+   "roles": {
+    "A": {
+     "es": "Vendedora"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Hi! Can I help you find something?",
+     "tr": {
+      "es": "¡Hola! ¿Te puedo ayudar a encontrar algo?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, I'm looking for a blue sweater.",
+       "ok": true,
+       "tr": {
+        "es": "Sí, busco un suéter azul."
+       }
+      },
+      {
+       "text": "Yes, I'm looking for the doctor.",
+       "ok": false,
+       "tr": {
+        "es": "Sí, busco al doctor."
+       },
+       "why": {
+        "es": "Estás en una tienda de ropa."
+       }
+      },
+      {
+       "text": "No, I'm eating.",
+       "ok": false,
+       "tr": {
+        "es": "No, estoy comiendo."
+       },
+       "why": {
+        "es": "No tiene sentido en una tienda."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Of course. What size are you?",
+     "tr": {
+      "es": "Claro. ¿Qué talla eres?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'm thirty years old.",
+       "ok": false,
+       "tr": {
+        "es": "Tengo treinta años."
+       },
+       "why": {
+        "es": "Te preguntan la talla, no la edad."
+       }
+      },
+      {
+       "text": "Size medium, I think.",
+       "ok": true,
+       "tr": {
+        "es": "Talla mediana, creo."
+       }
+      },
+      {
+       "text": "My house is big.",
+       "ok": false,
+       "tr": {
+        "es": "Mi casa es grande."
+       },
+       "why": {
+        "es": "No tiene relación con la pregunta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Here you are. The fitting rooms are over there.",
+     "tr": {
+      "es": "Aquí tienes. Los probadores están allá."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "It's a little too small. Do you have a large?",
+       "ok": true,
+       "tr": {
+        "es": "Me queda un poco chico. ¿Tiene una grande?"
+       }
+      },
+      {
+       "text": "It's delicious.",
+       "ok": false,
+       "tr": {
+        "es": "Está delicioso."
+       },
+       "why": {
+        "es": "Un suéter no se come."
+       }
+      },
+      {
+       "text": "I don't know the way.",
+       "ok": false,
+       "tr": {
+        "es": "No sé el camino."
+       },
+       "why": {
+        "es": "No es lo que quieres decir."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sure, here it is. It's on sale for thirty dollars.",
+     "tr": {
+      "es": "Claro, aquí está. Está en oferta por treinta dólares."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Perfect. I'll take it.",
+       "ok": true,
+       "tr": {
+        "es": "Perfecto. Me lo llevo."
+       }
+      },
+      {
+       "text": "No, I'm sleepy.",
+       "ok": false,
+       "tr": {
+        "es": "No, tengo sueño."
+       },
+       "why": {
+        "es": "No responde a la oferta."
+       }
+      },
+      {
+       "text": "Where is the beach?",
+       "ok": false,
+       "tr": {
+        "es": "¿Dónde está la playa?"
+       },
+       "why": {
+        "es": "No tiene relación con la compra."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "level": "A2",
+   "icon": "💊",
+   "title": {
+    "es": "En la farmacia"
+   },
+   "roles": {
+    "A": {
+     "es": "Farmacéutico"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Good afternoon. How can I help you?",
+     "tr": {
+      "es": "Buenas tardes. ¿En qué le puedo ayudar?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I have a headache and a sore throat.",
+       "ok": true,
+       "tr": {
+        "es": "Tengo dolor de cabeza y de garganta."
+       }
+      },
+      {
+       "text": "I want a new phone.",
+       "ok": false,
+       "tr": {
+        "es": "Quiero un teléfono nuevo."
+       },
+       "why": {
+        "es": "Esto es una farmacia."
+       }
+      },
+      {
+       "text": "I'm from Mexico.",
+       "ok": false,
+       "tr": {
+        "es": "Soy de México."
+       },
+       "why": {
+        "es": "No describe tu problema."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Do you have a fever?",
+     "tr": {
+      "es": "¿Tiene fiebre?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "No, I don't think so.",
+       "ok": true,
+       "tr": {
+        "es": "No, creo que no."
+       }
+      },
+      {
+       "text": "Yes, a table for two.",
+       "ok": false,
+       "tr": {
+        "es": "Sí, una mesa para dos."
+       },
+       "why": {
+        "es": "No tiene relación con la pregunta."
+       }
+      },
+      {
+       "text": "I like tea.",
+       "ok": false,
+       "tr": {
+        "es": "Me gusta el té."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Okay. Take one pill every six hours, with food.",
+     "tr": {
+      "es": "Bien. Tome una pastilla cada seis horas, con comida."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "How many pills a day is that?",
+       "ok": true,
+       "tr": {
+        "es": "¿Cuántas pastillas al día son?"
+       }
+      },
+      {
+       "text": "That is a nice shirt.",
+       "ok": false,
+       "tr": {
+        "es": "Es una bonita camisa."
+       },
+       "why": {
+        "es": "Cambia de tema sin razón."
+       }
+      },
+      {
+       "text": "I'm very tall.",
+       "ok": false,
+       "tr": {
+        "es": "Soy muy alto."
+       },
+       "why": {
+        "es": "No tiene relación."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Four pills a day. That's eight dollars.",
+     "tr": {
+      "es": "Cuatro pastillas al día. Son ocho dólares."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Hello, how are you?",
+       "ok": false,
+       "tr": {
+        "es": "Hola, ¿cómo estás?"
+       },
+       "why": {
+        "es": "Ya se saludaron; falta pagar."
+       }
+      },
+      {
+       "text": "Here you go. Thank you!",
+       "ok": true,
+       "tr": {
+        "es": "Aquí tiene. ¡Gracias!"
+       }
+      },
+      {
+       "text": "Today is Monday.",
+       "ok": false,
+       "tr": {
+        "es": "Hoy es lunes."
+       },
+       "why": {
+        "es": "No responde al precio."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phone-call-friend",
+   "level": "A2",
+   "icon": "📞",
+   "title": {
+    "es": "Llamada a un amigo"
+   },
+   "roles": {
+    "A": {
+     "es": "Amigo"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Hello?",
+     "tr": {
+      "es": "¿Bueno? / ¿Aló?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Hi, Jake! It's me, Sam. Are you busy?",
+       "ok": true,
+       "tr": {
+        "es": "¡Hola, Jake! Soy yo, Sam. ¿Estás ocupado?"
+       }
+      },
+      {
+       "text": "Hello, I am a cat.",
+       "ok": false,
+       "tr": {
+        "es": "Hola, soy un gato."
+       },
+       "why": {
+        "es": "No tiene sentido."
+       }
+      },
+      {
+       "text": "Wrong number, sorry.",
+       "ok": false,
+       "tr": {
+        "es": "Número equivocado, perdón."
+       },
+       "why": {
+        "es": "Llamas a tu amigo a propósito."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Hey, Sam! No, I'm just watching TV. What's up?",
+     "tr": {
+      "es": "¡Hola, Sam! No, solo estoy viendo la tele. ¿Qué pasa?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Do you want to see a movie tonight?",
+       "ok": true,
+       "tr": {
+        "es": "¿Quieres ir al cine esta noche?"
+       }
+      },
+      {
+       "text": "I want to sleep for a year.",
+       "ok": false,
+       "tr": {
+        "es": "Quiero dormir un año."
+       },
+       "why": {
+        "es": "No es una invitación."
+       }
+      },
+      {
+       "text": "I don't have a TV.",
+       "ok": false,
+       "tr": {
+        "es": "No tengo tele."
+       },
+       "why": {
+        "es": "No responde ni invita."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sounds great! What time does it start?",
+     "tr": {
+      "es": "¡Suena genial! ¿A qué hora empieza?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "It starts at seven thirty.",
+       "ok": true,
+       "tr": {
+        "es": "Empieza a las siete y media."
+       }
+      },
+      {
+       "text": "It starts in the kitchen.",
+       "ok": false,
+       "tr": {
+        "es": "Empieza en la cocina."
+       },
+       "why": {
+        "es": "Se pregunta la hora."
+       }
+      },
+      {
+       "text": "I'm twenty-five.",
+       "ok": false,
+       "tr": {
+        "es": "Tengo veinticinco años."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Perfect. Let's meet in front of the theater at seven.",
+     "tr": {
+      "es": "Perfecto. Nos vemos frente al cine a las siete."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Okay, see you at seven!",
+       "ok": true,
+       "tr": {
+        "es": "¡Bien, nos vemos a las siete!"
+       }
+      },
+      {
+       "text": "No, I never go out.",
+       "ok": false,
+       "tr": {
+        "es": "No, nunca salgo."
+       },
+       "why": {
+        "es": "Contradice tu invitación."
+       }
+      },
+      {
+       "text": "Goodbye forever.",
+       "ok": false,
+       "tr": {
+        "es": "Adiós para siempre."
+       },
+       "why": {
+        "es": "No tiene sentido."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airport-checkin",
+   "level": "A2",
+   "icon": "✈️",
+   "title": {
+    "es": "En el aeropuerto"
+   },
+   "roles": {
+    "A": {
+     "es": "Agente de la aerolínea"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Good morning. Where are you flying today?",
+     "tr": {
+      "es": "Buenos días. ¿A dónde vuela hoy?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'm flying to Boston.",
+       "ok": true,
+       "tr": {
+        "es": "Voy a Boston."
+       }
+      },
+      {
+       "text": "I'm flying from Boston.",
+       "ok": false,
+       "tr": {
+        "es": "Vengo de Boston."
+       },
+       "why": {
+        "es": "Te preguntan el destino."
+       }
+      },
+      {
+       "text": "I'm very hungry.",
+       "ok": false,
+       "tr": {
+        "es": "Tengo mucha hambre."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "May I see your passport, please? Do you have bags to check?",
+     "tr": {
+      "es": "¿Me muestra su pasaporte, por favor? ¿Tiene maletas que documentar?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, one suitcase. Here is my passport.",
+       "ok": true,
+       "tr": {
+        "es": "Sí, una maleta. Aquí está mi pasaporte."
+       }
+      },
+      {
+       "text": "No, I have a dog.",
+       "ok": false,
+       "tr": {
+        "es": "No, tengo un perro."
+       },
+       "why": {
+        "es": "No responde a la pregunta."
+       }
+      },
+      {
+       "text": "The weather is nice.",
+       "ok": false,
+       "tr": {
+        "es": "Hace buen tiempo."
+       },
+       "why": {
+        "es": "No responde."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Okay. Your flight leaves from gate twelve. Boarding starts at ten fifteen.",
+     "tr": {
+      "es": "Bien. Su vuelo sale de la puerta doce. El abordaje empieza a las diez quince."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "What time is it now?",
+       "ok": false,
+       "tr": {
+        "es": "¿Qué hora es ahora?"
+       },
+       "why": {
+        "es": "Ya te dijeron la hora de abordaje; lo que necesitas confirmar es la puerta."
+       }
+      },
+      {
+       "text": "Sorry, which gate again?",
+       "ok": true,
+       "tr": {
+        "es": "Perdón, ¿qué puerta era?"
+       }
+      },
+      {
+       "text": "I want a window seat on the train.",
+       "ok": false,
+       "tr": {
+        "es": "Quiero asiento de ventana en el tren."
+       },
+       "why": {
+        "es": "Estás en un aeropuerto."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Gate twelve. Have a nice flight!",
+     "tr": {
+      "es": "Puerta doce. ¡Buen viaje!"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Thank you very much!",
+       "ok": true,
+       "tr": {
+        "es": "¡Muchas gracias!"
+       }
+      },
+      {
+       "text": "Where is the beach?",
+       "ok": false,
+       "tr": {
+        "es": "¿Dónde está la playa?"
+       },
+       "why": {
+        "es": "No tiene relación."
+       }
+      },
+      {
+       "text": "I don't like flying, goodbye.",
+       "ok": false,
+       "tr": {
+        "es": "No me gusta volar, adiós."
+       },
+       "why": {
+        "es": "No es una despedida adecuada."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doctor-appointment",
+   "level": "B1",
+   "icon": "🩺",
+   "title": {
+    "es": "Una cita con el doctor"
+   },
+   "roles": {
+    "A": {
+     "es": "Recepcionista"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Dr. Miller's office, how can I help you?",
+     "tr": {
+      "es": "Consultorio del Dr. Miller, ¿en qué le puedo ayudar?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'd like to make an appointment. I've had a bad cough for a week.",
+       "ok": true,
+       "tr": {
+        "es": "Quisiera hacer una cita. Llevo una semana con mucha tos."
+       }
+      },
+      {
+       "text": "I'd like to order a pizza with extra cheese.",
+       "ok": false,
+       "tr": {
+        "es": "Quisiera pedir una pizza con extra queso."
+       },
+       "why": {
+        "es": "Llamaste a un consultorio médico."
+       }
+      },
+      {
+       "text": "I already have a doctor, so I don't need one.",
+       "ok": false,
+       "tr": {
+        "es": "Ya tengo un doctor, así que no necesito uno."
+       },
+       "why": {
+        "es": "Contradice el motivo de tu llamada."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "I see. Are you a new patient? Do you have insurance?",
+     "tr": {
+      "es": "Entiendo. ¿Es paciente nuevo? ¿Tiene seguro médico?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Insurance is a type of sandwich.",
+       "ok": false,
+       "tr": {
+        "es": "El seguro es un tipo de sándwich."
+       },
+       "why": {
+        "es": "No tiene sentido."
+       }
+      },
+      {
+       "text": "Yes, I'm new. I have insurance through my employer.",
+       "ok": true,
+       "tr": {
+        "es": "Sí, soy nuevo. Tengo seguro por mi empleador."
+       }
+      },
+      {
+       "text": "No, I'm not new, I'm thirty-two.",
+       "ok": false,
+       "tr": {
+        "es": "No, no soy nuevo, tengo treinta y dos."
+       },
+       "why": {
+        "es": "Confundes ser paciente nuevo con la edad."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "We have an opening on Thursday at 2:30 p.m. Does that work for you?",
+     "tr": {
+      "es": "Tenemos un espacio el jueves a las 2:30 p. m. ¿Le funciona?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "No, I can't, I was born in July.",
+       "ok": false,
+       "tr": {
+        "es": "No puedo, nací en julio."
+       },
+       "why": {
+        "es": "No tiene relación con la pregunta."
+       }
+      },
+      {
+       "text": "Is the doctor tall?",
+       "ok": false,
+       "tr": {
+        "es": "¿Es alto el doctor?"
+       },
+       "why": {
+        "es": "No responde a la propuesta de cita."
+       }
+      },
+      {
+       "text": "Thursday is perfect. Should I bring anything?",
+       "ok": true,
+       "tr": {
+        "es": "El jueves está perfecto. ¿Debo llevar algo?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Please bring your insurance card and a photo ID. Come fifteen minutes early to fill out some forms.",
+     "tr": {
+      "es": "Traiga su tarjeta del seguro y una identificación con foto. Llegue quince minutos antes para llenar unos formularios."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'll forget everything, don't worry.",
+       "ok": false,
+       "tr": {
+        "es": "Olvidaré todo, no se preocupe."
+       },
+       "why": {
+        "es": "No es la respuesta adecuada."
+       }
+      },
+      {
+       "text": "Fifteen minutes? That's too early for lunch.",
+       "ok": false,
+       "tr": {
+        "es": "¿Quince minutos? Es muy temprano para el almuerzo."
+       },
+       "why": {
+        "es": "No tiene que ver con el comentario."
+       }
+      },
+      {
+       "text": "Understood. Thank you, see you on Thursday.",
+       "ok": true,
+       "tr": {
+        "es": "Entendido. Gracias, nos vemos el jueves."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apartment-viewing",
+   "level": "B1",
+   "icon": "🔑",
+   "title": {
+    "es": "Ver un apartamento"
+   },
+   "roles": {
+    "A": {
+     "es": "Agente inmobiliario"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Hi, you must be here for the two o'clock showing. Come on in!",
+     "tr": {
+      "es": "Hola, usted debe ser quien viene a la visita de las dos. ¡Pase!"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Yes, thank you. This living room is bigger than I expected.",
+       "ok": true,
+       "tr": {
+        "es": "Sí, gracias. Esta sala es más grande de lo que esperaba."
+       }
+      },
+      {
+       "text": "No, I'm here to fix the sink.",
+       "ok": false,
+       "tr": {
+        "es": "No, vengo a arreglar el lavabo."
+       },
+       "why": {
+        "es": "Vienes a ver el apartamento."
+       }
+      },
+      {
+       "text": "No, I'm just here for the weather.",
+       "ok": false,
+       "tr": {
+        "es": "No, solo vine por el clima."
+       },
+       "why": {
+        "es": "No tiene sentido."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "It gets a lot of natural light. The kitchen was renovated last year.",
+     "tr": {
+      "es": "Tiene mucha luz natural. La cocina se remodeló el año pasado."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'd like a medium coffee, please.",
+       "ok": false,
+       "tr": {
+        "es": "Quisiera un café mediano, por favor."
+       },
+       "why": {
+        "es": "No estás en una cafetería."
+       }
+      },
+      {
+       "text": "How much is the rent, and are utilities included?",
+       "ok": true,
+       "tr": {
+        "es": "¿Cuánto es la renta y están incluidos los servicios?"
+       }
+      },
+      {
+       "text": "Do you like dogs? I do.",
+       "ok": false,
+       "tr": {
+        "es": "¿Te gustan los perros? A mí sí."
+       },
+       "why": {
+        "es": "No hace avanzar la conversación."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "It's eighteen hundred a month. Water and trash are included, but you pay electricity and internet.",
+     "tr": {
+      "es": "Son mil ochocientos al mes. Agua y basura están incluidos, pero usted paga luz e internet."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Oh no, it's too cheap for me.",
+       "ok": false,
+       "tr": {
+        "es": "Ay, no, es demasiado barato para mí."
+       },
+       "why": {
+        "es": "Es un precio normal; no tiene sentido quejarse de que sea barato."
+       }
+      },
+      {
+       "text": "I'll pay in seashells.",
+       "ok": false,
+       "tr": {
+        "es": "Pagaré con conchas."
+       },
+       "why": {
+        "es": "No es una forma realista de pagar."
+       }
+      },
+      {
+       "text": "That's within my budget. Is the lease for one year?",
+       "ok": true,
+       "tr": {
+        "es": "Está dentro de mi presupuesto. ¿El contrato es por un año?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Yes, twelve months, and we ask for a deposit equal to one month's rent.",
+     "tr": {
+      "es": "Sí, doce meses, y pedimos un depósito igual a un mes de renta."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "A deposit? Is that a kind of cake?",
+       "ok": false,
+       "tr": {
+        "es": "¿Un depósito? ¿Es un tipo de pastel?"
+       },
+       "why": {
+        "es": "No tiene sentido."
+       }
+      },
+      {
+       "text": "I don't want to talk about money.",
+       "ok": false,
+       "tr": {
+        "es": "No quiero hablar de dinero."
+       },
+       "why": {
+        "es": "Rentar un apartamento implica hablar de dinero."
+       }
+      },
+      {
+       "text": "That's fine. Can I apply today if I like it?",
+       "ok": true,
+       "tr": {
+        "es": "Está bien. ¿Puedo solicitarlo hoy si me gusta?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Absolutely. I'll give you the application form before you leave.",
+     "tr": {
+      "es": "Claro. Le daré la solicitud antes de que se vaya."
+     }
+    }
+   ]
+  },
+  {
+   "id": "restaurant-complaint",
+   "level": "B1",
+   "icon": "🍽️",
+   "title": {
+    "es": "Una queja en el restaurante"
+   },
+   "roles": {
+    "A": {
+     "es": "Mesero"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Is everything okay with your meal?",
+     "tr": {
+      "es": "¿Todo bien con su comida?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Everything is perfect, but I'm leaving.",
+       "ok": false,
+       "tr": {
+        "es": "Todo está perfecto, pero me voy."
+       },
+       "why": {
+        "es": "No tiene sentido decir que todo está perfecto y quejarse."
+       }
+      },
+      {
+       "text": "The restaurant has a nice name.",
+       "ok": false,
+       "tr": {
+        "es": "El restaurante tiene un buen nombre."
+       },
+       "why": {
+        "es": "No dice lo que pasa con tu plato."
+       }
+      },
+      {
+       "text": "Actually, I ordered the chicken, but this is fish.",
+       "ok": true,
+       "tr": {
+        "es": "En realidad pedí pollo, pero esto es pescado."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "I'm so sorry about that. Let me check the order. One moment, please.",
+     "tr": {
+      "es": "Lo siento mucho. Déjeme revisar la orden. Un momento, por favor."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Take your time, I'll cook it myself.",
+       "ok": false,
+       "tr": {
+        "es": "Tómese su tiempo, yo mismo lo cocinaré."
+       },
+       "why": {
+        "es": "No es lo habitual en un restaurante."
+       }
+      },
+      {
+       "text": "No problem. By the way, could I have some more water?",
+       "ok": true,
+       "tr": {
+        "es": "No hay problema. Por cierto, ¿me podría traer más agua?"
+       }
+      },
+      {
+       "text": "Hurry up! This is the worst place on Earth!",
+       "ok": false,
+       "tr": {
+        "es": "¡Apúrese! ¡Este es el peor lugar del mundo!"
+       },
+       "why": {
+        "es": "Es grosero y exagerado; mejor mantener la cortesía."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "You're right, the kitchen made a mistake. We'll bring you the chicken right away, and the drinks are on us.",
+     "tr": {
+      "es": "Tiene razón, la cocina se equivocó. Le traemos el pollo enseguida y las bebidas van por nuestra cuenta."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I want to speak to the president.",
+       "ok": false,
+       "tr": {
+        "es": "Quiero hablar con el presidente."
+       },
+       "why": {
+        "es": "Exageras; el mesero ya está resolviendo el problema."
+       }
+      },
+      {
+       "text": "Then I'll have the fish, and a refund.",
+       "ok": false,
+       "tr": {
+        "es": "Entonces comeré el pescado y quiero un reembolso."
+       },
+       "why": {
+        "es": "No tiene sentido pedir el pescado y el reembolso."
+       }
+      },
+      {
+       "text": "That's very kind of you. I appreciate it.",
+       "ok": true,
+       "tr": {
+        "es": "Es muy amable de su parte. Se lo agradezco."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Of course. Enjoy your meal!",
+     "tr": {
+      "es": "Por supuesto. ¡Que disfrute su comida!"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I'm sorry, I'm a vegetarian chef.",
+       "ok": false,
+       "tr": {
+        "es": "Lo siento, soy chef vegetariano."
+       },
+       "why": {
+        "es": "No tiene relación con la conversación."
+       }
+      },
+      {
+       "text": "See you in 2030.",
+       "ok": false,
+       "tr": {
+        "es": "Nos vemos en 2030."
+       },
+       "why": {
+        "es": "No tiene sentido."
+       }
+      },
+      {
+       "text": "Thanks. And could you bring the check afterward?",
+       "ok": true,
+       "tr": {
+        "es": "Gracias. ¿Y podría traer la cuenta después?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "job-interview",
+   "level": "B2",
+   "icon": "💼",
+   "title": {
+    "es": "Una entrevista de trabajo"
+   },
+   "roles": {
+    "A": {
+     "es": "Entrevistadora"
+    },
+    "B": {
+     "es": "Tú"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Thanks for coming in today. Could you start by telling me a little about yourself?",
+     "tr": {
+      "es": "Gracias por venir hoy. ¿Podría empezar contándome un poco sobre usted?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sure. I have five years of experience in marketing, and I'm looking for a new challenge.",
+       "ok": true,
+       "tr": {
+        "es": "Claro. Tengo cinco años de experiencia en marketing y busco un nuevo reto."
+       }
+      },
+      {
+       "text": "I would rather not say, it's personal.",
+       "ok": false,
+       "tr": {
+        "es": "Prefiero no decirlo, es personal."
+       },
+       "why": {
+        "es": "En una entrevista debes hablar de tu perfil profesional."
+       }
+      },
+      {
+       "text": "I'm here because my mother made me come.",
+       "ok": false,
+       "tr": {
+        "es": "Estoy aquí porque mi mamá me obligó."
+       },
+       "why": {
+        "es": "Da mala impresión."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Why do you want to work for our company?",
+     "tr": {
+      "es": "¿Por qué quiere trabajar en nuestra empresa?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Honestly, I just need the money.",
+       "ok": false,
+       "tr": {
+        "es": "Sinceramente, solo necesito el dinero."
+       },
+       "why": {
+        "es": "Es sincero pero poco profesional."
+       }
+      },
+      {
+       "text": "I admire your recent campaigns, and I think my skills would fit your team.",
+       "ok": true,
+       "tr": {
+        "es": "Admiro sus campañas recientes y creo que mis habilidades encajarían en su equipo."
+       }
+      },
+      {
+       "text": "I don't know. Why do you want to hire me?",
+       "ok": false,
+       "tr": {
+        "es": "No sé. ¿Por qué quiere contratarme usted?"
+       },
+       "why": {
+        "es": "Evita la pregunta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Can you describe a time when you faced a major challenge at work and how you handled it?",
+     "tr": {
+      "es": "¿Puede describir una ocasión en que enfrentó un gran reto en el trabajo y cómo lo manejó?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "I never have challenges. I'm perfect.",
+       "ok": false,
+       "tr": {
+        "es": "Nunca tengo retos. Soy perfecto."
+       },
+       "why": {
+        "es": "Suena arrogante y no responde."
+       }
+      },
+      {
+       "text": "Challenges are hard. Let's talk about something else.",
+       "ok": false,
+       "tr": {
+        "es": "Los retos son difíciles. Hablemos de otra cosa."
+       },
+       "why": {
+        "es": "Evita la pregunta."
+       }
+      },
+      {
+       "text": "Last year, a client canceled a big project. I proposed a new plan, and we saved the account.",
+       "ok": true,
+       "tr": {
+        "es": "El año pasado un cliente canceló un gran proyecto. Propuse un nuevo plan y salvamos la cuenta."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Impressive. What are your salary expectations?",
+     "tr": {
+      "es": "Impresionante. ¿Cuáles son sus expectativas salariales?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "As much as you can possibly pay me.",
+       "ok": false,
+       "tr": {
+        "es": "Lo más que me pueda pagar."
+       },
+       "why": {
+        "es": "Es poco profesional y vago."
+       }
+      },
+      {
+       "text": "Based on my experience and the market, I'm looking for something between seventy and eighty thousand.",
+       "ok": true,
+       "tr": {
+        "es": "Según mi experiencia y el mercado, busco entre setenta y ochenta mil."
+       }
+      },
+      {
+       "text": "I'd work for free, honestly.",
+       "ok": false,
+       "tr": {
+        "es": "Trabajaría gratis, de verdad."
+       },
+       "why": {
+        "es": "Te quita valor y no es creíble."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "That's within our range. Do you have any questions for us?",
+     "tr": {
+      "es": "Está dentro de nuestro rango. ¿Tiene alguna pregunta para nosotros?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "No questions. When can I go home?",
+       "ok": false,
+       "tr": {
+        "es": "Ninguna pregunta. ¿Cuándo me puedo ir a casa?"
+       },
+       "why": {
+        "es": "Muestra falta de interés."
+       }
+      },
+      {
+       "text": "Yes. How many vacation days can I take in the first month?",
+       "ok": false,
+       "tr": {
+        "es": "Sí. ¿Cuántos días de vacaciones puedo tomar el primer mes?"
+       },
+       "why": {
+        "es": "Mejor no empezar por las vacaciones."
+       }
+      },
+      {
+       "text": "Yes. What would a typical week look like in this role?",
+       "ok": true,
+       "tr": {
+        "es": "Sí. ¿Cómo sería una semana típica en este puesto?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Great question. We'll walk you through it. We'll be in touch next week.",
+     "tr": {
+      "es": "Excelente pregunta. Se lo explicaremos. Nos pondremos en contacto la próxima semana."
+     }
+    }
+   ]
+  }
+ ]
+}

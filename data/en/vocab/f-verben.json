@@ -1,0 +1,2527 @@
+[
+ {
+  "id": "ser.verb",
+  "w": "to be",
+  "en": "ser / estar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My sister is a doctor in Madrid.",
+  "exEn": "Mi hermana es médica en Madrid."
+ },
+ {
+  "id": "ir.verb",
+  "w": "to go",
+  "en": "ir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Tomorrow we're going to the beach.",
+  "exEn": "Mañana vamos a la playa."
+ },
+ {
+  "id": "haber.verb",
+  "w": "there is / there are",
+  "en": "haber (hay)",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Is there a supermarket around here?",
+  "exEn": "¿Hay un supermercado por aquí?"
+ },
+ {
+  "id": "tener.verb",
+  "w": "to have",
+  "en": "tener",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I have two brothers and a sister.",
+  "exEn": "Tengo dos hermanos y una hermana."
+ },
+ {
+  "id": "hacer.verb",
+  "w": "to do",
+  "en": "hacer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "What are you doing this weekend?",
+  "exEn": "¿Qué haces el fin de semana?",
+  "note": "Pasado irregular: did / done. Para crear algo se usa «to make»."
+ },
+ {
+  "id": "decir.verb",
+  "w": "to say",
+  "en": "decir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "What did she say?",
+  "exEn": "¿Qué dijo ella?",
+  "note": "Irregular: said / said."
+ },
+ {
+  "id": "poder.verb",
+  "w": "can (to be able to)",
+  "en": "poder",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Can I open the window?",
+  "exEn": "¿Puedo abrir la ventana?"
+ },
+ {
+  "id": "poner.verb",
+  "w": "to put",
+  "en": "poner",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Put the plates on the table, please.",
+  "exEn": "Pon los platos en la mesa, por favor."
+ },
+ {
+  "id": "querer.verb",
+  "w": "to want",
+  "en": "querer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I want a coffee with milk.",
+  "exEn": "Quiero un café con leche."
+ },
+ {
+  "id": "saber.verb",
+  "w": "to know",
+  "en": "saber",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Can you swim?",
+  "exEn": "¿Sabes nadar?",
+  "note": "Irregular: knew / known."
+ },
+ {
+  "id": "venir.verb",
+  "w": "to come",
+  "en": "venir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Are you coming to the party tonight?",
+  "exEn": "¿Vienes a la fiesta esta noche?"
+ },
+ {
+  "id": "dar.verb",
+  "w": "to give",
+  "en": "dar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My grandmother gave me a present.",
+  "exEn": "Mi abuela me dio un regalo."
+ },
+ {
+  "id": "ver.verb",
+  "w": "to watch",
+  "en": "ver",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Last night we watched a really good movie.",
+  "exEn": "Anoche vimos una película muy buena.",
+  "note": "«To see» = ver (irregular: saw / seen); «to watch» = mirar algo en movimiento."
+ },
+ {
+  "id": "salir.verb",
+  "w": "to leave",
+  "en": "salir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "The train leaves at eight.",
+  "exEn": "El tren sale a las ocho.",
+  "note": "Irregular: left / left."
+ },
+ {
+  "id": "traer.verb",
+  "w": "to bring",
+  "en": "traer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you bring bread, please?",
+  "exEn": "¿Puedes traer pan, por favor?",
+  "note": "Irregular: brought / brought."
+ },
+ {
+  "id": "caer.verb",
+  "w": "to fall",
+  "en": "caer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Leaves fall in autumn.",
+  "exEn": "Las hojas caen en otoño."
+ },
+ {
+  "id": "oir.verb",
+  "w": "to hear",
+  "en": "oír",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Do you hear the neighbors' music?",
+  "exEn": "¿Oyes la música de los vecinos?",
+  "note": "Irregular: heard / heard."
+ },
+ {
+  "id": "reir.verb",
+  "w": "to laugh",
+  "en": "reír",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The kids laugh a lot at that clown.",
+  "exEn": "Los niños ríen mucho con ese payaso."
+ },
+ {
+  "id": "sonreir.verb",
+  "w": "to smile",
+  "en": "sonreír",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The girl smiled at me from the window.",
+  "exEn": "La niña me sonrió desde la ventana."
+ },
+ {
+  "id": "caber.verb",
+  "w": "to fit",
+  "en": "caber",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The suitcase doesn't fit in the car.",
+  "exEn": "La maleta no cabe en el coche."
+ },
+ {
+  "id": "valer.verb",
+  "w": "to be worth",
+  "en": "valer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "This painting is worth a lot of money.",
+  "exEn": "Este cuadro vale mucho dinero."
+ },
+ {
+  "id": "andar.verb",
+  "w": "to walk",
+  "en": "andar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Yesterday we walked around downtown all afternoon.",
+  "exEn": "Ayer anduvimos por el centro toda la tarde."
+ },
+ {
+  "id": "conducir.verb",
+  "w": "to drive",
+  "en": "conducir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My father drives very slowly.",
+  "exEn": "Mi padre conduce muy despacio."
+ },
+ {
+  "id": "traducir.verb",
+  "w": "to translate",
+  "en": "traducir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you translate this sentence into German for me?",
+  "exEn": "¿Me traduces esta frase al alemán?"
+ },
+ {
+  "id": "producir.verb",
+  "w": "to produce",
+  "en": "producir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "This region produces an excellent wine.",
+  "exEn": "Esta región produce un vino excelente."
+ },
+ {
+  "id": "introducir.verb",
+  "w": "to enter",
+  "en": "introducir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Enter your PIN.",
+  "exEn": "Introduzca su número secreto."
+ },
+ {
+  "id": "reducir.verb",
+  "w": "to reduce",
+  "en": "reducir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "We've reduced our water consumption.",
+  "exEn": "Hemos reducido el consumo de agua."
+ },
+ {
+  "id": "mantener.verb",
+  "w": "to maintain",
+  "en": "mantener",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "We've kept in touch for years.",
+  "exEn": "Mantenemos el contacto desde hace años."
+ },
+ {
+  "id": "obtener.verb",
+  "w": "to obtain",
+  "en": "obtener",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "She won first prize in the contest.",
+  "exEn": "Obtuvo el primer premio en el concurso."
+ },
+ {
+  "id": "contener.verb",
+  "w": "to contain",
+  "en": "contener",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "This product contains milk.",
+  "exEn": "Este producto contiene leche."
+ },
+ {
+  "id": "detener.verb",
+  "w": "to arrest",
+  "en": "detener",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The police arrested the thief.",
+  "exEn": "La policía detuvo al ladrón."
+ },
+ {
+  "id": "sostener.verb",
+  "w": "to hold",
+  "en": "sostener",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Hold the ladder while I climb up.",
+  "exEn": "Sostén la escalera mientras subo."
+ },
+ {
+  "id": "componer.verb",
+  "w": "to compose",
+  "en": "componer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "This musician composes songs for movies.",
+  "exEn": "Este músico compone canciones para películas."
+ },
+ {
+  "id": "proponer.verb",
+  "w": "to suggest",
+  "en": "proponer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Let me suggest a plan for Saturday.",
+  "exEn": "Te propongo un plan para el sábado."
+ },
+ {
+  "id": "suponer.verb",
+  "w": "to suppose",
+  "en": "suponer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I suppose he'll be late.",
+  "exEn": "Supongo que llegará tarde."
+ },
+ {
+  "id": "exponer.verb",
+  "w": "to exhibit",
+  "en": "exponer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The museum exhibits works by Goya.",
+  "exEn": "El museo expone obras de Goya."
+ },
+ {
+  "id": "convenir.verb",
+  "w": "to be convenient",
+  "en": "convenir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Does Monday work for you to meet?",
+  "exEn": "¿Te conviene quedar el lunes?"
+ },
+ {
+  "id": "atraer.verb",
+  "w": "to attract",
+  "en": "atraer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "This beach attracts a lot of tourists.",
+  "exEn": "Esta playa atrae a muchos turistas."
+ },
+ {
+  "id": "distraer.verb",
+  "w": "to distract",
+  "en": "distraer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Don't distract me, I'm studying.",
+  "exEn": "No me distraigas, estoy estudiando."
+ },
+ {
+  "id": "deshacer.verb",
+  "w": "to unpack",
+  "en": "deshacer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I still haven't unpacked my suitcase.",
+  "exEn": "Todavía no he deshecho la maleta."
+ },
+ {
+  "id": "pensar.verb",
+  "w": "to think",
+  "en": "pensar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "What do you think of this idea?",
+  "exEn": "¿Qué piensas de esta idea?"
+ },
+ {
+  "id": "cerrar.verb",
+  "w": "to close",
+  "en": "cerrar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "The store closes at nine.",
+  "exEn": "La tienda cierra a las nueve."
+ },
+ {
+  "id": "empezar.verb",
+  "w": "to start",
+  "en": "empezar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Class starts at ten.",
+  "exEn": "La clase empieza a las diez."
+ },
+ {
+  "id": "despertar.verb",
+  "w": "to wake (someone) up",
+  "en": "despertar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Wake me up at seven, please.",
+  "exEn": "Despiértame a las siete, por favor."
+ },
+ {
+  "id": "recomendar.verb",
+  "w": "to recommend",
+  "en": "recomendar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Which restaurant do you recommend?",
+  "exEn": "¿Qué restaurante nos recomiendas?"
+ },
+ {
+  "id": "sentar.verb",
+  "w": "to suit (clothes)",
+  "en": "sentar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "That dress really suits you.",
+  "exEn": "Ese vestido te sienta muy bien."
+ },
+ {
+  "id": "calentar.verb",
+  "w": "to heat",
+  "en": "calentar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Heat up the soup in the microwave.",
+  "exEn": "Calienta la sopa en el microondas."
+ },
+ {
+  "id": "nevar.verb",
+  "w": "to snow",
+  "en": "nevar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "In winter it snows a lot in the Pyrenees.",
+  "exEn": "En invierno nieva mucho en los Pirineos."
+ },
+ {
+  "id": "entender.verb",
+  "w": "to understand",
+  "en": "entender",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Do you understand what the teacher is saying?",
+  "exEn": "¿Entiendes lo que dice el profesor?"
+ },
+ {
+  "id": "perder.verb",
+  "w": "to lose",
+  "en": "perder",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I've lost my keys again.",
+  "exEn": "He perdido las llaves otra vez.",
+  "note": "Irregular: lost / lost."
+ },
+ {
+  "id": "encender.verb",
+  "w": "to light",
+  "en": "encender",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you turn on the light, please?",
+  "exEn": "¿Enciendes la luz, por favor?"
+ },
+ {
+  "id": "defender.verb",
+  "w": "to defend",
+  "en": "defender",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "He always defends his little brother.",
+  "exEn": "Siempre defiende a su hermano pequeño."
+ },
+ {
+  "id": "sentir.verb",
+  "w": "to feel",
+  "en": "sentir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I'm really sorry I'm late.",
+  "exEn": "Siento mucho llegar tarde."
+ },
+ {
+  "id": "preferir.verb",
+  "w": "to prefer",
+  "en": "preferir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I prefer tea to coffee.",
+  "exEn": "Prefiero el té al café."
+ },
+ {
+  "id": "mentir.verb",
+  "w": "to lie",
+  "en": "mentir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Don't lie to me, please.",
+  "exEn": "No me mientas, por favor."
+ },
+ {
+  "id": "divertir.verb",
+  "w": "to entertain",
+  "en": "divertir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Kids find this game really fun.",
+  "exEn": "Este juego divierte mucho a los niños."
+ },
+ {
+  "id": "convertir.verb",
+  "w": "to turn into",
+  "en": "convertir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "They turned the factory into a museum.",
+  "exEn": "Convirtieron la fábrica en un museo."
+ },
+ {
+  "id": "contar.verb",
+  "w": "to tell",
+  "en": "contar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My grandfather tells us incredible stories.",
+  "exEn": "Mi abuelo nos cuenta historias increíbles."
+ },
+ {
+  "id": "encontrar.verb",
+  "w": "to find",
+  "en": "encontrar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I can't find my phone.",
+  "exEn": "No encuentro mi móvil."
+ },
+ {
+  "id": "recordar.verb",
+  "w": "to remember",
+  "en": "recordar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I don't remember his name.",
+  "exEn": "No recuerdo su nombre."
+ },
+ {
+  "id": "costar.verb",
+  "w": "to cost",
+  "en": "costar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "How much is the ticket?",
+  "exEn": "¿Cuánto cuesta el billete?"
+ },
+ {
+  "id": "mostrar.verb",
+  "w": "to show",
+  "en": "mostrar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I'll show you the photos from the trip.",
+  "exEn": "Te muestro las fotos del viaje."
+ },
+ {
+  "id": "probar.verb",
+  "w": "to taste",
+  "en": "probar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Taste this soup; it's delicious.",
+  "exEn": "Prueba esta sopa, está deliciosa."
+ },
+ {
+  "id": "sonar.verb",
+  "w": "to dream",
+  "en": "soñar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Last night I dreamed about you.",
+  "exEn": "Anoche soñé contigo."
+ },
+ {
+  "id": "volar.verb",
+  "w": "to fly",
+  "en": "volar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We're flying to Seville next Friday.",
+  "exEn": "Volamos a Sevilla el próximo viernes."
+ },
+ {
+  "id": "acostar.verb",
+  "w": "to put to bed",
+  "en": "acostar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I put the kids to bed at nine.",
+  "exEn": "Acuesto a los niños a las nueve."
+ },
+ {
+  "id": "almorzar.verb",
+  "w": "to have lunch",
+  "en": "almorzar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Today we're having lunch at a bar downtown.",
+  "exEn": "Hoy almorzamos en un bar del centro."
+ },
+ {
+  "id": "colgar.verb",
+  "w": "to hang",
+  "en": "colgar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Hang your coat in the closet.",
+  "exEn": "Cuelga el abrigo en el armario."
+ },
+ {
+  "id": "jugar.verb",
+  "w": "to play",
+  "en": "jugar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "On Saturdays I play soccer with my friends.",
+  "exEn": "Los sábados juego al fútbol con mis amigos."
+ },
+ {
+  "id": "volver.verb",
+  "w": "to come back",
+  "en": "volver",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "What time are you coming home?",
+  "exEn": "¿A qué hora vuelves a casa?"
+ },
+ {
+  "id": "devolver.verb",
+  "w": "to give back",
+  "en": "devolver",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I'll give you back the book tomorrow.",
+  "exEn": "Mañana te devuelvo el libro."
+ },
+ {
+  "id": "resolver.verb",
+  "w": "to solve",
+  "en": "resolver",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "We've finally solved the problem.",
+  "exEn": "Por fin hemos resuelto el problema."
+ },
+ {
+  "id": "mover.verb",
+  "w": "to move",
+  "en": "mover",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you help me move the couch?",
+  "exEn": "¿Me ayudas a mover el sofá?"
+ },
+ {
+  "id": "llover.verb",
+  "w": "to rain",
+  "en": "llover",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "It's raining a lot in Bilbao today.",
+  "exEn": "Hoy llueve mucho en Bilbao."
+ },
+ {
+  "id": "doler.verb",
+  "w": "to ache",
+  "en": "doler",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I have a headache.",
+  "exEn": "Me duele la cabeza."
+ },
+ {
+  "id": "soler.verb",
+  "w": "to usually",
+  "en": "soler",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I usually have breakfast at home.",
+  "exEn": "Suelo desayunar en casa."
+ },
+ {
+  "id": "dormir.verb",
+  "w": "to sleep",
+  "en": "dormir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "On Sundays I sleep in.",
+  "exEn": "Los domingos duermo hasta tarde."
+ },
+ {
+  "id": "morir.verb",
+  "w": "to die",
+  "en": "morir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "His grandfather died last year.",
+  "exEn": "Su abuelo murió el año pasado."
+ },
+ {
+  "id": "pedir.verb",
+  "w": "to order",
+  "en": "pedir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'm going to order a beer.",
+  "exEn": "Voy a pedir una cerveza."
+ },
+ {
+  "id": "repetir.verb",
+  "w": "to repeat",
+  "en": "repetir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The teacher repeats the question.",
+  "exEn": "El profesor repite la pregunta."
+ },
+ {
+  "id": "servir.verb",
+  "w": "to serve",
+  "en": "servir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "What's this button for?",
+  "exEn": "¿Para qué sirve este botón?"
+ },
+ {
+  "id": "medir.verb",
+  "w": "to measure",
+  "en": "medir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "My brother is almost two meters tall.",
+  "exEn": "Mi hermano mide casi dos metros."
+ },
+ {
+  "id": "vestir.verb",
+  "w": "to dress (someone)",
+  "en": "vestir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "She dresses her son every morning.",
+  "exEn": "Viste a su hijo todas las mañanas."
+ },
+ {
+  "id": "despedir.verb",
+  "w": "to fire",
+  "en": "despedir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The company fired twenty workers.",
+  "exEn": "La empresa despidió a veinte trabajadores."
+ },
+ {
+  "id": "elegir.verb",
+  "w": "to choose",
+  "en": "elegir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Which color do you choose?",
+  "exEn": "¿Qué color eliges?"
+ },
+ {
+  "id": "corregir.verb",
+  "w": "to grade",
+  "en": "corregir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The teacher grades the exams.",
+  "exEn": "La profesora corrige los exámenes."
+ },
+ {
+  "id": "seguir.verb",
+  "w": "to follow",
+  "en": "seguir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Go straight ahead to the square.",
+  "exEn": "Sigue recto hasta la plaza."
+ },
+ {
+  "id": "conseguir.verb",
+  "w": "to get",
+  "en": "conseguir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "In the end I got tickets for the concert.",
+  "exEn": "Al final conseguí entradas para el concierto."
+ },
+ {
+  "id": "competir.verb",
+  "w": "to compete",
+  "en": "competir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "They're competing for first place.",
+  "exEn": "Compiten por el primer puesto."
+ },
+ {
+  "id": "enviar.verb",
+  "w": "to send",
+  "en": "enviar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I'll send you the address by email.",
+  "exEn": "Te envío la dirección por correo."
+ },
+ {
+  "id": "continuar.verb",
+  "w": "to continue",
+  "en": "continuar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The meeting continues after the break.",
+  "exEn": "La reunión continúa después de la pausa."
+ },
+ {
+  "id": "confiar.verb",
+  "w": "to trust",
+  "en": "confiar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I trust you.",
+  "exEn": "Confío en ti."
+ },
+ {
+  "id": "esquiar.verb",
+  "w": "to ski",
+  "en": "esquiar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "In February we go skiing in the Sierra Nevada.",
+  "exEn": "En febrero esquiamos en Sierra Nevada."
+ },
+ {
+  "id": "actuar.verb",
+  "w": "to act",
+  "en": "actuar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "That actress is in a new series.",
+  "exEn": "Esa actriz actúa en una serie nueva."
+ },
+ {
+  "id": "buscar.verb",
+  "w": "to look for",
+  "en": "buscar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'm looking for an apartment near downtown.",
+  "exEn": "Busco un piso cerca del centro."
+ },
+ {
+  "id": "sacar.verb",
+  "w": "to take out",
+  "en": "sacar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I took a lot of photos in Granada.",
+  "exEn": "Saqué muchas fotos en Granada."
+ },
+ {
+  "id": "tocar.verb",
+  "w": "to play (an instrument)",
+  "en": "tocar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My daughter plays the piano.",
+  "exEn": "Mi hija toca el piano."
+ },
+ {
+  "id": "explicar.verb",
+  "w": "to explain",
+  "en": "explicar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you explain to me how it works?",
+  "exEn": "¿Me explicas cómo funciona?"
+ },
+ {
+  "id": "practicar.verb",
+  "w": "to practice",
+  "en": "practicar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I practice Spanish every day.",
+  "exEn": "Practico español todos los días."
+ },
+ {
+  "id": "llegar.verb",
+  "w": "to arrive",
+  "en": "llegar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "The plane arrives at five.",
+  "exEn": "El avión llega a las cinco."
+ },
+ {
+  "id": "pagar.verb",
+  "w": "to pay",
+  "en": "pagar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Can I pay by card?",
+  "exEn": "¿Puedo pagar con tarjeta?"
+ },
+ {
+  "id": "apagar.verb",
+  "w": "to turn off",
+  "en": "apagar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Turn off your phone during the movie.",
+  "exEn": "Apaga el móvil durante la película."
+ },
+ {
+  "id": "entregar.verb",
+  "w": "to hand in",
+  "en": "entregar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I have to hand in the paper on Monday.",
+  "exEn": "Tengo que entregar el trabajo el lunes."
+ },
+ {
+  "id": "cruzar.verb",
+  "w": "to cross",
+  "en": "cruzar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Cross the street carefully.",
+  "exEn": "Cruza la calle con cuidado."
+ },
+ {
+  "id": "organizar.verb",
+  "w": "to organize",
+  "en": "organizar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We're organizing a dinner for her birthday.",
+  "exEn": "Organizamos una cena para su cumpleaños."
+ },
+ {
+  "id": "realizar.verb",
+  "w": "to carry out",
+  "en": "realizar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "They've carried out a study on the subject.",
+  "exEn": "Han realizado un estudio sobre el tema."
+ },
+ {
+  "id": "coger.verb",
+  "w": "to take",
+  "en": "coger",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "We take the bus at the corner.",
+  "exEn": "Cogemos el autobús en la esquina.",
+  "note": "Irregular: took / taken."
+ },
+ {
+  "id": "recoger.verb",
+  "w": "to pick up",
+  "en": "recoger",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I pick the kids up from school at five.",
+  "exEn": "Recojo a los niños del colegio a las cinco."
+ },
+ {
+  "id": "proteger.verb",
+  "w": "to protect",
+  "en": "proteger",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "This cream protects your skin from the sun.",
+  "exEn": "Esta crema protege la piel del sol."
+ },
+ {
+  "id": "dirigir.verb",
+  "w": "to run (a business)",
+  "en": "dirigir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "She runs a company of a hundred people.",
+  "exEn": "Ella dirige una empresa de cien personas."
+ },
+ {
+  "id": "exigir.verb",
+  "w": "to demand",
+  "en": "exigir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The boss demands a lot of punctuality.",
+  "exEn": "El jefe exige mucha puntualidad."
+ },
+ {
+  "id": "distinguir.verb",
+  "w": "to distinguish",
+  "en": "distinguir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I can't make out colors well from far away.",
+  "exEn": "No distingo bien los colores de lejos."
+ },
+ {
+  "id": "conocer.verb",
+  "w": "to meet",
+  "en": "conocer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'd like to meet your parents.",
+  "exEn": "Quiero conocer a tus padres."
+ },
+ {
+  "id": "parecer.verb",
+  "w": "to seem",
+  "en": "parecer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I think your idea is really good.",
+  "exEn": "Tu idea me parece muy buena."
+ },
+ {
+  "id": "ofrecer.verb",
+  "w": "to offer",
+  "en": "ofrecer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "They offered us a coffee.",
+  "exEn": "Nos ofrecieron un café."
+ },
+ {
+  "id": "crecer.verb",
+  "w": "to grow",
+  "en": "crecer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Kids grow up very fast.",
+  "exEn": "Los niños crecen muy rápido."
+ },
+ {
+  "id": "nacer.verb",
+  "w": "to be born",
+  "en": "nacer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I was born in Hamburg in 1995.",
+  "exEn": "Nací en Hamburgo en 1995.",
+  "note": "Siempre en pasivo: «I was born in…»."
+ },
+ {
+  "id": "merecer.verb",
+  "w": "to deserve",
+  "en": "merecer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "You deserve a good vacation.",
+  "exEn": "Te mereces unas buenas vacaciones."
+ },
+ {
+  "id": "agradecer.verb",
+  "w": "to thank",
+  "en": "agradecer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Thank you so much for your help.",
+  "exEn": "Te agradezco mucho tu ayuda."
+ },
+ {
+  "id": "obedecer.verb",
+  "w": "to obey",
+  "en": "obedecer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The dog doesn't obey anyone.",
+  "exEn": "El perro no obedece a nadie."
+ },
+ {
+  "id": "desaparecer.verb",
+  "w": "to disappear",
+  "en": "desaparecer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "My cat disappeared a week ago.",
+  "exEn": "Mi gato desapareció hace una semana."
+ },
+ {
+  "id": "pertenecer.verb",
+  "w": "to belong",
+  "en": "pertenecer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "This building belongs to the city council.",
+  "exEn": "Este edificio pertenece al ayuntamiento."
+ },
+ {
+  "id": "vencer.verb",
+  "w": "to beat",
+  "en": "vencer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Betis beat Sevilla on Sunday.",
+  "exEn": "El Betis venció al Sevilla el domingo."
+ },
+ {
+  "id": "convencer.verb",
+  "w": "to convince",
+  "en": "convencer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "You've convinced me.",
+  "exEn": "Me has convencido."
+ },
+ {
+  "id": "construir.verb",
+  "w": "to build",
+  "en": "construir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "They're building a new hospital.",
+  "exEn": "Están construyendo un hospital nuevo."
+ },
+ {
+  "id": "destruir.verb",
+  "w": "to destroy",
+  "en": "destruir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The fire destroyed several houses.",
+  "exEn": "El fuego destruyó varias casas."
+ },
+ {
+  "id": "incluir.verb",
+  "w": "to include",
+  "en": "incluir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Does the price include breakfast?",
+  "exEn": "¿El precio incluye el desayuno?"
+ },
+ {
+  "id": "contribuir.verb",
+  "w": "to contribute",
+  "en": "contribuir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "We all chipped in some money.",
+  "exEn": "Todos contribuimos con algo de dinero."
+ },
+ {
+  "id": "distribuir.verb",
+  "w": "to distribute",
+  "en": "distribuir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "They distribute food to families in need.",
+  "exEn": "Distribuyen comida a las familias necesitadas."
+ },
+ {
+  "id": "sustituir.verb",
+  "w": "to replace",
+  "en": "sustituir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Today I'm filling in for a sick coworker.",
+  "exEn": "Hoy sustituyo a una compañera enferma."
+ },
+ {
+  "id": "leer.verb",
+  "w": "to read",
+  "en": "leer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I read the newspaper every morning.",
+  "exEn": "Leo el periódico cada mañana."
+ },
+ {
+  "id": "creer.verb",
+  "w": "to believe",
+  "en": "creer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I believe you.",
+  "exEn": "Te creo."
+ },
+ {
+  "id": "poseer.verb",
+  "w": "to own",
+  "en": "poseer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The family owns several estates.",
+  "exEn": "La familia posee varias fincas."
+ },
+ {
+  "id": "hablar.verb",
+  "w": "to speak",
+  "en": "hablar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I speak German, English, and a little Spanish.",
+  "exEn": "Hablo alemán, inglés y un poco de español."
+ },
+ {
+  "id": "trabajar.verb",
+  "w": "to work",
+  "en": "trabajar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I work in an office downtown.",
+  "exEn": "Trabajo en una oficina en el centro."
+ },
+ {
+  "id": "estudiar.verb",
+  "w": "to study",
+  "en": "estudiar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I study medicine at the university.",
+  "exEn": "Estudio Medicina en la universidad."
+ },
+ {
+  "id": "escuchar.verb",
+  "w": "to listen",
+  "en": "escuchar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I listen to music on the train.",
+  "exEn": "Escucho música en el tren.",
+  "note": "Se dice «listen to» + algo/alguien."
+ },
+ {
+  "id": "mirar.verb",
+  "w": "to look",
+  "en": "mirar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Look how beautiful the sea is!",
+  "exEn": "¡Mira qué bonito es el mar!",
+  "note": "Se dice «look at» + algo/alguien."
+ },
+ {
+  "id": "comprar.verb",
+  "w": "to buy",
+  "en": "comprar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I bought fruit at the market.",
+  "exEn": "He comprado fruta en el mercado."
+ },
+ {
+  "id": "llamar.verb",
+  "w": "to call",
+  "en": "llamar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'll call you this afternoon.",
+  "exEn": "Te llamo esta tarde."
+ },
+ {
+  "id": "tomar.verb",
+  "w": "to have (food, drink)",
+  "en": "tomar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I usually have coffee at breakfast.",
+  "exEn": "Normalmente tomo café en el desayuno."
+ },
+ {
+  "id": "llevar.verb",
+  "w": "to wear",
+  "en": "llevar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Today I'm wearing a blue jacket.",
+  "exEn": "Hoy llevo una chaqueta azul."
+ },
+ {
+  "id": "necesitar.verb",
+  "w": "to need",
+  "en": "necesitar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I need help with my homework.",
+  "exEn": "Necesito ayuda con los deberes."
+ },
+ {
+  "id": "esperar.verb",
+  "w": "to wait",
+  "en": "esperar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'll wait for you at the movie theater entrance.",
+  "exEn": "Te espero en la puerta del cine.",
+  "note": "Se dice «wait for» + algo/alguien."
+ },
+ {
+  "id": "viajar.verb",
+  "w": "to travel",
+  "en": "viajar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Last summer we traveled around Andalusia.",
+  "exEn": "El verano pasado viajamos por Andalucía."
+ },
+ {
+  "id": "cocinar.verb",
+  "w": "to cook",
+  "en": "cocinar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My partner cooks really well.",
+  "exEn": "Mi pareja cocina muy bien."
+ },
+ {
+  "id": "bailar.verb",
+  "w": "to dance",
+  "en": "bailar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Shall we dance?",
+  "exEn": "¿Bailamos?"
+ },
+ {
+  "id": "cantar.verb",
+  "w": "to sing",
+  "en": "cantar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My mother sings in a choir.",
+  "exEn": "Mi madre canta en un coro."
+ },
+ {
+  "id": "ayudar.verb",
+  "w": "to help",
+  "en": "ayudar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Can I help you with the bags?",
+  "exEn": "¿Te ayudo con las bolsas?"
+ },
+ {
+  "id": "ganar.verb",
+  "w": "to win",
+  "en": "ganar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Our team won the game.",
+  "exEn": "Nuestro equipo ganó el partido."
+ },
+ {
+  "id": "usar.verb",
+  "w": "to use",
+  "en": "usar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Do you use the computer a lot?",
+  "exEn": "¿Usas mucho el ordenador?"
+ },
+ {
+  "id": "preguntar.verb",
+  "w": "to ask",
+  "en": "preguntar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'm going to ask the waiter.",
+  "exEn": "Voy a preguntar al camarero."
+ },
+ {
+  "id": "contestar.verb",
+  "w": "to answer",
+  "en": "contestar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "He still hasn't answered my message.",
+  "exEn": "Todavía no ha contestado a mi mensaje."
+ },
+ {
+  "id": "terminar.verb",
+  "w": "to end",
+  "en": "terminar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "The movie ends at eleven.",
+  "exEn": "La película termina a las once."
+ },
+ {
+  "id": "entrar.verb",
+  "w": "to go in",
+  "en": "entrar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "We go into the museum at ten.",
+  "exEn": "Entramos en el museo a las diez."
+ },
+ {
+  "id": "dejar.verb",
+  "w": "to lend",
+  "en": "dejar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you lend me your pen?",
+  "exEn": "¿Me prestas tu bolígrafo?"
+ },
+ {
+  "id": "pasar.verb",
+  "w": "to spend (time)",
+  "en": "pasar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "We spend our vacation on the coast.",
+  "exEn": "Pasamos las vacaciones en la costa."
+ },
+ {
+  "id": "quedar.verb",
+  "w": "to meet up",
+  "en": "quedar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Shall we meet at eight in the square?",
+  "exEn": "¿Quedamos a las ocho en la plaza?"
+ },
+ {
+  "id": "gustar.verb",
+  "w": "to like",
+  "en": "gustar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I really like dogs.",
+  "exEn": "Me gustan mucho los perros."
+ },
+ {
+  "id": "desayunar.verb",
+  "w": "to have breakfast",
+  "en": "desayunar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I have coffee and toast for breakfast.",
+  "exEn": "Desayuno café con tostadas."
+ },
+ {
+  "id": "cenar.verb",
+  "w": "to have dinner",
+  "en": "cenar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "In Spain we eat dinner quite late.",
+  "exEn": "En España cenamos bastante tarde."
+ },
+ {
+  "id": "nadar.verb",
+  "w": "to swim",
+  "en": "nadar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I swim in the pool twice a week.",
+  "exEn": "Nado en la piscina dos veces por semana."
+ },
+ {
+  "id": "limpiar.verb",
+  "w": "to clean",
+  "en": "limpiar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "On Saturdays we clean the house.",
+  "exEn": "Los sábados limpiamos la casa."
+ },
+ {
+  "id": "lavar.verb",
+  "w": "to wash",
+  "en": "lavar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Have you washed the dishes?",
+  "exEn": "¿Has lavado los platos?"
+ },
+ {
+  "id": "visitar.verb",
+  "w": "to visit",
+  "en": "visitar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "We visit my grandparents every Sunday.",
+  "exEn": "Visitamos a mis abuelos cada domingo."
+ },
+ {
+  "id": "olvidar.verb",
+  "w": "to forget",
+  "en": "olvidar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I've forgotten my password.",
+  "exEn": "He olvidado mi contraseña."
+ },
+ {
+  "id": "cambiar.verb",
+  "w": "to change",
+  "en": "cambiar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I want to exchange money.",
+  "exEn": "Quiero cambiar dinero."
+ },
+ {
+  "id": "ensenar.verb",
+  "w": "to teach",
+  "en": "enseñar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My aunt taught me to swim.",
+  "exEn": "Mi tía me enseñó a nadar."
+ },
+ {
+  "id": "alquilar.verb",
+  "w": "to rent",
+  "en": "alquilar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We've rented a car for the trip.",
+  "exEn": "Hemos alquilado un coche para el viaje."
+ },
+ {
+  "id": "preparar.verb",
+  "w": "to make",
+  "en": "preparar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'm making dinner.",
+  "exEn": "Estoy preparando la cena."
+ },
+ {
+  "id": "invitar.verb",
+  "w": "to invite",
+  "en": "invitar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Let me buy you a coffee.",
+  "exEn": "Te invito a un café."
+ },
+ {
+  "id": "celebrar.verb",
+  "w": "to celebrate",
+  "en": "celebrar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We celebrated her birthday at a restaurant.",
+  "exEn": "Celebramos su cumpleaños en un restaurante."
+ },
+ {
+  "id": "descansar.verb",
+  "w": "to rest",
+  "en": "descansar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "This weekend I'm going to rest.",
+  "exEn": "Este fin de semana voy a descansar."
+ },
+ {
+  "id": "intentar.verb",
+  "w": "to try (attempt)",
+  "en": "intentar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I try to speak Spanish every day.",
+  "exEn": "Intento hablar español cada día."
+ },
+ {
+  "id": "aceptar.verb",
+  "w": "to accept",
+  "en": "aceptar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Do you take credit cards?",
+  "exEn": "¿Aceptan tarjetas de crédito?"
+ },
+ {
+  "id": "amar.verb",
+  "w": "to love",
+  "en": "amar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I love my family above all else.",
+  "exEn": "Amo a mi familia por encima de todo."
+ },
+ {
+  "id": "odiar.verb",
+  "w": "to hate",
+  "en": "odiar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I hate getting up early.",
+  "exEn": "Odio levantarme temprano."
+ },
+ {
+  "id": "gastar.verb",
+  "w": "to spend (money)",
+  "en": "gastar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I spent too much money at the sales.",
+  "exEn": "Gasté demasiado dinero en las rebajas."
+ },
+ {
+  "id": "ahorrar.verb",
+  "w": "to save",
+  "en": "ahorrar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I'm saving for a new car.",
+  "exEn": "Estoy ahorrando para un coche nuevo."
+ },
+ {
+  "id": "dibujar.verb",
+  "w": "to draw",
+  "en": "dibujar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My son draws animals really well.",
+  "exEn": "Mi hijo dibuja animales muy bien."
+ },
+ {
+  "id": "fumar.verb",
+  "w": "to smoke",
+  "en": "fumar",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "You can't smoke here.",
+  "exEn": "Aquí no se puede fumar."
+ },
+ {
+  "id": "bajar.verb",
+  "w": "to get off",
+  "en": "bajar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We're getting off at the next stop.",
+  "exEn": "Bajamos en la próxima parada."
+ },
+ {
+  "id": "tirar.verb",
+  "w": "to throw",
+  "en": "tirar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Don't throw the bottle on the ground.",
+  "exEn": "No tires la botella al suelo."
+ },
+ {
+  "id": "montar.verb",
+  "w": "to ride",
+  "en": "montar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My kids ride their bikes in the park.",
+  "exEn": "Mis hijos montan en bici por el parque."
+ },
+ {
+  "id": "pintar.verb",
+  "w": "to paint",
+  "en": "pintar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "This weekend we're painting the living room.",
+  "exEn": "Este fin de semana pintamos el salón."
+ },
+ {
+  "id": "arreglar.verb",
+  "w": "to fix",
+  "en": "arreglar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The technician has already fixed the washing machine.",
+  "exEn": "El técnico ya ha arreglado la lavadora."
+ },
+ {
+  "id": "funcionar.verb",
+  "w": "to work (function)",
+  "en": "funcionar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The elevator isn't working.",
+  "exEn": "El ascensor no funciona."
+ },
+ {
+  "id": "importar.verb",
+  "w": "to mind",
+  "en": "importar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I don't mind waiting.",
+  "exEn": "No me importa esperar."
+ },
+ {
+  "id": "ocupar.verb",
+  "w": "to take up",
+  "en": "ocupar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The couch takes up almost the whole living room.",
+  "exEn": "El sofá ocupa casi todo el salón."
+ },
+ {
+  "id": "presentar.verb",
+  "w": "to introduce",
+  "en": "presentar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Let me introduce you to my colleague Luis.",
+  "exEn": "Te presento a mi compañero Luis.",
+  "note": "«To introduce» = presentar a una persona; «to present» = presentar un tema."
+ },
+ {
+  "id": "tratar.verb",
+  "w": "to try",
+  "en": "tratar",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Try to be on time, please.",
+  "exEn": "Trata de llegar puntual, por favor."
+ },
+ {
+  "id": "besar.verb",
+  "w": "to kiss",
+  "en": "besar",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "She kissed me on the cheek.",
+  "exEn": "Me besó en la mejilla."
+ },
+ {
+  "id": "comer.verb",
+  "w": "to eat",
+  "en": "comer",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "We eat lunch at home at two.",
+  "exEn": "Comemos en casa a las dos."
+ },
+ {
+  "id": "beber.verb",
+  "w": "to drink",
+  "en": "beber",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I drink a lot of water in the summer.",
+  "exEn": "Bebo mucha agua en verano."
+ },
+ {
+  "id": "aprender.verb",
+  "w": "to learn",
+  "en": "aprender",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I've been learning Spanish for a year.",
+  "exEn": "Aprendo español desde hace un año."
+ },
+ {
+  "id": "vender.verb",
+  "w": "to sell",
+  "en": "vender",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "My neighbors are selling their apartment.",
+  "exEn": "Mis vecinos venden su piso."
+ },
+ {
+  "id": "correr.verb",
+  "w": "to run",
+  "en": "correr",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I run in the park three times a week.",
+  "exEn": "Corro por el parque tres veces por semana."
+ },
+ {
+  "id": "deber.verb",
+  "w": "should",
+  "en": "deber",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "You should rest more.",
+  "exEn": "Debes descansar más."
+ },
+ {
+  "id": "romper.verb",
+  "w": "to break",
+  "en": "romper",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The boy has broken a glass.",
+  "exEn": "El niño ha roto un vaso."
+ },
+ {
+  "id": "meter.verb",
+  "w": "to put in",
+  "en": "meter",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Put the milk in the fridge.",
+  "exEn": "Mete la leche en la nevera."
+ },
+ {
+  "id": "temer.verb",
+  "w": "to fear",
+  "en": "temer",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I'm afraid we won't make it in time.",
+  "exEn": "Temo que no lleguemos a tiempo."
+ },
+ {
+  "id": "prometer.verb",
+  "w": "to promise",
+  "en": "prometer",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I promise I'll be back soon.",
+  "exEn": "Te prometo que vuelvo pronto."
+ },
+ {
+  "id": "sorprender.verb",
+  "w": "to surprise",
+  "en": "sorprender",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "The news really surprised me.",
+  "exEn": "Me sorprendió mucho la noticia."
+ },
+ {
+  "id": "suceder.verb",
+  "w": "to happen",
+  "en": "suceder",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "What happened at the meeting yesterday?",
+  "exEn": "¿Qué sucedió ayer en la reunión?"
+ },
+ {
+  "id": "ceder.verb",
+  "w": "to give up",
+  "en": "ceder",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I always give up my seat to older people.",
+  "exEn": "Siempre cedo el asiento a las personas mayores."
+ },
+ {
+  "id": "vivir.verb",
+  "w": "to live",
+  "en": "vivir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I live in a small apartment in Valencia.",
+  "exEn": "Vivo en un piso pequeño en Valencia."
+ },
+ {
+  "id": "escribir.verb",
+  "w": "to write",
+  "en": "escribir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I'm writing an email to my teacher.",
+  "exEn": "Escribo un correo a mi profesor."
+ },
+ {
+  "id": "describir.verb",
+  "w": "to describe",
+  "en": "describir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Describe your house in five sentences.",
+  "exEn": "Describe tu casa en cinco frases."
+ },
+ {
+  "id": "abrir.verb",
+  "w": "to open",
+  "en": "abrir",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "What time does the bank open?",
+  "exEn": "¿A qué hora abre el banco?"
+ },
+ {
+  "id": "cubrir.verb",
+  "w": "to cover",
+  "en": "cubrir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Snow covers the mountains.",
+  "exEn": "La nieve cubre las montañas."
+ },
+ {
+  "id": "descubrir.verb",
+  "w": "to discover",
+  "en": "descubrir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "We've discovered a really good bar.",
+  "exEn": "Hemos descubierto un bar muy bueno."
+ },
+ {
+  "id": "imprimir.verb",
+  "w": "to print",
+  "en": "imprimir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Can you print the tickets?",
+  "exEn": "¿Puedes imprimir las entradas?"
+ },
+ {
+  "id": "recibir.verb",
+  "w": "to receive",
+  "en": "recibir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I got your letter yesterday.",
+  "exEn": "Ayer recibí tu carta."
+ },
+ {
+  "id": "decidir.verb",
+  "w": "to decide",
+  "en": "decidir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We've decided to move to Barcelona.",
+  "exEn": "Hemos decidido mudarnos a Barcelona."
+ },
+ {
+  "id": "subir.verb",
+  "w": "to upload",
+  "en": "subir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I upload the photos to Instagram.",
+  "exEn": "Subo las fotos a Instagram."
+ },
+ {
+  "id": "compartir.verb",
+  "w": "to share",
+  "en": "compartir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I share an apartment with two students.",
+  "exEn": "Comparto piso con dos estudiantes."
+ },
+ {
+  "id": "permitir.verb",
+  "w": "to allow",
+  "en": "permitir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "My parents don't let me go out alone.",
+  "exEn": "Mis padres no me permiten salir solo."
+ },
+ {
+  "id": "existir.verb",
+  "w": "to exist",
+  "en": "existir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "That restaurant doesn't exist anymore.",
+  "exEn": "Ese restaurante ya no existe."
+ },
+ {
+  "id": "cumplir.verb",
+  "w": "to turn",
+  "en": "cumplir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Tomorrow I turn thirty.",
+  "exEn": "Mañana cumplo treinta años."
+ },
+ {
+  "id": "discutir.verb",
+  "w": "to argue",
+  "en": "discutir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "My brothers argue about everything.",
+  "exEn": "Mis hermanos discuten por todo."
+ },
+ {
+  "id": "sufrir.verb",
+  "w": "to suffer",
+  "en": "sufrir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "My grandmother suffers from back pain.",
+  "exEn": "Mi abuela sufre de dolor de espalda."
+ },
+ {
+  "id": "unir.verb",
+  "w": "to connect",
+  "en": "unir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "A bridge connects the two banks.",
+  "exEn": "Un puente une las dos orillas."
+ },
+ {
+  "id": "asistir.verb",
+  "w": "to attend",
+  "en": "asistir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I attended a very interesting lecture.",
+  "exEn": "Asistí a una conferencia muy interesante.",
+  "note": "Falso amigo: «to attend» es asistir a un lugar; «to assist» es ayudar."
+ },
+ {
+  "id": "anadir.verb",
+  "w": "to add",
+  "en": "añadir",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Add a little sugar.",
+  "exEn": "Añade un poco de azúcar."
+ },
+ {
+  "id": "partir.verb",
+  "w": "to cut",
+  "en": "partir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Cut the bread into four pieces.",
+  "exEn": "Parte el pan en cuatro trozos."
+ },
+ {
+  "id": "insistir.verb",
+  "w": "to insist",
+  "en": "insistir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "He insisted on paying the check.",
+  "exEn": "Insistió en pagar la cuenta."
+ },
+ {
+  "id": "resistir.verb",
+  "w": "to stand",
+  "en": "resistir",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I can't stand the heat in August.",
+  "exEn": "No resisto el calor de agosto."
+ },
+ {
+  "id": "llamarse.verb",
+  "w": "to be called",
+  "en": "llamarse",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "What's your teacher's name?",
+  "exEn": "¿Cómo se llama tu profesora?"
+ },
+ {
+  "id": "levantarse.verb",
+  "w": "to get up",
+  "en": "levantarse",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I get up at seven.",
+  "exEn": "Me levanto a las siete."
+ },
+ {
+  "id": "ducharse.verb",
+  "w": "to shower",
+  "en": "ducharse",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I shower in the morning.",
+  "exEn": "Me ducho por la mañana."
+ },
+ {
+  "id": "peinarse.verb",
+  "w": "to comb one's hair",
+  "en": "peinarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My daughter combs her hair by herself.",
+  "exEn": "Mi hija se peina sola."
+ },
+ {
+  "id": "quedarse.verb",
+  "w": "to stay",
+  "en": "quedarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Today I'm staying home.",
+  "exEn": "Hoy me quedo en casa."
+ },
+ {
+  "id": "sentarse.verb",
+  "w": "to sit down",
+  "en": "sentarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Sit here, next to me.",
+  "exEn": "Siéntate aquí, a mi lado."
+ },
+ {
+  "id": "acostarse.verb",
+  "w": "to go to bed",
+  "en": "acostarse",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "I usually go to bed at eleven.",
+  "exEn": "Normalmente me acuesto a las once."
+ },
+ {
+  "id": "despertarse.verb",
+  "w": "to wake up",
+  "en": "despertarse",
+  "pos": "verb",
+  "lvl": "A1",
+  "topic": "Verben",
+  "ex": "Today I woke up very early.",
+  "exEn": "Hoy me he despertado muy temprano."
+ },
+ {
+  "id": "vestirse.verb",
+  "w": "to get dressed",
+  "en": "vestirse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "I get dressed quickly and head out.",
+  "exEn": "Me visto rápido y salgo."
+ },
+ {
+  "id": "divertirse.verb",
+  "w": "to have fun",
+  "en": "divertirse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Have fun at the party!",
+  "exEn": "¡Que te diviertas en la fiesta!"
+ },
+ {
+  "id": "irse.verb",
+  "w": "to go away",
+  "en": "irse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Please go away, I'm working.",
+  "exEn": "Por favor, vete, estoy trabajando."
+ },
+ {
+  "id": "ponerse.verb",
+  "w": "to put on",
+  "en": "ponerse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "He got very nervous during the exam.",
+  "exEn": "Se puso muy nervioso en el examen."
+ },
+ {
+  "id": "dormirse.verb",
+  "w": "to fall asleep",
+  "en": "dormirse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "Last night I fell asleep on the couch.",
+  "exEn": "Anoche me dormí en el sofá."
+ },
+ {
+  "id": "casarse.verb",
+  "w": "to marry",
+  "en": "casarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My brother got married last year.",
+  "exEn": "Mi hermano se casó el año pasado."
+ },
+ {
+  "id": "preocuparse.verb",
+  "w": "to worry",
+  "en": "preocuparse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My mother worries about me a lot.",
+  "exEn": "Mi madre se preocupa mucho por mí."
+ },
+ {
+  "id": "equivocarse.verb",
+  "w": "to be wrong",
+  "en": "equivocarse",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "Sorry, I've got the wrong number.",
+  "exEn": "Perdón, me he equivocado de número."
+ },
+ {
+  "id": "enamorarse.verb",
+  "w": "to fall in love",
+  "en": "enamorarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "He fell in love with a girl from Cádiz.",
+  "exEn": "Se enamoró de una chica de Cádiz."
+ },
+ {
+  "id": "aburrirse.verb",
+  "w": "to get bored",
+  "en": "aburrirse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "The kids get bored at home.",
+  "exEn": "Los niños se aburren en casa."
+ },
+ {
+  "id": "quejarse.verb",
+  "w": "to complain",
+  "en": "quejarse",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "My neighbor always complains about the noise.",
+  "exEn": "Mi vecino siempre se queja del ruido."
+ },
+ {
+  "id": "despedirse.verb",
+  "w": "to say goodbye",
+  "en": "despedirse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "We said goodbye at the airport.",
+  "exEn": "Nos despedimos en el aeropuerto."
+ },
+ {
+  "id": "darse.verb",
+  "w": "to give oneself",
+  "en": "darse",
+  "pos": "verb",
+  "lvl": "B1",
+  "topic": "Verben",
+  "ex": "I didn't notice the mistake.",
+  "exEn": "No me di cuenta del error."
+ },
+ {
+  "id": "afeitarse.verb",
+  "w": "to shave",
+  "en": "afeitarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "My father shaves every morning.",
+  "exEn": "Mi padre se afeita cada mañana."
+ },
+ {
+  "id": "maquillarse.verb",
+  "w": "to put on makeup",
+  "en": "maquillarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "She puts on her makeup in the car.",
+  "exEn": "Ella se maquilla en el coche."
+ },
+ {
+  "id": "relajarse.verb",
+  "w": "to relax",
+  "en": "relajarse",
+  "pos": "verb",
+  "lvl": "A2",
+  "topic": "Verben",
+  "ex": "On vacation I relax at the beach.",
+  "exEn": "En vacaciones me relajo en la playa."
+ }
+]

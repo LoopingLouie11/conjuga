@@ -61,6 +61,10 @@
     segmented($('#goalSeg'), [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], s.dailyGoal, (v) => (s.dailyGoal = v), renderSettings);
     segmented($('#newSeg'), [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], s.newPerDay, (v) => (s.newPerDay = v), renderSettings);
     segmented($('#accentSeg'), [['lenient', t('settings.lenient')], ['strict', t('settings.strict')]], s.accents, (v) => (s.accents = v), renderSettings);
+    // Kurs ohne Akzente (Englisch): Abschnitt „Accents“ ausblenden
+    const noAcc = !(Conj.ACCENT_KEYS && Conj.ACCENT_KEYS.length);
+    const as = $('#accentSeg');
+    [as.previousElementSibling, as, as.nextElementSibling].forEach((el) => el && el.classList.toggle('hidden', noAcc));
     save();
   }
   document.querySelector('.quick').addEventListener('click', (e) => {

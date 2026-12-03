@@ -20,7 +20,7 @@ Home-Bildschirm-App einen eigenen Speicher hat.
 API:
   GET  /api/me     → {"user": "…", "code": "…"}
   POST /api/logout → Cookie löschen
-  GET  /api/data[?course=pt|fr|it] → Sync-Dokument des Benutzers je Kurs ({} wenn leer), Header ETag
+  GET  /api/data[?course=pt|fr|it|en] → Sync-Dokument des Benutzers je Kurs ({} wenn leer), Header ETag
   PUT  /api/data  → Dokument speichern; mit If-Match gegen gleichzeitige Änderungen geschützt (412)
   POST /api/duels {opponent, course, questions} → {id}    Duell herausfordern (≤ 10 Fragen, gleiche für beide)
   GET  /api/duels → eigene Duelle (neueste zuerst, max. 30) mit Fragen, Ergebnissen und Status
@@ -46,7 +46,7 @@ APP_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_DATA = os.environ.get('CONJUGA_DATA') or os.path.join(APP_ROOT, 'storage')
 MAX_BODY = 8 * 1024 * 1024
 NAME_RE = re.compile(r'^[a-z0-9_-]{1,32}$')
-COURSES = ('es', 'pt', 'fr', 'it')  # es = ursprüngliche Datei <name>.json
+COURSES = ('es', 'pt', 'fr', 'it', 'en')  # es = ursprüngliche Datei <name>.json
 COOKIE = 'conjuga'
 COOKIE_MAX_AGE = 10 * 365 * 24 * 3600
 CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'  # ohne 0/O, 1/I – gut abtippbar

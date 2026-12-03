@@ -11,7 +11,7 @@
   const U = window.Learn.util;
   const { L } = U;
 
-  const TXT = {
+  const TXT = I18N.dict({
     en: {
       loading: 'Loading texts …', error: 'Could not load the texts.', retry: 'Try again', empty: 'There are no texts for this course yet.',
       progress: '{done} of {total} texts read', words: '{n} words',
@@ -22,7 +22,17 @@
       noGloss: 'No translation available.', fromVocab: 'from your vocabulary', add: '+ Add to my words', added: '✓ Added', listenWord: 'Listen',
       close: 'Close',
     },
-  };
+    es: {
+      loading: 'Cargando textos …', error: 'No se pudieron cargar los textos.', retry: 'Reintentar', empty: 'Todavía no hay textos para este curso.',
+      progress: '{done} de {total} textos leídos', words: '{n} palabras',
+      hint: 'Toca cualquier palabra para consultarla.', listen: 'Leer en voz alta', stop: 'Parar',
+      questions: 'Responde a las preguntas', question: 'Pregunta {i} de {n}', next: 'Siguiente', finish: 'Ver resultado',
+      right: '¡Correcto!', wrong: 'Casi.', result: '{ok} de {n} correctas', great: '¡Bien hecho!', again: 'Sigue practicando – lee el texto una vez más.',
+      readAgain: 'Leer el texto otra vez', toList: 'Volver a la lista', nextText: 'Siguiente texto',
+      noGloss: 'No hay traducción disponible.', fromVocab: 'de tu vocabulario', add: '+ Añadir a mis palabras', added: '✓ Añadida', listenWord: 'Escuchar',
+      close: 'Cerrar',
+    },
+  });
   const t = U.mk(TXT);
 
   let data = null, failed = false;

@@ -143,7 +143,7 @@
   function cats() {
     const list = (window.VOCAB_CATS || []).slice();
     for (const p of packIndex || []) if (packOn(p.id)) list.push({ id: 'pack:' + p.id, topic: 'pack:' + p.id, en: p.en, icon: p.icon });
-    if (Object.keys(allCustom()).length) list.push({ id: CUSTOM_CAT, topic: CUSTOM_TOPIC, en: 'My words', icon: '✍️' });
+    if (Object.keys(allCustom()).length) list.push({ id: CUSTOM_CAT, topic: CUSTOM_TOPIC, en: I18N.topic('Eigene Wörter'), icon: '✍️' });
     return list;
   }
   const catById = (id) => cats().find((c) => c.id === id);
@@ -741,8 +741,8 @@
       ${field('cEs', esc(t('vocab.f.es')), w?.es, t('vocab.f.esPh'))}
       ${field('cDe', esc(t('vocab.f.native')), w?.de, t('vocab.f.nativePh'))}
       <label class="vfield"><span>${esc(t('vocab.f.pos'))}</span><select class="search" id="cPos">${opts}</select></label>
-      <label class="vfield"><span>${esc(t('vocab.f.gender'))}</span><select class="search" id="cG">
-        <option value="">–</option><option value="m" ${w?.g === 'm' ? 'selected' : ''}>${esc(t('gender.m'))}</option><option value="f" ${w?.g === 'f' ? 'selected' : ''}>${esc(t('gender.f'))}</option><option value="mf" ${w?.g === 'mf' ? 'selected' : ''}>${esc(t('gender.both'))}</option></select></label>
+      ${window.COURSE.id === 'en' ? '' : `<label class="vfield"><span>${esc(t('vocab.f.gender'))}</span><select class="search" id="cG">
+        <option value="">–</option><option value="m" ${w?.g === 'm' ? 'selected' : ''}>${esc(t('gender.m'))}</option><option value="f" ${w?.g === 'f' ? 'selected' : ''}>${esc(t('gender.f'))}</option><option value="mf" ${w?.g === 'mf' ? 'selected' : ''}>${esc(t('gender.both'))}</option></select></label>`}
       ${field('cEx', esc(t('vocab.f.ex')), w?.ex, t('vocab.f.exPh'))}
       ${field('cExDe', esc(t('vocab.f.exTr')), w?.exDe, '')}
       ${field('cNote', esc(t('vocab.f.note')), w?.note, '')}
@@ -751,7 +751,7 @@
       onSheetClose = () => render();
       if (!w) sh.querySelector('#cPos').value = 'noun';
       sh.querySelector('#cSave').onclick = () => {
-        const v = (id) => sh.querySelector('#' + id).value.trim();
+        const v = (id) => { const e = sh.querySelector('#' + id); return e ? e.value.trim() : ''; };
         if (!v('cEs') || !v('cDe')) { sh.querySelector('#cErr').textContent = t('vocab.fillBoth'); return; }
         const norm = (s) => A.strip(s.toLowerCase()).replace(/^(el\/la|los\/las|el|la|los|las)\s+/, '').trim();
         const dup = words().find((x) => x.id !== 'c:' + cid && norm(x.es) === norm(v('cEs')));
