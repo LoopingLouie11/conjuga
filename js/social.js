@@ -86,6 +86,7 @@
     if (!el) return;
     try {
       const list = await loadFriends();
+      if (window.GroupGoal) window.GroupGoal.update(list);
       const active = (list || []).filter((f) => !f.me).map((f) => ({ f, n: figures(f.courses).today })).filter((x) => x.n > 0)
         .sort((a, b) => b.n - a.n).slice(0, 3);
       if (!active.length) { el.classList.add('hidden'); return; }
@@ -179,7 +180,7 @@
       return `<div class="card empty-card"><div class="empty-ic">👥</div><p>${esc(tt('friendsSignedOut'))}</p>
         <button class="btn primary" data-open-seg="settings" data-target="#accountTitle">${esc(tt('signIn'))}</button></div>`;
     }
-    return `<div class="section-title first">${esc(tt('friends'))} · ${esc(tt('ranking'))}</div><div class="card friends-card" id="friendsCard"><p class="loading"><i class="spin"></i>${esc(tt('loading'))}</p></div>
+    return `${window.GroupGoal ? window.GroupGoal.sectionHtml() : ''}<div class="section-title${window.GroupGoal ? '' : ' first'}">${esc(tt('friends'))} · ${esc(tt('ranking'))}</div><div class="card friends-card" id="friendsCard"><p class="loading"><i class="spin"></i>${esc(tt('loading'))}</p></div>
       ${window.Duels ? window.Duels.statsHtml() : ''}
       <div class="section-title">${esc(tt('lastWeek'))}</div><div class="card weekly-info" id="friendsWeekly"></div>
       <div id="adminWrap"></div>`;
@@ -217,7 +218,14 @@
     return ids.length ? ` · 🏅${ids.length} ${window.Badges.topEmojis(ids, 3)}` : '';
   }
 
+  // Bestwert im Zeitrennen (js/race.js) im aktuellen Kurs; der eigene Wert kommt frisch vom Gerät
+  function raceLine(f) {
+    const mine = f.me && A.allStats().race ? A.allStats().race.best : 0;
+    const b = Math.max(mine || 0, ((f.courses || {})[COURSE.id] || {}).raceBest || 0);
+    return b ? ` · <span class="race-badge" title="Race best (${esc(COURSE.name)})">⏱ ${b}</span>` : '';
+  }
   function renderFriends() {
+    if (window.GroupGoal && friends) window.GroupGoal.update(friends);
     const el = $('#friendsCard');
     if (!el || !friends) return;
     // alle Nutzer, auch ohne Aktivität; sortiert nach Woche, Serie, Name
@@ -226,7 +234,7 @@
     if (rows.length <= 1) { el.innerHTML = `<div class="empty-inline"><div class="empty-ic">👥</div><p>${esc(tt('noFriends2'))}</p></div>`; return; }
     el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th>${window.Duels ? '<th></th>' : ''}</tr>` +
       rows.map((r, i) => `<tr class="${r.f.me ? 'me' : ''}"><td class="rank">${i + 1}</td>
-        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}</small></span></td>
+        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}${raceLine(r.f)}</small></span></td>
         <td class="num">${r.week}</td><td class="num">${r.today}</td><td class="num">${r.streak}</td>${window.Duels ? `<td class="duel-cell">${r.f.me ? '' : `<button class="duel-btn" data-duel="${esc(r.f.user)}" title="${esc(window.Duels.label())}" aria-label="${esc(window.Duels.label())}">⚔️</button>`}</td>` : ''}</tr>`).join('') + '</table>';
     el.querySelectorAll('[data-duel]').forEach((b) => b.addEventListener('click', () => window.Duels.challenge(b.dataset.duel)));
   }
@@ -347,7 +355,7 @@
     friendsHtml, settingsHtml, renderHead,
     bindStats() { renderAppearance(); renderHead(); if (Sync.load()) refresh(); },
     refreshLine: renderFriendsLine,
-    loadFriends, avatarHtml, me: () => me,
+    loadFriends, avatarHtml, me: () => me, cached: () => friends,
   };
 
   // Beim Start und beim Zurückkehren die Zeile im Tab „Üben“ aktualisieren

@@ -31,6 +31,7 @@ Gemeinsame Hilfen und Funktionen hängen in `window.AppCore`; die öffentliche S
 | `js/verbs-view.js` | Verbliste, Verb-Detail, Grammatik-Ansichten |
 | `js/stats-view.js` | Profil-Tab: Übersicht, Fehleranalyse, Einstellungen |
 | `js/motiv.js` | Leiste „Today · Duel · Recap · Friends“ im Tab Üben |
+| `js/heatmap.js`, `js/groupgoal.js`, `js/wotd.js`, `js/race.js`, `js/mistakes.js` | Lernkalender, Gruppenziel, Wort des Tages, Übungsarten Race/Mistakes (über `Exercises.register`) |
 | `js/app.js` | Tabs/Navigation, `window.App`, Start |
 
 ## 1. `js/<kurs>/verbs.js` → `window.VERBS`

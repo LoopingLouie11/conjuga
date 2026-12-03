@@ -116,6 +116,7 @@
   const sess = { cloze: { ok: 0, bad: 0 }, listen: { ok: 0, bad: 0 } };
   let listenLevel = 'word'; // 'word' | 'sentence'
   const API = { _current: null };
+  const EXTRA = {};
 
   function tenseHint(t) {
     const seen = [];
@@ -315,9 +316,17 @@
   }
 
   Object.assign(API, {
-    modes() { return [['cloze', tx('cloze')], ['listen', tx('listen')]]; },
-    handles(mode) { return mode === 'cloze' || mode === 'listen'; },
+    // Weitere Übungsarten (js/race.js, js/mistakes.js) melden sich hier an: register(id, label, render(el))
+    register(id, label, fn) {
+      EXTRA[id] = { label, render: fn };
+      if (typeof A.renderPracticeSeg === 'function') A.renderPracticeSeg();
+      if (A.S().practiceMode === id && A.currentTab() === 'practice') A.nextQuestion(); // gespeicherter Modus beim Start
+    },
+    modes() { return [['cloze', tx('cloze')], ['listen', tx('listen')], ...Object.entries(EXTRA).map(([id, x]) => [id, x.label])]; },
+    handles(mode) { return mode === 'cloze' || mode === 'listen' || !!EXTRA[mode]; },
     render(el) {
+      const x = EXTRA[A.S().practiceMode];
+      if (x) { x.render(el); return; }
       if (!window.VOCAB) {
         el.innerHTML = `<div class="ex-empty">${esc(tx('loading'))}</div>`;
         API._current = null;

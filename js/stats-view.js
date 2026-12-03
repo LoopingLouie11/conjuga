@@ -35,6 +35,7 @@
       <div class="stat"><div class="v">${st.best || 0}</div><div class="l">${esc(t('stats.best'))}</div></div>
     </div>`;
     if (!total) ov += `<div class="card empty-card"><div class="empty-ic">📈</div><p>${esc(t('stats.empty'))}</p><button class="btn primary" id="goPractice">${esc(t('prof.startPractice'))}</button></div>`;
+    if (window.Heatmap) ov += window.Heatmap.html();
     ov += srsStatsHtml(st);
     ov += analysisHtml(st);
     if (window.Vocab) ov += window.Vocab.statsHtml();
@@ -96,6 +97,7 @@
     renderProfileGoals();
     $('#moreSettings').addEventListener('click', K.openSheet);
     K.renderSyncCard();
+    if (window.Heatmap) window.Heatmap.bind();
     if (window.Social) window.Social.bindStats();
     document.querySelectorAll('[data-drill]').forEach((b) => b.addEventListener('click', () => drill(b.dataset.drill)));
     document.querySelectorAll('[data-open-seg]').forEach((b) => b.addEventListener('click', () => openProfile(b.dataset.openSeg, b.dataset.target)));

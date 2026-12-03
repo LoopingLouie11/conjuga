@@ -82,20 +82,44 @@
     if (S().practiceMode === 'free' || !st) { el.textContent = ''; return; }
     el.textContent = t('practice.srsInfo', { due: st.due.length, n: st.newLeft });
   }
+  // Review · Free + Menü „More“ (Gaps, Listen, Race, Mistakes …) – so bleibt die Leiste auf 375 px lesbar
+  let modeMenuOpen = false;
   function renderPracticeSeg() {
     const seg = $('#practiceSeg');
     seg.innerHTML = '';
-    const modes = [['srs', t('practice.srs')], ['free', t('practice.free')]];
-    if (window.Exercises) modes.push(...window.Exercises.modes()); // Lückensätze, Hören (js/exercises.js)
-    const cur = modes.some(([v]) => v === S().practiceMode) ? S().practiceMode : 'srs';
-    modes.forEach(([v, l]) => {
+    const core = [['srs', t('practice.srs')], ['free', t('practice.free')]];
+    const more = window.Exercises ? window.Exercises.modes() : []; // Lückensätze, Hören, Race, Mistakes
+    const all = core.concat(more);
+    const cur = all.some(([v]) => v === S().practiceMode) ? S().practiceMode : 'srs';
+    const pick = (v) => { modeMenuOpen = false; S().practiceMode = v; save(); renderPracticeSeg(); nextQuestion(); };
+    core.forEach(([v, l]) => {
       const b = document.createElement('button');
       b.textContent = l;
       b.className = cur === v ? 'on' : '';
-      b.addEventListener('click', () => { S().practiceMode = v; save(); renderPracticeSeg(); nextQuestion(); });
+      b.addEventListener('click', () => pick(v));
       seg.appendChild(b);
     });
+    if (!more.length) return;
+    const extra = more.find(([v]) => v === cur);
+    const mb = document.createElement('button');
+    mb.id = 'modeMore';
+    mb.className = 'mode-more' + (extra ? ' on' : '');
+    mb.setAttribute('aria-haspopup', 'listbox');
+    mb.setAttribute('aria-expanded', modeMenuOpen);
+    mb.innerHTML = `${esc(extra ? extra[1] : 'More')} <span aria-hidden="true">▾</span>`;
+    mb.addEventListener('click', (e) => { e.stopPropagation(); modeMenuOpen = !modeMenuOpen; renderPracticeSeg(); });
+    seg.appendChild(mb);
+    if (modeMenuOpen) {
+      const m = document.createElement('div');
+      m.className = 'mode-menu';
+      m.setAttribute('role', 'listbox');
+      m.innerHTML = more.map(([v, l]) => `<button role="option" data-mode="${esc(v)}" aria-selected="${v === cur}" class="${v === cur ? 'on' : ''}">${esc(l)}</button>`).join('');
+      m.addEventListener('click', (e) => { const b = e.target.closest('[data-mode]'); if (b) pick(b.dataset.mode); });
+      seg.appendChild(m);
+    }
   }
+  document.addEventListener('click', (e) => { if (modeMenuOpen && !e.target.closest('#practiceSeg')) { modeMenuOpen = false; renderPracticeSeg(); } });
+
   function renderDone(st) {
     current = null;
     $('#quiz').classList.add('done');
@@ -224,6 +248,7 @@
     const now = Date.now();
     const known = allStats().items[key]; // Stand über alle Geräte, vor dieser Antwort
     const prev = known ? srsOf(known) : null;
+    const wasMistake = isMistake(known);
     const it = st.items[key] || (st.items[key] = { r: 0, w: 0, last: null, f: (known && known.f) || now });
     it[correct ? 'r' : 'w']++;
     if (accentSlip) it.a = (it.a || 0) + 1; // nur der Akzent war falsch (für die Fehleranalyse)
@@ -238,6 +263,7 @@
     else { iv = prev.iv; due = prev.due; }
     if (iv === 2 && !prev) due = startOfDay(now + 2 * DAY) + 4 * 3600e3;
     it.iv = iv; it.due = due;
+    trackMistake(key, correct, it.w, wasMistake);
     st.days = st.days || {};
     st.days[dayKey(now)] = (st.days[dayKey(now)] || 0) + 1;
     const bt = st.byTense[tense] || (st.byTense[tense] = { r: 0, w: 0 });
@@ -248,6 +274,24 @@
     save();
     renderScore();
     return { iv, changed: !prev || !correct || prev.iv === 0 || prev.due <= now + MIN };
+  }
+
+  // „Meine Fehler“: Eintrag gilt als Fehler, wenn zuletzt falsch oder öfter falsch als richtig; nach 2× richtig in Folge gilt er als erledigt
+  // (stats.mistakesCleared[key] = { s: Serie, w: Fehlerzahl bei Abschluss, t }), bis ein neuer Fehler dazukommt.
+  const isMistake = (it) => !!it && (it.last === false || (it.w || 0) > (it.r || 0));
+  const mistakeProgress = (key) => { const c = allStats().mistakesCleared; return (c && c[key] && c[key].s) || 0; };
+  function mistakeCleared(key, w) {
+    const c = allStats().mistakesCleared;
+    const m = c && c[key];
+    return !!m && m.s >= 2 && (w || 0) <= (m.w || 0);
+  }
+  function trackMistake(key, correct, w, wasMistake) {
+    const mc = state.stats.mistakesCleared || (state.stats.mistakesCleared = {});
+    const prev = allStats().mistakesCleared && allStats().mistakesCleared[key];
+    if (!correct) { if (prev || mc[key]) mc[key] = { s: 0, w: prev ? prev.w : 0, t: Date.now() }; return; }
+    if (!wasMistake && !(prev && prev.s)) return;
+    const s = ((prev && prev.s) || 0) + 1;
+    mc[key] = { s: Math.min(s, 2), w: s >= 2 ? w : (prev ? prev.w : 0), t: Date.now() };
   }
 
   function renderScore() {
@@ -446,6 +490,7 @@
   }
   Object.assign(K, {
     nextQuestion, renderPracticeSeg, renderScore, renderFocusBanner, addActivity, goalHtml, verbsForSet,
+    judge, record, allowedPersons, isMistake, mistakeCleared, mistakeProgress, trackMistake,
     resetQuestion, resetSession, refreshPractice, hasQuestion: () => !!current,
     dueCount: () => srsState(verbsForSet(S().verbSet)).due.length, // fällige Formen (Karte „Heute“)
   });

@@ -233,12 +233,8 @@
     }
   }
 
-  function rate(action) {
-    const card = deck[0];
-    if (!card) return;
-    const now = Date.now();
-    const prev = allItems()[card.id];
-    const own = vs().items[card.id];
+  // Neuer Lernstand eines Wortes nach einer Bewertung (again | know | master | delete)
+  function applyAction(prev, action, now) {
     const first = !prev;
     const it = prev ? { ...prev } : { r: 0, w: 0, f: now };
     delete it.nw;
@@ -262,6 +258,17 @@
         if (first) it.sk = 1;
         break;
     }
+    return it;
+  }
+
+  function rate(action) {
+    const card = deck[0];
+    if (!card) return;
+    const now = Date.now();
+    const prev = allItems()[card.id];
+    const own = vs().items[card.id];
+    const first = !prev;
+    const it = applyAction(prev, action, now);
     it.t = now;
     const deckBefore = deck.slice();
     vs().items[card.id] = it;
@@ -917,6 +924,38 @@
       return { known, due, items };
     },
     wordById: byId,
+    // „Meine Fehler“ (js/mistakes.js): Wörter im Status „learning“ oder mit mehr falschen als richtigen Antworten
+    mistakes() {
+      return Object.entries(allItems())
+        .filter(([, it]) => it && !it.del && (it.w || 0) > 0 && (it.iv === 0 || it.w > (it.r || 0)))
+        .map(([id, it]) => ({ id, w: it.w || 0, r: it.r || 0, t: it.t || 0 }));
+    },
+    // Einzelnes Wort bewerten (ohne Lernstapel): ok → „know“, sonst „again“; zählt als Aktivität
+    grade(id, ok) {
+      const now = Date.now();
+      const it = applyAction(allItems()[id], ok ? 'know' : 'again', now);
+      it.t = now;
+      vs().items[id] = it;
+      A.state.statsUpdated = now;
+      mergedItems = null; built = false;
+      A.addActivity(1);
+      A.save();
+      return it;
+    },
+    // Wort des Tages: schon im eigenen Lernstand? / in den Lernstapel aufnehmen (Pack-Wörter ggf. als eigenes Wort)
+    inDeck(w) {
+      const it = allItems()[w.id];
+      return !!(it && !it.del) || hasWord(w.es);
+    },
+    queue(w) {
+      if (w.pack && !packOn(w.pack) && !byId(w.id)) return addCustom({ es: w.es, de: tr(w), en: w.en, ex: w.ex });
+      const now = Date.now();
+      vs().items[w.id] = { r: 0, w: 0, f: now, iv: 0, due: now, t: now };
+      A.state.statsUpdated = now;
+      mergedItems = null; built = false;
+      A.save();
+      return true;
+    },
     showLearn() { mode = 'learn'; },
   };
   // Hinzugefügte Zusatzpakete beim Start laden

@@ -36,6 +36,13 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 - **Abzeichen** im Profil (Serie, Antworten, Wörter, Lektionen, Duelle …), sichtbar für Freunde.
 - **Wochenrückblick** und **„Heute“**-Karte (fällige Verbformen, Vokabeln, Auffrischungen) im Tab „Üben“.
 
+## Kalender, Gruppenziel, Race, Fehler, Wort des Tages
+- **Lernkalender** (Profil › Overview, `js/heatmap.js`): Heatmap der letzten 20 Wochen, 5 Stufen relativ zum Tagesziel, Tippen zeigt den Tag.
+- **Gruppenziel** (Profil › Friends + Chip 🤝 im Tab Üben, `js/groupgoal.js`): Wochensumme aller Nutzer (Mo–So, alle Kurse) gegen 500 × Nutzer, rein clientseitig aus `/api/friends`.
+- **Race** (`js/race.js`, Menü „More“ im Tab Üben): 60 s Verbformen tippen; Bestwert `stats.race`, in der Rangliste als ⏱ (`summary.raceBest`). Kein Eingang in die Wiederholungsplanung.
+- **Mistakes** (`js/mistakes.js`): Mix aus falschen Verbformen und Vokabeln; 2× richtig in Folge → erledigt (`stats.mistakesCleared`).
+- **Wort des Tages** (`js/wotd.js`, Chip 📖): pro Datum/Kurs per Hash gleich für alle; Karte mit Beispiel, 🔊, „+ Add to my words“.
+
 ## Design
 6 Farbthemen (Terracotta, Ocean, Forest, Lavender, Mono, Sunset), jeweils hell/dunkel, plus System/Hell/Dunkel –
 in Profile › Settings › Appearance (pro Gerät gespeichert). Paletten: `css/themes.css`, Umschaltung: `js/theme.js`.

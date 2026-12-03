@@ -55,7 +55,7 @@
     if (mergedCache) return mergedCache;
     const others = Object.values(state.others).filter((d) => d && d.stats && d.updated >= state.resetAt);
     if (!others.length) return (mergedCache = state.stats);
-    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {}, lessons: {}, reading: {}, dialogues: {}, speaking: { tries: 0, good: 0 } };
+    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {}, lessons: {}, reading: {}, dialogues: {}, speaking: { tries: 0, good: 0 }, race: { best: 0, runs: 0, t: 0 }, mistakesCleared: {} };
     for (const s of [state.stats, ...others.map((d) => d.stats)]) {
       m.total.r += s.total?.r || 0;
       m.total.w += s.total?.w || 0;
@@ -82,6 +82,8 @@
         if (!x) { m.dialogues[id] = { ...l }; continue; }
         x.best = Math.max(x.best || 0, l.best || 0); x.done = !!(x.done || l.done); x.t = Math.max(x.t || 0, l.t || 0);
       }
+      if (s.race) { m.race.best = Math.max(m.race.best, s.race.best || 0); m.race.runs += s.race.runs || 0; m.race.t = Math.max(m.race.t, s.race.t || 0); }
+      for (const [k, c] of Object.entries(s.mistakesCleared || {})) if (!m.mistakesCleared[k] || (c.t || 0) > (m.mistakesCleared[k].t || 0)) m.mistakesCleared[k] = c; // „Meine Fehler“: neuester Stand gewinnt
       m.speaking.tries += s.speaking?.tries || 0;
       m.speaking.good += s.speaking?.good || 0;
       for (const [d, n] of Object.entries(s.days || {})) m.days[d] = (m.days[d] || 0) + n;

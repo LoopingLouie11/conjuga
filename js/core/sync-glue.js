@@ -44,6 +44,8 @@
       total: Object.values(days).reduce((a, b) => a + b, 0), days: recent,
       badges: window.Badges ? window.Badges.earnedIds() : undefined,
     };
+    const rb = (allStats().race || {}).best || 0;
+    if (rb) doc.summary.raceBest = rb; // Bestwert im Zeitrennen (Anzeige in der Rangliste)
     if (state.favUpdated >= (doc.favUpdated || 0)) {
       doc.favorites = state.favorites.slice();
       doc.favUpdated = state.favUpdated;
