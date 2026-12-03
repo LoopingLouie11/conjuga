@@ -46,8 +46,7 @@
       },
     },
   };
-  // Französisch ausgeblendet, bis js/fr/grammar.js fertig ist (dann 'fr' wieder eintragen)
-  const ORDER = ['es', 'pt', 'it'];
+  const ORDER = ['es', 'pt', 'fr', 'it'];
 
   let id = null;
   try { id = localStorage.getItem(KEY); } catch (e) { /* kein Speicher */ }
