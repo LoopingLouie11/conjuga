@@ -236,6 +236,7 @@
     if (gap) gap.outerHTML = `<mark class="ex-sol ${ok ? 'ok' : 'bad'}">${esc(sol)}</mark>`;
     const msg = res === 'ok' ? t('les.ok') : res === 'accent' ? t('les.accent') : t('les.wrong');
     el().querySelector('#lesFb').innerHTML = `<span class="${ok ? 'ok' : 'bad'}">${esc(msg)}</span>` + (res === 'ok' ? '' : ` ${esc(t('les.solution'))} <span class="sol">${esc(sol)}</span>`);
+    if (window.Lookup) window.Lookup.attach(el().querySelector('#lesSent'), {});
     const tr = L(ex.tr), ex2 = L(ex.explain);
     const after = el().querySelector('#lesAfter');
     if (tr || ex2) {

@@ -14,7 +14,7 @@
 .rd-w { border-radius: 4px; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; padding: 1px 0; }
 .rd-w:active, .rd-w.sel { background: var(--warn-bg); box-shadow: 0 0 0 2px var(--warn-bg); }
 .rd-pop {
-  position: fixed; z-index: 60; background: var(--surface); color: var(--text); border-radius: 14px; padding: 12px 14px;
+  position: fixed; z-index: 300; background: var(--surface); color: var(--text); border-radius: 14px; padding: 12px 14px;
   box-shadow: 0 6px 28px rgb(0 0 0 / .28); border: 1px solid var(--line); box-sizing: border-box;
 }
 .rd-pop-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }

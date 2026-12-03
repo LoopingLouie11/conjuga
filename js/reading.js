@@ -28,21 +28,17 @@
   let data = null, failed = false;
   let screen = 'list';           // list | read | quiz | result
   let text = null, qi = 0, okN = 0, answered = false, order = [];
-  let pop = null;                // { el, span, entry }
   let reading = 0;               // Token des laufenden Vorlesens (0 = aus)
   const el = () => document.getElementById('learn-reading');
   const progress = () => A.allStats().reading || {};
 
-  const tokenRe = /[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*(?:-[\p{L}\p{M}]+)*/gu;
-  const norm = (w) => String(w).toLowerCase().replace(/’/g, "'");
-  const strip = (s) => A.strip(s);
 
   function load() {
     return U.loadJson('reading', 'texts').then((d) => { data = d; failed = false; return d; }).catch(() => { failed = true; });
   }
 
   function render() {
-    closePop();
+    window.Lookup.close();
     if (!data) {
       el().innerHTML = `<div class="les-msg">${esc(t(failed ? 'error' : 'loading'))}${failed ? `<br><button class="btn small" id="rdRetry">${esc(t('retry'))}</button>` : ''}</div>`;
       U.head(null, false);
@@ -94,29 +90,16 @@
   }
 
   // ——— Lesen ———
-  function wordsHtml(par) {
-    let out = '', last = 0, m;
-    tokenRe.lastIndex = 0;
-    while ((m = tokenRe.exec(par))) {
-      out += esc(par.slice(last, m.index)) + `<span class="rd-w" data-w="${esc(m[0])}">${esc(m[0])}</span>`;
-      last = m.index + m[0].length;
-    }
-    return out + esc(par.slice(last));
-  }
-
   function renderRead() {
     U.head((text.icon ? text.icon + ' ' : '') + L(text.title), true);
     const pars = String(text.text || '').split(/\n{2,}/).map((s) => s.trim()).filter(Boolean);
     el().innerHTML = `<div class="card rd-card">
       <div class="rd-tools"><button type="button" class="btn small rd-listen" id="rdListen">🔊 ${esc(t('listen'))}</button><span class="rd-hint">${esc(t('hint'))}</span></div>
-      <div class="rd-text" id="rdText">${pars.map((s) => `<p>${wordsHtml(s)}</p>`).join('')}</div></div>
+      <div class="rd-text" id="rdText">${pars.map((s) => `<p>${esc(s)}</p>`).join('')}</div></div>
       <button class="btn primary block" id="rdQuestions">${esc(t('questions'))}</button>`;
     el().querySelector('#rdListen').addEventListener('click', toggleListen);
     el().querySelector('#rdQuestions').addEventListener('click', () => { stopListen(); startQuiz(); });
-    el().querySelector('#rdText').addEventListener('click', (e) => {
-      const s = e.target.closest('.rd-w');
-      if (s) showPop(s); else closePop();
-    });
+    window.Lookup.attach(el().querySelector('#rdText'), { gloss: text.gloss, onSpeak: stopListen });
   }
 
   // Ganzen Text satzweise vorlesen
@@ -142,94 +125,6 @@
     };
     next();
   }
-
-  // ——— Wörterbuch-Popover ———
-  function glossFor(word) {
-    const w = norm(word);
-    const cands = [w];
-    if (w.includes("'")) cands.push(w.split("'").pop());
-    if (w.includes('-')) cands.push(...w.split('-'));
-    const g = text.gloss || {};
-    const keys = Object.keys(g);
-    for (const c of cands) {
-      if (g[c]) return { tr: L(g[c]), src: 'gloss' };
-    }
-    for (const c of cands) {
-      const k = keys.find((x) => strip(norm(x)) === strip(c));
-      if (k) return { tr: L(g[k]), src: 'gloss' };
-    }
-    if (window.Vocab && window.Vocab.lookup) {
-      for (const c of cands) {
-        const v = window.Vocab.lookup(c);
-        if (v) return { tr: v.tr, src: 'vocab' };
-      }
-    }
-    return null;
-  }
-
-  function sentenceOf(span) {
-    const par = span.closest('p').textContent;
-    const sents = par.match(/[^.!?…]+[.!?…]*/g) || [par];
-    const w = span.dataset.w;
-    const s = sents.find((x) => new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^\\p{L}])', 'u').test(x));
-    return (s || '').trim();
-  }
-
-  function showPop(span) {
-    closePop();
-    const word = span.dataset.w;
-    const g = glossFor(word);
-    const isAdded = () => !!(window.Vocab && window.Vocab.hasWord && window.Vocab.hasWord(word));
-    span.classList.add('sel');
-    const d = document.createElement('div');
-    d.className = 'rd-pop';
-    d.setAttribute('role', 'dialog');
-    d.innerHTML = `<div class="rd-pop-head"><b>${esc(word)}</b><button type="button" class="rd-pop-x" aria-label="${esc(t('close'))}">✕</button></div>
-      <div class="rd-pop-tr">${g ? esc(g.tr) : `<span class="rd-pop-none">${esc(t('noGloss'))}</span>`}</div>
-      ${g && g.src === 'vocab' ? `<div class="rd-pop-src">${esc(t('fromVocab'))}</div>` : ''}
-      <div class="rd-pop-btns"><button type="button" class="btn small" data-a="say">🔊 ${esc(t('listenWord'))}</button>
-      ${g ? `<button type="button" class="btn small ${isAdded() ? 'added' : 'primary'}" data-a="add" ${isAdded() ? 'disabled' : ''}>${esc(isAdded() ? t('added') : t('add'))}</button>` : ''}</div>`;
-    document.body.appendChild(d);
-    pop = { el: d, span };
-    place(d, span);
-    d.querySelector('.rd-pop-x').addEventListener('click', closePop);
-    d.querySelector('[data-a="say"]').addEventListener('click', () => { stopListen(); U.speak(word); });
-    const add = d.querySelector('[data-a="add"]');
-    if (add) add.addEventListener('click', () => {
-      if (!window.Vocab || !window.Vocab.addCustom) return;
-      const ex = sentenceOf(span);
-      // Bei Verbformen „orders (pedir)“ wird die Form selbst gespeichert, die Erklärung steht dabei
-      window.Vocab.addCustom({ es: norm(word), de: g.tr, en: g.tr, ex });
-      add.disabled = true; add.classList.remove('primary'); add.classList.add('added');
-      add.textContent = t('added');
-    });
-  }
-
-  function place(d, span) {
-    const r = span.getBoundingClientRect();
-    const vw = document.documentElement.clientWidth, vh = window.innerHeight;
-    const w = Math.min(300, vw - 16);
-    d.style.width = w + 'px';
-    const h = d.offsetHeight;
-    const bottomLimit = vh - 70; // über der Tab-Leiste
-    let top = r.bottom + 8;
-    if (top + h > bottomLimit) top = Math.max(8, r.top - h - 8);
-    let left = r.left + r.width / 2 - w / 2;
-    left = Math.max(8, Math.min(left, vw - w - 8));
-    d.style.top = top + 'px';
-    d.style.left = left + 'px';
-  }
-
-  function closePop() {
-    if (!pop) return;
-    pop.span.classList.remove('sel');
-    pop.el.remove();
-    pop = null;
-  }
-  document.addEventListener('pointerdown', (e) => {
-    if (pop && !pop.el.contains(e.target) && !e.target.closest('.rd-w')) closePop();
-  }, true);
-  window.addEventListener('scroll', () => { if (pop) place(pop.el, pop.span); }, { passive: true });
 
   // ——— Fragen ———
   function startQuiz() {
@@ -310,7 +205,7 @@
     toList();
     return true;
   }
-  function stop() { stopListen(); closePop(); }
+  function stop() { stopListen(); window.Lookup.close(); }
 
   window.Reading = { render, back, stop };
   window.Learn.register('reading', window.Reading);

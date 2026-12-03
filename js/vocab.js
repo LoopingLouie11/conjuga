@@ -363,6 +363,12 @@
     </div>`;
   }
 
+  // Beispielsätze antippbar machen (Lookup)
+  function tapEx(rootEl) {
+    if (!window.Lookup || !rootEl) return;
+    rootEl.querySelectorAll('.vc-ex > div:first-child').forEach((d) => window.Lookup.attach(d, {}));
+  }
+
   function renderLearn() {
     const root = $('#vocabBody');
     if (!built) buildDeck();
@@ -407,6 +413,7 @@
     const el = $('#vcard');
     fitCard();
     attachSwipe(el);
+    tapEx(el);
     el.addEventListener('click', (e) => {
       const act = e.target.closest('[data-act]');
       if (!act) return;
@@ -460,7 +467,7 @@
   function attachSwipe(el) {
     let sx = 0, sy = 0, dx = 0, dy = 0, t0 = 0, pid = null, active = false;
     el.addEventListener('pointerdown', (e) => {
-      if (e.target.closest('button')) return;
+      if (e.target.closest('button, .rd-w')) return;
       active = true; pid = e.pointerId; sx = e.clientX; sy = e.clientY; dx = dy = 0; t0 = Date.now();
       el.setPointerCapture(pid);
       el.style.transition = 'none';
@@ -590,6 +597,7 @@
     sh.innerHTML = `<div class="sheet-grip"></div><div class="sheet-head"><h2>${esc(title)}</h2><button class="btn primary small" id="vSheetDone">${esc(t('common.done'))}</button></div><div class="sheet-body">${bodyHtml}</div>`;
     sh.classList.remove('hidden'); bd.classList.remove('hidden');
     $('#vSheetDone').addEventListener('click', closeSheet);
+    tapEx(sh);
     if (onReady) onReady(sh);
   }
   let onSheetClose = null;
@@ -851,6 +859,14 @@
     seg.querySelectorAll('button').forEach((b) => b.onclick = () => { mode = b.dataset.mode; render(); window.scrollTo(0, 0); });
   }
   function render() {
+    if (!window.VOCAB) {
+      // Vokabeldaten werden erst bei Bedarf geladen
+      document.body.classList.remove('vfit');
+      $('#vocabBody').innerHTML = `<div class="les-msg" id="vocabLoading">${esc(t('vocab.loading'))}</div>`;
+      A.needVocab().then(() => { built = false; if (A.currentTab() === 'vocab') render(); })
+        .catch(() => { const b = $('#vocabLoading'); if (b) b.innerHTML = `${esc(t('vocab.loadFail'))}<br><button class="btn small" id="vocabRetry">${esc(t('les.retryLoad'))}</button>`; const r = $('#vocabRetry'); if (r) r.addEventListener('click', render); });
+      return;
+    }
     // Lernansicht passt genau auf den Bildschirm (kein Scrollen)
     document.body.classList.toggle('vfit', mode === 'learn');
     renderSeg();
@@ -860,8 +876,10 @@
 
   // Statistik-Abschnitt
   function statsHtml() {
-    const items = allItems(), all = words();
+    const items = allItems();
     if (!Object.keys(items).length) return '';
+    if (!window.VOCAB) { A.needVocab().catch(() => {}); return ''; } // „vocab-ready“ zeichnet die Statistik neu
+    const all = words();
     const c = { new: 0, learning: 0, known: 0, mastered: 0, deleted: 0 };
     let dueNow = 0;
     const now = Date.now();
@@ -882,7 +900,7 @@
   window.Vocab = {
     show() { render(); },
     openSettings,
-    addCustom, lookup: lookupWord, hasWord,
+    addCustom, lookup: lookupWord, hasWord, allWords: () => words(),
     invalidate() { invalidate(); },
     onSync() { loadPacks().then((changed) => { if (changed && A.currentTab() === 'vocab') { built = false; render(); } }); invalidate(); if (A.currentTab() === 'vocab' && mode === 'list') renderList(); },
     statsHtml,
@@ -890,8 +908,9 @@
     stats() {
       const items = allItems(), now = Date.now();
       let known = 0, due = 0;
-      for (const w of words()) {
-        const it = items[w.id], s = statusOf(it);
+      // nur aus dem Lernstand (braucht die großen Vokabeldaten nicht)
+      for (const it of Object.values(items)) {
+        const s = statusOf(it);
         if (s === 'known' || s === 'mastered') known++;
         if (it && !it.del && it.due <= now) due++;
       }

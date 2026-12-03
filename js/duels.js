@@ -116,6 +116,7 @@
 
   async function challenge(user) {
     if (!Sync.load()) return;
+    try { await A.needVocab(); } catch (e) { alert(tt('failed', { msg: e.message })); return; }
     const qs = makeQuestions();
     if (qs.length < 6) { alert(tt('noQuestions')); return; }
     const ov = overlay();
@@ -164,6 +165,11 @@
       });
       return;
     }
+    if (!window.VOCAB) {
+      o.innerHTML = `<div class="duel-msg">${esc(tt('creating'))}</div>`;
+      A.needVocab().then(() => { if (ov === o) play(d); }).catch((e) => { closeOverlay(); alert(tt('failed', { msg: e.message })); });
+      return;
+    }
     const qs = d.questions || [];
     const byId = Object.fromEntries((window.VOCAB || []).map((w) => [w.id, w]));
     const IMP = Conj.IMP_TENSES || [];
@@ -172,7 +178,7 @@
     const total = qs.length;
     const frame = () => {
       o.innerHTML = `<div class="duel-top"><button class="icon-btn" id="duelQuit" aria-label="${esc(tt('quit'))}">✕</button>
-        <div class="duel-title">⚔️ ${esc(tt('vs', { name: display(other(d)) }))}<small id="duelProg"></small></div><div class="duel-time" id="duelTime">0.0</div></div>
+        <div class="duel-title"><span class="duel-vs-n">⚔️ ${esc(tt('vs', { name: display(other(d)) }))}</span><small id="duelProg"></small></div><div class="duel-time" id="duelTime">0.0</div></div>
         <div class="duel-bar"><i id="duelBarFill"></i></div><div class="duel-card" id="duelCard"></div>`;
       $('#duelQuit').addEventListener('click', () => { if (ended || confirm(tt('quit') + '?')) closeOverlay(); });
       clearInterval(timer);

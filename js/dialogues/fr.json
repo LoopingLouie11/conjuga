@@ -824,22 +824,22 @@
     },
     {
      "who": "A",
-     "text": "D'accord. Fumeur ou non-fumeur ? Près de la fenêtre ?",
+     "text": "D'accord. Côté couloir ou côté fenêtre ?",
      "tr": {
-      "en": "Fine. Smoking or non-smoking? Near a window?"
+      "en": "Fine. Aisle or window side?"
      }
     },
     {
      "who": "B",
      "choices": [
       {
-       "text": "Oui, je fume beaucoup.",
+       "text": "Oui, merci beaucoup.",
        "ok": false,
        "tr": {
-        "en": "Yes, I smoke a lot."
+        "en": "Yes, thank you very much."
        },
        "why": {
-        "en": "Doesn't pick; and it's an odd answer in a no-smoking train."
+        "en": "'Oui' doesn't choose between aisle and window."
        }
       },
       {
@@ -853,10 +853,10 @@
        }
       },
       {
-       "text": "Non-fumeur, côté fenêtre, si possible.",
+       "text": "Côté fenêtre, si possible.",
        "ok": true,
        "tr": {
-        "en": "Non-smoking, window side, if possible."
+        "en": "Window side, if possible."
        }
       }
      ]
@@ -1904,7 +1904,7 @@
         "en": "I don't understand the word 'dossier'."
        },
        "why": {
-        "en": "Possible but not natural after your own question."
+        "en": "Nobody has used the word 'dossier' yet."
        }
       },
       {

@@ -102,6 +102,7 @@
     const tog = () => d.querySelector('.dg-tr').classList.toggle('hidden');
     b.addEventListener('click', tog);
     b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tog(); } });
+    if (window.Lookup) window.Lookup.attach(d.querySelector('.dg-t'), {});
     chatEl().appendChild(d);
     scrollDown();
     return d;

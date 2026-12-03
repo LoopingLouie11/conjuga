@@ -1482,7 +1482,10 @@
     hasVerb: (inf) => !!DB[inf],
     openVerb: (inf, from) => openDetail(inf, from),
     currentTab: () => currentTab,
+    needVocab: () => COURSE.needVocab(),
   };
+  // Vokabeldaten nachgeladen: Statistik-Ansicht aktualisieren
+  document.addEventListener('vocab-ready', () => { if (currentTab === 'stats') renderStats(); });
 
   // Flagge des aktiven Kurses in der Kopfzeile; Tippen öffnet die Kurswahl
   $('#courseFlag').textContent = COURSE.flag;
@@ -1538,7 +1541,7 @@
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
       .then((reg) => {
         // Sprachpaket dieses Kurses offline vorhalten (der Service Worker cacht vorab nur den Kern)
-        navigator.serviceWorker.ready.then((r) => r.active && r.active.postMessage({ cache: COURSE.files.map((f) => './' + f) }));
+        navigator.serviceWorker.ready.then((r) => r.active && r.active.postMessage({ cache: COURSE.files.concat(COURSE.vocabFile).map((f) => './' + f) }));
         // Beim Zurückkehren in die App nach Updates suchen
         document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
       })

@@ -80,6 +80,126 @@
     },
     "ufficio": {
      "en": "office"
+    },
+    "marco": {
+     "en": "Marco (name)"
+    },
+    "va": {
+     "en": "goes (andare)"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "bar": {
+     "en": "bar, café"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "sua": {
+     "en": "his, her"
+    },
+    "il": {
+     "en": "the"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "chiama": {
+     "en": "is called (chiamarsi)"
+    },
+    "centrale": {
+     "en": "central"
+    },
+    "ed": {
+     "en": "and"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "molto": {
+     "en": "very, a lot"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "cappuccino": {
+     "en": "cappuccino"
+    },
+    "e": {
+     "en": "and"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "poi": {
+     "en": "then"
+    },
+    "caffè": {
+     "en": "coffee"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "come": {
+     "en": "as, like, how"
+    },
+    "fanno": {
+     "en": "do, make (fare)"
+    },
+    "tutti": {
+     "en": "all, everyone"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "italiani": {
+     "en": "Italians"
+    },
+    "spesso": {
+     "en": "often"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "giulia": {
+     "en": "Giulia (name)"
+    },
+    "anche": {
+     "en": "also, too"
+    },
+    "lei": {
+     "en": "she, her"
+    },
+    "parlano": {
+     "en": "speak (parlare)"
+    },
+    "del": {
+     "en": "of the"
+    },
+    "lavoro": {
+     "en": "work, job"
+    },
+    "oggi": {
+     "en": "today"
+    },
+    "fa": {
+     "en": "does, makes (fare)"
+    },
+    "dice": {
+     "en": "says (dire)"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "otto": {
+     "en": "eight"
+    },
+    "mezza": {
+     "en": "half"
+    },
+    "po'": {
+     "en": "bit"
     }
    },
    "questions": [
@@ -207,6 +327,120 @@
     },
     "contenti": {
      "en": "happy"
+    },
+    "questa": {
+     "en": "this"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "famiglia": {
+     "en": "family"
+    },
+    "rossi": {
+     "en": "Rossi"
+    },
+    "il": {
+     "en": "the"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "chiama": {
+     "en": "is called (chiamarsi)"
+    },
+    "paolo": {
+     "en": "Paolo (name)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "anna": {
+     "en": "Anna (name)"
+    },
+    "hanno": {
+     "en": "have (avere)"
+    },
+    "due": {
+     "en": "two"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "luca": {
+     "en": "Luca (name)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "sara": {
+     "en": "Sara (name)"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "dodici": {
+     "en": "twelve"
+    },
+    "otto": {
+     "en": "eight"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "bologna": {
+     "en": "Bologna (city)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "terzo": {
+     "en": "third"
+    },
+    "dai": {
+     "en": "from the; at the home of"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "ragù": {
+     "en": "meat sauce"
+    },
+    "nonno": {
+     "en": "grandfather"
+    },
+    "vino": {
+     "en": "wine"
+    },
+    "dopo": {
+     "en": "after"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "briciola": {
+     "en": "Briciola (dog's name; 'crumb')"
+    },
+    "tutti": {
+     "en": "all, everyone"
+    },
+    "sono": {
+     "en": "am, are (essere)"
     }
    },
    "questions": [
@@ -270,7 +504,7 @@
    "title": {
     "en": "At the market"
    },
-   "text": "Oggi è sabato e Elena va al mercato. Il mercato è in piazza e ci sono tante bancarelle. Elena compra un chilo di pomodori, due zucchine e un po' di basilico. Poi compra le arance: «Quanto costano?» chiede. «Due euro al chilo» risponde il venditore.\n\nElena prende anche un pezzo di formaggio e del pane fresco. Mette tutto nella borsa. Sono le undici e fa caldo. Elena si siede in un bar e beve un'aranciata fredda prima di tornare a casa.",
+   "text": "Oggi è sabato ed Elena va al mercato. Il mercato è in piazza e ci sono tante bancarelle. Elena compra un chilo di pomodori, due zucchine e un po' di basilico. Poi compra le arance: «Quanto costano?» chiede. «Due euro al chilo» risponde il venditore.\n\nElena prende anche un pezzo di formaggio e del pane fresco. Mette tutto nella borsa. Sono le undici e fa caldo. Elena si siede in un bar e beve un'aranciata fredda prima di tornare a casa.",
    "gloss": {
     "sabato": {
      "en": "Saturday"
@@ -334,6 +568,117 @@
     },
     "tornare": {
      "en": "to go back"
+    },
+    "oggi": {
+     "en": "today"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "ed": {
+     "en": "and"
+    },
+    "elena": {
+     "en": "Elena (name)"
+    },
+    "va": {
+     "en": "goes (andare)"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "il": {
+     "en": "the"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "e": {
+     "en": "and"
+    },
+    "ci": {
+     "en": "there"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "tante": {
+     "en": "so many"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "due": {
+     "en": "two"
+    },
+    "poi": {
+     "en": "then"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "quanto": {
+     "en": "how much"
+    },
+    "euro": {
+     "en": "euros"
+    },
+    "prende": {
+     "en": "takes (prendere)"
+    },
+    "anche": {
+     "en": "also, too"
+    },
+    "pezzo": {
+     "en": "piece"
+    },
+    "del": {
+     "en": "of the"
+    },
+    "mette": {
+     "en": "puts (mettere)"
+    },
+    "tutto": {
+     "en": "all, everything"
+    },
+    "nella": {
+     "en": "in the"
+    },
+    "undici": {
+     "en": "eleven"
+    },
+    "fa": {
+     "en": "does, makes (fare)"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "siede": {
+     "en": "sits down (sedersi)"
+    },
+    "bar": {
+     "en": "bar, café"
+    },
+    "beve": {
+     "en": "drinks (bere)"
+    },
+    "fredda": {
+     "en": "cold"
+    },
+    "prima": {
+     "en": "before, first"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "po'": {
+     "en": "bit"
     }
    },
    "questions": [
@@ -455,6 +800,111 @@
     },
     "domani": {
      "en": "tomorrow"
+    },
+    "giulia": {
+     "en": "Giulia (name)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "tom": {
+     "en": "Tom"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "roma": {
+     "en": "Rome"
+    },
+    "il": {
+     "en": "the"
+    },
+    "loro": {
+     "en": "their, them"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "piccola": {
+     "en": "small"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "c'è": {
+     "en": "there is"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "bel": {
+     "en": "nice, lovely"
+    },
+    "mattina": {
+     "en": "morning"
+    },
+    "fanno": {
+     "en": "do, make (fare)"
+    },
+    "poi": {
+     "en": "then"
+    },
+    "oggi": {
+     "en": "today"
+    },
+    "colosseo": {
+     "en": "the Colosseum"
+    },
+    "foro": {
+     "en": "Forum"
+    },
+    "romano": {
+     "en": "Roman"
+    },
+    "molta": {
+     "en": "a lot of, much"
+    },
+    "fa": {
+     "en": "does, makes (fare)"
+    },
+    "molto": {
+     "en": "very, a lot"
+    },
+    "caldo": {
+     "en": "hot"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "mangiano": {
+     "en": "eat (mangiare)"
+    },
+    "pizza": {
+     "en": "pizza"
+    },
+    "sera": {
+     "en": "evening"
+    },
+    "vanno": {
+     "en": "go (andare)"
+    },
+    "vaticano": {
+     "en": "Vatican"
     }
    },
    "questions": [
@@ -585,6 +1035,198 @@
     },
     "deciso": {
      "en": "decided (decidere)"
+    },
+    "chiara": {
+     "en": "Chiara (name)"
+    },
+    "lavora": {
+     "en": "works (lavorare)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "milano": {
+     "en": "Milan"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "sette": {
+     "en": "seven"
+    },
+    "prepara": {
+     "en": "prepares (preparare)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "prende": {
+     "en": "takes (prendere)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "andare": {
+     "en": "to go"
+    },
+    "ufficio": {
+     "en": "office"
+    },
+    "il": {
+     "en": "the"
+    },
+    "viaggio": {
+     "en": "journey"
+    },
+    "venticinque": {
+     "en": "twenty-five"
+    },
+    "minuti": {
+     "en": "minutes"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "spesso": {
+     "en": "often"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "treni": {
+     "en": "trains"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "email": {
+     "en": "email"
+    },
+    "parla": {
+     "en": "speaks (parlare)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "telefono": {
+     "en": "telephone"
+    },
+    "molti": {
+     "en": "many"
+    },
+    "organizzare": {
+     "en": "to organise"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "vacanze": {
+     "en": "holidays"
+    },
+    "chiedono": {
+     "en": "ask (chiedere)"
+    },
+    "mezzogiorno": {
+     "en": "midday"
+    },
+    "mangia": {
+     "en": "eats (mangiare)"
+    },
+    "un'insalata": {
+     "en": "a salad"
+    },
+    "nella": {
+     "en": "in the"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "pomeriggio": {
+     "en": "afternoon"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "lunga": {
+     "en": "long"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "vuole": {
+     "en": "wants (volere)"
+    },
+    "solito": {
+     "en": "usual"
+    },
+    "esce": {
+     "en": "goes out (uscire)"
+    },
+    "sei": {
+     "en": "six; you are (essere)"
+    },
+    "questa": {
+     "en": "this"
+    },
+    "settimana": {
+     "en": "week"
+    },
+    "deve": {
+     "en": "must (dovere)"
+    },
+    "più": {
+     "en": "more"
+    },
+    "stasera": {
+     "en": "this evening"
+    },
+    "però": {
+     "en": "but, however"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "cena": {
+     "en": "has dinner (cenare)"
+    },
+    "un'amica": {
+     "en": "a friend (female)"
+    },
+    "poi": {
+     "en": "then"
+    },
+    "vedere": {
+     "en": "to see"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "film": {
+     "en": "film"
+    },
+    "cinema": {
+     "en": "cinema"
     }
    },
    "questions": [
@@ -715,6 +1357,219 @@
     },
     "stanche": {
      "en": "tired"
+    },
+    "sabato": {
+     "en": "Saturday"
+    },
+    "io": {
+     "en": "I"
+    },
+    "e": {
+     "en": "and"
+    },
+    "mia": {
+     "en": "my"
+    },
+    "siamo": {
+     "en": "we are (essere)"
+    },
+    "andate": {
+     "en": "went (andare)"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "firenze": {
+     "en": "Florence"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "treno": {
+     "en": "train"
+    },
+    "da": {
+     "en": "from, since, at"
+    },
+    "bologna": {
+     "en": "Bologna (city)"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "nove": {
+     "en": "nine"
+    },
+    "dopo": {
+     "en": "after"
+    },
+    "meno": {
+     "en": "less, fewer"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "un'ora": {
+     "en": "an hour"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "stazione": {
+     "en": "station"
+    },
+    "santa": {
+     "en": "Saint"
+    },
+    "maria": {
+     "en": "Maria (name)"
+    },
+    "novella": {
+     "en": "new (Santa Maria Novella)"
+    },
+    "il": {
+     "en": "the"
+    },
+    "tempo": {
+     "en": "time, weather"
+    },
+    "era": {
+     "en": "was (essere)"
+    },
+    "abbiamo": {
+     "en": "we have (avere)"
+    },
+    "deciso": {
+     "en": "decided (decidere)"
+    },
+    "fino": {
+     "en": "until, up to"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "visitato": {
+     "en": "visited (visitare)"
+    },
+    "duomo": {
+     "en": "cathedral"
+    },
+    "salite": {
+     "en": "climbed (salire)"
+    },
+    "sulla": {
+     "en": "on the"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "erano": {
+     "en": "were (essere)"
+    },
+    "tanti": {
+     "en": "so many"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "poi": {
+     "en": "then"
+    },
+    "ponte": {
+     "en": "bridge"
+    },
+    "vecchio": {
+     "en": "old"
+    },
+    "dove": {
+     "en": "where"
+    },
+    "ci": {
+     "en": "there"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "moltissimi": {
+     "en": "very many"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "mangiato": {
+     "en": "eaten (mangiare)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "con": {
+     "en": "with"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "finocchiona": {
+     "en": "Tuscan fennel salami"
+    },
+    "bevuto": {
+     "en": "drunk (bere)"
+    },
+    "chianti": {
+     "en": "Chianti (wine)"
+    },
+    "nel": {
+     "en": "in the"
+    },
+    "pomeriggio": {
+     "en": "afternoon"
+    },
+    "fatto": {
+     "en": "done, made (fare)"
+    },
+    "agli": {
+     "en": "to the, at the"
+    },
+    "uffizi": {
+     "en": "Uffizi (gallery)"
+    },
+    "c'era": {
+     "en": "there was"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "non": {
+     "en": "not"
+    },
+    "entrate": {
+     "en": "entered (entrare)"
+    },
+    "fine": {
+     "en": "end"
+    },
+    "preso": {
+     "en": "taken (prendere)"
+    },
+    "gelato": {
+     "en": "ice cream"
+    },
+    "piazza": {
+     "en": "square"
+    },
+    "tornate": {
+     "en": "returned (tornare)"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "contente": {
+     "en": "happy"
     }
    },
    "questions": [
@@ -839,6 +1694,201 @@
     },
     "guarire": {
      "en": "to get better"
+    },
+    "ieri": {
+     "en": "yesterday"
+    },
+    "mattina": {
+     "en": "morning"
+    },
+    "davide": {
+     "en": "Davide (name)"
+    },
+    "non": {
+     "en": "not"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "sentiva": {
+     "en": "felt (sentirsi)"
+    },
+    "bene": {
+     "en": "well"
+    },
+    "aveva": {
+     "en": "had (avere)"
+    },
+    "mal": {
+     "en": "ache, pain"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "e": {
+     "en": "and"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "chiamato": {
+     "en": "called (chiamare)"
+    },
+    "il": {
+     "en": "the"
+    },
+    "famiglia": {
+     "en": "family"
+    },
+    "preso": {
+     "en": "taken (prendere)"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "undici": {
+     "en": "eleven"
+    },
+    "dottore": {
+     "en": "doctor"
+    },
+    "lo": {
+     "en": "the; it, him"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "chiesto": {
+     "en": "asked (chiedere)"
+    },
+    "da": {
+     "en": "from, since, at"
+    },
+    "quanti": {
+     "en": "how many"
+    },
+    "giorni": {
+     "en": "days"
+    },
+    "stava": {
+     "en": "was (stare)"
+    },
+    "male": {
+     "en": "badly, ill"
+    },
+    "due": {
+     "en": "two"
+    },
+    "risposto": {
+     "en": "answered (rispondere)"
+    },
+    "detto": {
+     "en": "said (dire)"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "niente": {
+     "en": "nothing"
+    },
+    "solo": {
+     "en": "only, alone"
+    },
+    "stagionale": {
+     "en": "seasonal"
+    },
+    "uno": {
+     "en": "one, a"
+    },
+    "delle": {
+     "en": "of the"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "bere": {
+     "en": "to drink"
+    },
+    "molta": {
+     "en": "a lot of, much"
+    },
+    "acqua": {
+     "en": "water"
+    },
+    "restare": {
+     "en": "to stay"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "qualche": {
+     "en": "some, a few"
+    },
+    "giorno": {
+     "en": "day"
+    },
+    "dopo": {
+     "en": "after"
+    },
+    "visita": {
+     "en": "visit"
+    },
+    "andato": {
+     "en": "gone (andare)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "farmacia": {
+     "en": "pharmacy"
+    },
+    "con": {
+     "en": "with"
+    },
+    "come": {
+     "en": "as, like, how"
+    },
+    "prendere": {
+     "en": "to take"
+    },
+    "medicine": {
+     "en": "medicines"
+    },
+    "adesso": {
+     "en": "now"
+    },
+    "sul": {
+     "en": "on the"
+    },
+    "tè": {
+     "en": "tea"
+    },
+    "caldo": {
+     "en": "hot"
+    },
+    "spera": {
+     "en": "hopes (sperare)"
+    },
+    "presto": {
+     "en": "early, soon"
+    },
+    "po'": {
+     "en": "bit"
     }
    },
    "questions": [
@@ -972,6 +2022,204 @@
     },
     "finalmente": {
      "en": "finally"
+    },
+    "laura": {
+     "en": "Laura (name)"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "torino": {
+     "en": "Turin"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "nuovo": {
+     "en": "new"
+    },
+    "lavoro": {
+     "en": "work, job"
+    },
+    "e": {
+     "en": "and"
+    },
+    "appartamento": {
+     "en": "flat"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "guardato": {
+     "en": "looked at (guardare)"
+    },
+    "molti": {
+     "en": "many"
+    },
+    "su": {
+     "en": "on"
+    },
+    "internet": {
+     "en": "internet"
+    },
+    "ne": {
+     "en": "of it, of them"
+    },
+    "tre": {
+     "en": "three"
+    },
+    "il": {
+     "en": "the"
+    },
+    "primo": {
+     "en": "first"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "seicentocinquanta": {
+     "en": "six hundred and fifty"
+    },
+    "euro": {
+     "en": "euros"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "mese": {
+     "en": "month"
+    },
+    "troppo": {
+     "en": "too much"
+    },
+    "lei": {
+     "en": "she, her"
+    },
+    "secondo": {
+     "en": "according to; second"
+    },
+    "piccolo": {
+     "en": "small"
+    },
+    "perché": {
+     "en": "because, why"
+    },
+    "trova": {
+     "en": "finds (trovare)"
+    },
+    "vicino": {
+     "en": "near"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "strada": {
+     "en": "road, street"
+    },
+    "molto": {
+     "en": "very, a lot"
+    },
+    "terzo": {
+     "en": "third"
+    },
+    "invece": {
+     "en": "instead"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "piace": {
+     "en": "is pleasing (piacere)"
+    },
+    "quarto": {
+     "en": "fourth"
+    },
+    "piano": {
+     "en": "floor"
+    },
+    "con": {
+     "en": "with"
+    },
+    "balcone": {
+     "en": "balcony"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "cucina": {
+     "en": "cuisine, kitchen"
+    },
+    "stato": {
+     "en": "been (essere)"
+    },
+    "appena": {
+     "en": "just, barely"
+    },
+    "l'affitto": {
+     "en": "the rent"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "cinquecento": {
+     "en": "five hundred"
+    },
+    "del": {
+     "en": "of the"
+    },
+    "tram": {
+     "en": "tram"
+    },
+    "due": {
+     "en": "two"
+    },
+    "minuti": {
+     "en": "minutes"
+    },
+    "piedi": {
+     "en": "feet"
+    },
+    "domani": {
+     "en": "tomorrow"
+    },
+    "incontra": {
+     "en": "meets (incontrare)"
+    },
+    "anche": {
+     "en": "also, too"
+    },
+    "felice": {
+     "en": "happy"
+    },
+    "avrà": {
+     "en": "will have (avere)"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "tutta": {
+     "en": "all, whole"
+    },
+    "sua": {
+     "en": "his, her"
+    },
+    "po'": {
+     "en": "bit"
     }
    },
    "questions": [
@@ -1102,6 +2350,228 @@
     },
     "carbone": {
      "en": "coal"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "italia": {
+     "en": "Italy"
+    },
+    "il": {
+     "en": "the"
+    },
+    "natale": {
+     "en": "Christmas"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "molto": {
+     "en": "very, a lot"
+    },
+    "importante": {
+     "en": "important"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "famiglia": {
+     "en": "family"
+    },
+    "già": {
+     "en": "already"
+    },
+    "all'inizio": {
+     "en": "at the beginning"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "dicembre": {
+     "en": "December"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "e": {
+     "en": "and"
+    },
+    "nelle": {
+     "en": "in the"
+    },
+    "piazze": {
+     "en": "squares"
+    },
+    "montano": {
+     "en": "set up (montare)"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "molte": {
+     "en": "many, a lot of"
+    },
+    "famiglie": {
+     "en": "families"
+    },
+    "preparano": {
+     "en": "prepare (preparare)"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "oltre": {
+     "en": "besides, beyond"
+    },
+    "sera": {
+     "en": "evening"
+    },
+    "del": {
+     "en": "of the"
+    },
+    "ventiquattro": {
+     "en": "twenty-four"
+    },
+    "solito": {
+     "en": "usual"
+    },
+    "non": {
+     "en": "not"
+    },
+    "mangia": {
+     "en": "eats (mangiare)"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "spaghetti": {
+     "en": "spaghetti"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "verdure": {
+     "en": "vegetables"
+    },
+    "poi": {
+     "en": "then"
+    },
+    "alcune": {
+     "en": "some"
+    },
+    "persone": {
+     "en": "people"
+    },
+    "vanno": {
+     "en": "go (andare)"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "giorno": {
+     "en": "day"
+    },
+    "invece": {
+     "en": "instead"
+    },
+    "tutta": {
+     "en": "all, whole"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "lunghissimo": {
+     "en": "very long"
+    },
+    "con": {
+     "en": "with"
+    },
+    "lasagne": {
+     "en": "lasagne"
+    },
+    "o": {
+     "en": "or"
+    },
+    "tortellini": {
+     "en": "stuffed pasta rings"
+    },
+    "tanti": {
+     "en": "so many"
+    },
+    "tipici": {
+     "en": "typical"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "panettone": {
+     "en": "panettone (Christmas cake)"
+    },
+    "pandoro": {
+     "en": "pandoro (Christmas cake)"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "trovano": {
+     "en": "find (trovare)"
+    },
+    "ogni": {
+     "en": "every"
+    },
+    "bambini": {
+     "en": "children"
+    },
+    "ricevono": {
+     "en": "receive (ricevere)"
+    },
+    "mattina": {
+     "en": "morning"
+    },
+    "venticinque": {
+     "en": "twenty-five"
+    },
+    "regioni": {
+     "en": "regions"
+    },
+    "sei": {
+     "en": "six; you are (essere)"
+    },
+    "gennaio": {
+     "en": "January"
+    },
+    "quando": {
+     "en": "when"
+    },
+    "arriva": {
+     "en": "arrives (arrivare)"
+    },
+    "befana": {
+     "en": "Befana (Epiphany witch)"
+    },
+    "signora": {
+     "en": "lady"
+    },
+    "buona": {
+     "en": "good"
+    },
+    "porta": {
+     "en": "brings (portare)"
+    },
+    "zucchero": {
+     "en": "sugar"
     }
    },
    "questions": [
@@ -1226,6 +2696,315 @@
     },
     "equilibrio": {
      "en": "balance"
+    },
+    "negli": {
+     "en": "in the"
+    },
+    "ultimi": {
+     "en": "last"
+    },
+    "anni": {
+     "en": "years"
+    },
+    "il": {
+     "en": "the"
+    },
+    "lavoro": {
+     "en": "work, job"
+    },
+    "da": {
+     "en": "from, since, at"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "diventato": {
+     "en": "become (diventare)"
+    },
+    "molto": {
+     "en": "very, a lot"
+    },
+    "più": {
+     "en": "more"
+    },
+    "comune": {
+     "en": "common"
+    },
+    "anche": {
+     "en": "also, too"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "italia": {
+     "en": "Italy"
+    },
+    "prima": {
+     "en": "before, first"
+    },
+    "della": {
+     "en": "of the"
+    },
+    "solo": {
+     "en": "only, alone"
+    },
+    "poche": {
+     "en": "few"
+    },
+    "ai": {
+     "en": "to the, at the"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "lavorare": {
+     "en": "to work"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "oggi": {
+     "en": "today"
+    },
+    "molte": {
+     "en": "many, a lot of"
+    },
+    "offrono": {
+     "en": "offer (offrire)"
+    },
+    "almeno": {
+     "en": "at least"
+    },
+    "due": {
+     "en": "two"
+    },
+    "o": {
+     "en": "or"
+    },
+    "tre": {
+     "en": "three"
+    },
+    "giorni": {
+     "en": "days"
+    },
+    "smart": {
+     "en": "smart"
+    },
+    "working": {
+     "en": "working (English)"
+    },
+    "settimana": {
+     "en": "week"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "marta": {
+     "en": "Marta (name)"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "lavora": {
+     "en": "works (lavorare)"
+    },
+    "come": {
+     "en": "as, like, how"
+    },
+    "napoli": {
+     "en": "Naples"
+    },
+    "stato": {
+     "en": "been (essere)"
+    },
+    "positivo": {
+     "en": "positive"
+    },
+    "non": {
+     "en": "not"
+    },
+    "perde": {
+     "en": "loses (perdere)"
+    },
+    "un'ora": {
+     "en": "an hour"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "giorno": {
+     "en": "day"
+    },
+    "nel": {
+     "en": "in the"
+    },
+    "e": {
+     "en": "and"
+    },
+    "può": {
+     "en": "can (potere)"
+    },
+    "organizzare": {
+     "en": "to organise"
+    },
+    "meglio": {
+     "en": "better"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "sua": {
+     "en": "his, her"
+    },
+    "giornata": {
+     "en": "day"
+    },
+    "all'inizio": {
+     "en": "at the beginning"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "avuto": {
+     "en": "had (avere)"
+    },
+    "qualche": {
+     "en": "some, a few"
+    },
+    "stando": {
+     "en": "being, staying (stare)"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "faceva": {
+     "en": "was doing, making (fare)"
+    },
+    "fatica": {
+     "en": "effort"
+    },
+    "vita": {
+     "en": "life"
+    },
+    "dal": {
+     "en": "from the"
+    },
+    "finiva": {
+     "en": "ended up (finire)"
+    },
+    "rispondere": {
+     "en": "to answer"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "email": {
+     "en": "email"
+    },
+    "sera": {
+     "en": "evening"
+    },
+    "ora": {
+     "en": "hour; now"
+    },
+    "alcune": {
+     "en": "some"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "alza": {
+     "en": "gets up (alzarsi)"
+    },
+    "presto": {
+     "en": "early, soon"
+    },
+    "veste": {
+     "en": "dresses (vestirsi)"
+    },
+    "se": {
+     "en": "if"
+    },
+    "dovesse": {
+     "en": "should, were to have to (dovere)"
+    },
+    "uscire": {
+     "en": "to go out"
+    },
+    "computer": {
+     "en": "computer"
+    },
+    "sei": {
+     "en": "six; you are (essere)"
+    },
+    "punto": {
+     "en": "point; on the dot (in punto)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "volta": {
+     "en": "time"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "va": {
+     "en": "goes (andare)"
+    },
+    "ufficio": {
+     "en": "office"
+    },
+    "incontrare": {
+     "en": "to meet"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "colleghi": {
+     "en": "colleagues"
+    },
+    "perché": {
+     "en": "because, why"
+    },
+    "dice": {
+     "en": "says (dire)"
+    },
+    "lei": {
+     "en": "she, her"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "idee": {
+     "en": "ideas"
+    },
+    "migliori": {
+     "en": "best, better"
+    },
+    "davanti": {
+     "en": "in front of"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "caffè": {
+     "en": "coffee"
+    },
+    "uno": {
+     "en": "one, a"
+    },
+    "secondo": {
+     "en": "according to; second"
+    },
+    "trovare": {
+     "en": "to find"
+    },
+    "giusto": {
+     "en": "right, proper"
     }
    },
    "questions": [
@@ -1359,6 +3138,276 @@
     },
     "ordinerebbe": {
      "en": "would order (ordinare)"
+    },
+    "quando": {
+     "en": "when"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "parla": {
+     "en": "speaks (parlare)"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "cucina": {
+     "en": "cuisine, kitchen"
+    },
+    "italiana": {
+     "en": "Italian"
+    },
+    "molti": {
+     "en": "many"
+    },
+    "pensano": {
+     "en": "think (pensare)"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "pizza": {
+     "en": "pizza"
+    },
+    "e": {
+     "en": "and"
+    },
+    "spaghetti": {
+     "en": "spaghetti"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "realtà": {
+     "en": "reality"
+    },
+    "l'italia": {
+     "en": "Italy"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "gastronomica": {
+     "en": "food (adj.), culinary"
+    },
+    "molto": {
+     "en": "very, a lot"
+    },
+    "ogni": {
+     "en": "every"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "suoi": {
+     "en": "his, her"
+    },
+    "piatti": {
+     "en": "dishes"
+    },
+    "tipici": {
+     "en": "typical"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "nord": {
+     "en": "north"
+    },
+    "usano": {
+     "en": "use (usare)"
+    },
+    "più": {
+     "en": "more"
+    },
+    "spesso": {
+     "en": "often"
+    },
+    "il": {
+     "en": "the"
+    },
+    "risotto": {
+     "en": "risotto"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "milanese": {
+     "en": "Milanese"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "esempio": {
+     "en": "example"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "grazie": {
+     "en": "thank you"
+    },
+    "allo": {
+     "en": "to the, at the"
+    },
+    "emilia-romagna": {
+     "en": "Emilia-Romagna (region)"
+    },
+    "prepara": {
+     "en": "prepares (preparare)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "pasta": {
+     "en": "pasta"
+    },
+    "fresca": {
+     "en": "fresh"
+    },
+    "come": {
+     "en": "as, like, how"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "tagliatelle": {
+     "en": "ribbon-shaped pasta"
+    },
+    "tortellini": {
+     "en": "stuffed pasta rings"
+    },
+    "mentre": {
+     "en": "while"
+    },
+    "toscana": {
+     "en": "Tuscany"
+    },
+    "semplice": {
+     "en": "simple"
+    },
+    "basa": {
+     "en": "is based (basarsi)"
+    },
+    "su": {
+     "en": "on"
+    },
+    "pane": {
+     "en": "bread"
+    },
+    "carne": {
+     "en": "meat"
+    },
+    "scende": {
+     "en": "goes down (scendere)"
+    },
+    "verso": {
+     "en": "towards"
+    },
+    "sud": {
+     "en": "south"
+    },
+    "diventano": {
+     "en": "become (diventare)"
+    },
+    "napoli": {
+     "en": "Naples"
+    },
+    "nata": {
+     "en": "born (nascere)"
+    },
+    "vera": {
+     "en": "real, true"
+    },
+    "cotta": {
+     "en": "cooked (cuocere)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "sicilia": {
+     "en": "Sicily"
+    },
+    "trovano": {
+     "en": "find (trovare)"
+    },
+    "dolci": {
+     "en": "sweets, desserts"
+    },
+    "dagli": {
+     "en": "from the"
+    },
+    "caponata": {
+     "en": "Sicilian aubergine dish"
+    },
+    "cassata": {
+     "en": "Sicilian sponge cake"
+    },
+    "l'olio": {
+     "en": "the oil"
+    },
+    "d'oliva": {
+     "en": "olive (oil)"
+    },
+    "l'ingrediente": {
+     "en": "the ingredient"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "italiani": {
+     "en": "Italians"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "loro": {
+     "en": "their, them"
+    },
+    "tradizioni": {
+     "en": "traditions"
+    },
+    "tavola": {
+     "en": "table"
+    },
+    "nessuno": {
+     "en": "nobody, no one"
+    },
+    "cappuccino": {
+     "en": "cappuccino"
+    },
+    "dopo": {
+     "en": "after"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "non": {
+     "en": "not"
+    },
+    "serve": {
+     "en": "is served (servire)"
+    },
+    "mai": {
+     "en": "never, ever"
+    },
+    "mangiare": {
+     "en": "to eat"
+    },
+    "momento": {
+     "en": "moment"
+    },
+    "stare": {
+     "en": "to be, to stay"
+    },
+    "insieme": {
+     "en": "together"
     }
    },
    "questions": [
@@ -1495,6 +3544,243 @@
     },
     "scherzato": {
      "en": "joked (scherzare)"
+    },
+    "era": {
+     "en": "was (essere)"
+    },
+    "venerdì": {
+     "en": "Friday"
+    },
+    "sera": {
+     "en": "evening"
+    },
+    "e": {
+     "en": "and"
+    },
+    "giorgio": {
+     "en": "Giorgio (name)"
+    },
+    "doveva": {
+     "en": "had to (dovere)"
+    },
+    "tornare": {
+     "en": "to go back"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "roma": {
+     "en": "Rome"
+    },
+    "da": {
+     "en": "from, since, at"
+    },
+    "venezia": {
+     "en": "Venice"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "il": {
+     "en": "the"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "sua": {
+     "en": "his, her"
+    },
+    "madre": {
+     "en": "mother"
+    },
+    "aveva": {
+     "en": "had (avere)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "frecciarossa": {
+     "en": "Frecciarossa (high-speed train)"
+    },
+    "delle": {
+     "en": "of the"
+    },
+    "diciotto": {
+     "en": "eighteen"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "quando": {
+     "en": "when"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "arrivato": {
+     "en": "arrived (arrivare)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "stazione": {
+     "en": "station"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "treno": {
+     "en": "train"
+    },
+    "quaranta": {
+     "en": "forty"
+    },
+    "minuti": {
+     "en": "minutes"
+    },
+    "causa": {
+     "en": "cause"
+    },
+    "sulla": {
+     "en": "on the"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "messo": {
+     "en": "put (mettere)"
+    },
+    "allo": {
+     "en": "to the, at the"
+    },
+    "chiedere": {
+     "en": "to ask"
+    },
+    "informazioni": {
+     "en": "information"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "spiegato": {
+     "en": "explained (spiegare)"
+    },
+    "se": {
+     "en": "if"
+    },
+    "fosse": {
+     "en": "were (essere)"
+    },
+    "stato": {
+     "en": "been (essere)"
+    },
+    "un'ora": {
+     "en": "an hour"
+    },
+    "avrebbe": {
+     "en": "would have (avere)"
+    },
+    "avuto": {
+     "en": "had (avere)"
+    },
+    "diritto": {
+     "en": "right"
+    },
+    "non": {
+     "en": "not"
+    },
+    "sapeva": {
+     "en": "knew (sapere)"
+    },
+    "o": {
+     "en": "or"
+    },
+    "cercare": {
+     "en": "to look for"
+    },
+    "un'alternativa": {
+     "en": "an alternative"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "fine": {
+     "en": "end"
+    },
+    "deciso": {
+     "en": "decided (decidere)"
+    },
+    "restare": {
+     "en": "to stay"
+    },
+    "comprato": {
+     "en": "bought (comprare)"
+    },
+    "panino": {
+     "en": "sandwich, roll"
+    },
+    "seduto": {
+     "en": "sitting"
+    },
+    "sala": {
+     "en": "room, hall"
+    },
+    "d'attesa": {
+     "en": "waiting (room)"
+    },
+    "partito": {
+     "en": "left (partire)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "quarto": {
+     "en": "fourth"
+    },
+    "durante": {
+     "en": "during"
+    },
+    "viaggio": {
+     "en": "journey"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "offerto": {
+     "en": "offered (offrire)"
+    },
+    "caffè": {
+     "en": "coffee"
+    },
+    "quasi": {
+     "en": "almost"
+    },
+    "mezzanotte": {
+     "en": "midnight"
+    },
+    "lo": {
+     "en": "the; it, him"
+    },
+    "aspettava": {
+     "en": "was waiting for (aspettare)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "accesa": {
+     "en": "lit (accendere)"
+    },
+    "meglio": {
+     "en": "better"
+    },
+    "tardi": {
+     "en": "late"
+    },
+    "mai": {
+     "en": "never, ever"
     }
    },
    "questions": [
@@ -1640,6 +3926,273 @@
     },
     "comunità": {
      "en": "community"
+    },
+    "due": {
+     "en": "two"
+    },
+    "volte": {
+     "en": "times"
+    },
+    "all'anno": {
+     "en": "per year, a year"
+    },
+    "il": {
+     "en": "the"
+    },
+    "luglio": {
+     "en": "July"
+    },
+    "e": {
+     "en": "and"
+    },
+    "agosto": {
+     "en": "August"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "siena": {
+     "en": "Siena"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "trasforma": {
+     "en": "transforms (trasformarsi)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "grande": {
+     "en": "big, great"
+    },
+    "piazza": {
+     "en": "square"
+    },
+    "del": {
+     "en": "of the"
+    },
+    "campo": {
+     "en": "field"
+    },
+    "delle": {
+     "en": "of the"
+    },
+    "piazze": {
+     "en": "squares"
+    },
+    "più": {
+     "en": "more"
+    },
+    "belle": {
+     "en": "beautiful"
+    },
+    "d'italia": {
+     "en": "of Italy"
+    },
+    "riempie": {
+     "en": "fills (riempirsi)"
+    },
+    "persone": {
+     "en": "people"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "aspettano": {
+     "en": "wait for (aspettare)"
+    },
+    "palio": {
+     "en": "Palio (horse race)"
+    },
+    "appena": {
+     "en": "just, barely"
+    },
+    "novanta": {
+     "en": "ninety"
+    },
+    "secondi": {
+     "en": "seconds; second course"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "tutto": {
+     "en": "all, everything"
+    },
+    "l'anno": {
+     "en": "the year"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "città": {
+     "en": "city"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "diciassette": {
+     "en": "seventeen"
+    },
+    "chiamati": {
+     "en": "called (chiamare)"
+    },
+    "dieci": {
+     "en": "ten"
+    },
+    "loro": {
+     "en": "their, them"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "ogni": {
+     "en": "every"
+    },
+    "contrada": {
+     "en": "district of Siena"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "propri": {
+     "en": "own"
+    },
+    "colori": {
+     "en": "colours"
+    },
+    "proprio": {
+     "en": "own"
+    },
+    "animale": {
+     "en": "animal"
+    },
+    "propria": {
+     "en": "own"
+    },
+    "dove": {
+     "en": "where"
+    },
+    "cavallo": {
+     "en": "horse"
+    },
+    "viene": {
+     "en": "comes (venire)"
+    },
+    "prima": {
+     "en": "before, first"
+    },
+    "della": {
+     "en": "of the"
+    },
+    "corrono": {
+     "en": "run (correre)"
+    },
+    "senza": {
+     "en": "without"
+    },
+    "possono": {
+     "en": "can (potere)"
+    },
+    "anche": {
+     "en": "also, too"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "vince": {
+     "en": "wins (vincere)"
+    },
+    "arriva": {
+     "en": "arrives (arrivare)"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "primo": {
+     "en": "first"
+    },
+    "se": {
+     "en": "if"
+    },
+    "perso": {
+     "en": "lost (perdere)"
+    },
+    "fantino": {
+     "en": "jockey"
+    },
+    "durante": {
+     "en": "during"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "conserva": {
+     "en": "keeps (conservare)"
+    },
+    "tutta": {
+     "en": "all, whole"
+    },
+    "vita": {
+     "en": "life"
+    },
+    "chi": {
+     "en": "who, whoever"
+    },
+    "visita": {
+     "en": "visit"
+    },
+    "quei": {
+     "en": "those"
+    },
+    "giorni": {
+     "en": "days"
+    },
+    "capisce": {
+     "en": "understands (capire)"
+    },
+    "non": {
+     "en": "not"
+    },
+    "soltanto": {
+     "en": "only"
+    },
+    "uno": {
+     "en": "one, a"
+    },
+    "spettacolo": {
+     "en": "show"
+    },
+    "turisti": {
+     "en": "tourists"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "vissuto": {
+     "en": "lived (vivere)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "passione": {
+     "en": "passion"
+    },
+    "forte": {
+     "en": "strong"
+    },
+    "senso": {
+     "en": "sense"
     }
    },
    "questions": [
@@ -1764,6 +4317,327 @@
     },
     "salute": {
      "en": "health"
+    },
+    "dopo": {
+     "en": "after"
+    },
+    "l'ultima": {
+     "en": "the last"
+    },
+    "visita": {
+     "en": "visit"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "il": {
+     "en": "the"
+    },
+    "dottor": {
+     "en": "Dr"
+    },
+    "bianchi": {
+     "en": "Bianchi (surname)"
+    },
+    "ha": {
+     "en": "has (avere)"
+    },
+    "detto": {
+     "en": "said (dire)"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "paolo": {
+     "en": "Paolo (name)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "cosa": {
+     "en": "thing, what"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "non": {
+     "en": "not"
+    },
+    "voleva": {
+     "en": "wanted (volere)"
+    },
+    "sentire": {
+     "en": "to hear, to feel"
+    },
+    "se": {
+     "en": "if"
+    },
+    "continua": {
+     "en": "continues (continuare)"
+    },
+    "così": {
+     "en": "so, like this"
+    },
+    "tra": {
+     "en": "between, in"
+    },
+    "qualche": {
+     "en": "some, a few"
+    },
+    "anno": {
+     "en": "year"
+    },
+    "avrà": {
+     "en": "will have (avere)"
+    },
+    "dei": {
+     "en": "of the"
+    },
+    "problemi": {
+     "en": "problems"
+    },
+    "quarantacinque": {
+     "en": "forty-five"
+    },
+    "anni": {
+     "en": "years"
+    },
+    "lavora": {
+     "en": "works (lavorare)"
+    },
+    "tutto": {
+     "en": "all, everything"
+    },
+    "giorno": {
+     "en": "day"
+    },
+    "alla": {
+     "en": "to the, at the"
+    },
+    "e": {
+     "en": "and"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "sera": {
+     "en": "evening"
+    },
+    "stanco": {
+     "en": "tired"
+    },
+    "ordina": {
+     "en": "orders (ordinare)"
+    },
+    "spesso": {
+     "en": "often"
+    },
+    "pizza": {
+     "en": "pizza"
+    },
+    "o": {
+     "en": "or"
+    },
+    "cena": {
+     "en": "has dinner (cenare)"
+    },
+    "davanti": {
+     "en": "in front of"
+    },
+    "televisione": {
+     "en": "television"
+    },
+    "quella": {
+     "en": "that"
+    },
+    "frase": {
+     "en": "sentence, phrase"
+    },
+    "lo": {
+     "en": "the; it, him"
+    },
+    "fatto": {
+     "en": "done, made (fare)"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "vicino": {
+     "en": "near"
+    },
+    "casa": {
+     "en": "home, house"
+    },
+    "deciso": {
+     "en": "decided (decidere)"
+    },
+    "due": {
+     "en": "two"
+    },
+    "volte": {
+     "en": "times"
+    },
+    "settimana": {
+     "en": "week"
+    },
+    "anche": {
+     "en": "also, too"
+    },
+    "cominciato": {
+     "en": "begun (cominciare)"
+    },
+    "fare": {
+     "en": "to do, to make"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "invece": {
+     "en": "instead"
+    },
+    "prendere": {
+     "en": "to take"
+    },
+    "l'ascensore": {
+     "en": "the lift"
+    },
+    "portare": {
+     "en": "to bring, to carry"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "ufficio": {
+     "en": "office"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "pranzo": {
+     "en": "lunch"
+    },
+    "preparato": {
+     "en": "prepared (preparare)"
+    },
+    "da": {
+     "en": "from, since, at"
+    },
+    "lui": {
+     "en": "he, him"
+    },
+    "insalata": {
+     "en": "salad"
+    },
+    "frutta": {
+     "en": "fruit"
+    },
+    "fresca": {
+     "en": "fresh"
+    },
+    "tre": {
+     "en": "three"
+    },
+    "mesi": {
+     "en": "months"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "vedono": {
+     "en": "see (vedere)"
+    },
+    "perso": {
+     "en": "lost (perdere)"
+    },
+    "sei": {
+     "en": "six; you are (essere)"
+    },
+    "dorme": {
+     "en": "sleeps (dormire)"
+    },
+    "meglio": {
+     "en": "better"
+    },
+    "più": {
+     "en": "more"
+    },
+    "naturalmente": {
+     "en": "of course, naturally"
+    },
+    "stato": {
+     "en": "been (essere)"
+    },
+    "facile": {
+     "en": "easy"
+    },
+    "all'inizio": {
+     "en": "at the beginning"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "dolci": {
+     "en": "sweets, desserts"
+    },
+    "quando": {
+     "en": "when"
+    },
+    "aveva": {
+     "en": "had (avere)"
+    },
+    "uscire": {
+     "en": "to go out"
+    },
+    "però": {
+     "en": "but, however"
+    },
+    "capito": {
+     "en": "understood (capire)"
+    },
+    "piccoli": {
+     "en": "small"
+    },
+    "cambiamenti": {
+     "en": "changes"
+    },
+    "adesso": {
+     "en": "now"
+    },
+    "consiglia": {
+     "en": "advises (consigliare)"
+    },
+    "ai": {
+     "en": "to the, at the"
+    },
+    "colleghi": {
+     "en": "colleagues"
+    },
+    "aspettare": {
+     "en": "to wait"
+    },
+    "del": {
+     "en": "of the"
+    },
+    "medico": {
+     "en": "doctor"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "prendersi": {
+     "en": "to take (care of)"
+    },
+    "cura": {
+     "en": "care"
+    },
+    "della": {
+     "en": "of the"
+    },
+    "propria": {
+     "en": "own"
     }
    },
    "questions": [
@@ -1918,6 +4792,345 @@
     },
     "intervistato": {
      "en": "interviewed"
+    },
+    "chi": {
+     "en": "who, whoever"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "vie": {
+     "en": "streets"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "bologna": {
+     "en": "Bologna (city)"
+    },
+    "lecce": {
+     "en": "Lecce (city)"
+    },
+    "o": {
+     "en": "or"
+    },
+    "bergamo": {
+     "en": "Bergamo (city)"
+    },
+    "non": {
+     "en": "not"
+    },
+    "può": {
+     "en": "can (potere)"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "restare": {
+     "en": "to stay"
+    },
+    "dalla": {
+     "en": "from the"
+    },
+    "dei": {
+     "en": "of the"
+    },
+    "loro": {
+     "en": "their, them"
+    },
+    "centri": {
+     "en": "centres"
+    },
+    "storici": {
+     "en": "historic; historians"
+    },
+    "eppure": {
+     "en": "and yet"
+    },
+    "dietro": {
+     "en": "behind"
+    },
+    "e": {
+     "en": "and"
+    },
+    "eleganti": {
+     "en": "elegant"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "problema": {
+     "en": "problem"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "più": {
+     "en": "more"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "abitanti": {
+     "en": "inhabitants"
+    },
+    "lo": {
+     "en": "the; it, him"
+    },
+    "con": {
+     "en": "with"
+    },
+    "l'aumento": {
+     "en": "the increase"
+    },
+    "degli": {
+     "en": "of the"
+    },
+    "turistici": {
+     "en": "tourist (adj.)"
+    },
+    "breve": {
+     "en": "short"
+    },
+    "durata": {
+     "en": "duration"
+    },
+    "molte": {
+     "en": "many, a lot of"
+    },
+    "famiglie": {
+     "en": "families"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "state": {
+     "en": "been (essere)"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "trasferirsi": {
+     "en": "to move (house)"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "dove": {
+     "en": "where"
+    },
+    "appartamenti": {
+     "en": "flats"
+    },
+    "costano": {
+     "en": "cost (costare)"
+    },
+    "meno": {
+     "en": "less, fewer"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "negozi": {
+     "en": "shops"
+    },
+    "quartiere": {
+     "en": "neighbourhood"
+    },
+    "dal": {
+     "en": "from the"
+    },
+    "panettiere": {
+     "en": "baker"
+    },
+    "al": {
+     "en": "to the, at the"
+    },
+    "chiudono": {
+     "en": "close (chiudere)"
+    },
+    "uno": {
+     "en": "one, a"
+    },
+    "dopo": {
+     "en": "after"
+    },
+    "l'altro": {
+     "en": "the other"
+    },
+    "vengono": {
+     "en": "come, are (venire)"
+    },
+    "da": {
+     "en": "from, since, at"
+    },
+    "locali": {
+     "en": "venues, local"
+    },
+    "turisti": {
+     "en": "tourists"
+    },
+    "aprono": {
+     "en": "open (aprire)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "mattina": {
+     "en": "morning"
+    },
+    "presto": {
+     "en": "early, soon"
+    },
+    "restano": {
+     "en": "stay, remain (restare)"
+    },
+    "aperti": {
+     "en": "open"
+    },
+    "fino": {
+     "en": "until, up to"
+    },
+    "notte": {
+     "en": "night"
+    },
+    "fonda": {
+     "en": "deep"
+    },
+    "il": {
+     "en": "the"
+    },
+    "risultato": {
+     "en": "result"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "urbano": {
+     "en": "urban"
+    },
+    "splendido": {
+     "en": "splendid"
+    },
+    "simile": {
+     "en": "similar"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "fa": {
+     "en": "does, makes (fare)"
+    },
+    "fatica": {
+     "en": "effort"
+    },
+    "trovare": {
+     "en": "to find"
+    },
+    "semplice": {
+     "en": "simple"
+    },
+    "farmacia": {
+     "en": "pharmacy"
+    },
+    "scuola": {
+     "en": "school"
+    },
+    "alcuni": {
+     "en": "some"
+    },
+    "hanno": {
+     "en": "have (avere)"
+    },
+    "già": {
+     "en": "already"
+    },
+    "cominciato": {
+     "en": "begun (cominciare)"
+    },
+    "limitano": {
+     "en": "limit (limitare)"
+    },
+    "numero": {
+     "en": "number"
+    },
+    "brevi": {
+     "en": "short"
+    },
+    "offrono": {
+     "en": "offer (offrire)"
+    },
+    "ai": {
+     "en": "to the, at the"
+    },
+    "mantengono": {
+     "en": "keep, maintain (mantenere)"
+    },
+    "storiche": {
+     "en": "historic"
+    },
+    "incentivano": {
+     "en": "encourage (incentivare)"
+    },
+    "restauro": {
+     "en": "restoration"
+    },
+    "destinare": {
+     "en": "to allocate"
+    },
+    "residenze": {
+     "en": "homes, residences"
+    },
+    "resta": {
+     "en": "stays (restare)"
+    },
+    "vedere": {
+     "en": "to see"
+    },
+    "se": {
+     "en": "if"
+    },
+    "queste": {
+     "en": "these"
+    },
+    "basteranno": {
+     "en": "will be enough (bastare)"
+    },
+    "come": {
+     "en": "as, like, how"
+    },
+    "sostiene": {
+     "en": "claims (sostenere)"
+    },
+    "recente": {
+     "en": "recent"
+    },
+    "città": {
+     "en": "city"
+    },
+    "senza": {
+     "en": "without"
+    },
+    "soltanto": {
+     "en": "only"
+    },
+    "museo": {
+     "en": "museum"
+    },
+    "cielo": {
+     "en": "sky"
+    },
+    "aperto": {
+     "en": "open"
     }
    },
    "questions": [
@@ -1944,7 +5157,7 @@
      },
      "options": [
       {
-       "en": "Short-term tourist rentals have driven up rents"
+       "en": "Short-term tourist rentals are pushing them out"
       },
       {
        "en": "They dislike the architecture"
@@ -2066,6 +5279,324 @@
     },
     "trasformano": {
      "en": "change (trasformarsi)"
+    },
+    "l'italiano": {
+     "en": "Italian"
+    },
+    "che": {
+     "en": "that, which, who"
+    },
+    "oggi": {
+     "en": "today"
+    },
+    "studiamo": {
+     "en": "we study (studiare)"
+    },
+    "a": {
+     "en": "to, at, in"
+    },
+    "scuola": {
+     "en": "school"
+    },
+    "è": {
+     "en": "is (essere)"
+    },
+    "quando": {
+     "en": "when"
+    },
+    "l'italia": {
+     "en": "Italy"
+    },
+    "si": {
+     "en": "oneself, itself"
+    },
+    "nel": {
+     "en": "in the"
+    },
+    "solo": {
+     "en": "only, alone"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "piccola": {
+     "en": "small"
+    },
+    "della": {
+     "en": "of the"
+    },
+    "secondo": {
+     "en": "according to; second"
+    },
+    "gli": {
+     "en": "the (m. pl.); to him"
+    },
+    "circa": {
+     "en": "about, approximately"
+    },
+    "il": {
+     "en": "the"
+    },
+    "due": {
+     "en": "two"
+    },
+    "o": {
+     "en": "or"
+    },
+    "tre": {
+     "en": "three"
+    },
+    "per": {
+     "en": "for, to, through"
+    },
+    "cento": {
+     "en": "hundred"
+    },
+    "parlava": {
+     "en": "spoke (parlare)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "lingua": {
+     "en": "language"
+    },
+    "di": {
+     "en": "of, from"
+    },
+    "dante": {
+     "en": "Dante"
+    },
+    "nella": {
+     "en": "in the"
+    },
+    "vita": {
+     "en": "life"
+    },
+    "tutti": {
+     "en": "all, everyone"
+    },
+    "altri": {
+     "en": "others"
+    },
+    "nei": {
+     "en": "in the"
+    },
+    "dialetti": {
+     "en": "dialects"
+    },
+    "non": {
+     "en": "not"
+    },
+    "sono": {
+     "en": "am, are (essere)"
+    },
+    "dell'italiano": {
+     "en": "of Italian"
+    },
+    "ma": {
+     "en": "but"
+    },
+    "lingue": {
+     "en": "languages"
+    },
+    "con": {
+     "en": "with"
+    },
+    "propria": {
+     "en": "own"
+    },
+    "storia": {
+     "en": "history, story"
+    },
+    "direttamente": {
+     "en": "directly"
+    },
+    "dal": {
+     "en": "from the"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "italiano": {
+     "en": "Italian"
+    },
+    "comune": {
+     "en": "common"
+    },
+    "hanno": {
+     "en": "have (avere)"
+    },
+    "contribuito": {
+     "en": "contributed (contribuire)"
+    },
+    "molti": {
+     "en": "many"
+    },
+    "servizio": {
+     "en": "service"
+    },
+    "le": {
+     "en": "the (f. pl.); to her"
+    },
+    "interne": {
+     "en": "internal"
+    },
+    "e": {
+     "en": "and"
+    },
+    "soprattutto": {
+     "en": "above all"
+    },
+    "televisione": {
+     "en": "television"
+    },
+    "negli": {
+     "en": "in the"
+    },
+    "anni": {
+     "en": "years"
+    },
+    "cinquanta": {
+     "en": "fifty"
+    },
+    "sessanta": {
+     "en": "sixty"
+    },
+    "programmi": {
+     "en": "programmes"
+    },
+    "come": {
+     "en": "as, like, how"
+    },
+    "mai": {
+     "en": "never, ever"
+    },
+    "troppo": {
+     "en": "too much"
+    },
+    "tardi": {
+     "en": "late"
+    },
+    "insegnavano": {
+     "en": "taught (insegnare)"
+    },
+    "leggere": {
+     "en": "to read"
+    },
+    "scrivere": {
+     "en": "to write"
+    },
+    "milioni": {
+     "en": "millions"
+    },
+    "adulti": {
+     "en": "adults"
+    },
+    "maggior": {
+     "en": "greater, larger"
+    },
+    "parte": {
+     "en": "part; leaves (partire)"
+    },
+    "degli": {
+     "en": "of the"
+    },
+    "italiani": {
+     "en": "Italians"
+    },
+    "parla": {
+     "en": "speaks (parlare)"
+    },
+    "nazionale": {
+     "en": "national"
+    },
+    "i": {
+     "en": "the (m. pl.)"
+    },
+    "giovani": {
+     "en": "young people"
+    },
+    "li": {
+     "en": "them"
+    },
+    "usano": {
+     "en": "use (usare)"
+    },
+    "amici": {
+     "en": "friends"
+    },
+    "in": {
+     "en": "in, to"
+    },
+    "famiglia": {
+     "en": "family"
+    },
+    "scherzare": {
+     "en": "to joke"
+    },
+    "sentirsi": {
+     "en": "to feel"
+    },
+    "più": {
+     "en": "more"
+    },
+    "vicini": {
+     "en": "close, near"
+    },
+    "alle": {
+     "en": "to the, at (time)"
+    },
+    "proprie": {
+     "en": "own"
+    },
+    "alcuni": {
+     "en": "some"
+    },
+    "tuttavia": {
+     "en": "however"
+    },
+    "globalizzazione": {
+     "en": "globalisation"
+    },
+    "varietà": {
+     "en": "varieties"
+    },
+    "locali": {
+     "en": "venues, local"
+    },
+    "piccole": {
+     "en": "small"
+    },
+    "rischino": {
+     "en": "risk (rischiare)"
+    },
+    "giro": {
+     "en": "tour, round"
+    },
+    "osservano": {
+     "en": "observe, point out (osservare)"
+    },
+    "continuano": {
+     "en": "continue (continuare)"
+    },
+    "vivere": {
+     "en": "to live"
+    },
+    "musica": {
+     "en": "music"
+    },
+    "teatro": {
+     "en": "theatre"
+    },
+    "persino": {
+     "en": "even"
+    },
+    "social": {
+     "en": "social"
+    },
+    "network": {
+     "en": "network"
     }
    },
    "questions": [

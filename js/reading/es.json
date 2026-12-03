@@ -62,6 +62,120 @@
     },
     "charlar": {
      "en": "to chat"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "va": {
+     "en": "goes (ir)"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "café": {
+     "en": "coffee, café"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "siempre": {
+     "en": "always"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "con": {
+     "en": "with"
+    },
+    "leche": {
+     "en": "milk"
+    },
+    "y": {
+     "en": "and"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "tomate": {
+     "en": "tomato"
+    },
+    "el": {
+     "en": "the"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "llama": {
+     "en": "is called (llamarse)"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "lee": {
+     "en": "reads (leer)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "las": {
+     "en": "the"
+    },
+    "ocho": {
+     "en": "eight"
+    },
+    "media": {
+     "en": "half"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "autobús": {
+     "en": "bus"
+    },
+    "trabaja": {
+     "en": "works (trabajar)"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "veces": {
+     "en": "times"
+    },
+    "vuelve": {
+     "en": "returns (volver)"
+    },
+    "mismo": {
+     "en": "same"
+    },
+    "su": {
+     "en": "his, her, their"
+    },
+    "amiga": {
+     "en": "friend (female)"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "tomar": {
+     "en": "to have, take"
+    },
+    "naranja": {
+     "en": "orange"
+    },
+    "rato": {
+     "en": "a while"
     }
    },
    "questions": [
@@ -180,6 +294,135 @@
     },
     "ingeniero": {
      "en": "engineer"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "llamo": {
+     "en": "I am called (llamarse)"
+    },
+    "y": {
+     "en": "and"
+    },
+    "tengo": {
+     "en": "I have (tener)"
+    },
+    "veintiocho": {
+     "en": "twenty-eight"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "con": {
+     "en": "with"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "nuestros": {
+     "en": "our"
+    },
+    "dos": {
+     "en": "two"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "llama": {
+     "en": "is called (llamarse)"
+    },
+    "tiene": {
+     "en": "has (tener)"
+    },
+    "cinco": {
+     "en": "five"
+    },
+    "hijo": {
+     "en": "son"
+    },
+    "tres": {
+     "en": "three"
+    },
+    "los": {
+     "en": "the"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "vamos": {
+     "en": "we go (ir)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "si": {
+     "en": "if"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "buen": {
+     "en": "good"
+    },
+    "mis": {
+     "en": "my"
+    },
+    "padres": {
+     "en": "parents"
+    },
+    "viven": {
+     "en": "live (vivir)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "ciudad": {
+     "en": "city"
+    },
+    "domingos": {
+     "en": "Sundays"
+    },
+    "madre": {
+     "en": "mother"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "paella": {
+     "en": "paella (rice dish)"
+    },
+    "padre": {
+     "en": "father"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "todavía": {
+     "en": "still, yet"
+    },
+    "trabaja": {
+     "en": "works (trabajar)"
+    },
+    "el": {
+     "en": "the"
+    },
+    "también": {
+     "en": "also"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "vive": {
+     "en": "lives (vivir)"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
     }
    },
    "questions": [
@@ -304,6 +547,126 @@
     },
     "ensalada": {
      "en": "salad"
+    },
+    "hoy": {
+     "en": "today"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "sábado": {
+     "en": "Saturday"
+    },
+    "y": {
+     "en": "and"
+    },
+    "voy": {
+     "en": "I go (ir)"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "muchas": {
+     "en": "many"
+    },
+    "naranjas": {
+     "en": "oranges"
+    },
+    "tomates": {
+     "en": "tomatoes"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "nos": {
+     "en": "us, ourselves"
+    },
+    "buenos": {
+     "en": "good"
+    },
+    "días": {
+     "en": "days"
+    },
+    "qué": {
+     "en": "what"
+    },
+    "compra": {
+     "en": "buys (comprar)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "medio": {
+     "en": "half"
+    },
+    "yo": {
+     "en": "I"
+    },
+    "quiero": {
+     "en": "I want (querer)"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "final": {
+     "en": "end"
+    },
+    "compramos": {
+     "en": "we buy, we bought (comprar)"
+    },
+    "poco": {
+     "en": "little, a bit"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "total": {
+     "en": "total"
+    },
+    "doce": {
+     "en": "twelve"
+    },
+    "euros": {
+     "en": "euros"
+    },
+    "volvemos": {
+     "en": "we return (volver)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "las": {
+     "en": "the"
+    },
+    "preparamos": {
+     "en": "we prepare (preparar)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "comer": {
+     "en": "to eat"
     }
    },
    "questions": [
@@ -319,7 +682,7 @@
        "en": "Only the saleswoman"
       },
       {
-       "en": "The narrator and her grandmother"
+       "en": "The narrator and their grandmother"
       }
      ],
      "answer": 2
@@ -367,7 +730,7 @@
    "title": {
     "en": "My city: Seville"
    },
-   "text": "Sevilla es una ciudad grande en el sur de España. En verano hace mucho calor, a veces más de cuarenta grados. Por eso la gente sale a la calle por la noche. En primavera el tiempo es perfecto y la ciudad huele a azahar.\n\nHay un río, el Guadalquivir, y muchos edificios antiguos. Mi lugar favorito es la plaza de España. Los turistas hacen fotos y los niños juegan junto a la fuente. En invierno llueve un poco, pero casi nunca hace frío. Me encanta vivir aquí.",
+   "text": "Sevilla es una ciudad grande en el sur de España. En verano hace mucho calor, a veces más de cuarenta grados. Por eso la gente sale a la calle por la noche. En primavera el tiempo es perfecto y la ciudad huele a azahar.\n\nHay un río, el Guadalquivir, y muchos edificios antiguos. Mi lugar favorito es la Plaza de España. Los turistas hacen fotos y los niños juegan junto a la fuente. En invierno llueve un poco, pero casi nunca hace frío. Me encanta vivir aquí.",
    "gloss": {
     "sur": {
      "en": "south"
@@ -431,6 +794,123 @@
     },
     "frío": {
      "en": "cold"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "ciudad": {
+     "en": "city"
+    },
+    "grande": {
+     "en": "big"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "el": {
+     "en": "the"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "españa": {
+     "en": "Spain"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "veces": {
+     "en": "times"
+    },
+    "más": {
+     "en": "more"
+    },
+    "cuarenta": {
+     "en": "forty"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "eso": {
+     "en": "that"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "sale": {
+     "en": "leaves, goes out (salir)"
+    },
+    "tiempo": {
+     "en": "time, weather"
+    },
+    "perfecto": {
+     "en": "perfect"
+    },
+    "y": {
+     "en": "and"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "muchos": {
+     "en": "many"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "favorito": {
+     "en": "favourite"
+    },
+    "los": {
+     "en": "the"
+    },
+    "hacen": {
+     "en": "make, do (hacer)"
+    },
+    "fotos": {
+     "en": "photos"
+    },
+    "niños": {
+     "en": "children"
+    },
+    "junto": {
+     "en": "next to"
+    },
+    "poco": {
+     "en": "little, a bit"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "casi": {
+     "en": "almost"
+    },
+    "nunca": {
+     "en": "never"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "encanta": {
+     "en": "loves, delights (encantar)"
+    },
+    "vivir": {
+     "en": "to live"
+    },
+    "aquí": {
+     "en": "here"
     }
    },
    "questions": [
@@ -555,6 +1035,165 @@
     },
     "otoño": {
      "en": "autumn"
+    },
+    "el": {
+     "en": "the"
+    },
+    "fin": {
+     "en": "end"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "semana": {
+     "en": "week"
+    },
+    "mis": {
+     "en": "my"
+    },
+    "amigos": {
+     "en": "friends"
+    },
+    "y": {
+     "en": "and"
+    },
+    "yo": {
+     "en": "I"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "tren": {
+     "en": "train"
+    },
+    "las": {
+     "en": "the"
+    },
+    "nueve": {
+     "en": "nine"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "mañana": {
+     "en": "morning; tomorrow"
+    },
+    "media": {
+     "en": "half"
+    },
+    "hora": {
+     "en": "hour, time"
+    },
+    "primero": {
+     "en": "first"
+    },
+    "visitamos": {
+     "en": "we visit (visitar)"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "después": {
+     "en": "afterwards"
+    },
+    "comimos": {
+     "en": "we ate (comer)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "restaurante": {
+     "en": "restaurant"
+    },
+    "pequeño": {
+     "en": "small"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "unas": {
+     "en": "some"
+    },
+    "con": {
+     "en": "with"
+    },
+    "chorizo": {
+     "en": "spicy sausage"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "tarde": {
+     "en": "afternoon; late"
+    },
+    "calles": {
+     "en": "streets"
+    },
+    "compré": {
+     "en": "I bought (comprar)"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "madre": {
+     "en": "mother"
+    },
+    "hacía": {
+     "en": "was (hacer); it was (weather)"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "así": {
+     "en": "so, like this"
+    },
+    "tomamos": {
+     "en": "we have, take (tomar)"
+    },
+    "chocolate": {
+     "en": "chocolate"
+    },
+    "caliente": {
+     "en": "hot, warm"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "cafetería": {
+     "en": "café"
+    },
+    "volvimos": {
+     "en": "we returned (volver)"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "quiero": {
+     "en": "I want (querer)"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "turistas": {
+     "en": "tourists"
     }
    },
    "questions": [
@@ -679,6 +1318,186 @@
     },
     "decidir": {
      "en": "to decide"
+    },
+    "llevo": {
+     "en": "I carry, I have been (llevar)"
+    },
+    "dos": {
+     "en": "two"
+    },
+    "meses": {
+     "en": "months"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "quiero": {
+     "en": "I want (querer)"
+    },
+    "algo": {
+     "en": "something"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "cerca": {
+     "en": "near"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "metro": {
+     "en": "underground, metro"
+    },
+    "y": {
+     "en": "and"
+    },
+    "con": {
+     "en": "with"
+    },
+    "natural": {
+     "en": "natural"
+    },
+    "ayer": {
+     "en": "yesterday"
+    },
+    "vi": {
+     "en": "I saw (ver)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "el": {
+     "en": "the"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "tiene": {
+     "en": "has (tener)"
+    },
+    "pequeño": {
+     "en": "small"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "bastante": {
+     "en": "quite, fairly"
+    },
+    "moderna": {
+     "en": "modern"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "ochocientos": {
+     "en": "eight hundred"
+    },
+    "euros": {
+     "en": "euros"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "mes": {
+     "en": "month"
+    },
+    "sin": {
+     "en": "without"
+    },
+    "incluir": {
+     "en": "to include"
+    },
+    "los": {
+     "en": "the"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "malo": {
+     "en": "bad"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "está": {
+     "en": "is (estar)"
+    },
+    "cuarto": {
+     "en": "fourth"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "señor": {
+     "en": "gentleman, sir"
+    },
+    "mayor": {
+     "en": "old, elderly; main"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "puedo": {
+     "en": "I can (poder)"
+    },
+    "viene": {
+     "en": "comes (venir)"
+    },
+    "si": {
+     "en": "if"
+    },
+    "esta": {
+     "en": "this"
+    },
+    "semana": {
+     "en": "week"
+    },
+    "todavía": {
+     "en": "still, yet"
+    },
+    "sé": {
+     "en": "I know (saber)"
+    },
+    "qué": {
+     "en": "what"
+    },
+    "hacer": {
+     "en": "to do, make"
+    },
+    "mañana": {
+     "en": "morning; tomorrow"
+    },
+    "voy": {
+     "en": "I go (ir)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "ver": {
+     "en": "to see"
+    },
+    "otro": {
+     "en": "other, another"
+    },
+    "más": {
+     "en": "more"
+    },
+    "aunque": {
+     "en": "although"
+    },
+    "poco": {
+     "en": "little, a bit"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "antes": {
+     "en": "before"
     }
    },
    "questions": [
@@ -708,7 +1527,7 @@
        "en": "The flat is already rented"
       },
       {
-       "en": "She can move next month if she signs this week"
+       "en": "You can move next month if you sign this week"
       },
       {
        "en": "The rent will go up"
@@ -718,7 +1537,7 @@
     },
     {
      "q": {
-      "en": "What will she do tomorrow?"
+      "en": "What will the narrator do tomorrow?"
      },
      "options": [
       {
@@ -800,6 +1619,171 @@
     },
     "mejor": {
      "en": "better"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "semana": {
+     "en": "week"
+    },
+    "pasada": {
+     "en": "last"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "tenía": {
+     "en": "had (tener)"
+    },
+    "y": {
+     "en": "and"
+    },
+    "estaba": {
+     "en": "was (estar)"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "cansado": {
+     "en": "tired"
+    },
+    "el": {
+     "en": "the"
+    },
+    "jueves": {
+     "en": "Thursday"
+    },
+    "pedí": {
+     "en": "I asked for, ordered (pedir)"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "salud": {
+     "en": "health"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "suerte": {
+     "en": "luck"
+    },
+    "esa": {
+     "en": "that"
+    },
+    "misma": {
+     "en": "same"
+    },
+    "tarde": {
+     "en": "afternoon; late"
+    },
+    "doctora": {
+     "en": "doctor (female)"
+    },
+    "preguntó": {
+     "en": "asked (preguntar)"
+    },
+    "si": {
+     "en": "if"
+    },
+    "o": {
+     "en": "or"
+    },
+    "dijo": {
+     "en": "said (decir)"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "también": {
+     "en": "also"
+    },
+    "beber": {
+     "en": "to drink"
+    },
+    "mucha": {
+     "en": "a lot of, much"
+    },
+    "agua": {
+     "en": "water"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "ir": {
+     "en": "to go"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "trabajo": {
+     "en": "work, job"
+    },
+    "durante": {
+     "en": "during, for"
+    },
+    "tres": {
+     "en": "three"
+    },
+    "días": {
+     "en": "days"
+    },
+    "compré": {
+     "en": "I bought (comprar)"
+    },
+    "medicina": {
+     "en": "medicine"
+    },
+    "unas": {
+     "en": "some"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "ahora": {
+     "en": "now"
+    },
+    "siento": {
+     "en": "I feel (sentir)"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "todavía": {
+     "en": "still, yet"
+    },
+    "tengo": {
+     "en": "I have (tener)"
+    },
+    "tomar": {
+     "en": "to have, take"
+    },
+    "las": {
+     "en": "the"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "ocho": {
+     "en": "eight"
+    },
+    "horas": {
+     "en": "hours"
     }
    },
    "questions": [
@@ -927,6 +1911,183 @@
     },
     "desaparece": {
      "en": "disappears (desaparecer)"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "marzo": {
+     "en": "March"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "las": {
+     "en": "the"
+    },
+    "fallas": {
+     "en": "Fallas (festival figures)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "más": {
+     "en": "more"
+    },
+    "famosas": {
+     "en": "famous"
+    },
+    "españa": {
+     "en": "Spain"
+    },
+    "durante": {
+     "en": "during, for"
+    },
+    "varios": {
+     "en": "several"
+    },
+    "días": {
+     "en": "days"
+    },
+    "los": {
+     "en": "the"
+    },
+    "barrios": {
+     "en": "neighbourhoods"
+    },
+    "construyen": {
+     "en": "build (construir)"
+    },
+    "enormes": {
+     "en": "huge"
+    },
+    "y": {
+     "en": "and"
+    },
+    "llamadas": {
+     "en": "called"
+    },
+    "algunas": {
+     "en": "some"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "tan": {
+     "en": "so, as"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "edificio": {
+     "en": "building"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "todos": {
+     "en": "all, every"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "dos": {
+     "en": "two"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "tarde": {
+     "en": "afternoon; late"
+    },
+    "mascletà": {
+     "en": "mascletà (daytime firecracker display)"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "el": {
+     "en": "the"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "noche": {
+     "en": "night"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "cena": {
+     "en": "dinner; has dinner (cenar)"
+    },
+    "calle": {
+     "en": "street"
+    },
+    "pasea": {
+     "en": "strolls (pasear)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "música": {
+     "en": "music"
+    },
+    "última": {
+     "en": "last"
+    },
+    "llama": {
+     "en": "is called (llamarse)"
+    },
+    "cremà": {
+     "en": "Cremà (burning of the fallas)"
+    },
+    "todas": {
+     "en": "all"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "gana": {
+     "en": "wins (ganar)"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "aunque": {
+     "en": "although"
+    },
+    "también": {
+     "en": "also"
+    },
+    "poco": {
+     "en": "little, a bit"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "tanto": {
+     "en": "so much, as much"
+    },
+    "trabajo": {
+     "en": "work, job"
+    },
+    "pocas": {
+     "en": "few"
+    },
+    "horas": {
+     "en": "hours"
     }
    },
    "questions": [
@@ -1048,6 +2209,192 @@
     },
     "invité": {
      "en": "I invited (invitar)"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "año": {
+     "en": "year"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "trabajar": {
+     "en": "to work"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "estaba": {
+     "en": "was (estar)"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "tenía": {
+     "en": "had (tener)"
+    },
+    "y": {
+     "en": "and"
+    },
+    "conocía": {
+     "en": "I knew (conocer)"
+    },
+    "nadie": {
+     "en": "nobody"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "explicó": {
+     "en": "explained (explicar)"
+    },
+    "todo": {
+     "en": "all, everything"
+    },
+    "con": {
+     "en": "with"
+    },
+    "cómo": {
+     "en": "how"
+    },
+    "usar": {
+     "en": "to use"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "atender": {
+     "en": "to attend to, serve"
+    },
+    "los": {
+     "en": "the"
+    },
+    "trabajo": {
+     "en": "work, job"
+    },
+    "lunes": {
+     "en": "Monday"
+    },
+    "viernes": {
+     "en": "Friday"
+    },
+    "diez": {
+     "en": "ten"
+    },
+    "seis": {
+     "en": "six"
+    },
+    "hora": {
+     "en": "hour, time"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "comer": {
+     "en": "to eat"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "mejor": {
+     "en": "better, best"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "mis": {
+     "en": "my"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "buena": {
+     "en": "good"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "siempre": {
+     "en": "always"
+    },
+    "nos": {
+     "en": "us, ourselves"
+    },
+    "peor": {
+     "en": "worse, worst"
+    },
+    "las": {
+     "en": "the"
+    },
+    "enero": {
+     "en": "January"
+    },
+    "cuando": {
+     "en": "when"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "muchísima": {
+     "en": "very much, a great many"
+    },
+    "casi": {
+     "en": "almost"
+    },
+    "tengo": {
+     "en": "I have (tener)"
+    },
+    "tiempo": {
+     "en": "time, weather"
+    },
+    "primer": {
+     "en": "first"
+    },
+    "compré": {
+     "en": "I bought (comprar)"
+    },
+    "unas": {
+     "en": "some"
+    },
+    "e": {
+     "en": "and"
+    },
+    "padres": {
+     "en": "parents"
+    },
+    "cenar": {
+     "en": "to have dinner"
     }
    },
    "questions": [
@@ -1184,6 +2531,276 @@
     },
     "balcón": {
      "en": "balcony"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "año": {
+     "en": "year"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "julio": {
+     "en": "July"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "llena": {
+     "en": "full"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "vestida": {
+     "en": "dressed"
+    },
+    "blanco": {
+     "en": "white"
+    },
+    "con": {
+     "en": "with"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "rojo": {
+     "en": "red"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "las": {
+     "en": "the"
+    },
+    "fiestas": {
+     "en": "festivals"
+    },
+    "san": {
+     "en": "Saint"
+    },
+    "conocidas": {
+     "en": "known"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "todo": {
+     "en": "all, everything"
+    },
+    "el": {
+     "en": "the"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "los": {
+     "en": "the"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "seis": {
+     "en": "six"
+    },
+    "corren": {
+     "en": "run (correr)"
+    },
+    "calles": {
+     "en": "streets"
+    },
+    "mientras": {
+     "en": "while"
+    },
+    "cientos": {
+     "en": "hundreds"
+    },
+    "personas": {
+     "en": "people"
+    },
+    "correr": {
+     "en": "to run"
+    },
+    "ellos": {
+     "en": "them"
+    },
+    "aunque": {
+     "en": "although"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "imagen": {
+     "en": "image"
+    },
+    "más": {
+     "en": "more"
+    },
+    "famosa": {
+     "en": "famous"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "encierro": {
+     "en": "bull run"
+    },
+    "fiesta": {
+     "en": "festival, party"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "y": {
+     "en": "and"
+    },
+    "conciertos": {
+     "en": "concerts"
+    },
+    "comidas": {
+     "en": "meals"
+    },
+    "populares": {
+     "en": "popular, public"
+    },
+    "grupos": {
+     "en": "groups"
+    },
+    "amigos": {
+     "en": "friends"
+    },
+    "durante": {
+     "en": "during, for"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "organizarse": {
+     "en": "to get organised"
+    },
+    "verano": {
+     "en": "summer"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "insisten": {
+     "en": "insist (insistir)"
+    },
+    "solo": {
+     "en": "only, alone"
+    },
+    "deben": {
+     "en": "must (deber)"
+    },
+    "participar": {
+     "en": "to take part"
+    },
+    "estén": {
+     "en": "are (estar)"
+    },
+    "preparados": {
+     "en": "prepared, ready"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "tío": {
+     "en": "uncle"
+    },
+    "corrió": {
+     "en": "ran (correr)"
+    },
+    "varios": {
+     "en": "several"
+    },
+    "años": {
+     "en": "years"
+    },
+    "cuando": {
+     "en": "when"
+    },
+    "era": {
+     "en": "was (ser)"
+    },
+    "joven": {
+     "en": "young"
+    },
+    "cuenta": {
+     "en": "bill; tells (contar)"
+    },
+    "difícil": {
+     "en": "difficult"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "sino": {
+     "en": "but rather"
+    },
+    "mantener": {
+     "en": "to keep, maintain"
+    },
+    "ves": {
+     "en": "you see (ver)"
+    },
+    "toro": {
+     "en": "bull"
+    },
+    "detrás": {
+     "en": "behind"
+    },
+    "ti": {
+     "en": "you"
+    },
+    "yo": {
+     "en": "I"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "nunca": {
+     "en": "never"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "encantaría": {
+     "en": "would love (encantar)"
+    },
+    "vivir": {
+     "en": "to live"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "fuera": {
+     "en": "were (ser)"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "desde": {
+     "en": "since, from"
     }
    },
    "questions": [
@@ -1227,13 +2844,13 @@
      },
      "options": [
       {
-       "en": "No, but he'd like to watch from a balcony"
+       "en": "No, but they would like to watch from a balcony"
       },
       {
        "en": "Yes, every year"
       },
       {
-       "en": "He has already run twice"
+       "en": "They have already run twice"
       }
      ],
      "answer": 0
@@ -1277,7 +2894,7 @@
      "en": "advantages"
     },
     "echo": {
-     "en": "I miss, throw (echar)"
+     "en": "I miss (echar de menos)"
     },
     "charlar": {
      "en": "to chat"
@@ -1311,6 +2928,276 @@
     },
     "mezcla": {
      "en": "mix"
+    },
+    "desde": {
+     "en": "since, from"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "empresa": {
+     "en": "company"
+    },
+    "permitió": {
+     "en": "allowed (permitir)"
+    },
+    "el": {
+     "en": "the"
+    },
+    "tres": {
+     "en": "three"
+    },
+    "días": {
+     "en": "days"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "semana": {
+     "en": "week"
+    },
+    "vida": {
+     "en": "life"
+    },
+    "ha": {
+     "en": "has (haber)"
+    },
+    "cambiado": {
+     "en": "changed (cambiar)"
+    },
+    "bastante": {
+     "en": "quite, fairly"
+    },
+    "antes": {
+     "en": "before"
+    },
+    "tenía": {
+     "en": "had (tener)"
+    },
+    "las": {
+     "en": "the"
+    },
+    "seis": {
+     "en": "six"
+    },
+    "y": {
+     "en": "and"
+    },
+    "media": {
+     "en": "half"
+    },
+    "pasar": {
+     "en": "to spend, pass"
+    },
+    "casi": {
+     "en": "almost"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "hora": {
+     "en": "hour, time"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "metro": {
+     "en": "underground, metro"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "llegar": {
+     "en": "to arrive"
+    },
+    "oficina": {
+     "en": "office"
+    },
+    "ahora": {
+     "en": "now"
+    },
+    "los": {
+     "en": "the"
+    },
+    "lunes": {
+     "en": "Monday"
+    },
+    "miércoles": {
+     "en": "Wednesday"
+    },
+    "viernes": {
+     "en": "Friday"
+    },
+    "trabajo": {
+     "en": "work, job"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "he": {
+     "en": "I have (haber)"
+    },
+    "soy": {
+     "en": "I am (ser)"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "más": {
+     "en": "more"
+    },
+    "cuando": {
+     "en": "when"
+    },
+    "nadie": {
+     "en": "nobody"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "además": {
+     "en": "also, besides"
+    },
+    "dinero": {
+     "en": "money"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "mejor": {
+     "en": "better, best"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "cocino": {
+     "en": "I cook (cocinar)"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "comprar": {
+     "en": "to buy"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "día": {
+     "en": "day"
+    },
+    "sin": {
+     "en": "without"
+    },
+    "embargo": {
+     "en": "however (sin embargo)"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "todo": {
+     "en": "all, everything"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "veces": {
+     "en": "times"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "con": {
+     "en": "with"
+    },
+    "mis": {
+     "en": "my"
+    },
+    "compañeros": {
+     "en": "colleagues"
+    },
+    "tomar": {
+     "en": "to have, take"
+    },
+    "café": {
+     "en": "coffee, café"
+    },
+    "ellos": {
+     "en": "them"
+    },
+    "trabajas": {
+     "en": "you work (trabajar)"
+    },
+    "solo": {
+     "en": "only, alone"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "fácil": {
+     "en": "easy"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "personal": {
+     "en": "personal"
+    },
+    "contestando": {
+     "en": "answering (contestar)"
+    },
+    "diez": {
+     "en": "ten"
+    },
+    "noche": {
+     "en": "night"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "eso": {
+     "en": "that"
+    },
+    "decidido": {
+     "en": "decided (decidir)"
+    },
+    "ponerme": {
+     "en": "to set myself, put on me (poner)"
+    },
+    "punto": {
+     "en": "point (en punto: sharp)"
+    },
+    "si": {
+     "en": "if"
+    },
+    "tuviera": {
+     "en": "had (tener)"
+    },
+    "creo": {
+     "en": "I think (creer)"
+    },
+    "opción": {
+     "en": "option"
+    },
+    "tengo": {
+     "en": "I have (tener)"
+    },
+    "unos": {
+     "en": "some, about"
+    },
+    "otros": {
+     "en": "other"
     }
    },
    "questions": [
@@ -1444,6 +3331,285 @@
     },
     "sincero": {
      "en": "honest"
+    },
+    "viajar": {
+     "en": "to travel"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "tren": {
+     "en": "train"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "españa": {
+     "en": "Spain"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "ha": {
+     "en": "has (haber)"
+    },
+    "vuelto": {
+     "en": "become (volverse)"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "más": {
+     "en": "more"
+    },
+    "popular": {
+     "en": "popular"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "alta": {
+     "en": "high, tall"
+    },
+    "conocida": {
+     "en": "known"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "ave": {
+     "en": "AVE (high-speed train)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "ciudades": {
+     "en": "cities"
+    },
+    "o": {
+     "en": "or"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "tiempo": {
+     "en": "time, weather"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "unos": {
+     "en": "some, about"
+    },
+    "años": {
+     "en": "years"
+    },
+    "parecía": {
+     "en": "seemed (parecer)"
+    },
+    "imposible": {
+     "en": "impossible"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "unas": {
+     "en": "some"
+    },
+    "dos": {
+     "en": "two"
+    },
+    "horas": {
+     "en": "hours"
+    },
+    "y": {
+     "en": "and"
+    },
+    "media": {
+     "en": "half"
+    },
+    "mucha": {
+     "en": "a lot of, much"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "el": {
+     "en": "the"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "avión": {
+     "en": "plane"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "falta": {
+     "en": "lack, need (hacer falta)"
+    },
+    "llegar": {
+     "en": "to arrive"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "las": {
+     "en": "the"
+    },
+    "suelen": {
+     "en": "usually do (soler)"
+    },
+    "estar": {
+     "en": "to be"
+    },
+    "centro": {
+     "en": "centre"
+    },
+    "ciudad": {
+     "en": "city"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "comprar": {
+     "en": "to buy"
+    },
+    "los": {
+     "en": "the"
+    },
+    "ya": {
+     "en": "already, now"
+    },
+    "precios": {
+     "en": "prices"
+    },
+    "cuando": {
+     "en": "when"
+    },
+    "acerca": {
+     "en": "about (acerca de)"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "viaje": {
+     "en": "trip, journey"
+    },
+    "bajo": {
+     "en": "low, under"
+    },
+    "han": {
+     "en": "have (haber)"
+    },
+    "hecho": {
+     "en": "made, done (hacer)"
+    },
+    "bajar": {
+     "en": "to go down, lower"
+    },
+    "algunas": {
+     "en": "some"
+    },
+    "yo": {
+     "en": "I"
+    },
+    "suelo": {
+     "en": "floor, ground"
+    },
+    "voy": {
+     "en": "I go (ir)"
+    },
+    "ver": {
+     "en": "to see"
+    },
+    "mi": {
+     "en": "my"
+    },
+    "familia": {
+     "en": "family"
+    },
+    "llevo": {
+     "en": "I carry, I have been (llevar)"
+    },
+    "libro": {
+     "en": "book"
+    },
+    "escucho": {
+     "en": "I listen to (escuchar)"
+    },
+    "música": {
+     "en": "music"
+    },
+    "si": {
+     "en": "if"
+    },
+    "tengo": {
+     "en": "I have (tener)"
+    },
+    "suerte": {
+     "en": "luck"
+    },
+    "disfruto": {
+     "en": "I enjoy (disfrutar)"
+    },
+    "campos": {
+     "en": "fields"
+    },
+    "hasta": {
+     "en": "until, even"
+    },
+    "donde": {
+     "en": "where"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "único": {
+     "en": "only, single"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "gusta": {
+     "en": "is pleasing (gustar)"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "aunque": {
+     "en": "although"
+    },
+    "ser": {
+     "en": "to be"
+    },
+    "ocurre": {
+     "en": "happens (ocurrir)"
+    },
+    "bastante": {
+     "en": "quite, fairly"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "otros": {
+     "en": "other"
+    },
+    "países": {
+     "en": "countries"
     }
    },
    "questions": [
@@ -1574,6 +3740,258 @@
     },
     "reloj": {
      "en": "clock, watch"
+    },
+    "las": {
+     "en": "the"
+    },
+    "tapas": {
+     "en": "small snacks (tapas)"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "mucho": {
+     "en": "a lot, much"
+    },
+    "más": {
+     "en": "more"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "forma": {
+     "en": "way, form"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "comer": {
+     "en": "to eat"
+    },
+    "social": {
+     "en": "social"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "ciudades": {
+     "en": "cities"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "o": {
+     "en": "or"
+    },
+    "cuando": {
+     "en": "when"
+    },
+    "pides": {
+     "en": "you order (pedir)"
+    },
+    "te": {
+     "en": "you, yourself"
+    },
+    "ponen": {
+     "en": "put (poner)"
+    },
+    "tapa": {
+     "en": "small snack (tapa)"
+    },
+    "y": {
+     "en": "and"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "va": {
+     "en": "goes (ir)"
+    },
+    "bar": {
+     "en": "bar"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "poco": {
+     "en": "little, a bit"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "sitio": {
+     "en": "place"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "dice": {
+     "en": "says (decir)"
+    },
+    "el": {
+     "en": "the"
+    },
+    "palabra": {
+     "en": "word"
+    },
+    "está": {
+     "en": "is (estar)"
+    },
+    "con": {
+     "en": "with"
+    },
+    "pan": {
+     "en": "bread"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "entraran": {
+     "en": "would enter (entrar)"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "clásicas": {
+     "en": "classic"
+    },
+    "casi": {
+     "en": "almost"
+    },
+    "todo": {
+     "en": "all, everything"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "conoce": {
+     "en": "knows (conocer)"
+    },
+    "tortilla": {
+     "en": "omelette"
+    },
+    "patatas": {
+     "en": "potatoes"
+    },
+    "bravas": {
+     "en": "spicy (patatas bravas)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "gallega": {
+     "en": "Galician"
+    },
+    "ibérico": {
+     "en": "Iberian"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "región": {
+     "en": "region"
+    },
+    "tiene": {
+     "en": "has (tener)"
+    },
+    "sus": {
+     "en": "his, her, their"
+    },
+    "país": {
+     "en": "country"
+    },
+    "vasco": {
+     "en": "Basque"
+    },
+    "llaman": {
+     "en": "call (llamar)"
+    },
+    "pintxos": {
+     "en": "pintxos (Basque tapas on bread)"
+    },
+    "suelen": {
+     "en": "usually do (soler)"
+    },
+    "estar": {
+     "en": "to be"
+    },
+    "sobre": {
+     "en": "on, about"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "pedir": {
+     "en": "to order, ask for"
+    },
+    "media": {
+     "en": "half"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "bonito": {
+     "en": "nice, lovely"
+    },
+    "este": {
+     "en": "this"
+    },
+    "come": {
+     "en": "eats (comer)"
+    },
+    "pie": {
+     "en": "foot"
+    },
+    "habla": {
+     "en": "speaks (hablar)"
+    },
+    "alto": {
+     "en": "loud, high"
+    },
+    "nadie": {
+     "en": "nobody"
+    },
+    "si": {
+     "en": "if"
+    },
+    "visitas": {
+     "en": "visit (visitar)"
+    },
+    "españa": {
+     "en": "Spain"
+    },
+    "recomiendo": {
+     "en": "I recommend (recomendar)"
+    },
+    "cenes": {
+     "en": "you have dinner (cenar)"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "amigos": {
+     "en": "friends"
+    },
+    "sin": {
+     "en": "without"
+    },
+    "mirar": {
+     "en": "to look at"
     }
    },
    "questions": [
@@ -1698,6 +4116,282 @@
     },
     "sensación": {
      "en": "feeling"
+    },
+    "el": {
+     "en": "the"
+    },
+    "camino": {
+     "en": "path, way; I walk (caminar)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "miles": {
+     "en": "thousands"
+    },
+    "personas": {
+     "en": "people"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "año": {
+     "en": "year"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "llegar": {
+     "en": "to arrive"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "catedral": {
+     "en": "cathedral"
+    },
+    "donde": {
+     "en": "where"
+    },
+    "según": {
+     "en": "according to"
+    },
+    "tradición": {
+     "en": "tradition"
+    },
+    "está": {
+     "en": "is (estar)"
+    },
+    "existen": {
+     "en": "exist (existir)"
+    },
+    "muchos": {
+     "en": "many"
+    },
+    "caminos": {
+     "en": "paths, routes"
+    },
+    "pero": {
+     "en": "but"
+    },
+    "más": {
+     "en": "more"
+    },
+    "popular": {
+     "en": "popular"
+    },
+    "francés": {
+     "en": "French"
+    },
+    "empieza": {
+     "en": "begins (empezar)"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "los": {
+     "en": "the"
+    },
+    "y": {
+     "en": "and"
+    },
+    "unos": {
+     "en": "some, about"
+    },
+    "ochocientos": {
+     "en": "eight hundred"
+    },
+    "kilómetros": {
+     "en": "kilometres"
+    },
+    "montañas": {
+     "en": "mountains"
+    },
+    "pueblos": {
+     "en": "villages"
+    },
+    "pequeños": {
+     "en": "small"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "diez": {
+     "en": "ten"
+    },
+    "años": {
+     "en": "years"
+    },
+    "mayoría": {
+     "en": "majority"
+    },
+    "eran": {
+     "en": "were (ser)"
+    },
+    "hoy": {
+     "en": "today"
+    },
+    "hay": {
+     "en": "there is, there are (haber)"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "todas": {
+     "en": "all"
+    },
+    "las": {
+     "en": "the"
+    },
+    "edades": {
+     "en": "ages"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "motivos": {
+     "en": "reasons"
+    },
+    "muy": {
+     "en": "very"
+    },
+    "distintos": {
+     "en": "different"
+    },
+    "deporte": {
+     "en": "sport"
+    },
+    "curiosidad": {
+     "en": "curiosity"
+    },
+    "o": {
+     "en": "or"
+    },
+    "simplemente": {
+     "en": "simply"
+    },
+    "necesidad": {
+     "en": "need"
+    },
+    "duermen": {
+     "en": "sleep (dormir)"
+    },
+    "baratos": {
+     "en": "cheap"
+    },
+    "caminan": {
+     "en": "walk (caminar)"
+    },
+    "veinticinco": {
+     "en": "twenty-five"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "día": {
+     "en": "day"
+    },
+    "llevan": {
+     "en": "carry, wear (llevar)"
+    },
+    "les": {
+     "en": "(to) them, you (pl.)"
+    },
+    "reciben": {
+     "en": "receive (recibir)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "llamado": {
+     "en": "called"
+    },
+    "amiga": {
+     "en": "friend (female)"
+    },
+    "mía": {
+     "en": "mine"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "hizo": {
+     "en": "made, did (hacer)"
+    },
+    "pasado": {
+     "en": "last"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "contó": {
+     "en": "told (contar)"
+    },
+    "aunque": {
+     "en": "although"
+    },
+    "le": {
+     "en": "(to) him, her, you"
+    },
+    "dolían": {
+     "en": "hurt (doler)"
+    },
+    "llovió": {
+     "en": "it rained (llover)"
+    },
+    "durante": {
+     "en": "during, for"
+    },
+    "días": {
+     "en": "days"
+    },
+    "fue": {
+     "en": "was; went (ser, ir)"
+    },
+    "mejores": {
+     "en": "best"
+    },
+    "experiencias": {
+     "en": "experiences"
+    },
+    "su": {
+     "en": "his, her, their"
+    },
+    "vida": {
+     "en": "life"
+    },
+    "dice": {
+     "en": "says (decir)"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "sino": {
+     "en": "but rather"
+    },
+    "conoció": {
+     "en": "met (conocer)"
+    },
+    "tener": {
+     "en": "to have"
+    },
+    "tiempo": {
+     "en": "time, weather"
+    },
+    "pensar": {
+     "en": "to think"
     }
    },
    "questions": [
@@ -1825,6 +4519,342 @@
     },
     "malestar": {
      "en": "discontent"
+    },
+    "españa": {
+     "en": "Spain"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "uno": {
+     "en": "one"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "los": {
+     "en": "the"
+    },
+    "países": {
+     "en": "countries"
+    },
+    "más": {
+     "en": "more"
+    },
+    "visitados": {
+     "en": "visited (visitar)"
+    },
+    "del": {
+     "en": "of the (de + el)"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "y": {
+     "en": "and"
+    },
+    "el": {
+     "en": "the"
+    },
+    "turismo": {
+     "en": "tourism"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "torno": {
+     "en": "around (en torno a)"
+    },
+    "al": {
+     "en": "to the, at the (a + el)"
+    },
+    "doce": {
+     "en": "twelve"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "ciento": {
+     "en": "one hundred"
+    },
+    "su": {
+     "en": "his, her, their"
+    },
+    "sin": {
+     "en": "without"
+    },
+    "embargo": {
+     "en": "however (sin embargo)"
+    },
+    "últimos": {
+     "en": "last, latest"
+    },
+    "años": {
+     "en": "years"
+    },
+    "turístico": {
+     "en": "tourist (adj.)"
+    },
+    "ha": {
+     "en": "has (haber)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "debate": {
+     "en": "debate"
+    },
+    "cada": {
+     "en": "each, every"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "intenso": {
+     "en": "intense"
+    },
+    "sobre": {
+     "en": "on, about"
+    },
+    "todo": {
+     "en": "all, everything"
+    },
+    "ciudades": {
+     "en": "cities"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "o": {
+     "en": "or"
+    },
+    "barrios": {
+     "en": "neighbourhoods"
+    },
+    "céntricos": {
+     "en": "central"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "pisos": {
+     "en": "flats"
+    },
+    "turísticos": {
+     "en": "tourist (adj.)"
+    },
+    "han": {
+     "en": "have (haber)"
+    },
+    "hecho": {
+     "en": "made, done (hacer)"
+    },
+    "subir": {
+     "en": "to go up, rise"
+    },
+    "hasta": {
+     "en": "until, even"
+    },
+    "niveles": {
+     "en": "levels"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "quienes": {
+     "en": "those who"
+    },
+    "trabajan": {
+     "en": "work (trabajar)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "ciudad": {
+     "en": "city"
+    },
+    "muchos": {
+     "en": "many"
+    },
+    "toda": {
+     "en": "all, whole"
+    },
+    "vida": {
+     "en": "life"
+    },
+    "cerrado": {
+     "en": "closed (cerrar)"
+    },
+    "dejar": {
+     "en": "to leave, let"
+    },
+    "paso": {
+     "en": "step, way (dejar paso: make way)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "tiendas": {
+     "en": "shops"
+    },
+    "recuerdos": {
+     "en": "souvenirs"
+    },
+    "las": {
+     "en": "the"
+    },
+    "administraciones": {
+     "en": "authorities, administrations"
+    },
+    "reaccionado": {
+     "en": "reacted (reaccionar)"
+    },
+    "forma": {
+     "en": "way, form"
+    },
+    "desigual": {
+     "en": "uneven"
+    },
+    "algunas": {
+     "en": "some"
+    },
+    "limitado": {
+     "en": "limited (limitar)"
+    },
+    "nuevos": {
+     "en": "new"
+    },
+    "apartamentos": {
+     "en": "apartments"
+    },
+    "mientras": {
+     "en": "while"
+    },
+    "otras": {
+     "en": "other"
+    },
+    "cualquier": {
+     "en": "any"
+    },
+    "restricción": {
+     "en": "restriction"
+    },
+    "visitantes": {
+     "en": "visitors"
+    },
+    "reduzca": {
+     "en": "reduces (reducir)"
+    },
+    "defensores": {
+     "en": "defenders, supporters"
+    },
+    "sector": {
+     "en": "sector"
+    },
+    "recuerdan": {
+     "en": "remind, point out (recordar)"
+    },
+    "millones": {
+     "en": "millions"
+    },
+    "dependen": {
+     "en": "depend (depender)"
+    },
+    "él": {
+     "en": "he"
+    },
+    "bien": {
+     "en": "well, good"
+    },
+    "puede": {
+     "en": "can (poder)"
+    },
+    "conservar": {
+     "en": "to preserve"
+    },
+    "servicios": {
+     "en": "services"
+    },
+    "públicos": {
+     "en": "public"
+    },
+    "solución": {
+     "en": "solution"
+    },
+    "según": {
+     "en": "according to"
+    },
+    "expertos": {
+     "en": "experts"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "pasa": {
+     "en": "happens, passes (pasar)"
+    },
+    "elegir": {
+     "en": "to choose"
+    },
+    "entre": {
+     "en": "between, among"
+    },
+    "sino": {
+     "en": "but rather"
+    },
+    "mejor": {
+     "en": "better, best"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "largo": {
+     "en": "long"
+    },
+    "año": {
+     "en": "year"
+    },
+    "territorio": {
+     "en": "territory"
+    },
+    "promoviendo": {
+     "en": "promoting (promover)"
+    },
+    "destinos": {
+     "en": "destinations"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "interior": {
+     "en": "interior, inland"
+    },
+    "habrá": {
+     "en": "there will be (haber)"
+    },
+    "ver": {
+     "en": "to see"
+    },
+    "si": {
+     "en": "if"
+    },
+    "aquí": {
+     "en": "here"
+    },
+    "unos": {
+     "en": "some, about"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "logrado": {
+     "en": "achieved (lograr)"
+    },
+    "ese": {
+     "en": "that"
+    },
+    "ido": {
+     "en": "gone (ir)"
     }
    },
    "questions": [
@@ -1955,6 +4985,330 @@
     },
     "decreto": {
      "en": "decree"
+    },
+    "pocos": {
+     "en": "few"
+    },
+    "sobre": {
+     "en": "on, about"
+    },
+    "españa": {
+     "en": "Spain"
+    },
+    "están": {
+     "en": "are (estar)"
+    },
+    "tan": {
+     "en": "so, as"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "el": {
+     "en": "the"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "siesta": {
+     "en": "afternoon nap"
+    },
+    "y": {
+     "en": "and"
+    },
+    "son": {
+     "en": "are (ser)"
+    },
+    "aunque": {
+     "en": "although"
+    },
+    "es": {
+     "en": "is (ser)"
+    },
+    "cierto": {
+     "en": "true, certain"
+    },
+    "que": {
+     "en": "that, which; than"
+    },
+    "en": {
+     "en": "in, on, at"
+    },
+    "algunos": {
+     "en": "some"
+    },
+    "pueblos": {
+     "en": "villages"
+    },
+    "las": {
+     "en": "the"
+    },
+    "tiendas": {
+     "en": "shops"
+    },
+    "cierran": {
+     "en": "close (cerrar)"
+    },
+    "a": {
+     "en": "to, at"
+    },
+    "mayoría": {
+     "en": "majority"
+    },
+    "los": {
+     "en": "the"
+    },
+    "españoles": {
+     "en": "Spaniards"
+    },
+    "no": {
+     "en": "no, not"
+    },
+    "duerme": {
+     "en": "sleeps (dormir)"
+    },
+    "forma": {
+     "en": "way, form"
+    },
+    "habitual": {
+     "en": "usual, habitual"
+    },
+    "laborales": {
+     "en": "working (adj.)"
+    },
+    "largas": {
+     "en": "long"
+    },
+    "menudo": {
+     "en": "small (a menudo: often)"
+    },
+    "se": {
+     "en": "oneself; passive/reflexive pronoun"
+    },
+    "dos": {
+     "en": "two"
+    },
+    "con": {
+     "en": "with"
+    },
+    "una": {
+     "en": "a, one"
+    },
+    "pausa": {
+     "en": "break"
+    },
+    "para": {
+     "en": "for, in order to"
+    },
+    "comer": {
+     "en": "to eat"
+    },
+    "hasta": {
+     "en": "until, even"
+    },
+    "horas": {
+     "en": "hours"
+    },
+    "lo": {
+     "en": "it, the"
+    },
+    "sí": {
+     "en": "yes"
+    },
+    "sus": {
+     "en": "his, her, their"
+    },
+    "vecinos": {
+     "en": "residents, neighbours"
+    },
+    "horario": {
+     "en": "timetable, schedule"
+    },
+    "hacia": {
+     "en": "towards, around"
+    },
+    "o": {
+     "en": "or"
+    },
+    "tres": {
+     "en": "three"
+    },
+    "tarde": {
+     "en": "afternoon; late"
+    },
+    "cena": {
+     "en": "dinner; has dinner (cenar)"
+    },
+    "nueve": {
+     "en": "nine"
+    },
+    "más": {
+     "en": "more"
+    },
+    "vida": {
+     "en": "life"
+    },
+    "empieza": {
+     "en": "begins (empezar)"
+    },
+    "cuando": {
+     "en": "when"
+    },
+    "otros": {
+     "en": "other"
+    },
+    "países": {
+     "en": "countries"
+    },
+    "ya": {
+     "en": "already, now"
+    },
+    "expertos": {
+     "en": "experts"
+    },
+    "señalan": {
+     "en": "point out (señalar)"
+    },
+    "origen": {
+     "en": "origin"
+    },
+    "esa": {
+     "en": "that"
+    },
+    "histórico": {
+     "en": "historical"
+    },
+    "país": {
+     "en": "country"
+    },
+    "su": {
+     "en": "his, her, their"
+    },
+    "reloj": {
+     "en": "clock, watch"
+    },
+    "nazi": {
+     "en": "Nazi"
+    },
+    "nunca": {
+     "en": "never"
+    },
+    "volvió": {
+     "en": "returned (volver)"
+    },
+    "natural": {
+     "en": "natural"
+    },
+    "coincide": {
+     "en": "coincides (coincidir)"
+    },
+    "reino": {
+     "en": "kingdom"
+    },
+    "unido": {
+     "en": "united (unir)"
+    },
+    "consecuencia": {
+     "en": "consequence"
+    },
+    "duermen": {
+     "en": "sleep (dormir)"
+    },
+    "media": {
+     "en": "half"
+    },
+    "menos": {
+     "en": "less, fewer"
+    },
+    "europeos": {
+     "en": "European"
+    },
+    "relacionan": {
+     "en": "link, relate (relacionar)"
+    },
+    "estrés": {
+     "en": "stress"
+    },
+    "bajo": {
+     "en": "low, under"
+    },
+    "desde": {
+     "en": "since, from"
+    },
+    "hace": {
+     "en": "makes, does; ago (hacer)"
+    },
+    "años": {
+     "en": "years"
+    },
+    "debate": {
+     "en": "debate"
+    },
+    "acabe": {
+     "en": "ends (acabar)"
+    },
+    "jornada": {
+     "en": "working day"
+    },
+    "partida": {
+     "en": "split"
+    },
+    "adelante": {
+     "en": "forward"
+    },
+    "horarios": {
+     "en": "timetables, schedules"
+    },
+    "quienes": {
+     "en": "those who"
+    },
+    "defienden": {
+     "en": "defend (defender)"
+    },
+    "mejoraría": {
+     "en": "would improve (mejorar)"
+    },
+    "familiar": {
+     "en": "family (adj.)"
+    },
+    "sociales": {
+     "en": "social"
+    },
+    "cambian": {
+     "en": "change (cambiar)"
+    },
+    "por": {
+     "en": "for, by, through"
+    },
+    "clima": {
+     "en": "climate"
+    },
+    "permite": {
+     "en": "allows (permitir)"
+    },
+    "vivir": {
+     "en": "to live"
+    },
+    "calle": {
+     "en": "street"
+    },
+    "bien": {
+     "en": "well, good"
+    },
+    "entrada": {
+     "en": "entry, admission"
+    },
+    "noche": {
+     "en": "night"
+    },
+    "también": {
+     "en": "also"
+    },
+    "cuenta": {
+     "en": "bill; tells (contar)"
     }
    },
    "questions": [

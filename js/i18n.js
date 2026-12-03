@@ -184,7 +184,7 @@
       'status.new': 'New', 'status.learning': 'Learning', 'status.known': 'Learned', 'status.mastered': 'Know it very well', 'status.deleted': 'Deleted',
       'status.masteredShort': 'Very well',
       'gender.m': 'masculine', 'gender.f': 'feminine', 'gender.mf': 'masculine/feminine', 'gender.both': 'both',
-      'vocab.title': 'Vocabulary',
+      'vocab.title': 'Vocabulary', 'vocab.loading': 'Loading vocabulary …', 'vocab.loadFail': 'Could not load the vocabulary.',
       'vocab.learn': 'Learn',
       'vocab.list': 'Word list',
       'vocab.speakFailed': 'No sound? Check the iPhone silent switch. Better voice: Settings › Accessibility › Spoken Content › Voices › Spanish.',

@@ -548,7 +548,7 @@
        }
       },
       {
-       "text": "Não, obrigado, tenho um carro de avião.",
+       "text": "Não, obrigado, prefiro ir de avião.",
        "ok": false,
        "tr": {
         "en": "No thanks, I prefer to fly."
@@ -561,7 +561,7 @@
     },
     {
      "who": "A",
-     "text": "Cento e vinte reais. De qual plataforma sai? A número três.",
+     "text": "Cento e vinte reais. Sai da plataforma número três.",
      "tr": {
       "en": "One hundred twenty reais. It leaves from platform three."
      }
@@ -899,7 +899,7 @@
        "text": "Boa noite, mamãe.",
        "ok": false,
        "tr": {
-        "en": "Good night, teacher."
+        "en": "Good night, mom."
        },
        "why": {
         "en": "Wrong person and context."
@@ -1557,13 +1557,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "NÃ£o tenho animais, mas gosto de barulho.",
+       "text": "Não tenho animais, mas gosto de barulho.",
        "ok": false,
        "tr": {
         "en": "I have no pets, but I like noise."
        },
        "why": {
-        "en": "Does not answer; you said you have a cat."
+        "en": "Does not ask what you need to know; you have a cat."
        }
       },
       {
@@ -1758,7 +1758,7 @@
        "text": "Não, eu moro longe da lua.",
        "ok": false,
        "tr": {
-        "en": "No, I prefer Saturday morning."
+        "en": "No, I live far from the moon."
        },
        "why": {
         "en": "Does not fit the situation."
@@ -1910,7 +1910,7 @@
     },
     {
      "who": "A",
-     "text": "Lamento muito. Posso trocá-lo para outro quarto ou enviar um técnico agora mesmo.",
+     "text": "Lamento muito. Posso trocá-lo de quarto ou enviar um técnico agora mesmo.",
      "tr": {
       "en": "I'm very sorry. I can move you to another room or send a technician right away."
      }

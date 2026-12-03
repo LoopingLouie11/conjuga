@@ -71,6 +71,117 @@
     },
     "toma": {
      "en": "has, drinks (tomar)"
+    },
+    "todas": {
+     "en": "all (fem. pl.)"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "vai": {
+     "en": "goes (ir)"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "ela": {
+     "en": "she"
+    },
+    "então": {
+     "en": "so, then"
+    },
+    "pé": {
+     "en": "foot (a pé = on foot)"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "café": {
+     "en": "coffee, breakfast"
+    },
+    "hoje": {
+     "en": "today"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "com": {
+     "en": "with"
+    },
+    "leite": {
+     "en": "milk"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "mais": {
+     "en": "more"
+    },
+    "alguma": {
+     "en": "any, some (fem.)"
+    },
+    "coisa": {
+     "en": "thing"
+    },
+    "também": {
+     "en": "also"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "queijo": {
+     "en": "cheese"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "diz": {
+     "en": "says (dizer)"
+    },
+    "obrigada": {
+     "en": "thank you (said by a woman)"
+    },
+    "até": {
+     "en": "until, see you"
+    },
+    "amanhã": {
+     "en": "tomorrow"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "manhã": {
+     "en": "morning"
+    },
+    "família": {
+     "en": "family"
     }
    },
    "questions": [
@@ -80,7 +191,7 @@
      },
      "options": [
       {
-       "en": "It lives near her home"
+       "en": "She lives near her home"
       },
       {
        "en": "Her car is broken"
@@ -204,6 +315,117 @@
     },
     "juntos": {
      "en": "together"
+    },
+    "meu": {
+     "en": "my"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "eu": {
+     "en": "I"
+    },
+    "tenho": {
+     "en": "I have (ter)"
+    },
+    "vinte": {
+     "en": "twenty"
+    },
+    "cinco": {
+     "en": "five"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "com": {
+     "en": "with"
+    },
+    "meus": {
+     "en": "my (pl.)"
+    },
+    "minha": {
+     "en": "my (fem.)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "dezoito": {
+     "en": "eighteen"
+    },
+    "nós": {
+     "en": "we"
+    },
+    "temos": {
+     "en": "we have (ter)"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "ele": {
+     "en": "he"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "gosta": {
+     "en": "likes (gostar)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "aos": {
+     "en": "to the, on (pl.)"
+    },
+    "família": {
+     "en": "family"
+    },
+    "toda": {
+     "en": "all, every (fem.)"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "ela": {
+     "en": "she"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "feijoada": {
+     "en": "black bean and pork stew"
+    },
+    "gosto": {
+     "en": "I like (gostar)"
+    },
+    "conversamos": {
+     "en": "we chat (conversar)"
+    },
+    "todos": {
+     "en": "all, everyone"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "dias": {
+     "en": "days"
     }
    },
    "questions": [
@@ -340,12 +562,123 @@
     },
     "chover": {
      "en": "to rain"
+    },
+    "hoje": {
+     "en": "today"
+    },
+    "está": {
+     "en": "is (estar)"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "e": {
+     "en": "and"
+    },
+    "não": {
+     "en": "not, no"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "nenhuma": {
+     "en": "no, none (fem.)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "temperatura": {
+     "en": "temperature"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "trinta": {
+     "en": "thirty"
+    },
+    "cinco": {
+     "en": "five"
+    },
+    "vão": {
+     "en": "go (ir)"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "eles": {
+     "en": "they"
+    },
+    "água": {
+     "en": "water"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "muita": {
+     "en": "a lot of (fem.)"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "adultos": {
+     "en": "adults"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "duas": {
+     "en": "two (fem.)"
+    },
+    "horas": {
+     "en": "hours, o'clock"
+    },
+    "ficam": {
+     "en": "become, stay (ficar)"
+    },
+    "com": {
+     "en": "with"
+    },
+    "comem": {
+     "en": "eat (comer)"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "tempo": {
+     "en": "time, weather"
+    },
+    "começa": {
+     "en": "starts (começar)"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "já": {
+     "en": "already"
+    },
+    "estão": {
+     "en": "are (estar)"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "casa": {
+     "en": "house, home"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What is the weather like in the morning?"
+      "en": "What is the weather like today in Rio?"
      },
      "options": [
       {
@@ -403,7 +736,7 @@
    "title": {
     "en": "My daily routine"
    },
-   "text": "Eu acordo às seis e meia da manhã. Primeiro, tomo um banho e escovo os dentes. Depois, tomo café da manhã: pão, queijo e um copo de leite.\n\nEu trabalho num escritório no centro de São Paulo. Pego o ônibus às sete e meia e chego ao trabalho às oito e meia. Sempre tem muito trânsito!\n\nNo almoço, como arroz, feijão e carne no restaurante perto do escritório. Saio do trabalho às cinco da tarde. À noite, assisto televisão, janto com minha esposa e durmo cedo, às dez horas.",
+   "text": "Eu acordo às seis e meia da manhã. Primeiro, tomo um banho e escovo os dentes. Depois, tomo café da manhã: pão, queijo e um copo de leite.\n\nEu trabalho num escritório no centro de São Paulo. Pego o ônibus às sete e meia e chego ao trabalho às oito e meia. Sempre tem muito trânsito!\n\nNo almoço, como arroz, feijão e carne no restaurante perto do escritório. Saio do trabalho às cinco da tarde. À noite, assisto à televisão, janto com minha esposa e durmo cedo, às dez horas.",
    "gloss": {
     "acordo": {
      "en": "I wake up (acordar)"
@@ -473,6 +806,120 @@
     },
     "cedo": {
      "en": "early"
+    },
+    "eu": {
+     "en": "I"
+    },
+    "às": {
+     "en": "at (time); to the (fem. pl.)"
+    },
+    "seis": {
+     "en": "six"
+    },
+    "e": {
+     "en": "and"
+    },
+    "meia": {
+     "en": "half"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "manhã": {
+     "en": "morning"
+    },
+    "primeiro": {
+     "en": "first"
+    },
+    "tomo": {
+     "en": "I have, I take (tomar)"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "café": {
+     "en": "coffee, breakfast"
+    },
+    "pão": {
+     "en": "bread"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "num": {
+     "en": "in a"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "sete": {
+     "en": "seven"
+    },
+    "ao": {
+     "en": "to the, at the"
+    },
+    "oito": {
+     "en": "eight"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "restaurante": {
+     "en": "restaurant"
+    },
+    "perto": {
+     "en": "near"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "cinco": {
+     "en": "five"
+    },
+    "tarde": {
+     "en": "afternoon, late"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "noite": {
+     "en": "night"
+    },
+    "televisão": {
+     "en": "television"
+    },
+    "janto": {
+     "en": "I have dinner (jantar)"
+    },
+    "com": {
+     "en": "with"
+    },
+    "minha": {
+     "en": "my (fem.)"
+    },
+    "dez": {
+     "en": "ten"
+    },
+    "horas": {
+     "en": "hours, o'clock"
     }
    },
    "questions": [
@@ -618,6 +1065,189 @@
     },
     "netos": {
      "en": "grandchildren"
+    },
+    "todo": {
+     "en": "all, every"
+    },
+    "sábado": {
+     "en": "Saturday"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "manhã": {
+     "en": "morning"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "dona": {
+     "en": "Mrs., lady"
+    },
+    "vai": {
+     "en": "goes (ir)"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "livre": {
+     "en": "free, open"
+    },
+    "perto": {
+     "en": "near"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "sua": {
+     "en": "his, her, their (fem.)"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "ela": {
+     "en": "she"
+    },
+    "gosta": {
+     "en": "likes (gostar)"
+    },
+    "ir": {
+     "en": "to go"
+    },
+    "cedo": {
+     "en": "early"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "estão": {
+     "en": "are (estar)"
+    },
+    "mais": {
+     "en": "more"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "olha": {
+     "en": "look (olhar)"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "três": {
+     "en": "three"
+    },
+    "reais": {
+     "en": "reais (Brazilian currency)"
+    },
+    "hoje": {
+     "en": "today"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "pouco": {
+     "en": "a little"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "conversa": {
+     "en": "chats (conversar)"
+    },
+    "com": {
+     "en": "with"
+    },
+    "seu": {
+     "en": "his, her, your; Mr."
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "banana": {
+     "en": "banana"
+    },
+    "há": {
+     "en": "there is, ago (haver)"
+    },
+    "trinta": {
+     "en": "thirty"
+    },
+    "anos": {
+     "en": "years"
+    },
+    "ele": {
+     "en": "he"
+    },
+    "costuma": {
+     "en": "usually does (costumar)"
+    },
+    "dar": {
+     "en": "to give"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "comprar": {
+     "en": "to buy"
+    },
+    "tudo": {
+     "en": "everything"
+    },
+    "toma": {
+     "en": "has, drinks (tomar)"
+    },
+    "queijo": {
+     "en": "cheese"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "quando": {
+     "en": "when"
+    },
+    "chega": {
+     "en": "arrives (chegar)"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "está": {
+     "en": "is (estar)"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "neste": {
+     "en": "in this"
+    },
+    "fim": {
+     "en": "end"
+    },
+    "semana": {
+     "en": "week"
+    },
+    "fazer": {
+     "en": "to make, to do"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "salada": {
+     "en": "salad"
     }
    },
    "questions": [
@@ -745,6 +1375,186 @@
     },
     "visitar": {
      "en": "to visit"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "ano": {
+     "en": "year"
+    },
+    "passado": {
+     "en": "last, past"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "porque": {
+     "en": "because"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "novo": {
+     "en": "new"
+    },
+    "numa": {
+     "en": "in a (fem.)"
+    },
+    "tecnologia": {
+     "en": "technology"
+    },
+    "foi": {
+     "en": "was, went (ser, ir)"
+    },
+    "ele": {
+     "en": "he"
+    },
+    "não": {
+     "en": "not, no"
+    },
+    "e": {
+     "en": "and"
+    },
+    "sentia": {
+     "en": "felt (sentir)"
+    },
+    "muita": {
+     "en": "a lot of (fem.)"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "família": {
+     "en": "family"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "faz": {
+     "en": "makes, does (fazer); it is (weather)"
+    },
+    "bastante": {
+     "en": "quite a lot, enough"
+    },
+    "frio": {
+     "en": "cold"
+    },
+    "estava": {
+     "en": "was (estar)"
+    },
+    "teve": {
+     "en": "had (ter)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "comprar": {
+     "en": "to buy"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "cidade": {
+     "en": "city"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "bonita": {
+     "en": "pretty"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "muitos": {
+     "en": "many"
+    },
+    "parques": {
+     "en": "parks"
+    },
+    "público": {
+     "en": "public"
+    },
+    "bem": {
+     "en": "well, very"
+    },
+    "aos": {
+     "en": "to the, on (pl.)"
+    },
+    "poucos": {
+     "en": "few"
+    },
+    "fez": {
+     "en": "made, did (fazer)"
+    },
+    "trabalho": {
+     "en": "work"
+    },
+    "agora": {
+     "en": "now"
+    },
+    "eles": {
+     "en": "they"
+    },
+    "futebol": {
+     "en": "football (soccer)"
+    },
+    "toda": {
+     "en": "all, every (fem.)"
+    },
+    "quinta-feira": {
+     "en": "Thursday"
+    },
+    "às": {
+     "en": "at (time); to the (fem. pl.)"
+    },
+    "vezes": {
+     "en": "times"
+    },
+    "juntos": {
+     "en": "together"
+    },
+    "ainda": {
+     "en": "still, yet"
+    },
+    "gosta": {
+     "en": "likes (gostar)"
+    },
+    "diz": {
+     "en": "says (dizer)"
+    },
+    "já": {
+     "en": "already"
+    },
+    "sua": {
+     "en": "his, her, their (fem.)"
+    },
+    "segunda": {
+     "en": "second (fem.)"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "volta": {
+     "en": "return; goes back (voltar)"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "pais": {
+     "en": "parents"
     }
    },
    "questions": [
@@ -881,6 +1691,162 @@
     },
     "melhor": {
      "en": "better"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "segunda-feira": {
+     "en": "Monday"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "com": {
+     "en": "with"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "e": {
+     "en": "and"
+    },
+    "ela": {
+     "en": "she"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "estava": {
+     "en": "was (estar)"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "todo": {
+     "en": "all, every"
+    },
+    "então": {
+     "en": "so, then"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "tarde": {
+     "en": "afternoon, late"
+    },
+    "médico": {
+     "en": "doctor"
+    },
+    "perguntou": {
+     "en": "asked (perguntar)"
+    },
+    "quais": {
+     "en": "which (pl.)"
+    },
+    "eram": {
+     "en": "were (ser)"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "há": {
+     "en": "there is, ago (haver)"
+    },
+    "quantos": {
+     "en": "how many"
+    },
+    "dias": {
+     "en": "days"
+    },
+    "assim": {
+     "en": "like this, so"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "temperatura": {
+     "en": "temperature"
+    },
+    "você": {
+     "en": "you"
+    },
+    "está": {
+     "en": "is (estar)"
+    },
+    "forte": {
+     "en": "strong"
+    },
+    "disse": {
+     "en": "said (dizer)"
+    },
+    "ele": {
+     "en": "he"
+    },
+    "precisa": {
+     "en": "needs (precisar)"
+    },
+    "muita": {
+     "en": "a lot of (fem.)"
+    },
+    "água": {
+     "en": "water"
+    },
+    "tomar": {
+     "en": "to take, to have"
+    },
+    "este": {
+     "en": "this"
+    },
+    "oito": {
+     "en": "eight"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "horas": {
+     "en": "hours, o'clock"
+    },
+    "passou": {
+     "en": "stopped by, passed (passar)"
+    },
+    "comprou": {
+     "en": "bought (comprar)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "não": {
+     "en": "not, no"
+    },
+    "devia": {
+     "en": "should (dever)"
+    },
+    "ficou": {
+     "en": "became, stayed (ficar)"
+    },
+    "três": {
+     "en": "three"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "quinta-feira": {
+     "en": "Thursday"
+    },
+    "já": {
+     "en": "already"
+    },
+    "se": {
+     "en": "oneself (reflexive); if"
+    },
+    "sentia": {
+     "en": "felt (sentir)"
+    },
+    "bem": {
+     "en": "well, very"
     }
    },
    "questions": [
@@ -1017,6 +1983,177 @@
     },
     "repetir": {
      "en": "to repeat"
+    },
+    "nas": {
+     "en": "in the (fem. pl.)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "julho": {
+     "en": "July"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "e": {
+     "en": "and"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "dela": {
+     "en": "her, hers"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "eles": {
+     "en": "they"
+    },
+    "compraram": {
+     "en": "bought (comprar)"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "com": {
+     "en": "with"
+    },
+    "três": {
+     "en": "three"
+    },
+    "meses": {
+     "en": "months"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "hotel": {
+     "en": "hotel"
+    },
+    "pequeno": {
+     "en": "small"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "centro": {
+     "en": "center, downtown"
+    },
+    "histórico": {
+     "en": "historic"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "cidade": {
+     "en": "city"
+    },
+    "primeiro": {
+     "en": "first"
+    },
+    "dia": {
+     "en": "day"
+    },
+    "pelas": {
+     "en": "by the, through the (fem. pl.)"
+    },
+    "visitaram": {
+     "en": "visited (visitar)"
+    },
+    "antigas": {
+     "en": "old, ancient (fem. pl.)"
+    },
+    "música": {
+     "en": "music"
+    },
+    "ao": {
+     "en": "to the, at the"
+    },
+    "vivo": {
+     "en": "live, alive"
+    },
+    "numa": {
+     "en": "in a (fem.)"
+    },
+    "feijão": {
+     "en": "beans"
+    },
+    "frito": {
+     "en": "fried"
+    },
+    "achou": {
+     "en": "found, thought (achar)"
+    },
+    "delicioso": {
+     "en": "delicious"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "seguinte": {
+     "en": "next, following"
+    },
+    "foram": {
+     "en": "went (ir)"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "praia": {
+     "en": "beach"
+    },
+    "passaram": {
+     "en": "spent (passar)"
+    },
+    "tarde": {
+     "en": "afternoon, late"
+    },
+    "noite": {
+     "en": "night"
+    },
+    "jantaram": {
+     "en": "had dinner (jantar)"
+    },
+    "num": {
+     "en": "in a"
+    },
+    "restaurante": {
+     "en": "restaurant"
+    },
+    "perto": {
+     "en": "near"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "volta": {
+     "en": "return; goes back (voltar)"
+    },
+    "disseram": {
+     "en": "said (dizer)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "querem": {
+     "en": "want (querer)"
+    },
+    "viagem": {
+     "en": "trip"
+    },
+    "ano": {
+     "en": "year"
+    },
+    "vem": {
+     "en": "comes (vir)"
     }
    },
    "questions": [
@@ -1165,6 +2302,165 @@
     },
     "brincadeiras": {
      "en": "games"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "junho": {
+     "en": "June"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "festas": {
+     "en": "parties, festivals"
+    },
+    "juninas": {
+     "en": "of June (fem. pl.)"
+    },
+    "elas": {
+     "en": "they (fem.)"
+    },
+    "começaram": {
+     "en": "started (começar)"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "hoje": {
+     "en": "today"
+    },
+    "são": {
+     "en": "are (ser)"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "grande": {
+     "en": "big, great"
+    },
+    "celebração": {
+     "en": "celebration"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "cultura": {
+     "en": "culture"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "nas": {
+     "en": "in the (fem. pl.)"
+    },
+    "igrejas": {
+     "en": "churches"
+    },
+    "e": {
+     "en": "and"
+    },
+    "nos": {
+     "en": "in the (masc. pl.)"
+    },
+    "bairros": {
+     "en": "neighborhoods"
+    },
+    "pessoas": {
+     "en": "people"
+    },
+    "se": {
+     "en": "oneself (reflexive); if"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "todo": {
+     "en": "all, every"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "meninas": {
+     "en": "girls"
+    },
+    "usam": {
+     "en": "wear, use (usar)"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "meninos": {
+     "en": "boys"
+    },
+    "camisa": {
+     "en": "shirt"
+    },
+    "vendem": {
+     "en": "sell (vender)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "típica": {
+     "en": "typical (fem.)"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "quentão": {
+     "en": "hot spiced drink"
+    },
+    "quente": {
+     "en": "hot"
+    },
+    "feita": {
+     "en": "made (fem.)"
+    },
+    "com": {
+     "en": "with"
+    },
+    "cachaça": {
+     "en": "sugarcane liquor"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "noite": {
+     "en": "night"
+    },
+    "famílias": {
+     "en": "families"
+    },
+    "acendem": {
+     "en": "light (acender)"
+    },
+    "crianças": {
+     "en": "children"
+    },
+    "melhor": {
+     "en": "best, better"
+    },
+    "parte": {
+     "en": "part"
+    },
+    "pescaria": {
+     "en": "fishing game"
+    },
+    "correio": {
+     "en": "mail"
+    },
+    "elegante": {
+     "en": "elegant"
     }
    },
    "questions": [
@@ -1301,6 +2597,264 @@
     },
     "contato": {
      "en": "contact"
+    },
+    "desde": {
+     "en": "since"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "empresa": {
+     "en": "company"
+    },
+    "onde": {
+     "en": "where"
+    },
+    "trabalho": {
+     "en": "work"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "híbrido": {
+     "en": "hybrid"
+    },
+    "minha": {
+     "en": "my (fem.)"
+    },
+    "mudou": {
+     "en": "changed (mudar)"
+    },
+    "bastante": {
+     "en": "quite a lot, enough"
+    },
+    "duas": {
+     "en": "two (fem.)"
+    },
+    "vezes": {
+     "en": "times"
+    },
+    "por": {
+     "en": "for, by"
+    },
+    "semana": {
+     "en": "week"
+    },
+    "vou": {
+     "en": "I go (ir)"
+    },
+    "ao": {
+     "en": "to the, at the"
+    },
+    "escritório": {
+     "en": "office"
+    },
+    "e": {
+     "en": "and"
+    },
+    "nos": {
+     "en": "in the (masc. pl.)"
+    },
+    "outros": {
+     "en": "others"
+    },
+    "dias": {
+     "en": "days"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "casa": {
+     "en": "house, home"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "meu": {
+     "en": "my"
+    },
+    "apartamento": {
+     "en": "apartment"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "início": {
+     "en": "start"
+    },
+    "achei": {
+     "en": "I thought (achar)"
+    },
+    "seria": {
+     "en": "would be (ser)"
+    },
+    "perfeito": {
+     "en": "perfect"
+    },
+    "sem": {
+     "en": "without"
+    },
+    "trânsito": {
+     "en": "traffic"
+    },
+    "com": {
+     "en": "with"
+    },
+    "mais": {
+     "en": "more"
+    },
+    "tempo": {
+     "en": "time, weather"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "família": {
+     "en": "family"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "logo": {
+     "en": "soon, right away"
+    },
+    "era": {
+     "en": "was (ser)"
+    },
+    "difícil": {
+     "en": "difficult"
+    },
+    "vida": {
+     "en": "life"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "eu": {
+     "en": "I"
+    },
+    "e-mails": {
+     "en": "emails"
+    },
+    "à": {
+     "en": "to the, at the (fem.)"
+    },
+    "noite": {
+     "en": "night"
+    },
+    "às": {
+     "en": "at (time); to the (fem. pl.)"
+    },
+    "almoçava": {
+     "en": "I used to have lunch (almoçar)"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "frente": {
+     "en": "front"
+    },
+    "computador": {
+     "en": "computer"
+    },
+    "isso": {
+     "en": "that"
+    },
+    "criar": {
+     "en": "to create"
+    },
+    "alguns": {
+     "en": "some (masc. pl.)"
+    },
+    "agora": {
+     "en": "now"
+    },
+    "começo": {
+     "en": "beginning; I start (começar)"
+    },
+    "trabalhar": {
+     "en": "to work"
+    },
+    "sempre": {
+     "en": "always"
+    },
+    "mesmo": {
+     "en": "same, even"
+    },
+    "faço": {
+     "en": "I do, I make (fazer)"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "almoço": {
+     "en": "lunch"
+    },
+    "seis": {
+     "en": "six"
+    },
+    "ponto": {
+     "en": "point, spot"
+    },
+    "também": {
+     "en": "also"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "só": {
+     "en": "only"
+    },
+    "boa": {
+     "en": "good (fem.)"
+    },
+    "janela": {
+     "en": "window"
+    },
+    "sinto": {
+     "en": "I feel (sentir)"
+    },
+    "falta": {
+     "en": "lack, absence"
+    },
+    "dos": {
+     "en": "of the (masc. pl.)"
+    },
+    "das": {
+     "en": "of the (fem. pl.)"
+    },
+    "conversas": {
+     "en": "conversations"
+    },
+    "acho": {
+     "en": "I think (achar)"
+    },
+    "modelo": {
+     "en": "model"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "melhor": {
+     "en": "best, better"
+    },
+    "ele": {
+     "en": "he"
+    },
+    "home": {
+     "en": "home (home office)"
+    },
+    "office": {
+     "en": "office (home office)"
+    },
+    "humano": {
+     "en": "human"
     }
    },
    "questions": [
@@ -1364,7 +2918,7 @@
    "title": {
     "en": "Carnival in Rio"
    },
-   "text": "O Carnaval é a maior festa popular do Brasil e atrai milhões de pessoas todos os anos. Em Rio de Janeiro, o ponto alto é o desfile das escolas de samba no Sambódromo. Durante meses, os integrantes de cada escola ensaiam e preparam fantasias e carros alegóricos que contam uma história.\n\nMas o Carnaval não acontece só na passarela. Pelas ruas da cidade, os blocos desfilam ao som de marchinhas e de samba, e milhares de foliões, fantasiados, dançam atrás dos trios elétricos. A entrada é gratuita e o clima é de alegria geral.\n\nMuitos cariocas aproveitam o feriado para viajar, mas outros adoram ficar na cidade e participar da folia. Para os turistas, é recomendável reservar hotel com bastante antecedência, pois os preços sobem muito. Também é importante cuidar dos pertences e beber bastante água, já que o calor é intenso.\n\nPara muitos brasileiros, o Carnaval representa uma oportunidade de esquecer os problemas e celebrar a vida.",
+   "text": "O Carnaval é a maior festa popular do Brasil e atrai milhões de pessoas todos os anos. No Rio de Janeiro, o ponto alto é o desfile das escolas de samba no Sambódromo. Durante meses, os integrantes de cada escola ensaiam e preparam fantasias e carros alegóricos que contam uma história.\n\nMas o Carnaval não acontece só na passarela. Pelas ruas da cidade, os blocos desfilam ao som de marchinhas e de samba, e milhares de foliões, fantasiados, dançam atrás dos trios elétricos. A entrada é gratuita e o clima é de alegria geral.\n\nMuitos cariocas aproveitam o feriado para viajar, mas outros adoram ficar na cidade e participar da folia. Para os turistas, é recomendável reservar hotel com bastante antecedência, pois os preços sobem muito. Também é importante cuidar dos pertences e beber bastante água, já que o calor é intenso.\n\nPara muitos brasileiros, o Carnaval representa uma oportunidade de esquecer os problemas e celebrar a vida.",
    "gloss": {
     "atrai": {
      "en": "attracts (atrair)"
@@ -1443,6 +2997,234 @@
     },
     "celebrar": {
      "en": "to celebrate"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "maior": {
+     "en": "biggest, largest"
+    },
+    "festa": {
+     "en": "party, festival"
+    },
+    "popular": {
+     "en": "popular"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "e": {
+     "en": "and"
+    },
+    "milhões": {
+     "en": "millions"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "pessoas": {
+     "en": "people"
+    },
+    "todos": {
+     "en": "all, everyone"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "anos": {
+     "en": "years"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "ponto": {
+     "en": "point, spot"
+    },
+    "alto": {
+     "en": "high"
+    },
+    "das": {
+     "en": "of the (fem. pl.)"
+    },
+    "samba": {
+     "en": "samba"
+    },
+    "durante": {
+     "en": "during"
+    },
+    "meses": {
+     "en": "months"
+    },
+    "cada": {
+     "en": "each"
+    },
+    "escola": {
+     "en": "school"
+    },
+    "preparam": {
+     "en": "prepare (preparar)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "contam": {
+     "en": "tell (contar)"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "história": {
+     "en": "story, history"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "não": {
+     "en": "not, no"
+    },
+    "acontece": {
+     "en": "happens (acontecer)"
+    },
+    "só": {
+     "en": "only"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "pelas": {
+     "en": "by the, through the (fem. pl.)"
+    },
+    "ruas": {
+     "en": "streets"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "cidade": {
+     "en": "city"
+    },
+    "ao": {
+     "en": "to the, at the"
+    },
+    "som": {
+     "en": "sound"
+    },
+    "milhares": {
+     "en": "thousands"
+    },
+    "dançam": {
+     "en": "dance (dançar)"
+    },
+    "atrás": {
+     "en": "behind"
+    },
+    "dos": {
+     "en": "of the (masc. pl.)"
+    },
+    "elétricos": {
+     "en": "electric (pl.)"
+    },
+    "entrada": {
+     "en": "entrance"
+    },
+    "clima": {
+     "en": "mood, climate"
+    },
+    "geral": {
+     "en": "general"
+    },
+    "muitos": {
+     "en": "many"
+    },
+    "aproveitam": {
+     "en": "take advantage of, enjoy (aproveitar)"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "viajar": {
+     "en": "to travel"
+    },
+    "outros": {
+     "en": "others"
+    },
+    "adoram": {
+     "en": "love (adorar)"
+    },
+    "ficar": {
+     "en": "to stay, to be"
+    },
+    "participar": {
+     "en": "to take part"
+    },
+    "reservar": {
+     "en": "to book"
+    },
+    "hotel": {
+     "en": "hotel"
+    },
+    "com": {
+     "en": "with"
+    },
+    "bastante": {
+     "en": "quite a lot, enough"
+    },
+    "antecedência": {
+     "en": "advance notice"
+    },
+    "pois": {
+     "en": "since, because"
+    },
+    "preços": {
+     "en": "prices"
+    },
+    "sobem": {
+     "en": "go up (subir)"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "também": {
+     "en": "also"
+    },
+    "importante": {
+     "en": "important"
+    },
+    "cuidar": {
+     "en": "to take care"
+    },
+    "beber": {
+     "en": "to drink"
+    },
+    "água": {
+     "en": "water"
+    },
+    "já": {
+     "en": "already"
+    },
+    "calor": {
+     "en": "heat"
+    },
+    "brasileiros": {
+     "en": "Brazilians"
+    },
+    "representa": {
+     "en": "represents (representar)"
+    },
+    "oportunidade": {
+     "en": "opportunity"
+    },
+    "problemas": {
+     "en": "problems"
+    },
+    "vida": {
+     "en": "life"
     }
    },
    "questions": [
@@ -1582,6 +3364,252 @@
     },
     "descobre": {
      "en": "discovers (descobrir)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "brasileira": {
+     "en": "Brazilian (fem.)"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "tão": {
+     "en": "so"
+    },
+    "quanto": {
+     "en": "as much as, how much"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "próprio": {
+     "en": "own, itself"
+    },
+    "país": {
+     "en": "country"
+    },
+    "cada": {
+     "en": "each"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "seus": {
+     "en": "his, her, their (pl.)"
+    },
+    "típicos": {
+     "en": "typical (pl.)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "história": {
+     "en": "story, history"
+    },
+    "e": {
+     "en": "and"
+    },
+    "locais": {
+     "en": "local (pl.)"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "influência": {
+     "en": "influence"
+    },
+    "forte": {
+     "en": "strong"
+    },
+    "tacacá": {
+     "en": "tacacá (soup from the North)"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "tucupi": {
+     "en": "tucupi (yellow cassava sauce)"
+    },
+    "com": {
+     "en": "with"
+    },
+    "camarão": {
+     "en": "shrimp"
+    },
+    "peixe": {
+     "en": "fish"
+    },
+    "tambaqui": {
+     "en": "tambaqui (Amazon fish)"
+    },
+    "são": {
+     "en": "are (ser)"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "comida": {
+     "en": "food"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "baião": {
+     "en": "baião de dois (rice and beans dish)"
+    },
+    "dois": {
+     "en": "two"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "carne": {
+     "en": "meat"
+    },
+    "sol": {
+     "en": "sun"
+    },
+    "acarajé": {
+     "en": "Bahian bean fritter"
+    },
+    "pão": {
+     "en": "bread"
+    },
+    "queijo": {
+     "en": "cheese"
+    },
+    "feijão": {
+     "en": "beans"
+    },
+    "tropeiro": {
+     "en": "muleteer-style (dish)"
+    },
+    "feijoada": {
+     "en": "black bean and pork stew"
+    },
+    "muita": {
+     "en": "a lot of (fem.)"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "come": {
+     "en": "eats (comer)"
+    },
+    "aos": {
+     "en": "to the, on (pl.)"
+    },
+    "sábados": {
+     "en": "Saturdays"
+    },
+    "gaúcho": {
+     "en": "from southern Brazil, gaucho"
+    },
+    "famoso": {
+     "en": "famous"
+    },
+    "servidos": {
+     "en": "served (pl.)"
+    },
+    "já": {
+     "en": "already"
+    },
+    "comum": {
+     "en": "common"
+    },
+    "encontrar": {
+     "en": "to find"
+    },
+    "pequi": {
+     "en": "pequi (regional fruit)"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "sabor": {
+     "en": "flavor"
+    },
+    "bem": {
+     "en": "well, very"
+    },
+    "arroz": {
+     "en": "rice"
+    },
+    "guariroba": {
+     "en": "guariroba (palm heart)"
+    },
+    "apesar": {
+     "en": "despite"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "variedade": {
+     "en": "variety"
+    },
+    "algumas": {
+     "en": "some (fem. pl.)"
+    },
+    "coisas": {
+     "en": "things"
+    },
+    "todos": {
+     "en": "all, everyone"
+    },
+    "brasileiros": {
+     "en": "Brazilians"
+    },
+    "almoço": {
+     "en": "lunch"
+    },
+    "quase": {
+     "en": "almost"
+    },
+    "todo": {
+     "en": "all, every"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "cafezinho": {
+     "en": "small coffee"
+    },
+    "depois": {
+     "en": "after, then"
+    },
+    "quem": {
+     "en": "who"
+    },
+    "viaja": {
+     "en": "travels (viajar)"
+    },
+    "pelo": {
+     "en": "by the, through the (masc.)"
+    },
+    "comer": {
+     "en": "to eat"
+    },
+    "boa": {
+     "en": "good (fem.)"
+    },
+    "forma": {
+     "en": "way, form"
+    },
+    "conhecer": {
+     "en": "to get to know"
+    },
+    "sua": {
+     "en": "his, her, their (fem.)"
+    },
+    "cultura": {
+     "en": "culture"
     }
    },
    "questions": [
@@ -1727,6 +3755,291 @@
     },
     "tranquilo": {
      "en": "calm"
+    },
+    "quem": {
+     "en": "who"
+    },
+    "mora": {
+     "en": "lives (morar)"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "sabe": {
+     "en": "knows (saber)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "se": {
+     "en": "oneself (reflexive); if"
+    },
+    "pela": {
+     "en": "by the, through the (fem.)"
+    },
+    "cidade": {
+     "en": "city"
+    },
+    "pode": {
+     "en": "can (poder)"
+    },
+    "ser": {
+     "en": "to be"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "com": {
+     "en": "with"
+    },
+    "mais": {
+     "en": "more"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "doze": {
+     "en": "twelve"
+    },
+    "milhões": {
+     "en": "millions"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "trânsito": {
+     "en": "traffic"
+    },
+    "costuma": {
+     "en": "usually does (costumar)"
+    },
+    "ficar": {
+     "en": "to stay, to be"
+    },
+    "nos": {
+     "en": "in the (masc. pl.)"
+    },
+    "horários": {
+     "en": "schedules"
+    },
+    "e": {
+     "en": "and"
+    },
+    "muitas": {
+     "en": "many (fem.)"
+    },
+    "pessoas": {
+     "en": "people"
+    },
+    "duas": {
+     "en": "two (fem.)"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "três": {
+     "en": "three"
+    },
+    "horas": {
+     "en": "hours, o'clock"
+    },
+    "por": {
+     "en": "for, by"
+    },
+    "dia": {
+     "en": "day"
+    },
+    "só": {
+     "en": "only"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "ir": {
+     "en": "to go"
+    },
+    "voltar": {
+     "en": "to go back"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "trabalho": {
+     "en": "work"
+    },
+    "isso": {
+     "en": "that"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "são": {
+     "en": "are (ser)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "preferida": {
+     "en": "favorite (fem.)"
+    },
+    "muita": {
+     "en": "a lot of (fem.)"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "eles": {
+     "en": "they"
+    },
+    "rápidos": {
+     "en": "fast (pl.)"
+    },
+    "passam": {
+     "en": "pass, run (passar)"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "no": {
+     "en": "in the (masc.)"
+    },
+    "horário": {
+     "en": "schedule, time"
+    },
+    "ficam": {
+     "en": "become, stay (ficar)"
+    },
+    "tão": {
+     "en": "so"
+    },
+    "às": {
+     "en": "at (time); to the (fem. pl.)"
+    },
+    "vezes": {
+     "en": "times"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "entrar": {
+     "en": "to enter"
+    },
+    "criou": {
+     "en": "created (criar)"
+    },
+    "permite": {
+     "en": "allows (permitir)"
+    },
+    "pagar": {
+     "en": "to pay"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "fazer": {
+     "en": "to make, to do"
+    },
+    "várias": {
+     "en": "several"
+    },
+    "entre": {
+     "en": "between"
+    },
+    "ônibus": {
+     "en": "bus"
+    },
+    "trem": {
+     "en": "train"
+    },
+    "outra": {
+     "en": "other (fem.)"
+    },
+    "alternativa": {
+     "en": "alternative"
+    },
+    "transporte": {
+     "en": "transport"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "últimos": {
+     "en": "last (pl.)"
+    },
+    "anos": {
+     "en": "years"
+    },
+    "construiu": {
+     "en": "built (construir)"
+    },
+    "bicicleta": {
+     "en": "bicycle"
+    },
+    "apesar": {
+     "en": "despite"
+    },
+    "dos": {
+     "en": "of the (masc. pl.)"
+    },
+    "carros": {
+     "en": "cars"
+    },
+    "mesmo": {
+     "en": "same, even"
+    },
+    "assim": {
+     "en": "like this, so"
+    },
+    "ainda": {
+     "en": "still, yet"
+    },
+    "há": {
+     "en": "there is, ago (haver)"
+    },
+    "muito": {
+     "en": "very, a lot"
+    },
+    "você": {
+     "en": "you"
+    },
+    "visitar": {
+     "en": "to visit"
+    },
+    "dica": {
+     "en": "tip"
+    },
+    "viajar": {
+     "en": "to travel"
+    },
+    "sete": {
+     "en": "seven"
+    },
+    "nove": {
+     "en": "nine"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "manhã": {
+     "en": "morning"
+    },
+    "cinco": {
+     "en": "five"
+    },
+    "noite": {
+     "en": "night"
+    },
+    "chega": {
+     "en": "arrives (chegar)"
+    },
+    "ao": {
+     "en": "to the, at the"
+    },
+    "seu": {
+     "en": "his, her, your; Mr."
     }
    },
    "questions": [
@@ -1878,6 +4191,228 @@
     },
     "consciência": {
      "en": "awareness"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "maior": {
+     "en": "biggest, largest"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "e": {
+     "en": "and"
+    },
+    "grande": {
+     "en": "big, great"
+    },
+    "parte": {
+     "en": "part"
+    },
+    "brasileiro": {
+     "en": "Brazilian"
+    },
+    "ela": {
+     "en": "she"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "biodiversidade": {
+     "en": "biodiversity"
+    },
+    "milhares": {
+     "en": "thousands"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "plantas": {
+     "en": "plants"
+    },
+    "peixes": {
+     "en": "fish (pl.)"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "não": {
+     "en": "not, no"
+    },
+    "existem": {
+     "en": "exist (existir)"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "nenhum": {
+     "en": "no, none"
+    },
+    "outro": {
+     "en": "other"
+    },
+    "lugar": {
+     "en": "place"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "região": {
+     "en": "region"
+    },
+    "tão": {
+     "en": "so"
+    },
+    "alguns": {
+     "en": "some (masc. pl.)"
+    },
+    "se": {
+     "en": "oneself (reflexive); if"
+    },
+    "enxerga": {
+     "en": "sees (enxergar)"
+    },
+    "outra": {
+     "en": "other (fem.)"
+    },
+    "muitas": {
+     "en": "many (fem.)"
+    },
+    "vivem": {
+     "en": "live (viver)"
+    },
+    "nas": {
+     "en": "in the (fem. pl.)"
+    },
+    "margens": {
+     "en": "banks"
+    },
+    "dos": {
+     "en": "of the (masc. pl.)"
+    },
+    "rios": {
+     "en": "rivers"
+    },
+    "deles": {
+     "en": "their, theirs"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "plantar": {
+     "en": "to plant"
+    },
+    "locomover": {
+     "en": "to get around"
+    },
+    "infelizmente": {
+     "en": "unfortunately"
+    },
+    "esse": {
+     "en": "that, this"
+    },
+    "ecossistema": {
+     "en": "ecosystem"
+    },
+    "criar": {
+     "en": "to create"
+    },
+    "plantações": {
+     "en": "plantations"
+    },
+    "reduz": {
+     "en": "reduces (reduzir)"
+    },
+    "habitat": {
+     "en": "habitat"
+    },
+    "animais": {
+     "en": "animals"
+    },
+    "contribui": {
+     "en": "contributes (contribuir)"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "mudanças": {
+     "en": "changes"
+    },
+    "por": {
+     "en": "for, by"
+    },
+    "isso": {
+     "en": "that"
+    },
+    "ativistas": {
+     "en": "activists"
+    },
+    "afirmam": {
+     "en": "state (afirmar)"
+    },
+    "global": {
+     "en": "global"
+    },
+    "hoje": {
+     "en": "today"
+    },
+    "projetos": {
+     "en": "projects"
+    },
+    "turismo": {
+     "en": "tourism"
+    },
+    "levam": {
+     "en": "take (levar)"
+    },
+    "visitantes": {
+     "en": "visitors"
+    },
+    "conhecer": {
+     "en": "to get to know"
+    },
+    "com": {
+     "en": "with"
+    },
+    "respeito": {
+     "en": "respect"
+    },
+    "quem": {
+     "en": "who"
+    },
+    "faz": {
+     "en": "makes, does (fazer); it is (weather)"
+    },
+    "passeio": {
+     "en": "trip, outing"
+    },
+    "costuma": {
+     "en": "usually does (costumar)"
+    },
+    "voltar": {
+     "en": "to go back"
+    },
+    "nova": {
+     "en": "new (fem.)"
+    },
+    "sobre": {
+     "en": "about, on"
+    },
+    "importância": {
+     "en": "importance"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "natureza": {
+     "en": "nature"
     }
    },
    "questions": [
@@ -2047,6 +4582,294 @@
     },
     "uníssono": {
      "en": "unison"
+    },
+    "não": {
+     "en": "not, no"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "dizer": {
+     "en": "to say"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "futebol": {
+     "en": "football (soccer)"
+    },
+    "ocupa": {
+     "en": "occupies (ocupar)"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "lugar": {
+     "en": "place"
+    },
+    "central": {
+     "en": "central"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "brasileiro": {
+     "en": "Brazilian"
+    },
+    "desde": {
+     "en": "since"
+    },
+    "crianças": {
+     "en": "children"
+    },
+    "muitos": {
+     "en": "many"
+    },
+    "aprendem": {
+     "en": "learn (aprender)"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "jogar": {
+     "en": "to play"
+    },
+    "nas": {
+     "en": "in the (fem. pl.)"
+    },
+    "ruas": {
+     "en": "streets"
+    },
+    "praias": {
+     "en": "beaches"
+    },
+    "e": {
+     "en": "and"
+    },
+    "nos": {
+     "en": "in the (masc. pl.)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "terra": {
+     "en": "earth, dirt"
+    },
+    "com": {
+     "en": "with"
+    },
+    "bolas": {
+     "en": "balls"
+    },
+    "feitas": {
+     "en": "made (fem. pl.)"
+    },
+    "dessa": {
+     "en": "of this (fem.)"
+    },
+    "surgiram": {
+     "en": "emerged (surgir)"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "mundo": {
+     "en": "world"
+    },
+    "sua": {
+     "en": "his, her, their (fem.)"
+    },
+    "aos": {
+     "en": "to the, on (pl.)"
+    },
+    "domingos": {
+     "en": "Sundays"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "ficam": {
+     "en": "become, stay (ficar)"
+    },
+    "lotados": {
+     "en": "packed"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "entre": {
+     "en": "between"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "movem": {
+     "en": "move (mover)"
+    },
+    "atravessam": {
+     "en": "cross (atravessar)"
+    },
+    "pais": {
+     "en": "parents"
+    },
+    "filhos": {
+     "en": "children, sons"
+    },
+    "apenas": {
+     "en": "only"
+    },
+    "time": {
+     "en": "team"
+    },
+    "coração": {
+     "en": "heart"
+    },
+    "mas": {
+     "en": "but"
+    },
+    "também": {
+     "en": "also"
+    },
+    "histórias": {
+     "en": "stories"
+    },
+    "até": {
+     "en": "until, see you"
+    },
+    "entretanto": {
+     "en": "however"
+    },
+    "reflete": {
+     "en": "reflects (refletir)"
+    },
+    "país": {
+     "en": "country"
+    },
+    "enquanto": {
+     "en": "while"
+    },
+    "alguns": {
+     "en": "some (masc. pl.)"
+    },
+    "se": {
+     "en": "oneself (reflexive); if"
+    },
+    "tornam": {
+     "en": "become (tornar-se)"
+    },
+    "milhares": {
+     "en": "thousands"
+    },
+    "jovens": {
+     "en": "young people"
+    },
+    "tentam": {
+     "en": "try (tentar)"
+    },
+    "sorte": {
+     "en": "luck"
+    },
+    "categorias": {
+     "en": "categories, youth divisions"
+    },
+    "base": {
+     "en": "base, grassroots"
+    },
+    "sem": {
+     "en": "without"
+    },
+    "nenhuma": {
+     "en": "no, none (fem.)"
+    },
+    "futuro": {
+     "en": "future"
+    },
+    "além": {
+     "en": "beyond"
+    },
+    "disso": {
+     "en": "of that"
+    },
+    "esporte": {
+     "en": "sport"
+    },
+    "já": {
+     "en": "already"
+    },
+    "foi": {
+     "en": "was, went (ser, ir)"
+    },
+    "debates": {
+     "en": "debates"
+    },
+    "sobre": {
+     "en": "about, on"
+    },
+    "violência": {
+     "en": "violence"
+    },
+    "dos": {
+     "en": "of the (masc. pl.)"
+    },
+    "apesar": {
+     "en": "despite"
+    },
+    "brasileira": {
+     "en": "Brazilian (fem.)"
+    },
+    "mundial": {
+     "en": "world (adj.)"
+    },
+    "continua": {
+     "en": "continues (continuar)"
+    },
+    "sentimento": {
+     "en": "feeling"
+    },
+    "durante": {
+     "en": "during"
+    },
+    "enchem": {
+     "en": "fill (encher)"
+    },
+    "escritórios": {
+     "en": "offices"
+    },
+    "fecham": {
+     "en": "close (fechar)"
+    },
+    "mais": {
+     "en": "more"
+    },
+    "cedo": {
+     "en": "early"
+    },
+    "por": {
+     "en": "for, by"
+    },
+    "noventa": {
+     "en": "ninety"
+    },
+    "minutos": {
+     "en": "minutes"
+    },
+    "parece": {
+     "en": "seems (parecer)"
+    },
+    "parar": {
+     "en": "to stop"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "em": {
+     "en": "in, on, at"
     }
    },
    "questions": [
@@ -2110,7 +4933,7 @@
    "title": {
     "en": "The jeitinho brasileiro"
    },
-   "text": "Quem convive com brasileiros ouve cedo ou tarde a expressão \"jeitinho brasileiro\". Trata-se de uma maneira criativa, e por vezes questionável, de contornar regras ou resolver problemas sem seguir os caminhos formais. Pode ser algo inocente, como pedir um desconto ao dono da loja, ou algo mais grave, como furar uma fila graças a um conhecido.\n\nOs sociólogos têm opiniões divergentes sobre o assunto. Alguns o veem como um sinal de flexibilidade e de calor humano: afinal, num país com tanta burocracia e desigualdade, improvisar é muitas vezes uma questão de sobrevivência. Outros argumentam que o jeitinho perpetua privilégios e enfraquece a confiança nas instituições, pois recompensa quem tem contatos em vez de quem segue as regras.\n\nNa prática, a fronteira entre a criatividade e a malandragem é tênue. Um motorista que ajuda um estranho a empurrar o carro sem cobrar nada e um funcionário que aceita uma propina estão, de certa forma, fazendo uso do mesmo mecanismo: a informalidade das relações pessoais.\n\nPara o estrangeiro, entender o jeitinho é fundamental para compreender o país. Ele revela tanto a generosidade quanto os desafios de uma sociedade que, mesmo com suas contradições, valoriza acima de tudo a convivência e a capacidade de se adaptar.",
+   "text": "Quem convive com brasileiros ouve, mais cedo ou mais tarde, a expressão \"jeitinho brasileiro\". Trata-se de uma maneira criativa, e por vezes questionável, de contornar regras ou resolver problemas sem seguir os caminhos formais. Pode ser algo inocente, como pedir um desconto ao dono da loja, ou algo mais grave, como furar uma fila graças a um conhecido.\n\nOs sociólogos têm opiniões divergentes sobre o assunto. Alguns o veem como um sinal de flexibilidade e de calor humano: afinal, num país com tanta burocracia e desigualdade, improvisar é muitas vezes uma questão de sobrevivência. Outros argumentam que o jeitinho perpetua privilégios e enfraquece a confiança nas instituições, pois recompensa quem tem contatos em vez de quem segue as regras.\n\nNa prática, a fronteira entre a criatividade e a malandragem é tênue. Um motorista que ajuda um estranho a empurrar o carro sem cobrar nada e um funcionário que aceita uma propina estão, de certa forma, fazendo uso do mesmo mecanismo: a informalidade das relações pessoais.\n\nPara o estrangeiro, entender o jeitinho é fundamental para compreender o país. Ele revela tanto a generosidade quanto os desafios de uma sociedade que, mesmo com suas contradições, valoriza acima de tudo a convivência e a capacidade de se adaptar.",
    "gloss": {
     "convive": {
      "en": "lives with, interacts (conviver)"
@@ -2216,6 +5039,318 @@
     },
     "adaptar": {
      "en": "to adapt"
+    },
+    "quem": {
+     "en": "who"
+    },
+    "com": {
+     "en": "with"
+    },
+    "brasileiros": {
+     "en": "Brazilians"
+    },
+    "ouve": {
+     "en": "hears (ouvir)"
+    },
+    "mais": {
+     "en": "more"
+    },
+    "cedo": {
+     "en": "early"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "tarde": {
+     "en": "afternoon, late"
+    },
+    "a": {
+     "en": "the (fem.); to, at"
+    },
+    "jeitinho": {
+     "en": "little knack, workaround"
+    },
+    "brasileiro": {
+     "en": "Brazilian"
+    },
+    "trata-se": {
+     "en": "it is a matter of (tratar-se)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "uma": {
+     "en": "a, one (fem.)"
+    },
+    "maneira": {
+     "en": "way, manner"
+    },
+    "e": {
+     "en": "and"
+    },
+    "por": {
+     "en": "for, by"
+    },
+    "vezes": {
+     "en": "times"
+    },
+    "resolver": {
+     "en": "to solve"
+    },
+    "problemas": {
+     "en": "problems"
+    },
+    "sem": {
+     "en": "without"
+    },
+    "seguir": {
+     "en": "to follow"
+    },
+    "os": {
+     "en": "the (masc. pl.)"
+    },
+    "caminhos": {
+     "en": "paths, ways"
+    },
+    "formais": {
+     "en": "formal (pl.)"
+    },
+    "pode": {
+     "en": "can (poder)"
+    },
+    "ser": {
+     "en": "to be"
+    },
+    "algo": {
+     "en": "something"
+    },
+    "como": {
+     "en": "as, like; I eat (comer)"
+    },
+    "pedir": {
+     "en": "to ask for"
+    },
+    "um": {
+     "en": "a, one"
+    },
+    "desconto": {
+     "en": "discount"
+    },
+    "ao": {
+     "en": "to the, at the"
+    },
+    "dono": {
+     "en": "owner"
+    },
+    "da": {
+     "en": "of the, from the (fem.)"
+    },
+    "loja": {
+     "en": "shop"
+    },
+    "graças": {
+     "en": "thanks (graças a = thanks to)"
+    },
+    "têm": {
+     "en": "have (ter, pl.)"
+    },
+    "opiniões": {
+     "en": "opinions"
+    },
+    "sobre": {
+     "en": "about, on"
+    },
+    "o": {
+     "en": "the (masc.); it, him"
+    },
+    "assunto": {
+     "en": "subject, topic"
+    },
+    "alguns": {
+     "en": "some (masc. pl.)"
+    },
+    "veem": {
+     "en": "see (ver)"
+    },
+    "sinal": {
+     "en": "sign"
+    },
+    "calor": {
+     "en": "heat"
+    },
+    "humano": {
+     "en": "human"
+    },
+    "afinal": {
+     "en": "after all"
+    },
+    "num": {
+     "en": "in a"
+    },
+    "país": {
+     "en": "country"
+    },
+    "tanta": {
+     "en": "so much (fem.)"
+    },
+    "é": {
+     "en": "is (ser)"
+    },
+    "muitas": {
+     "en": "many (fem.)"
+    },
+    "questão": {
+     "en": "matter, question"
+    },
+    "outros": {
+     "en": "others"
+    },
+    "que": {
+     "en": "that, who, which"
+    },
+    "nas": {
+     "en": "in the (fem. pl.)"
+    },
+    "pois": {
+     "en": "since, because"
+    },
+    "tem": {
+     "en": "has; there is (ter)"
+    },
+    "contatos": {
+     "en": "contacts"
+    },
+    "em": {
+     "en": "in, on, at"
+    },
+    "vez": {
+     "en": "time, occasion"
+    },
+    "segue": {
+     "en": "follows (seguir)"
+    },
+    "as": {
+     "en": "the (fem. pl.)"
+    },
+    "na": {
+     "en": "in the (fem.)"
+    },
+    "prática": {
+     "en": "practice"
+    },
+    "fronteira": {
+     "en": "border"
+    },
+    "entre": {
+     "en": "between"
+    },
+    "criatividade": {
+     "en": "creativity"
+    },
+    "motorista": {
+     "en": "driver"
+    },
+    "ajuda": {
+     "en": "helps (ajudar)"
+    },
+    "estranho": {
+     "en": "stranger"
+    },
+    "carro": {
+     "en": "car"
+    },
+    "nada": {
+     "en": "nothing"
+    },
+    "funcionário": {
+     "en": "employee"
+    },
+    "aceita": {
+     "en": "accepts (aceitar)"
+    },
+    "estão": {
+     "en": "are (estar)"
+    },
+    "certa": {
+     "en": "certain, right (fem.)"
+    },
+    "forma": {
+     "en": "way, form"
+    },
+    "fazendo": {
+     "en": "making, doing (fazer)"
+    },
+    "uso": {
+     "en": "use"
+    },
+    "do": {
+     "en": "of the, from the (masc.)"
+    },
+    "mesmo": {
+     "en": "same, even"
+    },
+    "informalidade": {
+     "en": "informality"
+    },
+    "das": {
+     "en": "of the (fem. pl.)"
+    },
+    "relações": {
+     "en": "relationships"
+    },
+    "pessoais": {
+     "en": "personal (pl.)"
+    },
+    "para": {
+     "en": "for, to"
+    },
+    "estrangeiro": {
+     "en": "foreigner"
+    },
+    "entender": {
+     "en": "to understand"
+    },
+    "fundamental": {
+     "en": "essential"
+    },
+    "compreender": {
+     "en": "to understand"
+    },
+    "ele": {
+     "en": "he"
+    },
+    "revela": {
+     "en": "reveals (revelar)"
+    },
+    "tanto": {
+     "en": "so much"
+    },
+    "quanto": {
+     "en": "as much as, how much"
+    },
+    "desafios": {
+     "en": "challenges"
+    },
+    "sociedade": {
+     "en": "society"
+    },
+    "suas": {
+     "en": "his, her, their (fem. pl.)"
+    },
+    "contradições": {
+     "en": "contradictions"
+    },
+    "acima": {
+     "en": "above"
+    },
+    "tudo": {
+     "en": "everything"
+    },
+    "capacidade": {
+     "en": "ability"
+    },
+    "se": {
+     "en": "oneself (reflexive); if"
     }
    },
    "questions": [

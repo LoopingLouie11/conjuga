@@ -72,6 +72,11 @@
 
   function render() {
     U.head(null, false);
+    if (!pool && !window.VOCAB) {
+      el().innerHTML = `<div class="les-msg">…</div>`;
+      A.needVocab().then(() => { if (A.currentTab() === 'lessons' && !el().classList.contains('hidden')) render(); }).catch(() => {});
+      return;
+    }
     if (!pool) { pool = buildPool(); addDialogues(); }
     if (!pool.length) { el().innerHTML = `<div class="les-msg">${esc(t('empty'))}</div>`; return; }
     if (!cur) cur = pick();

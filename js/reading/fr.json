@@ -95,6 +95,69 @@
     },
     "brille": {
      "en": "shines (briller)"
+    },
+    "sophie": {
+     "en": "Sophie"
+    },
+    "va": {
+     "en": "goes (aller)"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "elle": {
+     "en": "she, her"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "et": {
+     "en": "and"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "très": {
+     "en": "very"
+    },
+    "bonjour": {
+     "en": "hello, good morning"
+    },
+    "comment": {
+     "en": "how"
+    },
+    "ça": {
+     "en": "that, it"
+    },
+    "bien": {
+     "en": "well, good"
+    },
+    "merci": {
+     "en": "thank you"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "café": {
+     "en": "coffee, café"
+    },
+    "ils": {
+     "en": "they"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "déjeuner": {
+     "en": "lunch, breakfast"
     }
    },
    "questions": [
@@ -234,6 +297,66 @@
     },
     "beaucoup": {
      "en": "a lot"
+    },
+    "je": {
+     "en": "I"
+    },
+    "vingt-huit": {
+     "en": "twenty-eight"
+    },
+    "et": {
+     "en": "and"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "ma": {
+     "en": "my"
+    },
+    "famille": {
+     "en": "family"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "mon": {
+     "en": "my"
+    },
+    "mes": {
+     "en": "my"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "qui": {
+     "en": "who, which, that"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "week-end": {
+     "en": "weekend"
+    },
+    "chez": {
+     "en": "at the home of"
+    },
+    "grand": {
+     "en": "big, large"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "lyon": {
+     "en": "Lyon (city)"
     }
    },
    "questions": [
@@ -373,6 +496,105 @@
     },
     "fenêtre": {
      "en": "window"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "va": {
+     "en": "goes (aller)"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "et": {
+     "en": "and"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "vous": {
+     "en": "you"
+    },
+    "plaît": {
+     "en": "pleases (plaire)"
+    },
+    "répond": {
+     "en": "answers (répondre)"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "train": {
+     "en": "train"
+    },
+    "dix": {
+     "en": "ten"
+    },
+    "heures": {
+     "en": "hours, o'clock"
+    },
+    "quinze": {
+     "en": "fifteen"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "sept": {
+     "en": "seven"
+    },
+    "ça": {
+     "en": "that, it"
+    },
+    "euros": {
+     "en": "euros"
+    },
+    "paie": {
+     "en": "pays (payer)"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "sa": {
+     "en": "his, her"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "minutes": {
+     "en": "minutes"
+    },
+    "sandwich": {
+     "en": "sandwich"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "près": {
+     "en": "near"
+    },
+    "lyon": {
+     "en": "Lyon (city)"
+    },
+    "paris": {
+     "en": "Paris"
+    },
+    "marseille": {
+     "en": "Marseille (city)"
     }
    },
    "questions": [
@@ -518,6 +740,93 @@
     },
     "quartier": {
      "en": "neighbourhood"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "y": {
+     "en": "there"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "et": {
+     "en": "and"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "bain": {
+     "en": "bath"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "moderne": {
+     "en": "modern"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "grand": {
+     "en": "big, large"
+    },
+    "table": {
+     "en": "table"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "je": {
+     "en": "I"
+    },
+    "n'ai": {
+     "en": "have not (avoir)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "euros": {
+     "en": "euros"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "mes": {
+     "en": "my"
+    },
+    "sont": {
+     "en": "are (être)"
+    },
+    "café": {
+     "en": "coffee, café"
+    },
+    "ce": {
+     "en": "this, that"
     }
    },
    "questions": [
@@ -693,6 +1002,153 @@
     },
     "l'ambiance": {
      "en": "atmosphere"
+    },
+    "tous": {
+     "en": "all, every"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "samedis": {
+     "en": "Saturdays"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "lève": {
+     "en": "gets up (se lever)"
+    },
+    "et": {
+     "en": "and"
+    },
+    "va": {
+     "en": "goes (aller)"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "quartier": {
+     "en": "neighbourhood"
+    },
+    "elle": {
+     "en": "she, her"
+    },
+    "aime": {
+     "en": "likes, loves (aimer)"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "y": {
+     "en": "there"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "bonne": {
+     "en": "good"
+    },
+    "bien": {
+     "en": "well, good"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "aujourd'hui": {
+     "en": "today"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "tomates": {
+     "en": "tomatoes"
+    },
+    "très": {
+     "en": "very"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "kilo": {
+     "en": "kilo"
+    },
+    "ensuite": {
+     "en": "then, next"
+    },
+    "achète": {
+     "en": "buys (acheter)"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "sa": {
+     "en": "his, her"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "peu": {
+     "en": "little, few"
+    },
+    "plus": {
+     "en": "more"
+    },
+    "que": {
+     "en": "that, than; what"
+    },
+    "supermarché": {
+     "en": "supermarket"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "sont": {
+     "en": "are (être)"
+    },
+    "aussi": {
+     "en": "also, too"
+    },
+    "parler": {
+     "en": "to speak"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "quand": {
+     "en": "when"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "café": {
+     "en": "coffee, café"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "crème": {
+     "en": "cream, coffee with milk"
+    },
+    "avant": {
+     "en": "before"
+    },
+    "chez": {
+     "en": "at the home of"
+    },
+    "ses": {
+     "en": "his, her"
     }
    },
    "questions": [
@@ -765,7 +1221,7 @@
      "en": "friend (female)"
     },
     "sommes": {
-     "en": "are (nous sommes partis = we left)"
+     "en": "are; we are (also auxiliary: nous sommes parties = we left)"
     },
     "parties": {
      "en": "left (partir)"
@@ -859,6 +1315,126 @@
     },
     "l'hôtel": {
      "en": "hotel"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "week-end": {
+     "en": "weekend"
+    },
+    "mon": {
+     "en": "my"
+    },
+    "et": {
+     "en": "and"
+    },
+    "moi": {
+     "en": "me"
+    },
+    "nous": {
+     "en": "we, us"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "saint-malo": {
+     "en": "Saint-Malo"
+    },
+    "était": {
+     "en": "was (être)"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "très": {
+     "en": "very"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "fait": {
+     "en": "does, makes (faire)"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "ville": {
+     "en": "city, town"
+    },
+    "mangé": {
+     "en": "ate (manger)"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "c'était": {
+     "en": "it was"
+    },
+    "délicieux": {
+     "en": "delicious"
+    },
+    "l'après-midi": {
+     "en": "the afternoon"
+    },
+    "marché": {
+     "en": "market"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "heures": {
+     "en": "hours, o'clock"
+    },
+    "alors": {
+     "en": "so, then"
+    },
+    "joué": {
+     "en": "played (jouer)"
+    },
+    "aux": {
+     "en": "to the, at the"
+    },
+    "étions": {
+     "en": "were (être)"
+    },
+    "ce": {
+     "en": "this, that"
+    },
+    "bretagne": {
+     "en": "Brittany"
+    },
+    "paris": {
+     "en": "Paris"
     }
    },
    "questions": [
@@ -1016,6 +1592,159 @@
     },
     "l'équipe": {
      "en": "team"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "dernier": {
+     "en": "last"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "maintenant": {
+     "en": "now"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "n'aimait": {
+     "en": "did not like (aimer)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "et": {
+     "en": "and"
+    },
+    "très": {
+     "en": "very"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "jour": {
+     "en": "day"
+    },
+    "arrivé": {
+     "en": "arrived (arriver)"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "huit": {
+     "en": "eight"
+    },
+    "heures": {
+     "en": "hours, o'clock"
+    },
+    "demie": {
+     "en": "half"
+    },
+    "sa": {
+     "en": "his, her"
+    },
+    "lui": {
+     "en": "to him/her"
+    },
+    "ensuite": {
+     "en": "then, next"
+    },
+    "toute": {
+     "en": "all, whole"
+    },
+    "pendant": {
+     "en": "during, for"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "monde": {
+     "en": "world, people (tout le monde = everyone)"
+    },
+    "était": {
+     "en": "was (être)"
+    },
+    "ils": {
+     "en": "they"
+    },
+    "ont": {
+     "en": "have (avoir)"
+    },
+    "ensemble": {
+     "en": "together"
+    },
+    "restaurant": {
+     "en": "restaurant"
+    },
+    "près": {
+     "en": "near"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "content": {
+     "en": "happy, pleased"
+    },
+    "commence": {
+     "en": "starts (commencer)"
+    },
+    "neuf": {
+     "en": "nine"
+    },
+    "dix-sept": {
+     "en": "seventeen"
+    },
+    "aussi": {
+     "en": "also, too"
+    },
+    "quatre": {
+     "en": "four"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "soir": {
+     "en": "evening"
+    },
+    "temps": {
+     "en": "time"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "faire": {
+     "en": "to do, to make"
+    },
+    "voir": {
+     "en": "to see"
+    },
+    "ses": {
+     "en": "his, her"
+    },
+    "bordeaux": {
+     "en": "Bordeaux (city)"
     }
    },
    "questions": [
@@ -1167,6 +1896,183 @@
     },
     "couchée": {
      "en": "went to bed (se coucher)"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "jours": {
+     "en": "days"
+    },
+    "va": {
+     "en": "goes (aller)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "bien": {
+     "en": "well, good"
+    },
+    "elle": {
+     "en": "she, her"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "mal": {
+     "en": "pain, ache; badly"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "et": {
+     "en": "and"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "ce": {
+     "en": "this, that"
+    },
+    "matin": {
+     "en": "morning"
+    },
+    "téléphoné": {
+     "en": "phoned (téléphoner)"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "médecin": {
+     "en": "doctor"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "prendre": {
+     "en": "to take"
+    },
+    "lui": {
+     "en": "to him/her"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "quatorze": {
+     "en": "fourteen"
+    },
+    "heures": {
+     "en": "hours, o'clock"
+    },
+    "l'après-midi": {
+     "en": "the afternoon"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "docteur": {
+     "en": "doctor"
+    },
+    "l'a": {
+     "en": "has him/her/it (le + avoir)"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "sa": {
+     "en": "his, her"
+    },
+    "vous": {
+     "en": "you"
+    },
+    "avez": {
+     "en": "have (avoir)"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "a-t-il": {
+     "en": "has he (avoir)"
+    },
+    "dit": {
+     "en": "says (dire)"
+    },
+    "rester": {
+     "en": "to stay"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "d'eau": {
+     "en": "of water"
+    },
+    "pendant": {
+     "en": "during, for"
+    },
+    "cinq": {
+     "en": "five"
+    },
+    "travail": {
+     "en": "work, job"
+    },
+    "acheté": {
+     "en": "bought (acheter)"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "contre": {
+     "en": "against"
+    },
+    "comment": {
+     "en": "how"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "trois": {
+     "en": "three"
+    },
+    "fois": {
+     "en": "time, occasion"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "jour": {
+     "en": "day"
+    },
+    "après": {
+     "en": "after"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "rentrée": {
+     "en": "came back (rentrer)"
+    },
+    "chez": {
+     "en": "at the home of"
+    },
+    "s'est": {
+     "en": "has (reflexive auxiliary être)"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "suite": {
+     "en": "continuation (tout de suite = right away)"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
     }
    },
    "questions": [
@@ -1336,6 +2242,168 @@
     },
     "l'occasion": {
      "en": "occasion"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "juillet": {
+     "en": "July"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "française": {
+     "en": "French"
+    },
+    "ce": {
+     "en": "this, that"
+    },
+    "jour-là": {
+     "en": "that day"
+    },
+    "on": {
+     "en": "one, we, people"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "révolution": {
+     "en": "revolution"
+    },
+    "c'est": {
+     "en": "it is, this is"
+    },
+    "jour": {
+     "en": "day"
+    },
+    "donc": {
+     "en": "so, therefore"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "français": {
+     "en": "French"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "matin": {
+     "en": "morning"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "y": {
+     "en": "there"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "grand": {
+     "en": "big, large"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "république": {
+     "en": "republic"
+    },
+    "et": {
+     "en": "and"
+    },
+    "bleu": {
+     "en": "blue"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "gens": {
+     "en": "people"
+    },
+    "soir": {
+     "en": "evening"
+    },
+    "ville": {
+     "en": "city, town"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "parfois": {
+     "en": "sometimes"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "nuit": {
+     "en": "night"
+    },
+    "feu": {
+     "en": "fire"
+    },
+    "d'artifice": {
+     "en": "of artifice (feu d'artifice = fireworks)"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "trouve": {
+     "en": "finds; is located (trouver)"
+    },
+    "près": {
+     "en": "near"
+    },
+    "eiffel": {
+     "en": "Eiffel"
+    },
+    "personnes": {
+     "en": "people"
+    },
+    "viennent": {
+     "en": "come (venir)"
+    },
+    "voir": {
+     "en": "to see"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "familles": {
+     "en": "families"
+    },
+    "aussi": {
+     "en": "also, too"
+    },
+    "faire": {
+     "en": "to do, to make"
+    },
+    "bastille": {
+     "en": "the Bastille (Paris fortress and prison)"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
+    },
+    "champs-élysées": {
+     "en": "Champs-Élysées (famous Paris avenue)"
+    },
+    "paris": {
+     "en": "Paris"
     }
    },
    "questions": [
@@ -1438,10 +2506,10 @@
      "en": "each person"
     },
     "fait": {
-     "en": "makes (faire"
+     "en": "does, makes (faire; faire semblant = to pretend)"
     },
     "semblant": {
-     "en": "appearance"
+     "en": "pretence (faire semblant = to pretend)"
     },
     "dormir": {
      "en": "to sleep"
@@ -1511,6 +2579,240 @@
     },
     "vivre": {
      "en": "to live"
+    },
+    "prendre": {
+     "en": "to take"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "métro": {
+     "en": "metro, subway"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "aux": {
+     "en": "to the, at the"
+    },
+    "heures": {
+     "en": "hours, o'clock"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "qu'on": {
+     "en": "that one, that we"
+    },
+    "n'oublie": {
+     "en": "does not forget (oublier)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "huit": {
+     "en": "eight"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "matin": {
+     "en": "morning"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "quais": {
+     "en": "platforms"
+    },
+    "sont": {
+     "en": "are (être)"
+    },
+    "et": {
+     "en": "and"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "passer": {
+     "en": "to pass, to spend"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "trois": {
+     "en": "three"
+    },
+    "avant": {
+     "en": "before"
+    },
+    "pouvoir": {
+     "en": "to be able to"
+    },
+    "monter": {
+     "en": "to get on, to go up"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "monde": {
+     "en": "world, people (tout le monde = everyone)"
+    },
+    "comme": {
+     "en": "like, as"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "personne": {
+     "en": "nobody; person"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "parle": {
+     "en": "speaks (parler)"
+    },
+    "regarde": {
+     "en": "looks at (regarder)"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "téléphone": {
+     "en": "phone"
+    },
+    "ont": {
+     "en": "have (avoir)"
+    },
+    "leurs": {
+     "en": "their"
+    },
+    "propres": {
+     "en": "own"
+    },
+    "si": {
+     "en": "if; so"
+    },
+    "possible": {
+     "en": "possible"
+    },
+    "téléphoner": {
+     "en": "to phone"
+    },
+    "trop": {
+     "en": "too, too much"
+    },
+    "fort": {
+     "en": "loud, strong"
+    },
+    "quand": {
+     "en": "when"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "monte": {
+     "en": "gets on, goes up (monter)"
+    },
+    "rame": {
+     "en": "metro train"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "certains": {
+     "en": "some, certain ones"
+    },
+    "d'autres": {
+     "en": "others, other"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "cas": {
+     "en": "case"
+    },
+    "situation": {
+     "en": "situation"
+    },
+    "plus": {
+     "en": "more"
+    },
+    "gens": {
+     "en": "people"
+    },
+    "marchent": {
+     "en": "walk (marcher)"
+    },
+    "prennent": {
+     "en": "take (prendre)"
+    },
+    "conversations": {
+     "en": "conversations"
+    },
+    "bureaux": {
+     "en": "offices"
+    },
+    "toutes": {
+     "en": "all"
+    },
+    "autour": {
+     "en": "around"
+    },
+    "même": {
+     "en": "same, even"
+    },
+    "comment": {
+     "en": "how"
+    },
+    "es-tu": {
+     "en": "are you (être)"
+    },
+    "venu": {
+     "en": "came (venir)"
+    },
+    "aujourd'hui": {
+     "en": "today"
+    },
+    "plupart": {
+     "en": "most"
+    },
+    "qu'ils": {
+     "en": "that they"
+    },
+    "sans": {
+     "en": "without"
+    },
+    "leur": {
+     "en": "their; to them"
+    },
+    "paris": {
+     "en": "Paris"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
+    },
+    "parisiens": {
+     "en": "Parisians"
     }
    },
    "questions": [
@@ -1686,6 +2988,243 @@
     },
     "l'année": {
      "en": "year"
+    },
+    "on": {
+     "en": "one, we, people"
+    },
+    "dit": {
+     "en": "says (dire)"
+    },
+    "souvent": {
+     "en": "often"
+    },
+    "qu'il": {
+     "en": "that he"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "fromages": {
+     "en": "cheeses"
+    },
+    "que": {
+     "en": "that, than; what"
+    },
+    "jours": {
+     "en": "days"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "et": {
+     "en": "and"
+    },
+    "même": {
+     "en": "same, even"
+    },
+    "roquefort": {
+     "en": "Roquefort (blue cheese)"
+    },
+    "chèvre": {
+     "en": "goat"
+    },
+    "chaque": {
+     "en": "each, every"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "ses": {
+     "en": "his, her"
+    },
+    "spécialités": {
+     "en": "specialities"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "d'origine": {
+     "en": "of origin"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "français": {
+     "en": "French"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "fromage": {
+     "en": "cheese"
+    },
+    "n'est": {
+     "en": "is not (être)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "ingrédient": {
+     "en": "ingredient"
+    },
+    "c'est": {
+     "en": "it is, this is"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "repas": {
+     "en": "meal"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "avant": {
+     "en": "before"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "pain": {
+     "en": "bread"
+    },
+    "chacun": {
+     "en": "each one"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "y": {
+     "en": "there"
+    },
+    "d'un": {
+     "en": "of a"
+    },
+    "car": {
+     "en": "because, for"
+    },
+    "cela": {
+     "en": "that"
+    },
+    "autres": {
+     "en": "others"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "partie": {
+     "en": "part"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "temps": {
+     "en": "time"
+    },
+    "lui-même": {
+     "en": "itself, himself"
+    },
+    "depuis": {
+     "en": "for, since"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "culturel": {
+     "en": "cultural"
+    },
+    "ce": {
+     "en": "this, that"
+    },
+    "seulement": {
+     "en": "only"
+    },
+    "qui": {
+     "en": "who, which, that"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "aussi": {
+     "en": "also, too"
+    },
+    "fait": {
+     "en": "does, makes (faire)"
+    },
+    "mettre": {
+     "en": "to put"
+    },
+    "ensemble": {
+     "en": "together"
+    },
+    "prendre": {
+     "en": "to take"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "si": {
+     "en": "if; so"
+    },
+    "vie": {
+     "en": "life"
+    },
+    "moderne": {
+     "en": "modern"
+    },
+    "change": {
+     "en": "changes (changer)"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "familles": {
+     "en": "families"
+    },
+    "moins": {
+     "en": "less"
+    },
+    "france": {
+     "en": "France"
+    },
+    "camembert": {
+     "en": "Camembert (soft cheese)"
+    },
+    "brie": {
+     "en": "Brie (soft cheese)"
+    },
+    "comté": {
+     "en": "Comté (hard cheese)"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
+    },
+    "l'unesco": {
+     "en": "UNESCO"
     }
    },
    "questions": [
@@ -1861,6 +3400,237 @@
     },
     "repos": {
      "en": "rest"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "villes": {
+     "en": "cities"
+    },
+    "françaises": {
+     "en": "French"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "porte": {
+     "en": "door"
+    },
+    "rendez-vous": {
+     "en": "appointment, meeting"
+    },
+    "septembre": {
+     "en": "September"
+    },
+    "rues": {
+     "en": "streets"
+    },
+    "sont": {
+     "en": "are (être)"
+    },
+    "boulangeries": {
+     "en": "bakeries"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "et": {
+     "en": "and"
+    },
+    "touristes": {
+     "en": "tourists"
+    },
+    "presque": {
+     "en": "almost"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "certains": {
+     "en": "some, certain ones"
+    },
+    "quartiers": {
+     "en": "neighbourhoods"
+    },
+    "cette": {
+     "en": "this, that"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "première": {
+     "en": "first"
+    },
+    "fois": {
+     "en": "time, occasion"
+    },
+    "ont": {
+     "en": "have (avoir)"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "semaines": {
+     "en": "weeks"
+    },
+    "vacances": {
+     "en": "holidays"
+    },
+    "d'entre": {
+     "en": "among, of (d'entre eux = of them)"
+    },
+    "eux": {
+     "en": "them"
+    },
+    "alors": {
+     "en": "so, then"
+    },
+    "mer": {
+     "en": "sea"
+    },
+    "aujourd'hui": {
+     "en": "today"
+    },
+    "encore": {
+     "en": "still, again"
+    },
+    "français": {
+     "en": "French"
+    },
+    "cinq": {
+     "en": "five"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "an": {
+     "en": "year"
+    },
+    "ce": {
+     "en": "this, that"
+    },
+    "qui": {
+     "en": "who, which, that"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "plus": {
+     "en": "more"
+    },
+    "longs": {
+     "en": "long"
+    },
+    "d'europe": {
+     "en": "of Europe"
+    },
+    "préférées": {
+     "en": "favourite"
+    },
+    "restent": {
+     "en": "stay, remain (rester)"
+    },
+    "atlantique": {
+     "en": "Atlantic"
+    },
+    "méditerranée": {
+     "en": "Mediterranean"
+    },
+    "d'autres": {
+     "en": "others, other"
+    },
+    "partent": {
+     "en": "leave (partir)"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "début": {
+     "en": "beginning"
+    },
+    "fin": {
+     "en": "end"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "mois": {
+     "en": "month"
+    },
+    "périodes": {
+     "en": "periods"
+    },
+    "difficiles": {
+     "en": "difficult"
+    },
+    "on": {
+     "en": "one, we, people"
+    },
+    "parle": {
+     "en": "speaks (parler)"
+    },
+    "entre": {
+     "en": "between"
+    },
+    "ceux": {
+     "en": "those"
+    },
+    "rentrent": {
+     "en": "go home (rentrer)"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "personne": {
+     "en": "nobody; person"
+    },
+    "vraiment": {
+     "en": "really"
+    },
+    "après": {
+     "en": "after"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "bien": {
+     "en": "well, good"
+    },
+    "parisiens": {
+     "en": "Parisians"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
     }
    },
    "questions": [
@@ -2030,6 +3800,246 @@
     },
     "d'énergie": {
      "en": "energy"
+    },
+    "quelques": {
+     "en": "a few"
+    },
+    "années": {
+     "en": "years"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "français": {
+     "en": "French"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "d'entreprises": {
+     "en": "of companies"
+    },
+    "ont": {
+     "en": "have (avoir)"
+    },
+    "s'adapter": {
+     "en": "to adapt"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "jours": {
+     "en": "days"
+    },
+    "aujourd'hui": {
+     "en": "today"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "grand": {
+     "en": "big, large"
+    },
+    "d'employés": {
+     "en": "of employees"
+    },
+    "travaillent": {
+     "en": "work (travailler)"
+    },
+    "chez": {
+     "en": "at the home of"
+    },
+    "eux": {
+     "en": "them"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "semaine": {
+     "en": "week"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "sont": {
+     "en": "are (être)"
+    },
+    "on": {
+     "en": "one, we, people"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "temps": {
+     "en": "time"
+    },
+    "bondés": {
+     "en": "packed (bondé)"
+    },
+    "et": {
+     "en": "and"
+    },
+    "peut": {
+     "en": "can (pouvoir)"
+    },
+    "mieux": {
+     "en": "better"
+    },
+    "sa": {
+     "en": "his, her"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "avant": {
+     "en": "before"
+    },
+    "je": {
+     "en": "I"
+    },
+    "presque": {
+     "en": "almost"
+    },
+    "heures": {
+     "en": "hours, o'clock"
+    },
+    "jour": {
+     "en": "day"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "train": {
+     "en": "train"
+    },
+    "maintenant": {
+     "en": "now"
+    },
+    "prends": {
+     "en": "take (prendre)"
+    },
+    "mon": {
+     "en": "my"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "déjeuner": {
+     "en": "lunch, breakfast"
+    },
+    "commence": {
+     "en": "starts (commencer)"
+    },
+    "travailler": {
+     "en": "to work"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "plus": {
+     "en": "more"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "n'est": {
+     "en": "is not (être)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "certains": {
+     "en": "some, certain ones"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "d'autres": {
+     "en": "others, other"
+    },
+    "leur": {
+     "en": "their; to them"
+    },
+    "vie": {
+     "en": "life"
+    },
+    "sans": {
+     "en": "without"
+    },
+    "café": {
+     "en": "coffee, café"
+    },
+    "collègues": {
+     "en": "colleagues"
+    },
+    "sociaux": {
+     "en": "social"
+    },
+    "c'est": {
+     "en": "it is, this is"
+    },
+    "pourquoi": {
+     "en": "why"
+    },
+    "cherchent": {
+     "en": "look for (chercher)"
+    },
+    "si": {
+     "en": "if; so"
+    },
+    "équipes": {
+     "en": "teams"
+    },
+    "retrouvent": {
+     "en": "meet again (se retrouver)"
+    },
+    "bureau": {
+     "en": "office, desk"
+    },
+    "elles": {
+     "en": "they (feminine)"
+    },
+    "gardent": {
+     "en": "keep (garder)"
+    },
+    "contact": {
+     "en": "contact"
+    },
+    "flexibilité": {
+     "en": "flexibility"
+    },
+    "travail": {
+     "en": "work, job"
+    },
+    "nantes": {
+     "en": "Nantes (city)"
     }
    },
    "questions": [
@@ -2199,6 +4209,261 @@
     },
     "l'ancien": {
      "en": "former, old"
+    },
+    "quand": {
+     "en": "when"
+    },
+    "m'a": {
+     "en": "has me (me + avoir)"
+    },
+    "qu'elle": {
+     "en": "that she"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "nouveau": {
+     "en": "new"
+    },
+    "j'étais": {
+     "en": "I was (être)"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "content": {
+     "en": "happy, pleased"
+    },
+    "elle": {
+     "en": "she, her"
+    },
+    "et": {
+     "en": "and"
+    },
+    "peu": {
+     "en": "little, few"
+    },
+    "nous": {
+     "en": "we, us"
+    },
+    "depuis": {
+     "en": "for, since"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "avons": {
+     "en": "have (avoir)"
+    },
+    "presque": {
+     "en": "almost"
+    },
+    "toujours": {
+     "en": "always"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "même": {
+     "en": "same, even"
+    },
+    "ville": {
+     "en": "city, town"
+    },
+    "je": {
+     "en": "I"
+    },
+    "me": {
+     "en": "me, myself"
+    },
+    "demandais": {
+     "en": "was wondering (se demander)"
+    },
+    "si": {
+     "en": "if; so"
+    },
+    "notre": {
+     "en": "our"
+    },
+    "jour": {
+     "en": "day"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "passé": {
+     "en": "spent (passer)"
+    },
+    "journée": {
+     "en": "day"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "son": {
+     "en": "his, her"
+    },
+    "appartement": {
+     "en": "apartment"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "trouve": {
+     "en": "finds; is located (trouver)"
+    },
+    "quartier": {
+     "en": "neighbourhood"
+    },
+    "près": {
+     "en": "near"
+    },
+    "marché": {
+     "en": "market"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "plus": {
+     "en": "more"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "que": {
+     "en": "that, than; what"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "balcon": {
+     "en": "balcony"
+    },
+    "qui": {
+     "en": "who, which, that"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "soir": {
+     "en": "evening"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "terre": {
+     "en": "ground, earth"
+    },
+    "au": {
+     "en": "to the, at the"
+    },
+    "milieu": {
+     "en": "middle"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "parlant": {
+     "en": "speaking (parler)"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "nos": {
+     "en": "our"
+    },
+    "chaque": {
+     "en": "each, every"
+    },
+    "dimanche": {
+     "en": "Sunday"
+    },
+    "tous": {
+     "en": "all, every"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "jours": {
+     "en": "days"
+    },
+    "mois": {
+     "en": "month"
+    },
+    "dernier": {
+     "en": "last"
+    },
+    "j'ai": {
+     "en": "I have (avoir)"
+    },
+    "pris": {
+     "en": "took (prendre)"
+    },
+    "train": {
+     "en": "train"
+    },
+    "lui": {
+     "en": "to him/her"
+    },
+    "visite": {
+     "en": "visit"
+    },
+    "fait": {
+     "en": "does, makes (faire)"
+    },
+    "ses": {
+     "en": "his, her"
+    },
+    "cafés": {
+     "en": "coffees, cafés"
+    },
+    "petite": {
+     "en": "small, little"
+    },
+    "finalement": {
+     "en": "finally"
+    },
+    "change": {
+     "en": "changes (changer)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "grand-chose": {
+     "en": "much (pas grand-chose = not much)"
+    },
+    "vraie": {
+     "en": "true, real"
+    },
+    "ça": {
+     "en": "that, it"
+    },
+    "toulouse": {
+     "en": "Toulouse (city)"
+    },
+    "carmes": {
+     "en": "Carmes (Toulouse district)"
+    },
+    "pizzas": {
+     "en": "pizzas"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
     }
    },
    "questions": [
@@ -2389,6 +4654,297 @@
     },
     "l'éditeur": {
      "en": "publisher"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "librairie": {
+     "en": "bookshop"
+    },
+    "une": {
+     "en": "a, one"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "part": {
+     "en": "leaves (partir)"
+    },
+    "dans": {
+     "en": "in"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "culturel": {
+     "en": "cultural"
+    },
+    "alors": {
+     "en": "so, then"
+    },
+    "que": {
+     "en": "that, than; what"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "nombreux": {
+     "en": "numerous"
+    },
+    "pays": {
+     "en": "countries"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "grandes": {
+     "en": "big, large"
+    },
+    "et": {
+     "en": "and"
+    },
+    "ont": {
+     "en": "have (avoir)"
+    },
+    "eu": {
+     "en": "had (avoir)"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "petits": {
+     "en": "small, little"
+    },
+    "a": {
+     "en": "has (avoir)"
+    },
+    "choisi": {
+     "en": "chose (choisir)"
+    },
+    "ses": {
+     "en": "his, her"
+    },
+    "depuis": {
+     "en": "for, since"
+    },
+    "prix": {
+     "en": "price"
+    },
+    "d'un": {
+     "en": "of a"
+    },
+    "livre": {
+     "en": "book"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "par": {
+     "en": "per, by"
+    },
+    "personne": {
+     "en": "nobody; person"
+    },
+    "peut": {
+     "en": "can (pouvoir)"
+    },
+    "vendre": {
+     "en": "to sell"
+    },
+    "moins": {
+     "en": "less"
+    },
+    "cher": {
+     "en": "expensive"
+    },
+    "cinq": {
+     "en": "five"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "cent": {
+     "en": "hundred"
+    },
+    "près": {
+     "en": "near"
+    },
+    "ainsi": {
+     "en": "thus, in this way"
+    },
+    "petite": {
+     "en": "small, little"
+    },
+    "quartier": {
+     "en": "neighbourhood"
+    },
+    "avec": {
+     "en": "with"
+    },
+    "du": {
+     "en": "of the, some"
+    },
+    "commerce": {
+     "en": "trade, business"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "n'explique": {
+     "en": "does not explain (expliquer)"
+    },
+    "pas": {
+     "en": "not"
+    },
+    "tout": {
+     "en": "all, everything"
+    },
+    "ce": {
+     "en": "this, that"
+    },
+    "qui": {
+     "en": "who, which, that"
+    },
+    "fait": {
+     "en": "does, makes (faire)"
+    },
+    "ces": {
+     "en": "these, those"
+    },
+    "boutiques": {
+     "en": "shops"
+    },
+    "c'est": {
+     "en": "it is, this is"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "libraire": {
+     "en": "bookseller"
+    },
+    "connaît": {
+     "en": "knows (connaître)"
+    },
+    "clients": {
+     "en": "customers"
+    },
+    "sait": {
+     "en": "knows (savoir)"
+    },
+    "vous": {
+     "en": "you"
+    },
+    "vers": {
+     "en": "towards, around"
+    },
+    "n'auriez": {
+     "en": "would not have (avoir)"
+    },
+    "jamais": {
+     "en": "never"
+    },
+    "seul": {
+     "en": "alone"
+    },
+    "certains": {
+     "en": "some, certain ones"
+    },
+    "clubs": {
+     "en": "clubs"
+    },
+    "lecture": {
+     "en": "reading"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "d'écriture": {
+     "en": "of writing"
+    },
+    "transformant": {
+     "en": "turning (transformer)"
+    },
+    "magasin": {
+     "en": "shop"
+    },
+    "lieu": {
+     "en": "place"
+    },
+    "vie": {
+     "en": "life"
+    },
+    "cela": {
+     "en": "that"
+    },
+    "n'empêche": {
+     "en": "does not prevent (empêcher)"
+    },
+    "difficultés": {
+     "en": "difficulties"
+    },
+    "restent": {
+     "en": "stay, remain (rester)"
+    },
+    "d'innombrables": {
+     "en": "countless"
+    },
+    "pourtant": {
+     "en": "yet, however"
+    },
+    "dernières": {
+     "en": "last, latest"
+    },
+    "années": {
+     "en": "years"
+    },
+    "on": {
+     "en": "one, we, people"
+    },
+    "observé": {
+     "en": "observed (observer)"
+    },
+    "d'intérêt": {
+     "en": "of interest"
+    },
+    "surtout": {
+     "en": "especially"
+    },
+    "chez": {
+     "en": "at the home of"
+    },
+    "jeunes": {
+     "en": "young"
+    },
+    "l'objet-livre": {
+     "en": "the book as an object"
+    },
+    "l'envie": {
+     "en": "the desire, wish"
+    },
+    "ferme": {
+     "en": "closes (fermer)"
+    },
+    "laisse": {
+     "en": "leaves (laisser)"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "français": {
+     "en": "French"
+    },
+    "france": {
+     "en": "France"
+    },
+    "lang": {
+     "en": "Lang (Jack Lang, minister of culture)"
+    },
+    "ne": {
+     "en": "not (ne ... pas)"
     }
    },
    "questions": [
@@ -2588,6 +5144,267 @@
     },
     "l'immobilier": {
      "en": "real estate"
+    },
+    "vivre": {
+     "en": "to live"
+    },
+    "en": {
+     "en": "in; of it, of them"
+    },
+    "ville": {
+     "en": "city, town"
+    },
+    "ou": {
+     "en": "or"
+    },
+    "à": {
+     "en": "to, at"
+    },
+    "la": {
+     "en": "the; her, it"
+    },
+    "campagne": {
+     "en": "countryside"
+    },
+    "cette": {
+     "en": "this, that"
+    },
+    "question": {
+     "en": "question"
+    },
+    "que": {
+     "en": "that, than; what"
+    },
+    "se": {
+     "en": "himself, herself, themselves"
+    },
+    "posent": {
+     "en": "ask, pose (poser)"
+    },
+    "les": {
+     "en": "the; them"
+    },
+    "français": {
+     "en": "French"
+    },
+    "est": {
+     "en": "is (être)"
+    },
+    "sur": {
+     "en": "on"
+    },
+    "le": {
+     "en": "the; him, it"
+    },
+    "de": {
+     "en": "of, from"
+    },
+    "depuis": {
+     "en": "for, since"
+    },
+    "télétravail": {
+     "en": "remote work"
+    },
+    "certains": {
+     "en": "some, certain ones"
+    },
+    "s'éloigner": {
+     "en": "to move away"
+    },
+    "des": {
+     "en": "some, of the"
+    },
+    "centres": {
+     "en": "centres"
+    },
+    "prix": {
+     "en": "price"
+    },
+    "ont": {
+     "en": "have (avoir)"
+    },
+    "tels": {
+     "en": "such"
+    },
+    "qu'une": {
+     "en": "that a"
+    },
+    "famille": {
+     "en": "family"
+    },
+    "classe": {
+     "en": "class"
+    },
+    "peut": {
+     "en": "can (pouvoir)"
+    },
+    "s'y": {
+     "en": "there, to it (se + y)"
+    },
+    "plus": {
+     "en": "more"
+    },
+    "cinquante": {
+     "en": "fifty"
+    },
+    "mètres": {
+     "en": "metres"
+    },
+    "l'espace": {
+     "en": "space"
+    },
+    "et": {
+     "en": "and"
+    },
+    "proximité": {
+     "en": "closeness"
+    },
+    "ils": {
+     "en": "they"
+    },
+    "aussi": {
+     "en": "also, too"
+    },
+    "vie": {
+     "en": "life"
+    },
+    "s'améliore": {
+     "en": "improves (s'améliorer)"
+    },
+    "quand": {
+     "en": "when"
+    },
+    "on": {
+     "en": "one, we, people"
+    },
+    "un": {
+     "en": "a, one"
+    },
+    "laisser": {
+     "en": "to let, to leave"
+    },
+    "enfants": {
+     "en": "children"
+    },
+    "jouer": {
+     "en": "to play"
+    },
+    "sans": {
+     "en": "without"
+    },
+    "voiture": {
+     "en": "car"
+    },
+    "services": {
+     "en": "services"
+    },
+    "sont": {
+     "en": "are (être)"
+    },
+    "parfois": {
+     "en": "sometimes"
+    },
+    "il": {
+     "en": "he, it"
+    },
+    "faut": {
+     "en": "is necessary (falloir)"
+    },
+    "faire": {
+     "en": "to do, to make"
+    },
+    "kilomètres": {
+     "en": "kilometres"
+    },
+    "pour": {
+     "en": "for, in order to"
+    },
+    "trouver": {
+     "en": "to find"
+    },
+    "médecin": {
+     "en": "doctor"
+    },
+    "quant": {
+     "en": "as for"
+    },
+    "eux": {
+     "en": "them"
+    },
+    "culturelle": {
+     "en": "cultural"
+    },
+    "rencontres": {
+     "en": "meetings"
+    },
+    "facilité": {
+     "en": "ease"
+    },
+    "beaucoup": {
+     "en": "a lot, many"
+    },
+    "aux": {
+     "en": "to the, at the"
+    },
+    "cinémas": {
+     "en": "cinemas"
+    },
+    "restaurants": {
+     "en": "restaurants"
+    },
+    "transports": {
+     "en": "transport"
+    },
+    "serait": {
+     "en": "would be (être)"
+    },
+    "trop": {
+     "en": "too, too much"
+    },
+    "entre": {
+     "en": "between"
+    },
+    "ces": {
+     "en": "these, those"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "choisissent": {
+     "en": "choose (choisir)"
+    },
+    "villes": {
+     "en": "cities"
+    },
+    "comme": {
+     "en": "like, as"
+    },
+    "qui": {
+     "en": "who, which, that"
+    },
+    "offrent": {
+     "en": "offer (offrir)"
+    },
+    "l'agitation": {
+     "en": "bustle, agitation"
+    },
+    "paris": {
+     "en": "Paris"
+    },
+    "lyon": {
+     "en": "Lyon (city)"
+    },
+    "bordeaux": {
+     "en": "Bordeaux (city)"
+    },
+    "angers": {
+     "en": "Angers (city)"
+    },
+    "poitiers": {
+     "en": "Poitiers (city)"
+    },
+    "annecy": {
+     "en": "Annecy (city)"
     }
    },
    "questions": [

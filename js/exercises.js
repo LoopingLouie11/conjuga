@@ -16,7 +16,7 @@
       listenTitle: 'Type what you hear ({lang})',
       check: 'Check', next: 'Next', skip: 'Skip',
       ok: 'Correct!', accentOk: 'Almost – watch the accents.', accentBad: 'Accent is wrong.',
-      wrong: 'Not quite.', solution: 'Solution:', empty: 'Not enough example sentences for this course.',
+      wrong: 'Not quite.', solution: 'Solution:', empty: 'Not enough example sentences for this course.', loading: 'Loading …', loadFail: 'Could not load the vocabulary. Check your connection.',
       replay: 'Play again', slow: 'Slower', noAudio: 'Speech output is not available.',
       placeholder: 'Answer', yourAnswer: 'Your answer:',
     },
@@ -67,14 +67,14 @@
     const forms = buildForms();
     // Wörter, die auch eine andere Wortart sind (z. B. „la cena“ ↔ cenar) → nicht als Verb behandeln
     const other = new Set();
-    for (const w of VOCAB) {
+    for (const w of window.VOCAB || []) {
       if (w.pos === 'verb' || w.pos === 'phrase') continue;
       const toks = (w.es.match(WORD_RE) || []).map((x) => norm(x));
       if (toks.length > 2) continue;
       toks.forEach((x) => other.add(x));
     }
     SENTS = [];
-    for (const w of VOCAB) {
+    for (const w of window.VOCAB || []) {
       const s = w.ex;
       if (!s) continue;
       const hits = [];
@@ -206,6 +206,7 @@
       inp.readOnly = true;
       inp.classList.add(cls);
       el.querySelector('#exGap').outerHTML = `<mark class="ex-sol ${correct ? 'ok' : 'bad'}">${esc(task.form)}</mark>`;
+      if (window.Lookup) window.Lookup.attach(el.querySelector('#exSent'), {});
       const fb = el.querySelector('#exFb');
       fb.innerHTML = `<span class="${cls}">${esc(msg)}</span>` + (res === 'ok' ? '' : ` ${esc(tx('solution'))} <span class="sol">${esc(task.form)}</span>`);
       el.querySelector('.ex-accents').classList.add('hidden');
@@ -224,7 +225,7 @@
   // ----- Hören -----
   let WORDS = null;
   function listenPool(level) {
-    if (!WORDS) WORDS = VOCAB.filter((w) => w.es && w.es.length < 40 && !/[.…?!]/.test(w.es));
+    if (!WORDS) WORDS = (window.VOCAB || []).filter((w) => w.es && w.es.length < 40 && !/[.…?!]/.test(w.es));
     let list = level === 'sentence' ? WORDS.filter((w) => w.ex) : WORDS;
     const items = (A.state.vocab && A.state.vocab.items) || {};
     const seen = list.filter((w) => items[w.id] && !items[w.id].sk);
@@ -298,7 +299,8 @@
       const rv = el.querySelector('#exReveal');
       rv.classList.remove('hidden');
       rv.innerHTML = `<div class="ex-rv-word">${esc(w.es)}</div><div class="ex-rv-tr">${esc(I.pick(w.de, w.en) || '')}</div>` +
-        (w.ex ? `<div class="ex-rv-ex">${esc(w.ex)}<small>${esc(I.pick(w.exDe, w.exEn) || '')}</small></div>` : '');
+        (w.ex ? `<div class="ex-rv-ex"><span class="ex-rv-t">${esc(w.ex)}</span><small>${esc(I.pick(w.exDe, w.exEn) || '')}</small></div>` : '');
+      if (window.Lookup) rv.querySelectorAll('.ex-rv-t').forEach((x) => window.Lookup.attach(x, {}));
       el.querySelector('.ex-accents').classList.add('hidden');
       el.querySelector('.ex-count').outerHTML = countersHtml('listen');
       el.querySelector('#exSkip').classList.add('hidden');
@@ -316,10 +318,18 @@
     modes() { return [['cloze', tx('cloze')], ['listen', tx('listen')]]; },
     handles(mode) { return mode === 'cloze' || mode === 'listen'; },
     render(el) {
+      if (!window.VOCAB) {
+        el.innerHTML = `<div class="ex-empty">${esc(tx('loading'))}</div>`;
+        API._current = null;
+        A.needVocab().then(() => { if (el.isConnected && !API._current) API.render(el); })
+          .catch(() => { if (el.isConnected) el.innerHTML = `<div class="ex-empty">${esc(tx('loadFail'))}</div>`; });
+        return;
+      }
       if (A.S().practiceMode === 'listen') renderListen(el);
       else renderCloze(el);
     },
     _sentences: () => buildSentences(),
+    _needVocab: () => A.needVocab(),
   });
   window.Exercises = API;
   // exercises.js lädt nach app.js: Modus-Schalter nachträglich neu aufbauen, falls app.js das anbietet

@@ -4,11 +4,6 @@
 #motiv:empty, #motiv > div:empty { display: none; }
 .today-card, .weekly-card, .duel-banner { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); margin: 0 0 10px; }
 
-.today-head { display: flex; align-items: center; gap: 8px; width: 100%; padding: 10px 14px; border: 0; background: none; font: inherit; color: var(--text); text-align: left; cursor: pointer; min-height: 44px; }
-.today-head b { font-size: 15px; }
-.today-sum { flex: 1; font-size: 13px; color: var(--muted); }
-.today-card.all .today-sum { color: var(--ok); font-weight: 600; }
-.today-head .chev { color: var(--muted); font-size: 16px; }
 .today-list { list-style: none; margin: 0; padding: 0 14px 8px; }
 .today-list li { display: flex; align-items: center; gap: 8px; min-height: 38px; border-top: 1px solid var(--surface-2); font-size: 14px; }
 .today-list .t-mark { width: 18px; height: 18px; flex: none; border: 2px solid var(--line); border-radius: 50%; font-size: 11px; line-height: 14px; text-align: center; color: #fff; }
@@ -36,7 +31,6 @@
 .duel-cell { width: 40px; text-align: right; }
 .duel-btn { border: 0; background: var(--surface-2); border-radius: 10px; width: 36px; height: 36px; font-size: 18px; line-height: 1; cursor: pointer; touch-action: manipulation; }
 .duel-btn:active { transform: scale(.94); }
-.ranking .who small .badge-line { white-space: nowrap; }
 .duels-card { padding: 4px 12px; }
 .duel-list { list-style: none; margin: 0; padding: 0; }
 .duel-list li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--surface-2); }
@@ -54,6 +48,7 @@ body.duel-open { overflow: hidden; }
   padding: env(safe-area-inset-top) 16px calc(env(safe-area-inset-bottom) + 12px); overflow-y: auto; }
 .duel-top { display: flex; align-items: center; gap: 8px; min-height: 52px; }
 .duel-title { flex: 1; min-width: 0; font-weight: 700; display: flex; flex-direction: column; line-height: 1.2; }
+.duel-vs-n { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .duel-title small { font-weight: 400; color: var(--muted); font-size: 12px; }
 .duel-time { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--accent); min-width: 3.4em; text-align: right; }
 .duel-bar { height: 5px; border-radius: 3px; background: var(--surface-2); overflow: hidden; margin-bottom: 14px; }
