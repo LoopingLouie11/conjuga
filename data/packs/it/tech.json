@@ -1,0 +1,348 @@
+[
+ {
+  "w": "l'aggiornamento",
+  "en": "update",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il telefono ha un aggiornamento da installare.",
+  "exEn": "The phone has an update to install."
+ },
+ {
+  "w": "il malware",
+  "en": "malware",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il computer ha preso un malware.",
+  "exEn": "The computer caught malware."
+ },
+ {
+  "w": "il backup",
+  "en": "backup",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Fai sempre un backup dei dati.",
+  "exEn": "Always make a backup of your data."
+ },
+ {
+  "w": "la rete Wi-Fi",
+  "en": "Wi-Fi network",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La rete Wi-Fi è molto lenta.",
+  "exEn": "The Wi-Fi network is very slow."
+ },
+ {
+  "w": "il router",
+  "en": "router",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Riavvia il router.",
+  "exEn": "Restart the router."
+ },
+ {
+  "w": "la notifica",
+  "en": "notification",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho ricevuto una notifica.",
+  "exEn": "I received a notification."
+ },
+ {
+  "w": "il tasto",
+  "en": "key, button",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Premi il tasto Invio.",
+  "exEn": "Press the Enter key."
+ },
+ {
+  "w": "il dominio",
+  "en": "domain",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho registrato un dominio nuovo.",
+  "exEn": "I registered a new domain."
+ },
+ {
+  "w": "la chiavetta USB",
+  "en": "USB stick",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Salva il file sulla chiavetta USB.",
+  "exEn": "Save the file on the USB stick."
+ },
+ {
+  "w": "l'estensione",
+  "en": "extension, add-on",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Installa un'estensione per il browser.",
+  "exEn": "Install an extension for the browser."
+ },
+ {
+  "w": "la cronologia",
+  "en": "history (browser)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Cancella la cronologia.",
+  "exEn": "Clear the history."
+ },
+ {
+  "w": "il codice QR",
+  "en": "QR code",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Scansiona il codice QR.",
+  "exEn": "Scan the QR code."
+ },
+ {
+  "w": "lo streaming",
+  "en": "streaming",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Guardo film in streaming.",
+  "exEn": "I watch films by streaming."
+ },
+ {
+  "w": "l'autenticazione a due fattori",
+  "en": "two-factor authentication",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Attiva l'autenticazione a due fattori.",
+  "exEn": "Turn on two-factor authentication."
+ },
+ {
+  "w": "il download",
+  "en": "download",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il download è quasi finito.",
+  "exEn": "The download is almost finished."
+ },
+ {
+  "w": "il caricamento",
+  "en": "loading, upload",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il caricamento della pagina è molto lento.",
+  "exEn": "Loading the page is very slow."
+ },
+ {
+  "w": "la privacy",
+  "en": "privacy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La privacy online è importante.",
+  "exEn": "Online privacy is important."
+ },
+ {
+  "w": "la schermata",
+  "en": "screen (display view)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Fai uno screenshot della schermata.",
+  "exEn": "Take a screenshot of the screen."
+ },
+ {
+  "w": "il server",
+  "en": "server",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il server non risponde.",
+  "exEn": "The server isn't responding."
+ },
+ {
+  "w": "scaricare",
+  "en": "to download",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Scarico la musica dal sito.",
+  "exEn": "I download music from the site."
+ },
+ {
+  "w": "eliminare",
+  "en": "to delete",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Elimina i messaggi vecchi.",
+  "exEn": "Delete the old messages."
+ },
+ {
+  "w": "riavviare",
+  "en": "to restart",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Riavvia il computer.",
+  "exEn": "Restart the computer."
+ },
+ {
+  "w": "collegarsi",
+  "en": "to connect",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi collego alla rete del bar.",
+  "exEn": "I connect to the café's network."
+ },
+ {
+  "w": "aggiornare",
+  "en": "to update",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Aggiorna il sistema operativo.",
+  "exEn": "Update the operating system."
+ },
+ {
+  "w": "criptare",
+  "en": "to encrypt",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Il messaggio è criptato.",
+  "exEn": "The message is encrypted."
+ },
+ {
+  "w": "bloccare",
+  "en": "to block",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ho bloccato quel numero.",
+  "exEn": "I blocked that number."
+ },
+ {
+  "w": "digitare",
+  "en": "to type",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Digita la password.",
+  "exEn": "Type the password."
+ },
+ {
+  "w": "registrarsi",
+  "en": "to sign up, register",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi sono registrato sul sito.",
+  "exEn": "I signed up on the site."
+ },
+ {
+  "w": "online",
+  "en": "online",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sei online?",
+  "exEn": "Are you online?"
+ },
+ {
+  "w": "offline",
+  "en": "offline",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il server è offline.",
+  "exEn": "The server is offline."
+ },
+ {
+  "w": "essere connesso",
+  "en": "to be connected",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non sono connesso al Wi-Fi.",
+  "exEn": "I'm not connected to the Wi-Fi."
+ },
+ {
+  "w": "a schermo intero",
+  "en": "full screen",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Guarda il video a schermo intero.",
+  "exEn": "Watch the video in full screen."
+ },
+ {
+  "w": "salvare una copia di sicurezza",
+  "en": "to save a backup copy",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Salva una copia di sicurezza prima di aggiornare.",
+  "exEn": "Save a backup copy before updating."
+ },
+ {
+  "w": "il firmware",
+  "en": "firmware",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il firmware del router va aggiornato.",
+  "exEn": "The router's firmware needs updating."
+ },
+ {
+  "w": "il modem",
+  "en": "modem",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il modem è spento da ieri.",
+  "exEn": "The modem has been off since yesterday."
+ },
+ {
+  "w": "il sistema operativo",
+  "en": "operating system",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il sistema operativo va aggiornato.",
+  "exEn": "The operating system needs updating."
+ },
+ {
+  "w": "lo spam",
+  "en": "spam",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Questa mail è finita nello spam.",
+  "exEn": "This email ended up in spam."
+ },
+ {
+  "w": "il pixel",
+  "en": "pixel",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Lo schermo ha alcuni pixel rotti.",
+  "exEn": "The screen has a few broken pixels."
+ },
+ {
+  "w": "il codice di accesso",
+  "en": "access code, passcode",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il codice di accesso è segreto.",
+  "exEn": "The access code is secret."
+ },
+ {
+  "w": "la cache",
+  "en": "cache",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Svuota la cache del browser.",
+  "exEn": "Clear the browser cache."
+ }
+]

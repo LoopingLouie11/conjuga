@@ -1,0 +1,346 @@
+[
+ {
+  "w": "il riscaldamento globale",
+  "en": "global warming",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il riscaldamento globale preoccupa molte persone.",
+  "exEn": "Global warming worries many people."
+ },
+ {
+  "w": "la deforestazione",
+  "en": "deforestation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La deforestazione minaccia la foresta.",
+  "exEn": "Deforestation threatens the forest."
+ },
+ {
+  "w": "la specie",
+  "en": "species",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Questa specie è in pericolo.",
+  "exEn": "This species is endangered."
+ },
+ {
+  "w": "l'estinzione",
+  "en": "extinction",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Il panda rischia l'estinzione.",
+  "exEn": "The panda is at risk of extinction."
+ },
+ {
+  "w": "il rifiuto",
+  "en": "waste item",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Questo rifiuto va nel bidone giallo.",
+  "exEn": "This waste goes in the yellow bin."
+ },
+ {
+  "w": "l'energia solare",
+  "en": "solar energy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "L'energia solare è pulita.",
+  "exEn": "Solar energy is clean."
+ },
+ {
+  "w": "l'energia eolica",
+  "en": "wind energy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "L'energia eolica sta crescendo.",
+  "exEn": "Wind energy is growing."
+ },
+ {
+  "w": "la sorgente",
+  "en": "spring (water)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Beviamo l'acqua della sorgente.",
+  "exEn": "We drink spring water."
+ },
+ {
+  "w": "la palude",
+  "en": "marsh, swamp",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La palude ospita molti uccelli.",
+  "exEn": "The marsh is home to many birds."
+ },
+ {
+  "w": "il ghiacciaio",
+  "en": "glacier",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il ghiacciaio si sta sciogliendo.",
+  "exEn": "The glacier is melting."
+ },
+ {
+  "w": "la foresta pluviale",
+  "en": "rainforest",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La foresta pluviale è in pericolo.",
+  "exEn": "The rainforest is in danger."
+ },
+ {
+  "w": "lo smog",
+  "en": "smog",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Lo smog è forte in città.",
+  "exEn": "Smog is heavy in the city."
+ },
+ {
+  "w": "l'ecosistema",
+  "en": "ecosystem",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "L'ecosistema del lago è molto fragile.",
+  "exEn": "The lake's ecosystem is very fragile."
+ },
+ {
+  "w": "il suolo",
+  "en": "soil, ground",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il suolo è molto secco quest'estate.",
+  "exEn": "The soil is very dry this summer."
+ },
+ {
+  "w": "la biodiversità",
+  "en": "biodiversity",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La biodiversità sta diminuendo.",
+  "exEn": "Biodiversity is declining."
+ },
+ {
+  "w": "la discarica",
+  "en": "landfill, dump",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "I rifiuti finiscono in discarica.",
+  "exEn": "The waste ends up in a landfill."
+ },
+ {
+  "w": "il parco nazionale",
+  "en": "national park",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Visitiamo un parco nazionale.",
+  "exEn": "We're visiting a national park."
+ },
+ {
+  "w": "l'alluvione",
+  "en": "flood",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "L'alluvione ha distrutto il villaggio.",
+  "exEn": "The flood destroyed the village."
+ },
+ {
+  "w": "il compost",
+  "en": "compost",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Metto gli scarti di cucina nel compost.",
+  "exEn": "I put kitchen scraps in the compost."
+ },
+ {
+  "w": "inquinare",
+  "en": "to pollute",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Le fabbriche inquinano il fiume.",
+  "exEn": "The factories pollute the river."
+ },
+ {
+  "w": "riciclare",
+  "en": "to recycle",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Riciclo la carta e il vetro.",
+  "exEn": "I recycle paper and glass."
+ },
+ {
+  "w": "piantare",
+  "en": "to plant",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Abbiamo piantato un albero in giardino.",
+  "exEn": "We planted a tree in the garden."
+ },
+ {
+  "w": "sprecare",
+  "en": "to waste",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Non sprecare l'acqua.",
+  "exEn": "Don't waste water."
+ },
+ {
+  "w": "estinguersi",
+  "en": "to become extinct",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Alcune specie si stanno estinguendo.",
+  "exEn": "Some species are becoming extinct."
+ },
+ {
+  "w": "bonificare",
+  "en": "to clean up, reclaim (land)",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Bonificano il terreno dopo l'incidente.",
+  "exEn": "They are cleaning up the land after the accident."
+ },
+ {
+  "w": "tutelare",
+  "en": "to safeguard",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Il governo tutela le aree protette.",
+  "exEn": "The government safeguards protected areas."
+ },
+ {
+  "w": "germogliare",
+  "en": "to sprout",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "I semi germogliano in primavera.",
+  "exEn": "The seeds sprout in spring."
+ },
+ {
+  "w": "sciogliersi",
+  "en": "to melt",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "La neve si scioglie al sole.",
+  "exEn": "The snow melts in the sun."
+ },
+ {
+  "w": "ecologico",
+  "en": "eco-friendly",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È un prodotto ecologico.",
+  "exEn": "It's an eco-friendly product."
+ },
+ {
+  "w": "inquinato",
+  "en": "polluted",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il fiume è molto inquinato.",
+  "exEn": "The river is very polluted."
+ },
+ {
+  "w": "sostenibile",
+  "en": "sustainable",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Vogliamo un turismo sostenibile.",
+  "exEn": "We want sustainable tourism."
+ },
+ {
+  "w": "fertile",
+  "en": "fertile",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il terreno della valle è molto fertile.",
+  "exEn": "The soil in the valley is very fertile."
+ },
+ {
+  "w": "selvaggio",
+  "en": "wild",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Abbiamo visto un cavallo selvaggio.",
+  "exEn": "We saw a wild horse."
+ },
+ {
+  "w": "fare la raccolta differenziata",
+  "en": "to sort the rubbish for recycling",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Facciamo la raccolta differenziata a casa.",
+  "exEn": "We sort our rubbish for recycling at home."
+ },
+ {
+  "w": "salvare il pianeta",
+  "en": "to save the planet",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dobbiamo salvare il pianeta.",
+  "exEn": "We must save the planet."
+ },
+ {
+  "w": "l'erosione",
+  "en": "erosion",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "L'erosione del suolo è molto grave.",
+  "exEn": "Soil erosion is very serious."
+ },
+ {
+  "w": "il fango",
+  "en": "mud",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il fango copre tutta la strada.",
+  "exEn": "Mud covers the entire road."
+ },
+ {
+  "w": "il terremoto",
+  "en": "earthquake",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il terremoto ha danneggiato molte case.",
+  "exEn": "The earthquake damaged many houses."
+ },
+ {
+  "w": "l'effetto serra",
+  "en": "greenhouse effect",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "L'effetto serra riscalda la Terra.",
+  "exEn": "The greenhouse effect warms the Earth."
+ },
+ {
+  "w": "la pioggia acida",
+  "en": "acid rain",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La pioggia acida danneggia i boschi.",
+  "exEn": "Acid rain damages forests."
+ }
+]

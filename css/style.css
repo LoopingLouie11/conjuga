@@ -508,3 +508,22 @@ body.vfit .vfilter .vf-text { overflow: hidden; }
 .course-seg button { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 6px; }
 .course-seg .flag { font-size: 18px; line-height: 1; }
 .lang-card .hint { margin: 10px 2px 0; }
+
+/* ——— Fehleranalyse ——— */
+.analysis { padding: 12px; }
+.analysis .hint { margin: 0 0 8px; }
+.weak { list-style: none; margin: 0; padding: 0; }
+.weak li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--surface-2); }
+.weak-main { flex: 1; min-width: 0; }
+.weak-main b { font-size: 14px; }
+.weak-type { display: inline-block; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-right: 6px; }
+.weak .bar { margin: 5px 0 3px; }
+.weak .bar.bad i { background: var(--bad, #c8432b); }
+.weak small { font-size: 12px; color: var(--muted); }
+
+/* ——— Zusatzpakete ——— */
+.vpacks { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.vpack { display: flex; align-items: center; gap: 12px; background: var(--surface); border-radius: 14px; padding: 10px 12px; }
+.vpack.on { box-shadow: inset 0 0 0 2px var(--accent); }
+.vpack-name { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+.vpack-name small { color: var(--muted); font-size: 12px; }

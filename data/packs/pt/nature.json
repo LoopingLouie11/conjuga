@@ -1,0 +1,379 @@
+[
+ {
+  "w": "a queimada",
+  "en": "fire (burning of vegetation)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Brazil: also a controlled burning of fields.",
+  "ex": "A queimada destruiu parte da mata.",
+  "exEn": "The fire destroyed part of the forest.",
+  "icon": "🔥"
+ },
+ {
+  "w": "o desmatamento",
+  "en": "deforestation",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O desmatamento aumentou este ano.",
+  "exEn": "Deforestation increased this year.",
+  "icon": "🌳"
+ },
+ {
+  "w": "a mata",
+  "en": "forest, woodland",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Caminhamos pela mata durante horas.",
+  "exEn": "We walked through the forest for hours.",
+  "icon": "🌲"
+ },
+ {
+  "w": "o cerrado",
+  "en": "cerrado (Brazilian savanna)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "A Brazilian savanna biome, not a word for 'closed'.",
+  "ex": "O cerrado tem árvores baixas e troncos tortos.",
+  "exEn": "The cerrado has low trees with twisted trunks."
+ },
+ {
+  "w": "a estiagem",
+  "en": "dry spell",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A estiagem durou quatro meses.",
+  "exEn": "The dry spell lasted four months."
+ },
+ {
+  "w": "a enchente",
+  "en": "flood",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A enchente deixou muitas famílias desabrigadas.",
+  "exEn": "The flood left many families homeless.",
+  "icon": "🌊"
+ },
+ {
+  "w": "o alagamento",
+  "en": "flooding (of a street)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Houve alagamento na rua principal.",
+  "exEn": "The main street flooded."
+ },
+ {
+  "w": "o aterro sanitário",
+  "en": "landfill",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O lixo vai para o aterro sanitário.",
+  "exEn": "The trash goes to the landfill."
+ },
+ {
+  "w": "a coleta seletiva",
+  "en": "separate waste collection",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Brazil: collecting recyclables sorted from the rest of the trash.",
+  "ex": "A coleta seletiva passa às terças.",
+  "exEn": "Separate recycling is collected on Tuesdays."
+ },
+ {
+  "w": "o beija-flor",
+  "en": "hummingbird",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Um beija-flor pousou na flor.",
+  "exEn": "A hummingbird landed on the flower.",
+  "icon": "🐦"
+ },
+ {
+  "w": "o tucano",
+  "en": "toucan",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Vimos um tucano na árvore.",
+  "exEn": "We saw a toucan in the tree."
+ },
+ {
+  "w": "o sagui",
+  "en": "marmoset",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "Um sagui pulou para o galho.",
+  "exEn": "A marmoset jumped onto the branch.",
+  "icon": "🐒"
+ },
+ {
+  "w": "a onça",
+  "en": "jaguar",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Can also mean a puma, depending on the region.",
+  "ex": "Uma onça atravessou a estrada.",
+  "exEn": "A jaguar crossed the road.",
+  "icon": "🐆"
+ },
+ {
+  "w": "o orvalho",
+  "en": "dew",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O orvalho cobria a grama de manhã.",
+  "exEn": "Dew covered the grass in the morning."
+ },
+ {
+  "w": "a geada",
+  "en": "frost",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In Brazil frost happens mostly in the south.",
+  "ex": "Teve geada no sul ontem.",
+  "exEn": "There was frost in the south yesterday.",
+  "icon": "❄️"
+ },
+ {
+  "w": "o efeito estufa",
+  "en": "greenhouse effect",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O efeito estufa aquece o planeta.",
+  "exEn": "The greenhouse effect warms the planet.",
+  "icon": "🌍"
+ },
+ {
+  "w": "preservar",
+  "en": "to preserve, protect",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Precisamos preservar as nascentes.",
+  "exEn": "We need to protect the springs."
+ },
+ {
+  "w": "desmatar",
+  "en": "to clear (forest)",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Fazendeiros desmataram a área inteira.",
+  "exEn": "Farmers cleared the whole area."
+ },
+ {
+  "w": "a nascente",
+  "en": "spring (water source)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A nascente fica no alto do morro.",
+  "exEn": "The spring is at the top of the hill.",
+  "icon": "💧"
+ },
+ {
+  "w": "o reflorestamento",
+  "en": "reforestation",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O projeto prevê o reflorestamento da área.",
+  "exEn": "The project plans to reforest the area."
+ },
+ {
+  "w": "ecológico/a",
+  "en": "eco-friendly",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Usamos produtos ecológicos.",
+  "exEn": "We use eco-friendly products."
+ },
+ {
+  "w": "sustentável",
+  "en": "sustainable",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O turismo precisa ser sustentável.",
+  "exEn": "Tourism needs to be sustainable."
+ },
+ {
+  "w": "o lixão",
+  "en": "open-air garbage dump",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "note": "Brazil: an uncontrolled garbage dump, not a landfill.",
+  "ex": "O lixão da cidade precisa ser fechado.",
+  "exEn": "The city's open dump needs to be shut down."
+ },
+ {
+  "w": "o sereno",
+  "en": "night dew, damp night air",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "note": "Brazilian: the damp night air people avoid to prevent colds.",
+  "ex": "Não fique no sereno, vai pegar um resfriado.",
+  "exEn": "Don't stay out in the night dew, you'll catch a cold.",
+  "icon": "🌙"
+ },
+ {
+  "w": "abafado/a",
+  "en": "muggy, stuffy",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Hoje está muito abafado.",
+  "exEn": "It's very muggy today."
+ },
+ {
+  "w": "o granizo",
+  "en": "hail",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O granizo quebrou as telhas.",
+  "exEn": "The hail broke the roof tiles.",
+  "icon": "🧊"
+ },
+ {
+  "w": "a vegetação",
+  "en": "vegetation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A vegetação ficou verde depois da chuva.",
+  "exEn": "The vegetation turned green after the rain."
+ },
+ {
+  "w": "a erosão",
+  "en": "erosion",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A erosão levou terra do morro.",
+  "exEn": "Erosion carried soil away from the hill."
+ },
+ {
+  "w": "o manancial",
+  "en": "water source, spring",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O manancial abastece a cidade.",
+  "exEn": "The water source supplies the city."
+ },
+ {
+  "w": "o incêndio florestal",
+  "en": "wildfire",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O incêndio florestal se espalhou rápido.",
+  "exEn": "The wildfire spread quickly."
+ },
+ {
+  "w": "poluir",
+  "en": "to pollute",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "As fábricas poluíram o rio.",
+  "exEn": "The factories polluted the river."
+ },
+ {
+  "w": "a fauna",
+  "en": "fauna, wildlife",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A fauna do Pantanal é muito rica.",
+  "exEn": "The Pantanal's wildlife is very rich."
+ },
+ {
+  "w": "o tamanduá",
+  "en": "anteater",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Um tamanduá atravessou a trilha.",
+  "exEn": "An anteater crossed the trail.",
+  "icon": "🐾"
+ },
+ {
+  "w": "a araucária",
+  "en": "Brazilian pine",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A araucária é típica do sul do Brasil.",
+  "exEn": "The Brazilian pine is typical of southern Brazil."
+ },
+ {
+  "w": "o carbono",
+  "en": "carbon",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "As florestas armazenam carbono.",
+  "exEn": "Forests store carbon."
+ },
+ {
+  "w": "o aquecimento global",
+  "en": "global warming",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O aquecimento global afeta as chuvas.",
+  "exEn": "Global warming affects the rains.",
+  "icon": "🌡️"
+ },
+ {
+  "w": "o cacto",
+  "en": "cactus",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O cacto sobrevive sem muita água.",
+  "exEn": "The cactus survives without much water.",
+  "icon": "🌵"
+ },
+ {
+  "w": "o matagal",
+  "en": "scrubland, thicket",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "Um matagal cobre o terreno.",
+  "exEn": "Scrub covers the land."
+ },
+ {
+  "w": "a ventania",
+  "en": "strong wind, gale",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Uma ventania derrubou a árvore.",
+  "exEn": "A strong wind knocked the tree down."
+ },
+ {
+  "w": "a brisa",
+  "en": "breeze",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Uma brisa fresca soprava do mar.",
+  "exEn": "A cool breeze was blowing off the sea.",
+  "icon": "🌬️"
+ }
+]

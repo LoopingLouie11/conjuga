@@ -1,0 +1,366 @@
+[
+ {
+  "w": "o exame de sangue",
+  "en": "blood test",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O resultado do exame de sangue sai amanhã.",
+  "exEn": "The blood test results come out tomorrow.",
+  "icon": "🩸"
+ },
+ {
+  "w": "o atestado médico",
+  "en": "medical certificate, sick note",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazil: a doctor's note used to justify a sick day.",
+  "ex": "Preciso de um atestado para faltar ao trabalho.",
+  "exEn": "I need a medical note to miss work."
+ },
+ {
+  "w": "a receita médica",
+  "en": "prescription",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Preciso da receita médica para comprar o remédio.",
+  "exEn": "I need the prescription to buy the medicine."
+ },
+ {
+  "w": "a bula",
+  "en": "package leaflet",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Leia a bula antes de tomar o remédio.",
+  "exEn": "Read the leaflet before taking the medicine."
+ },
+ {
+  "w": "a dose",
+  "en": "dose",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A dose é de um comprimido a cada oito horas.",
+  "exEn": "The dose is one tablet every eight hours.",
+  "icon": "💊"
+ },
+ {
+  "w": "a pressão",
+  "en": "blood pressure",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In everyday speech 'pressão' alone means blood pressure.",
+  "ex": "A pressão dele está alta.",
+  "exEn": "His blood pressure is high."
+ },
+ {
+  "w": "o inchaço",
+  "en": "swelling",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O inchaço no tornozelo diminuiu.",
+  "exEn": "The swelling in my ankle has gone down."
+ },
+ {
+  "w": "a náusea",
+  "en": "nausea",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tenho náusea desde ontem.",
+  "exEn": "I've had nausea since yesterday."
+ },
+ {
+  "w": "alérgico/a",
+  "en": "allergic",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sou alérgico a amendoim.",
+  "exEn": "I'm allergic to peanuts."
+ },
+ {
+  "w": "rouco/a",
+  "en": "hoarse",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Acordei rouca hoje.",
+  "exEn": "I woke up hoarse today."
+ },
+ {
+  "w": "desmaiar",
+  "en": "to faint",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ela desmaiou por causa do calor.",
+  "exEn": "She fainted because of the heat."
+ },
+ {
+  "w": "sangrar",
+  "en": "to bleed",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "O corte ainda está sangrando.",
+  "exEn": "The cut is still bleeding."
+ },
+ {
+  "w": "machucar-se",
+  "en": "to hurt oneself",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ele se machucou jogando bola.",
+  "exEn": "He hurt himself playing football."
+ },
+ {
+  "w": "o curativo",
+  "en": "dressing, bandage",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Troque o curativo todos os dias.",
+  "exEn": "Change the dressing every day.",
+  "icon": "🩹"
+ },
+ {
+  "w": "a internação",
+  "en": "hospital stay, admission",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A internação durou uma semana.",
+  "exEn": "The hospital stay lasted a week."
+ },
+ {
+  "w": "a pontada",
+  "en": "sharp pain, twinge",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Senti uma pontada no peito.",
+  "exEn": "I felt a sharp pain in my chest."
+ },
+ {
+  "w": "o reforço",
+  "en": "booster shot",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Tomei o reforço da vacina.",
+  "exEn": "I got the booster shot."
+ },
+ {
+  "w": "a fratura",
+  "en": "fracture",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A radiografia mostrou uma fratura.",
+  "exEn": "The X-ray showed a fracture.",
+  "icon": "🦴"
+ },
+ {
+  "w": "o gesso",
+  "en": "plaster cast",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ele quebrou o braço e ficou de gesso.",
+  "exEn": "He broke his arm and is in a cast."
+ },
+ {
+  "w": "o pós-operatório",
+  "en": "recovery after surgery",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O pós-operatório foi tranquilo.",
+  "exEn": "The recovery after surgery went smoothly."
+ },
+ {
+  "w": "a ressonância",
+  "en": "MRI scan",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In Brazil 'ressonância' is the common word for an MRI.",
+  "ex": "Fiz uma ressonância do joelho.",
+  "exEn": "I had an MRI of my knee."
+ },
+ {
+  "w": "o raio-X",
+  "en": "X-ray",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O raio-X não mostrou nada grave.",
+  "exEn": "The X-ray didn't show anything serious."
+ },
+ {
+  "w": "recuperar-se",
+  "en": "to recover",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ela está se recuperando bem.",
+  "exEn": "She is recovering well."
+ },
+ {
+  "w": "a coceira",
+  "en": "itch",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A coceira não para de jeito nenhum.",
+  "exEn": "The itching won't stop at all."
+ },
+ {
+  "w": "o mal-estar",
+  "en": "feeling unwell",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Senti um mal-estar depois do almoço.",
+  "exEn": "I felt unwell after lunch."
+ },
+ {
+  "w": "a indigestão",
+  "en": "indigestion",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Comi demais e tive indigestão.",
+  "exEn": "I ate too much and got indigestion."
+ },
+ {
+  "w": "o hematoma",
+  "en": "bruise",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Fiquei com um hematoma na perna.",
+  "exEn": "I got a bruise on my leg.",
+  "icon": "🩹"
+ },
+ {
+  "w": "o antibiótico",
+  "en": "antibiotic",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Tomo antibiótico há três dias.",
+  "exEn": "I've been taking antibiotics for three days."
+ },
+ {
+  "w": "o soro",
+  "en": "IV drip",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Also means a rehydration solution in Brazil.",
+  "ex": "Ela tomou soro na veia no hospital.",
+  "exEn": "She got an IV drip at the hospital."
+ },
+ {
+  "w": "o convênio",
+  "en": "health plan (Brazil)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian everyday term for a private health plan.",
+  "ex": "Tenho convênio médico.",
+  "exEn": "I have private health insurance."
+ },
+ {
+  "w": "o especialista",
+  "en": "specialist",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Vou ao especialista em coluna.",
+  "exEn": "I'm going to the spine specialist."
+ },
+ {
+  "w": "a maca",
+  "en": "stretcher",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Levaram-no numa maca.",
+  "exEn": "They took him away on a stretcher."
+ },
+ {
+  "w": "queimar-se",
+  "en": "to burn oneself",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ele se queimou com a água quente.",
+  "exEn": "He burned himself with the hot water."
+ },
+ {
+  "w": "a cicatriz",
+  "en": "scar",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A cicatriz da cirurgia está sumindo.",
+  "exEn": "The surgery scar is fading."
+ },
+ {
+  "w": "o calafrio",
+  "en": "chill, shiver",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Senti calafrio e febre à noite.",
+  "exEn": "I had chills and a fever at night."
+ },
+ {
+  "w": "a vacinação",
+  "en": "vaccination",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A vacinação começa na segunda-feira.",
+  "exEn": "Vaccination starts on Monday."
+ },
+ {
+  "w": "o desmaio",
+  "en": "fainting spell",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ele teve um desmaio no ônibus.",
+  "exEn": "He fainted on the bus."
+ },
+ {
+  "w": "a gastrite",
+  "en": "gastritis",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Ele tem gastrite e não pode comer apimentado.",
+  "exEn": "He has gastritis and can't eat spicy food."
+ },
+ {
+  "w": "a enxaqueca",
+  "en": "migraine",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tive uma enxaqueca forte ontem.",
+  "exEn": "I had a bad migraine yesterday.",
+  "icon": "🤕"
+ },
+ {
+  "w": "a cólica",
+  "en": "cramp, colic",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tenho cólica menstrual forte todo mês.",
+  "exEn": "I get strong menstrual cramps every month."
+ }
+]

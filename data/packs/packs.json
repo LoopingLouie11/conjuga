@@ -1,0 +1,12 @@
+{
+ "packs": [
+  { "id": "travel",   "icon": "✈️", "en": "Travel & airport",        "de": "Reisen & Flughafen" },
+  { "id": "work",     "icon": "💼", "en": "Work & office",           "de": "Arbeit & Büro" },
+  { "id": "kitchen",  "icon": "🍳", "en": "Cooking & kitchen",       "de": "Kochen & Küche" },
+  { "id": "health",   "icon": "🩺", "en": "Health & doctor",         "de": "Gesundheit & Arzt" },
+  { "id": "tech",     "icon": "💻", "en": "Technology & internet",   "de": "Technik & Internet" },
+  { "id": "feelings", "icon": "❤️", "en": "Feelings & relationships", "de": "Gefühle & Beziehungen" },
+  { "id": "nature",   "icon": "🌿", "en": "Nature & environment",    "de": "Natur & Umwelt" },
+  { "id": "sport",    "icon": "🏋️", "en": "Sports & fitness",        "de": "Sport & Fitness" }
+ ]
+}

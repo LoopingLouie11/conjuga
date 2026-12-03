@@ -1,0 +1,347 @@
+[
+ {
+  "w": "il mestolo",
+  "en": "ladle",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Mescola il sugo con un mestolo di legno.",
+  "exEn": "Stir the sauce with a wooden spoon.",
+  "icon": "🥄"
+ },
+ {
+  "w": "il tagliere",
+  "en": "cutting board",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Taglia le cipolle sul tagliere.",
+  "exEn": "Chop the onions on the cutting board."
+ },
+ {
+  "w": "la teglia",
+  "en": "baking dish, baking tray",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Metti le patate nella teglia.",
+  "exEn": "Put the potatoes in the baking dish."
+ },
+ {
+  "w": "lo scolapasta",
+  "en": "colander",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Scola la pasta con lo scolapasta.",
+  "exEn": "Drain the pasta with the colander."
+ },
+ {
+  "w": "la frusta",
+  "en": "whisk",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Monta le uova con la frusta.",
+  "exEn": "Beat the eggs with a whisk."
+ },
+ {
+  "w": "la casseruola",
+  "en": "saucepan",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Cuoci il sugo in una casseruola.",
+  "exEn": "Cook the sauce in a saucepan."
+ },
+ {
+  "w": "il mattarello",
+  "en": "rolling pin",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Stendi la pasta con il mattarello.",
+  "exEn": "Roll out the dough with the rolling pin."
+ },
+ {
+  "w": "il lievito",
+  "en": "yeast",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Aggiungi il lievito all'impasto.",
+  "exEn": "Add the yeast to the dough."
+ },
+ {
+  "w": "l'impasto",
+  "en": "dough",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "L'impasto deve riposare per un'ora.",
+  "exEn": "The dough must rest for an hour."
+ },
+ {
+  "w": "il condimento",
+  "en": "dressing, seasoning",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il condimento è olio, sale e limone.",
+  "exEn": "The dressing is oil, salt and lemon."
+ },
+ {
+  "w": "la marinata",
+  "en": "marinade",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Lascia la carne nella marinata per una notte.",
+  "exEn": "Leave the meat in the marinade overnight."
+ },
+ {
+  "w": "il soffritto",
+  "en": "sautéed base of onion, carrot and celery",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Inizia con un soffritto di cipolla e carota.",
+  "exEn": "Start with a base of onion and carrot."
+ },
+ {
+  "w": "la scorza",
+  "en": "zest, peel",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Grattugia la scorza di un limone.",
+  "exEn": "Grate the zest of one lemon."
+ },
+ {
+  "w": "il brodo",
+  "en": "broth, stock",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il risotto si cucina con il brodo caldo.",
+  "exEn": "Risotto is cooked with hot stock."
+ },
+ {
+  "w": "lo zucchero di canna",
+  "en": "brown sugar",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Dolcifica il caffè con lo zucchero di canna.",
+  "exEn": "Sweeten the coffee with brown sugar."
+ },
+ {
+  "w": "il congelatore",
+  "en": "freezer",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Conserva la carne nel congelatore.",
+  "exEn": "Store the meat in the freezer."
+ },
+ {
+  "w": "la dispensa",
+  "en": "pantry",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Abbiamo sempre della pasta in dispensa.",
+  "exEn": "We always have pasta in the pantry."
+ },
+ {
+  "w": "l'avanzo",
+  "en": "leftover",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Domani mangio gli avanzi di ieri.",
+  "exEn": "Tomorrow I'll eat yesterday's leftovers."
+ },
+ {
+  "w": "il pizzico",
+  "en": "pinch",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Aggiungi un pizzico di sale.",
+  "exEn": "Add a pinch of salt."
+ },
+ {
+  "w": "la grattugia",
+  "en": "grater",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Grattugia il formaggio con la grattugia fine.",
+  "exEn": "Grate the cheese on the fine grater."
+ },
+ {
+  "w": "il forno a microonde",
+  "en": "microwave oven",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Scalda il latte nel forno a microonde.",
+  "exEn": "Heat the milk in the microwave."
+ },
+ {
+  "w": "la farina integrale",
+  "en": "wholemeal flour",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Questo pane è fatto con farina integrale.",
+  "exEn": "This bread is made with wholemeal flour."
+ },
+ {
+  "w": "sbucciare",
+  "en": "to peel",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Sbuccia le patate prima di cuocerle.",
+  "exEn": "Peel the potatoes before cooking them."
+ },
+ {
+  "w": "affettare",
+  "en": "to slice",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Affetta il pane molto sottile.",
+  "exEn": "Slice the bread very thinly."
+ },
+ {
+  "w": "rosolare",
+  "en": "to brown",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Rosola la carne in padella.",
+  "exEn": "Brown the meat in the pan."
+ },
+ {
+  "w": "impastare",
+  "en": "to knead",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Impasta la farina con l'acqua.",
+  "exEn": "Knead the flour with the water."
+ },
+ {
+  "w": "scolare",
+  "en": "to drain",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Scola la pasta quando è al dente.",
+  "exEn": "Drain the pasta when it's al dente."
+ },
+ {
+  "w": "mantecare",
+  "en": "to mix risotto with butter and cheese until creamy",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Manteca il risotto con burro e parmigiano.",
+  "exEn": "Stir the risotto with butter and parmesan until creamy."
+ },
+ {
+  "w": "condire",
+  "en": "to dress, season",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Condisci l'insalata con olio e aceto.",
+  "exEn": "Dress the salad with oil and vinegar."
+ },
+ {
+  "w": "infornare",
+  "en": "to put in the oven",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Inforna la torta per quaranta minuti.",
+  "exEn": "Put the cake in the oven for forty minutes."
+ },
+ {
+  "w": "sfornare",
+  "en": "to take out of the oven",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Sforna i biscotti dopo dieci minuti.",
+  "exEn": "Take the cookies out of the oven after ten minutes."
+ },
+ {
+  "w": "marinare",
+  "en": "to marinate",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Marina il pesce con limone ed erbe.",
+  "exEn": "Marinate the fish with lemon and herbs."
+ },
+ {
+  "w": "tritare",
+  "en": "to chop finely",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Trita il prezzemolo molto finemente.",
+  "exEn": "Chop the parsley very finely."
+ },
+ {
+  "w": "croccante",
+  "en": "crispy",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "La pizza è croccante e saporita.",
+  "exEn": "The pizza is crispy and tasty."
+ },
+ {
+  "w": "morbido",
+  "en": "soft",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il pane è morbido e profumato.",
+  "exEn": "The bread is soft and fragrant."
+ },
+ {
+  "w": "al dente",
+  "en": "al dente",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "La pasta è cotta al dente.",
+  "exEn": "The pasta is cooked al dente."
+ },
+ {
+  "w": "a fuoco lento",
+  "en": "on low heat",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Cuoci il sugo a fuoco lento.",
+  "exEn": "Simmer the sauce on low heat."
+ },
+ {
+  "w": "fatto in casa",
+  "en": "homemade",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Questa pasta è fatta in casa.",
+  "exEn": "This pasta is homemade."
+ },
+ {
+  "w": "la ciotola",
+  "en": "bowl",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Mescola tutto in una ciotola grande.",
+  "exEn": "Mix everything in a large bowl."
+ },
+ {
+  "w": "il setaccio",
+  "en": "sieve",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Filtra il brodo con un setaccio.",
+  "exEn": "Strain the stock through a sieve."
+ }
+]

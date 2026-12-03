@@ -1,0 +1,378 @@
+[
+ {
+  "w": "o embarque",
+  "en": "boarding",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O embarque começa às dez.",
+  "exEn": "Boarding starts at ten.",
+  "icon": "🛫"
+ },
+ {
+  "w": "a escala",
+  "en": "stopover",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "False friend: 'escala' means a stopover, not a scale.",
+  "ex": "O voo faz escala em Lisboa.",
+  "exEn": "The flight makes a stopover in Lisbon.",
+  "icon": "✈️"
+ },
+ {
+  "w": "a conexão",
+  "en": "connecting flight",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tenho uma conexão em São Paulo.",
+  "exEn": "I have a connecting flight in São Paulo."
+ },
+ {
+  "w": "a passagem",
+  "en": "plane ticket",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In Brazil 'passagem' is a travel ticket; Portugal says 'bilhete'.",
+  "ex": "Comprei a passagem para Recife.",
+  "exEn": "I bought the plane ticket to Recife.",
+  "icon": "🎟️"
+ },
+ {
+  "w": "a esteira de bagagem",
+  "en": "baggage carousel",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Minha mala ainda não apareceu na esteira.",
+  "exEn": "My suitcase hasn't shown up on the carousel yet.",
+  "icon": "🧳"
+ },
+ {
+  "w": "o colete salva-vidas",
+  "en": "life jacket",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O colete salva-vidas fica embaixo do assento.",
+  "exEn": "The life jacket is under the seat.",
+  "icon": "🦺"
+ },
+ {
+  "w": "a turbulência",
+  "en": "turbulence",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Houve muita turbulência durante o voo.",
+  "exEn": "There was a lot of turbulence during the flight."
+ },
+ {
+  "w": "o roteiro",
+  "en": "itinerary",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Montei um roteiro de cinco dias.",
+  "exEn": "I planned a five-day itinerary.",
+  "icon": "🗺️"
+ },
+ {
+  "w": "a diária",
+  "en": "nightly rate",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A diária do hotel custa cem reais.",
+  "exEn": "The hotel costs one hundred reais a night.",
+  "icon": "🏨"
+ },
+ {
+  "w": "o pedágio",
+  "en": "toll",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Pagamos dois pedágios na estrada.",
+  "exEn": "We paid two tolls on the highway.",
+  "icon": "🛣️"
+ },
+ {
+  "w": "a rodoviária",
+  "en": "bus station",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "O ônibus sai da rodoviária às oito.",
+  "exEn": "The bus leaves from the bus station at eight.",
+  "icon": "🚌"
+ },
+ {
+  "w": "o fuso horário",
+  "en": "time zone",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Há três horas de diferença de fuso horário.",
+  "exEn": "There is a three-hour time difference.",
+  "icon": "🕒"
+ },
+ {
+  "w": "o aluguel de carro",
+  "en": "car rental",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian spelling 'aluguel'; Portugal says 'aluguer'.",
+  "ex": "Fiz o aluguel de um carro para a viagem.",
+  "exEn": "I rented a car for the trip.",
+  "icon": "🚗"
+ },
+ {
+  "w": "o desembarque",
+  "en": "arrival (getting off a plane)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O desembarque é pela porta três.",
+  "exEn": "Arrivals are through door three."
+ },
+ {
+  "w": "despachar",
+  "en": "to check in (luggage)",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Quero despachar duas malas.",
+  "exEn": "I want to check two bags."
+ },
+ {
+  "w": "atrasado/a",
+  "en": "delayed, late",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O voo está atrasado meia hora.",
+  "exEn": "The flight is half an hour late."
+ },
+ {
+  "w": "lotado/a",
+  "en": "packed, full",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O ônibus estava lotado.",
+  "exEn": "The bus was packed."
+ },
+ {
+  "w": "desviar",
+  "en": "to divert",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "O avião foi desviado para Curitiba.",
+  "exEn": "The plane was diverted to Curitiba."
+ },
+ {
+  "w": "perder o voo",
+  "en": "to miss the flight",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Perdi o voo por cinco minutos.",
+  "exEn": "I missed the flight by five minutes."
+ },
+ {
+  "w": "vencido/a",
+  "en": "expired",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Meu passaporte está vencido.",
+  "exEn": "My passport has expired."
+ },
+ {
+  "w": "a viagem de negócios",
+  "en": "business trip",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Vou fazer uma viagem de negócios em março.",
+  "exEn": "I'm going on a business trip in March.",
+  "icon": "💼"
+ },
+ {
+  "w": "o guichê",
+  "en": "ticket counter",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Vá ao guichê da companhia aérea.",
+  "exEn": "Go to the airline's counter."
+ },
+ {
+  "w": "o trajeto",
+  "en": "route, journey",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O trajeto até o centro leva quarenta minutos.",
+  "exEn": "The journey to the centre takes forty minutes."
+ },
+ {
+  "w": "o seguro viagem",
+  "en": "travel insurance",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Não esqueça de fazer o seguro viagem.",
+  "exEn": "Don't forget to get travel insurance."
+ },
+ {
+  "w": "perdido/a",
+  "en": "lost",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Acho que estou perdido, onde fica a saída?",
+  "exEn": "I think I'm lost, where is the exit?"
+ },
+ {
+  "w": "remarcar",
+  "en": "to reschedule",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Tive que remarcar o voo para amanhã.",
+  "exEn": "I had to reschedule the flight to tomorrow."
+ },
+ {
+  "w": "a mala de rodinhas",
+  "en": "rolling suitcase",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Levo uma mala de rodinhas.",
+  "exEn": "I'm taking a rolling suitcase.",
+  "icon": "🧳"
+ },
+ {
+  "w": "o traslado",
+  "en": "airport transfer",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O traslado do aeroporto ao hotel é gratuito.",
+  "exEn": "The transfer from the airport to the hotel is free.",
+  "icon": "🚐"
+ },
+ {
+  "w": "o saguão",
+  "en": "airport lobby, hall",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Nos encontramos no saguão do aeroporto.",
+  "exEn": "Let's meet in the airport lobby.",
+  "icon": "🛬"
+ },
+ {
+  "w": "a companhia aérea",
+  "en": "airline",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Qual companhia aérea você escolheu?",
+  "exEn": "Which airline did you choose?",
+  "icon": "✈️"
+ },
+ {
+  "w": "o desvio",
+  "en": "detour",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O desvio atrasou a viagem em uma hora.",
+  "exEn": "The detour delayed the trip by an hour."
+ },
+ {
+  "w": "a passagem de ida",
+  "en": "one-way ticket",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Comprei só a passagem de ida.",
+  "exEn": "I only bought the one-way ticket."
+ },
+ {
+  "w": "o reembolso",
+  "en": "refund",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Pedi o reembolso da passagem.",
+  "exEn": "I asked for a refund on the ticket.",
+  "icon": "💸"
+ },
+ {
+  "w": "a balsa",
+  "en": "ferry",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Atravessamos o rio de balsa.",
+  "exEn": "We crossed the river by ferry.",
+  "icon": "⛴️"
+ },
+ {
+  "w": "o cais",
+  "en": "pier, wharf",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O barco parte do cais às nove.",
+  "exEn": "The boat leaves from the pier at nine."
+ },
+ {
+  "w": "a corrida",
+  "en": "taxi or app ride",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Brazil: a ride in a taxi or ride-hailing car.",
+  "ex": "A corrida até o aeroporto custou caro.",
+  "exEn": "The ride to the airport was expensive."
+ },
+ {
+  "w": "o mirante",
+  "en": "viewpoint, lookout",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Subimos ao mirante para ver a cidade.",
+  "exEn": "We went up to the viewpoint to see the city.",
+  "icon": "🌄"
+ },
+ {
+  "w": "a pousada",
+  "en": "small inn, guesthouse",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ficamos numa pousada perto da praia.",
+  "exEn": "We stayed at a small inn near the beach.",
+  "icon": "🏡"
+ },
+ {
+  "w": "a bagagem extra",
+  "en": "excess baggage",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A bagagem extra custou cinquenta reais.",
+  "exEn": "The excess baggage cost fifty reais."
+ },
+ {
+  "w": "o cancelamento",
+  "en": "cancellation",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O cancelamento do voo foi avisado cedo.",
+  "exEn": "The flight cancellation was announced early."
+ }
+]

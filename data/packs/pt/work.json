@@ -1,0 +1,376 @@
+[
+ {
+  "w": "o prazo",
+  "en": "deadline",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O prazo para o relatório é sexta-feira.",
+  "exEn": "The deadline for the report is Friday.",
+  "icon": "⏳"
+ },
+ {
+  "w": "o relatório",
+  "en": "report",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Preciso terminar o relatório hoje.",
+  "exEn": "I need to finish the report today.",
+  "icon": "📊"
+ },
+ {
+  "w": "a pauta",
+  "en": "agenda (of a meeting)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A pauta da reunião foi enviada por e-mail.",
+  "exEn": "The meeting agenda was sent by email.",
+  "icon": "📋"
+ },
+ {
+  "w": "o holerite",
+  "en": "payslip",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian term; also called 'contracheque'.",
+  "ex": "Confira o holerite antes de assinar.",
+  "exEn": "Check your payslip before signing.",
+  "icon": "💰"
+ },
+ {
+  "w": "o estágio",
+  "en": "internship",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faço um estágio numa agência de publicidade.",
+  "exEn": "I'm doing an internship at an advertising agency."
+ },
+ {
+  "w": "a demissão",
+  "en": "dismissal, firing",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A demissão foi uma surpresa para todos.",
+  "exEn": "The dismissal was a surprise for everyone."
+ },
+ {
+  "w": "o cargo",
+  "en": "job title, position",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Qual é o seu cargo atual?",
+  "exEn": "What is your current position?"
+ },
+ {
+  "w": "o expediente",
+  "en": "working hours",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Also means a working day or office hours in Brazil.",
+  "ex": "O expediente começa às oito.",
+  "exEn": "Office hours start at eight.",
+  "icon": "🕗"
+ },
+ {
+  "w": "o crachá",
+  "en": "ID badge",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Esqueci o crachá na mesa.",
+  "exEn": "I left my ID badge on my desk.",
+  "icon": "🪪"
+ },
+ {
+  "w": "a planilha",
+  "en": "spreadsheet",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Atualize a planilha de vendas até amanhã.",
+  "exEn": "Update the sales spreadsheet by tomorrow.",
+  "icon": "📈"
+ },
+ {
+  "w": "o cronograma",
+  "en": "schedule, timeline",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O cronograma do projeto mudou.",
+  "exEn": "The project schedule has changed.",
+  "icon": "🗓️"
+ },
+ {
+  "w": "a folga",
+  "en": "day off",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In Brazil 'folga' is a single day off, not a holiday.",
+  "ex": "Amanhã é minha folga.",
+  "exEn": "Tomorrow is my day off."
+ },
+ {
+  "w": "terceirizar",
+  "en": "to outsource",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "A empresa vai terceirizar a limpeza.",
+  "exEn": "The company will outsource the cleaning."
+ },
+ {
+  "w": "cumprir o prazo",
+  "en": "to meet the deadline",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Precisamos cumprir o prazo.",
+  "exEn": "We need to meet the deadline."
+ },
+ {
+  "w": "negociar",
+  "en": "to negotiate",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Vamos negociar o aumento.",
+  "exEn": "Let's negotiate the raise."
+ },
+ {
+  "w": "delegar",
+  "en": "to delegate",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Aprenda a delegar tarefas.",
+  "exEn": "Learn to delegate tasks."
+ },
+ {
+  "w": "sobrecarregado/a",
+  "en": "overloaded",
+  "pos": "adj",
+  "lvl": "B2",
+  "ex": "Estou sobrecarregada com tantos e-mails.",
+  "exEn": "I'm overloaded with so many emails."
+ },
+ {
+  "w": "produtivo/a",
+  "en": "productive",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Foi um dia muito produtivo.",
+  "exEn": "It was a very productive day."
+ },
+ {
+  "w": "o orçamento",
+  "en": "budget",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "In everyday Brazilian speech it also means a price quote.",
+  "ex": "O orçamento do departamento foi cortado.",
+  "exEn": "The department's budget was cut.",
+  "icon": "💵"
+ },
+ {
+  "w": "a diretoria",
+  "en": "management, board of directors",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A diretoria aprovou o projeto.",
+  "exEn": "Management approved the project."
+ },
+ {
+  "w": "o home office",
+  "en": "working from home",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Trabalho em home office duas vezes por semana.",
+  "exEn": "I work from home twice a week.",
+  "icon": "🏠"
+ },
+ {
+  "w": "a videochamada",
+  "en": "video call",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Temos uma videochamada às três.",
+  "exEn": "We have a video call at three.",
+  "icon": "📹"
+ },
+ {
+  "w": "o retorno",
+  "en": "feedback, reply",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Everyday Brazilian word for feedback or getting back to someone.",
+  "ex": "Ainda não recebi retorno do cliente.",
+  "exEn": "I haven't heard back from the client yet."
+ },
+ {
+  "w": "agendar",
+  "en": "to schedule",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Vou agendar uma reunião com o gerente.",
+  "exEn": "I'll schedule a meeting with the manager.",
+  "icon": "📅"
+ },
+ {
+  "w": "a multinacional",
+  "en": "multinational company",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Trabalho numa multinacional.",
+  "exEn": "I work for a multinational company.",
+  "icon": "🏢"
+ },
+ {
+  "w": "o treinamento",
+  "en": "training course",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Fiz um treinamento sobre segurança.",
+  "exEn": "I did a training course on safety."
+ },
+ {
+  "w": "pedir demissão",
+  "en": "to resign",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ele pediu demissão semana passada.",
+  "exEn": "He resigned last week."
+ },
+ {
+  "w": "o aumento",
+  "en": "raise",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Recebi um aumento de salário.",
+  "exEn": "I got a raise.",
+  "icon": "📈"
+ },
+ {
+  "w": "a hora extra",
+  "en": "overtime",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Fiz duas horas extras ontem.",
+  "exEn": "I worked two hours of overtime yesterday."
+ },
+ {
+  "w": "a rescisão",
+  "en": "termination of employment",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "note": "Brazil: the formal end of a job, including final payments.",
+  "ex": "A rescisão será paga na próxima semana.",
+  "exEn": "The final payment will be made next week."
+ },
+ {
+  "w": "a entrevista de emprego",
+  "en": "job interview",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tenho uma entrevista de emprego amanhã.",
+  "exEn": "I have a job interview tomorrow.",
+  "icon": "🤝"
+ },
+ {
+  "w": "o plantão",
+  "en": "on-call shift",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Fico de plantão até meia-noite.",
+  "exEn": "I'm on call until midnight."
+ },
+ {
+  "w": "a meta",
+  "en": "goal, target",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A meta do mês é vender cem produtos.",
+  "exEn": "The goal for the month is to sell a hundred products.",
+  "icon": "🎯"
+ },
+ {
+  "w": "o networking",
+  "en": "networking",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faço networking em eventos da área.",
+  "exEn": "I network at industry events."
+ },
+ {
+  "w": "o/a freelancer",
+  "en": "freelancer",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "Ela trabalha como freelancer.",
+  "exEn": "She works as a freelancer."
+ },
+ {
+  "w": "remunerado/a",
+  "en": "paid (job)",
+  "pos": "adj",
+  "lvl": "B2",
+  "ex": "É um estágio remunerado.",
+  "exEn": "It's a paid internship."
+ },
+ {
+  "w": "exigente",
+  "en": "demanding",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Meu chefe é muito exigente.",
+  "exEn": "My boss is very demanding."
+ },
+ {
+  "w": "o rascunho",
+  "en": "draft",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Mande o rascunho para revisão.",
+  "exEn": "Send the draft for review.",
+  "icon": "📝"
+ },
+ {
+  "w": "a bonificação",
+  "en": "bonus",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Recebemos uma bonificação no fim do ano.",
+  "exEn": "We get a bonus at the end of the year.",
+  "icon": "💵"
+ },
+ {
+  "w": "o contrato temporário",
+  "en": "temporary contract",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ela foi contratada com um contrato temporário.",
+  "exEn": "She was hired on a temporary contract."
+ }
+]

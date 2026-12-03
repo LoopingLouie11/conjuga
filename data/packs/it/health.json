@@ -1,0 +1,350 @@
+[
+ {
+  "w": "il medico di famiglia",
+  "en": "family doctor, GP",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il medico di famiglia mi ha visitato.",
+  "exEn": "The family doctor examined me."
+ },
+ {
+  "w": "la visita specialistica",
+  "en": "specialist appointment",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho una visita specialistica giovedì.",
+  "exEn": "I have a specialist appointment on Thursday."
+ },
+ {
+  "w": "la ricetta medica",
+  "en": "prescription",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Mi serve una ricetta medica per questo farmaco.",
+  "exEn": "I need a prescription for this medicine."
+ },
+ {
+  "w": "il mal di schiena",
+  "en": "back pain",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho mal di schiena da una settimana.",
+  "exEn": "I've had back pain for a week."
+ },
+ {
+  "w": "la pressione",
+  "en": "blood pressure",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho la pressione bassa.",
+  "exEn": "My blood pressure is low."
+ },
+ {
+  "w": "l'infiammazione",
+  "en": "inflammation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "C'è un'infiammazione al ginocchio.",
+  "exEn": "There is an inflammation in the knee."
+ },
+ {
+  "w": "il ricovero",
+  "en": "hospital admission, stay",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il ricovero dura tre giorni.",
+  "exEn": "The hospital stay lasts three days."
+ },
+ {
+  "w": "l'intervento",
+  "en": "operation, surgery",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "L'intervento è andato bene.",
+  "exEn": "The operation went well."
+ },
+ {
+  "w": "la diagnosi",
+  "en": "diagnosis",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La diagnosi è chiara.",
+  "exEn": "The diagnosis is clear."
+ },
+ {
+  "w": "la guardia medica",
+  "en": "out-of-hours doctor service",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Di notte c'è la guardia medica.",
+  "exEn": "At night the on-call doctor is available."
+ },
+ {
+  "w": "la vaccinazione",
+  "en": "vaccination",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La vaccinazione è gratuita per tutti.",
+  "exEn": "The vaccination is free for everyone.",
+  "icon": "💉"
+ },
+ {
+  "w": "il prelievo del sangue",
+  "en": "blood test",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il prelievo del sangue si fa al mattino a digiuno.",
+  "exEn": "The blood test is done in the morning on an empty stomach."
+ },
+ {
+  "w": "la radiografia",
+  "en": "X-ray",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho fatto una radiografia del braccio.",
+  "exEn": "I had an X-ray of my arm."
+ },
+ {
+  "w": "il rimedio",
+  "en": "remedy",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Un buon rimedio è il tè con il miele.",
+  "exEn": "Tea with honey is a good remedy."
+ },
+ {
+  "w": "lo sciroppo",
+  "en": "syrup",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Prendo uno sciroppo per la tosse.",
+  "exEn": "I'm taking a cough syrup."
+ },
+ {
+  "w": "curarsi",
+  "en": "to look after oneself, get treatment",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Devi curarti meglio.",
+  "exEn": "You need to look after yourself better."
+ },
+ {
+  "w": "guarire",
+  "en": "to heal",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "La ferita sta guarendo bene.",
+  "exEn": "The wound is healing well."
+ },
+ {
+  "w": "svenire",
+  "en": "to faint",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Sono svenuto in farmacia.",
+  "exEn": "I fainted in the pharmacy."
+ },
+ {
+  "w": "ricoverare",
+  "en": "to admit to hospital",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "L'hanno ricoverato in ospedale.",
+  "exEn": "They admitted him to hospital."
+ },
+ {
+  "w": "operare",
+  "en": "to operate on",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Lo operano domani mattina.",
+  "exEn": "They're operating on him tomorrow morning."
+ },
+ {
+  "w": "prescrivere",
+  "en": "to prescribe",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Il medico ha prescritto un antibiotico.",
+  "exEn": "The doctor prescribed an antibiotic."
+ },
+ {
+  "w": "disinfettare",
+  "en": "to disinfect",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Disinfetta la ferita con l'alcol.",
+  "exEn": "Disinfect the wound with alcohol."
+ },
+ {
+  "w": "riposarsi",
+  "en": "to rest",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Devi riposarti di più.",
+  "exEn": "You need to rest more."
+ },
+ {
+  "w": "starnutire",
+  "en": "to sneeze",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Starnutisco spesso in primavera.",
+  "exEn": "I sneeze a lot in spring."
+ },
+ {
+  "w": "contagioso",
+  "en": "contagious",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È contagioso?",
+  "exEn": "Is it contagious?"
+ },
+ {
+  "w": "stare male",
+  "en": "to feel ill",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Oggi sto male.",
+  "exEn": "I feel ill today."
+ },
+ {
+  "w": "in buona salute",
+  "en": "in good health",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mio nonno è in buona salute.",
+  "exEn": "My grandfather is in good health."
+ },
+ {
+  "w": "prendere la temperatura",
+  "en": "to take someone's temperature",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ti prendo la temperatura.",
+  "exEn": "Let me take your temperature."
+ },
+ {
+  "w": "il colpo di calore",
+  "en": "heatstroke",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Con questo caldo rischi un colpo di calore.",
+  "exEn": "In this heat you risk heatstroke."
+ },
+ {
+  "w": "il batterio",
+  "en": "bacterium",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "L'infezione è causata da un batterio.",
+  "exEn": "The infection is caused by a bacterium."
+ },
+ {
+  "w": "l'infezione",
+  "en": "infection",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho un'infezione all'orecchio.",
+  "exEn": "I have an ear infection."
+ },
+ {
+  "w": "il tampone",
+  "en": "swab",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Mi hanno fatto un tampone.",
+  "exEn": "They took a swab from me."
+ },
+ {
+  "w": "la fisioterapia",
+  "en": "physiotherapy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Faccio fisioterapia due volte a settimana.",
+  "exEn": "I do physiotherapy twice a week."
+ },
+ {
+  "w": "il medicinale",
+  "en": "medicine, drug",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il medicinale va conservato in frigo.",
+  "exEn": "The medicine must be kept in the fridge."
+ },
+ {
+  "w": "il gesso",
+  "en": "plaster cast",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho il gesso al braccio.",
+  "exEn": "I have a cast on my arm."
+ },
+ {
+  "w": "la terapia",
+  "en": "therapy, treatment",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La terapia dura due settimane.",
+  "exEn": "The treatment lasts two weeks."
+ },
+ {
+  "w": "la dose",
+  "en": "dose",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Prendi la dose indicata sulla confezione.",
+  "exEn": "Take the dose stated on the packet."
+ },
+ {
+  "w": "l'emicrania",
+  "en": "migraine",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho un'emicrania forte.",
+  "exEn": "I have a bad migraine."
+ },
+ {
+  "w": "la vertigine",
+  "en": "dizziness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho avuto una vertigine alzandomi.",
+  "exEn": "I felt dizzy when I stood up."
+ },
+ {
+  "w": "l'insonnia",
+  "en": "insomnia",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Soffro di insonnia da mesi.",
+  "exEn": "I've had insomnia for months."
+ }
+]

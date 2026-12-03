@@ -1,0 +1,374 @@
+[
+ {
+  "w": "a notificação",
+  "en": "notification",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Desative as notificações do aplicativo.",
+  "exEn": "Turn off the app notifications.",
+  "icon": "🔔"
+ },
+ {
+  "w": "o cadastro",
+  "en": "sign-up, registration",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faça o cadastro com seu e-mail.",
+  "exEn": "Sign up with your email."
+ },
+ {
+  "w": "a verificação em duas etapas",
+  "en": "two-step verification",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ative a verificação em duas etapas.",
+  "exEn": "Turn on two-step verification.",
+  "icon": "🔐"
+ },
+ {
+  "w": "o vazamento de dados",
+  "en": "data leak",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "Houve um vazamento de dados do banco.",
+  "exEn": "There was a data leak at the bank."
+ },
+ {
+  "w": "o golpe",
+  "en": "scam",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Also means 'coup' in other contexts.",
+  "ex": "Cuidado com o golpe do falso sorteio.",
+  "exEn": "Watch out for the fake giveaway scam.",
+  "icon": "🎣"
+ },
+ {
+  "w": "o boleto",
+  "en": "payment slip",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian bill payment slip, paid at a bank or online.",
+  "ex": "Paguei o boleto pelo aplicativo.",
+  "exEn": "I paid the bill through the app.",
+  "icon": "🧾"
+ },
+ {
+  "w": "o provedor de internet",
+  "en": "internet provider",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Meu provedor de internet caiu hoje.",
+  "exEn": "My internet provider went down today.",
+  "icon": "🌐"
+ },
+ {
+  "w": "o sinal",
+  "en": "signal",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O sinal do wi-fi está fraco aqui.",
+  "exEn": "The wi-fi signal is weak here.",
+  "icon": "📶"
+ },
+ {
+  "w": "reiniciar",
+  "en": "to restart",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Reinicie o celular e tente de novo.",
+  "exEn": "Restart the phone and try again."
+ },
+ {
+  "w": "o armazenamento",
+  "en": "storage space",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O celular está sem armazenamento.",
+  "exEn": "The phone is out of storage space."
+ },
+ {
+  "w": "o backup",
+  "en": "backup",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faça um backup antes de formatar.",
+  "exEn": "Make a backup before reformatting."
+ },
+ {
+  "w": "o rastreamento",
+  "en": "tracking (of a delivery)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Veja o rastreamento do pedido no site.",
+  "exEn": "Check the order tracking on the website.",
+  "icon": "📦"
+ },
+ {
+  "w": "o cupom",
+  "en": "discount code",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazil: an online discount code or coupon.",
+  "ex": "Usei um cupom e paguei menos.",
+  "exEn": "I used a discount code and paid less.",
+  "icon": "🏷️"
+ },
+ {
+  "w": "deletar",
+  "en": "to delete",
+  "pos": "verb",
+  "lvl": "B1",
+  "note": "Brazilian word; Portugal says 'apagar'.",
+  "ex": "Deletei as fotos repetidas.",
+  "exEn": "I deleted the duplicate photos."
+ },
+ {
+  "w": "offline",
+  "en": "offline",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O site está offline desde ontem.",
+  "exEn": "The site has been offline since yesterday."
+ },
+ {
+  "w": "travado/a",
+  "en": "frozen, stuck (device)",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O celular ficou travado de novo.",
+  "exEn": "The phone froze again."
+ },
+ {
+  "w": "a inteligência artificial",
+  "en": "artificial intelligence",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Often shortened to 'IA' in Brazil.",
+  "ex": "A inteligência artificial ajuda a escrever textos.",
+  "exEn": "Artificial intelligence helps write texts.",
+  "icon": "🤖"
+ },
+ {
+  "w": "a assinatura",
+  "en": "subscription",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Cancelei a assinatura do aplicativo.",
+  "exEn": "I cancelled the app subscription."
+ },
+ {
+  "w": "configurar",
+  "en": "to set up, configure",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Configure a conta no novo celular.",
+  "exEn": "Set up the account on the new phone."
+ },
+ {
+  "w": "o servidor",
+  "en": "server",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O servidor ficou fora do ar hoje.",
+  "exEn": "The server was down today."
+ },
+ {
+  "w": "criptografado/a",
+  "en": "encrypted",
+  "pos": "adj",
+  "lvl": "B2",
+  "ex": "A mensagem é criptografada.",
+  "exEn": "The message is encrypted."
+ },
+ {
+  "w": "o streaming",
+  "en": "streaming service",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Cancelei o streaming de música.",
+  "exEn": "I cancelled the music streaming service."
+ },
+ {
+  "w": "a senha provisória",
+  "en": "temporary password",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Recebi uma senha provisória por e-mail.",
+  "exEn": "I got a temporary password by email."
+ },
+ {
+  "w": "o perfil",
+  "en": "profile",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Atualize a foto do seu perfil.",
+  "exEn": "Update your profile photo."
+ },
+ {
+  "w": "a tela de bloqueio",
+  "en": "lock screen",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A tela de bloqueio mostra as notificações.",
+  "exEn": "The lock screen shows the notifications."
+ },
+ {
+  "w": "o aviso",
+  "en": "warning, notice",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Apareceu um aviso de atualização.",
+  "exEn": "An update notice appeared."
+ },
+ {
+  "w": "desinstalar",
+  "en": "to uninstall",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Desinstalei o jogo para liberar espaço.",
+  "exEn": "I uninstalled the game to free up space."
+ },
+ {
+  "w": "o modo avião",
+  "en": "airplane mode",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ative o modo avião por um minuto.",
+  "exEn": "Turn on airplane mode for a minute.",
+  "icon": "✈️"
+ },
+ {
+  "w": "o acesso remoto",
+  "en": "remote access",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "O suporte usou um acesso remoto para resolver o erro.",
+  "exEn": "Support used remote access to fix the error."
+ },
+ {
+  "w": "o suporte técnico",
+  "en": "technical support",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Liguei para o suporte técnico.",
+  "exEn": "I called technical support."
+ },
+ {
+  "w": "o alerta",
+  "en": "alert",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Recebi um alerta de segurança.",
+  "exEn": "I got a security alert.",
+  "icon": "⚠️"
+ },
+ {
+  "w": "a autenticação",
+  "en": "authentication",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "A autenticação falhou duas vezes.",
+  "exEn": "The authentication failed twice."
+ },
+ {
+  "w": "hackear",
+  "en": "to hack",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Hackearam a minha conta de e-mail.",
+  "exEn": "Someone hacked my email account."
+ },
+ {
+  "w": "a caixa de spam",
+  "en": "spam folder",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sua mensagem caiu na caixa de spam.",
+  "exEn": "Your message ended up in the spam folder."
+ },
+ {
+  "w": "a atualização",
+  "en": "update",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A atualização demora uns minutos.",
+  "exEn": "The update takes a few minutes."
+ },
+ {
+  "w": "o código QR",
+  "en": "QR code",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Escaneie o código QR para entrar.",
+  "exEn": "Scan the QR code to sign in.",
+  "icon": "📱"
+ },
+ {
+  "w": "o consumo de bateria",
+  "en": "battery usage",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O consumo de bateria aumentou muito.",
+  "exEn": "Battery usage has gone up a lot."
+ },
+ {
+  "w": "o pendrive",
+  "en": "USB stick",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian word; Portugal says 'pen drive' or 'chave USB'.",
+  "ex": "Copiei o arquivo para o pendrive.",
+  "exEn": "I copied the file to the USB stick.",
+  "icon": "💾"
+ },
+ {
+  "w": "a porta USB",
+  "en": "USB port",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Conecte o cabo na porta USB.",
+  "exEn": "Plug the cable into the USB port."
+ },
+ {
+  "w": "o fone de ouvido",
+  "en": "headphones",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Esqueci o fone de ouvido em casa.",
+  "exEn": "I left my headphones at home.",
+  "icon": "🎧"
+ }
+]

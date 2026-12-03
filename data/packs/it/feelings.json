@@ -1,0 +1,346 @@
+[
+ {
+  "w": "la gelosia",
+  "en": "jealousy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La gelosia rovina le relazioni.",
+  "exEn": "Jealousy ruins relationships."
+ },
+ {
+  "w": "la nostalgia",
+  "en": "nostalgia, homesickness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho nostalgia di casa.",
+  "exEn": "I'm homesick."
+ },
+ {
+  "w": "il rancore",
+  "en": "resentment, grudge",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Non provo rancore verso di lui.",
+  "exEn": "I don't hold a grudge against him."
+ },
+ {
+  "w": "la delusione",
+  "en": "disappointment",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "È stata una grande delusione.",
+  "exEn": "It was a big disappointment."
+ },
+ {
+  "w": "il rimorso",
+  "en": "remorse, regret",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho il rimorso di non averla chiamata.",
+  "exEn": "I regret not having called her."
+ },
+ {
+  "w": "il sollievo",
+  "en": "relief",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Che sollievo!",
+  "exEn": "What a relief!"
+ },
+ {
+  "w": "la compassione",
+  "en": "compassion",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Mostra molta compassione per gli altri.",
+  "exEn": "She shows a lot of compassion for others."
+ },
+ {
+  "w": "il fidanzamento",
+  "en": "engagement",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il fidanzamento è stato annunciato ieri.",
+  "exEn": "The engagement was announced yesterday."
+ },
+ {
+  "w": "la separazione",
+  "en": "separation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La separazione è stata molto difficile.",
+  "exEn": "The separation was very difficult."
+ },
+ {
+  "w": "la convivenza",
+  "en": "living together",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Hanno scelto la convivenza prima del matrimonio.",
+  "exEn": "They chose to live together before marriage."
+ },
+ {
+  "w": "il tradimento",
+  "en": "betrayal, infidelity",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il tradimento l'ha ferita profondamente.",
+  "exEn": "The betrayal hurt her deeply."
+ },
+ {
+  "w": "la solitudine",
+  "en": "loneliness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Vive in una grande solitudine.",
+  "exEn": "She lives in great loneliness."
+ },
+ {
+  "w": "il senso di colpa",
+  "en": "guilt",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho un forte senso di colpa.",
+  "exEn": "I feel very guilty."
+ },
+ {
+  "w": "la malinconia",
+  "en": "melancholy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Oggi ho una leggera malinconia.",
+  "exEn": "Today I feel a little melancholy."
+ },
+ {
+  "w": "l'invidia",
+  "en": "envy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Provo invidia per il suo successo.",
+  "exEn": "I envy his success."
+ },
+ {
+  "w": "la gratitudine",
+  "en": "gratitude",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Esprimo la mia gratitudine.",
+  "exEn": "I express my gratitude."
+ },
+ {
+  "w": "il litigio",
+  "en": "argument, quarrel",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Abbiamo avuto un litigio.",
+  "exEn": "We had an argument."
+ },
+ {
+  "w": "il partner",
+  "en": "partner",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "Il mio partner lavora di notte.",
+  "exEn": "My partner works nights."
+ },
+ {
+  "w": "perdonare",
+  "en": "to forgive",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ti perdono.",
+  "exEn": "I forgive you."
+ },
+ {
+  "w": "fidarsi",
+  "en": "to trust",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi fido di te.",
+  "exEn": "I trust you."
+ },
+ {
+  "w": "lasciarsi",
+  "en": "to break up",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Si sono lasciati l'anno scorso.",
+  "exEn": "They broke up last year."
+ },
+ {
+  "w": "rassicurare",
+  "en": "to reassure",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ti rassicuro: va tutto bene.",
+  "exEn": "I reassure you: everything is fine."
+ },
+ {
+  "w": "confidarsi",
+  "en": "to confide in someone",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi confido sempre con mia sorella.",
+  "exEn": "I always confide in my sister."
+ },
+ {
+  "w": "arrabbiarsi",
+  "en": "to get angry",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Non arrabbiarti, per favore.",
+  "exEn": "Don't get angry, please."
+ },
+ {
+  "w": "vergognarsi",
+  "en": "to be ashamed",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi vergogno un po'.",
+  "exEn": "I'm a bit ashamed."
+ },
+ {
+  "w": "geloso",
+  "en": "jealous",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È molto geloso.",
+  "exEn": "He is very jealous."
+ },
+ {
+  "w": "orgoglioso",
+  "en": "proud",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sono orgoglioso di te.",
+  "exEn": "I'm proud of you."
+ },
+ {
+  "w": "deluso",
+  "en": "disappointed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sono davvero delusa.",
+  "exEn": "I'm really disappointed."
+ },
+ {
+  "w": "commosso",
+  "en": "moved, touched",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sono commosso dal tuo regalo.",
+  "exEn": "I'm moved by your gift."
+ },
+ {
+  "w": "sensibile",
+  "en": "sensitive",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È una persona molto sensibile.",
+  "exEn": "She is a very sensitive person."
+ },
+ {
+  "w": "volersi bene",
+  "en": "to care for each other",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ci vogliamo bene da sempre.",
+  "exEn": "We have always cared for each other."
+ },
+ {
+  "w": "fare pace",
+  "en": "to make up",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Abbiamo fatto pace dopo il litigio.",
+  "exEn": "We made up after the argument."
+ },
+ {
+  "w": "avere un debole per qualcuno",
+  "en": "to have a soft spot for someone",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho un debole per lui.",
+  "exEn": "I have a soft spot for him."
+ },
+ {
+  "w": "sentirsi solo",
+  "en": "to feel lonely",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dopo il trasloco mi sento solo.",
+  "exEn": "After the move I feel lonely."
+ },
+ {
+  "w": "il pentimento",
+  "en": "regret",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Provo un profondo pentimento.",
+  "exEn": "I feel deep regret."
+ },
+ {
+  "w": "l'angoscia",
+  "en": "anguish, distress",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sento un'angoscia che non passa.",
+  "exEn": "I feel an anguish that won't go away."
+ },
+ {
+  "w": "l'umiliazione",
+  "en": "humiliation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "È stata un'umiliazione davanti a tutti.",
+  "exEn": "It was a humiliation in front of everyone."
+ },
+ {
+  "w": "l'entusiasmo",
+  "en": "enthusiasm",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Parla del progetto con grande entusiasmo.",
+  "exEn": "She talks about the project with great enthusiasm."
+ },
+ {
+  "w": "la timidezza",
+  "en": "shyness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La sua timidezza scompare con gli amici.",
+  "exEn": "Her shyness disappears around friends."
+ },
+ {
+  "w": "lo sconforto",
+  "en": "dejection",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Dopo l'esame ho provato sconforto.",
+  "exEn": "After the exam I felt dejected."
+ }
+]

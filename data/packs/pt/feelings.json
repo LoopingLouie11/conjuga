@@ -1,0 +1,351 @@
+[
+ {
+  "w": "a saudade",
+  "en": "longing, missing someone",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Hard to translate: missing someone or something far away.",
+  "ex": "Estou com saudade da família.",
+  "exEn": "I miss my family."
+ },
+ {
+  "w": "o ciúme",
+  "en": "jealousy",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ele tem ciúme do amigo dela.",
+  "exEn": "He's jealous of her friend."
+ },
+ {
+  "w": "o alívio",
+  "en": "relief",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Foi um alívio ouvir isso.",
+  "exEn": "It was a relief to hear that."
+ },
+ {
+  "w": "a inveja",
+  "en": "envy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tenho inveja da sua viagem.",
+  "exEn": "I envy your trip."
+ },
+ {
+  "w": "desconfiar",
+  "en": "to suspect, to distrust",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Desconfio que ele está mentindo.",
+  "exEn": "I suspect he's lying."
+ },
+ {
+  "w": "magoar",
+  "en": "to hurt (feelings)",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Suas palavras me magoaram.",
+  "exEn": "Your words hurt me."
+ },
+ {
+  "w": "o carinho",
+  "en": "affection, tenderness",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ela trata as crianças com muito carinho.",
+  "exEn": "She treats the kids with a lot of affection."
+ },
+ {
+  "w": "o namoro",
+  "en": "relationship, dating",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O namoro deles é recente.",
+  "exEn": "Their relationship is recent."
+ },
+ {
+  "w": "ficar bravo",
+  "en": "to get angry",
+  "pos": "phrase",
+  "lvl": "B1",
+  "note": "In Brazil 'bravo' is the everyday word for angry.",
+  "ex": "Não fique bravo comigo.",
+  "exEn": "Don't be mad at me."
+ },
+ {
+  "w": "ansioso/a",
+  "en": "eager, anxious",
+  "pos": "adj",
+  "lvl": "B1",
+  "note": "Means 'eager' or 'anxious', depending on context.",
+  "ex": "Estou ansiosa para a viagem.",
+  "exEn": "I'm eager for the trip."
+ },
+ {
+  "w": "constrangido/a",
+  "en": "embarrassed",
+  "pos": "adj",
+  "lvl": "B1",
+  "note": "Means 'embarrassed', not 'constrained'.",
+  "ex": "Fiquei constrangido com a pergunta.",
+  "exEn": "I was embarrassed by the question."
+ },
+ {
+  "w": "decepcionado/a",
+  "en": "disappointed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ela ficou decepcionada com o resultado.",
+  "exEn": "She was disappointed with the result."
+ },
+ {
+  "w": "aliviado/a",
+  "en": "relieved",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Fiquei aliviado quando ele chegou.",
+  "exEn": "I was relieved when he arrived."
+ },
+ {
+  "w": "acolher",
+  "en": "to welcome, take in",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Ela acolheu a amiga em casa.",
+  "exEn": "She took her friend in at her home."
+ },
+ {
+  "w": "desabafar",
+  "en": "to vent, open up",
+  "pos": "verb",
+  "lvl": "B1",
+  "note": "Brazil: to get something off your chest by talking about it.",
+  "ex": "Preciso desabafar com alguém.",
+  "exEn": "I need to get this off my chest with someone."
+ },
+ {
+  "w": "o rancor",
+  "en": "resentment, grudge",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B2",
+  "ex": "Guardar rancor faz mal.",
+  "exEn": "Holding a grudge is bad for you."
+ },
+ {
+  "w": "a timidez",
+  "en": "shyness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A timidez dele some quando está com os amigos.",
+  "exEn": "His shyness disappears when he's with friends."
+ },
+ {
+  "w": "a paixão",
+  "en": "passion, crush",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In everyday speech it can also mean a crush.",
+  "ex": "Foi paixão à primeira vista.",
+  "exEn": "It was love at first sight."
+ },
+ {
+  "w": "pedir desculpas",
+  "en": "to apologize",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Peça desculpas a ela.",
+  "exEn": "Apologize to her."
+ },
+ {
+  "w": "a briga",
+  "en": "fight, argument",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Tivemos uma briga feia ontem.",
+  "exEn": "We had a bad fight yesterday."
+ },
+ {
+  "w": "compreensivo/a",
+  "en": "understanding",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Minha chefe é muito compreensiva.",
+  "exEn": "My boss is very understanding."
+ },
+ {
+  "w": "emocionado/a",
+  "en": "moved, emotional",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Fiquei emocionado com o discurso.",
+  "exEn": "I was moved by the speech."
+ },
+ {
+  "w": "o desânimo",
+  "en": "discouragement",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Senti desânimo depois da notícia.",
+  "exEn": "I felt discouraged after the news."
+ },
+ {
+  "w": "chateado/a",
+  "en": "upset, annoyed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ela está chateada comigo.",
+  "exEn": "She's upset with me."
+ },
+ {
+  "w": "magoado/a",
+  "en": "hurt (emotionally)",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ele ficou magoado com o comentário.",
+  "exEn": "He was hurt by the comment."
+ },
+ {
+  "w": "a empatia",
+  "en": "empathy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Falta empatia nessa equipe.",
+  "exEn": "This team lacks empathy."
+ },
+ {
+  "w": "a gratidão",
+  "en": "gratitude",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sinto muita gratidão por vocês.",
+  "exEn": "I feel a lot of gratitude toward you all."
+ },
+ {
+  "w": "a solidão",
+  "en": "loneliness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A solidão pesa muito nessa fase.",
+  "exEn": "Loneliness weighs heavily in this phase."
+ },
+ {
+  "w": "a culpa",
+  "en": "guilt, blame",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sinto culpa por ter esquecido.",
+  "exEn": "I feel guilty for forgetting."
+ },
+ {
+  "w": "envergonhado/a",
+  "en": "embarrassed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ela ficou envergonhada com o erro.",
+  "exEn": "She was embarrassed by the mistake."
+ },
+ {
+  "w": "a ternura",
+  "en": "tenderness",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Havia ternura no olhar dela.",
+  "exEn": "There was tenderness in her gaze."
+ },
+ {
+  "w": "saudoso/a",
+  "en": "longing, nostalgic",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Estou saudosa da infância.",
+  "exEn": "I miss my childhood."
+ },
+ {
+  "w": "a euforia",
+  "en": "euphoria, elation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Vivi um momento de euforia.",
+  "exEn": "I experienced a moment of elation."
+ },
+ {
+  "w": "o perdão",
+  "en": "forgiveness",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ele pediu perdão.",
+  "exEn": "He asked for forgiveness."
+ },
+ {
+  "w": "o nervosismo",
+  "en": "nervousness",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O nervosismo antes da prova era enorme.",
+  "exEn": "The nervousness before the exam was huge."
+ },
+ {
+  "w": "a melancolia",
+  "en": "melancholy",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Uma melancolia tomou conta dele.",
+  "exEn": "A melancholy came over him."
+ },
+ {
+  "w": "a serenidade",
+  "en": "serenity",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B2",
+  "ex": "Ela falou com serenidade.",
+  "exEn": "She spoke with serenity."
+ },
+ {
+  "w": "a nostalgia",
+  "en": "nostalgia",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sinto nostalgia da escola.",
+  "exEn": "I feel nostalgic about school."
+ },
+ {
+  "w": "frustrado/a",
+  "en": "frustrated",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Fiquei frustrado com o resultado.",
+  "exEn": "I was frustrated with the result."
+ },
+ {
+  "w": "a irritação",
+  "en": "irritation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Senti irritação com o barulho.",
+  "exEn": "I felt irritated by the noise."
+ }
+]

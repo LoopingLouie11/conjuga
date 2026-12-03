@@ -1,0 +1,348 @@
+[
+ {
+  "w": "la scadenza",
+  "en": "deadline",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La scadenza del progetto è venerdì.",
+  "exEn": "The project deadline is Friday."
+ },
+ {
+  "w": "la busta paga",
+  "en": "payslip",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La busta paga arriva il primo del mese.",
+  "exEn": "The payslip arrives on the first of the month."
+ },
+ {
+  "w": "il contratto a tempo indeterminato",
+  "en": "permanent contract",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ha firmato un contratto a tempo indeterminato.",
+  "exEn": "She signed a permanent contract."
+ },
+ {
+  "w": "il tirocinio",
+  "en": "internship",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faccio un tirocinio in un'agenzia pubblicitaria.",
+  "exEn": "I'm doing an internship at an advertising agency."
+ },
+ {
+  "w": "il responsabile",
+  "en": "manager, person in charge",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "Il responsabile approva le ferie.",
+  "exEn": "The manager approves vacation days."
+ },
+ {
+  "w": "le ferie",
+  "en": "vacation, holiday leave",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ho chiesto due settimane di ferie.",
+  "exEn": "I asked for two weeks of vacation."
+ },
+ {
+  "w": "il permesso",
+  "en": "time off, leave of absence",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho chiesto un permesso per andare dal medico.",
+  "exEn": "I asked for time off to go to the doctor."
+ },
+ {
+  "w": "la sede",
+  "en": "head office, branch",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La sede centrale è a Milano.",
+  "exEn": "The head office is in Milan."
+ },
+ {
+  "w": "il fatturato",
+  "en": "turnover, revenue",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il fatturato è cresciuto del dieci percento.",
+  "exEn": "Turnover grew by ten percent."
+ },
+ {
+  "w": "la trattativa",
+  "en": "negotiation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Le trattative con il cliente vanno avanti da settimane.",
+  "exEn": "Negotiations with the client have been going on for weeks."
+ },
+ {
+  "w": "il dipendente",
+  "en": "employee",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "Ogni dipendente riceve un badge.",
+  "exEn": "Every employee receives a badge."
+ },
+ {
+  "w": "il datore di lavoro",
+  "en": "employer",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il datore di lavoro paga i contributi.",
+  "exEn": "The employer pays the contributions."
+ },
+ {
+  "w": "la pausa pranzo",
+  "en": "lunch break",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Faccio la pausa pranzo alle una.",
+  "exEn": "I take my lunch break at one."
+ },
+ {
+  "w": "l'assunzione",
+  "en": "hiring",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "L'azienda prevede nuove assunzioni.",
+  "exEn": "The company plans new hires."
+ },
+ {
+  "w": "il licenziamento",
+  "en": "dismissal",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il licenziamento è arrivato all'improvviso.",
+  "exEn": "The dismissal came out of nowhere."
+ },
+ {
+  "w": "le dimissioni",
+  "en": "resignation",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ha presentato le dimissioni ieri.",
+  "exEn": "She handed in her resignation yesterday."
+ },
+ {
+  "w": "lo straordinario",
+  "en": "overtime",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Oggi ho fatto due ore di straordinario.",
+  "exEn": "Today I worked two hours of overtime."
+ },
+ {
+  "w": "il bilancio",
+  "en": "budget",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Dobbiamo rispettare il bilancio.",
+  "exEn": "We have to stay within the budget."
+ },
+ {
+  "w": "la bozza",
+  "en": "draft",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ti mando la bozza entro stasera.",
+  "exEn": "I'll send you the draft by tonight."
+ },
+ {
+  "w": "la formazione",
+  "en": "training",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Il corso di formazione inizia lunedì.",
+  "exEn": "The training course starts on Monday."
+ },
+ {
+  "w": "il telelavoro",
+  "en": "remote work",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faccio telelavoro due giorni a settimana.",
+  "exEn": "I work remotely two days a week."
+ },
+ {
+  "w": "assumere",
+  "en": "to hire",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Hanno assunto tre nuove persone.",
+  "exEn": "They hired three new people."
+ },
+ {
+  "w": "collaborare",
+  "en": "to collaborate, work together",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Collaboro con un team internazionale.",
+  "exEn": "I work together with an international team."
+ },
+ {
+  "w": "delegare",
+  "en": "to delegate",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Devi delegare alcune attività.",
+  "exEn": "You need to delegate some tasks."
+ },
+ {
+  "w": "candidarsi",
+  "en": "to apply for a job",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Vorrei candidarmi per questo posto.",
+  "exEn": "I'd like to apply for this position."
+ },
+ {
+  "w": "rimandare",
+  "en": "to postpone",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Rimandiamo la riunione a domani.",
+  "exEn": "Let's postpone the meeting to tomorrow."
+ },
+ {
+  "w": "firmare",
+  "en": "to sign",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Devi firmare il contratto entro venerdì.",
+  "exEn": "You have to sign the contract by Friday."
+ },
+ {
+  "w": "trasferirsi",
+  "en": "to move (for work)",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Si è trasferito a Torino per lavoro.",
+  "exEn": "He moved to Turin for work."
+ },
+ {
+  "w": "disponibile",
+  "en": "available",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sono disponibile dopo le due.",
+  "exEn": "I'm available after two."
+ },
+ {
+  "w": "puntuale",
+  "en": "punctual",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È sempre puntuale alle riunioni.",
+  "exEn": "She is always punctual for meetings."
+ },
+ {
+  "w": "affidabile",
+  "en": "reliable",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È un collaboratore affidabile.",
+  "exEn": "He is a reliable colleague."
+ },
+ {
+  "w": "stressante",
+  "en": "stressful",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È un lavoro molto stressante.",
+  "exEn": "It's a very stressful job."
+ },
+ {
+  "w": "a tempo pieno",
+  "en": "full-time",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Lavoro a tempo pieno in un ufficio.",
+  "exEn": "I work full-time in an office."
+ },
+ {
+  "w": "fuori sede",
+  "en": "off-site",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Oggi lavoro fuori sede.",
+  "exEn": "Today I'm working off-site."
+ },
+ {
+  "w": "rispettare le scadenze",
+  "en": "to meet deadlines",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dobbiamo rispettare le scadenze.",
+  "exEn": "We have to meet the deadlines."
+ },
+ {
+  "w": "il compenso",
+  "en": "pay, fee",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il compenso è stato aumentato.",
+  "exEn": "The pay has been increased."
+ },
+ {
+  "w": "il bonus",
+  "en": "bonus",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho ricevuto un bonus a Natale.",
+  "exEn": "I received a bonus at Christmas."
+ },
+ {
+  "w": "il direttore",
+  "en": "director, head",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "Il direttore ci aspetta in ufficio.",
+  "exEn": "The director is waiting for us in the office."
+ },
+ {
+  "w": "la promozione",
+  "en": "promotion",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Ha ottenuto una promozione.",
+  "exEn": "She got a promotion."
+ },
+ {
+  "w": "il preventivo",
+  "en": "quote, estimate",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Chiedo un preventivo per il lavoro.",
+  "exEn": "I'm asking for a quote for the job."
+ }
+]

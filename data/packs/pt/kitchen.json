@@ -1,0 +1,369 @@
+[
+ {
+  "w": "o tempero",
+  "en": "seasoning",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Falta um pouco de tempero.",
+  "exEn": "It needs a little more seasoning.",
+  "icon": "🧂"
+ },
+ {
+  "w": "a panela de pressão",
+  "en": "pressure cooker",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "A panela de pressão cozinha o feijão rápido.",
+  "exEn": "The pressure cooker cooks the beans quickly.",
+  "icon": "🍲"
+ },
+ {
+  "w": "o refogado",
+  "en": "sautéed base (onion and garlic)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "The Brazilian cooking base of onion and garlic fried in oil.",
+  "ex": "Comece com um refogado de cebola e alho.",
+  "exEn": "Start with a sauté of onion and garlic."
+ },
+ {
+  "w": "refogar",
+  "en": "to sauté",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Refogue a cebola até ficar macia.",
+  "exEn": "Sauté the onion until it's soft."
+ },
+ {
+  "w": "o liquidificador",
+  "en": "blender",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Bata tudo no liquidificador.",
+  "exEn": "Blend everything in the blender.",
+  "icon": "🥤"
+ },
+ {
+  "w": "a peneira",
+  "en": "sieve",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Passe o molho pela peneira.",
+  "exEn": "Pass the sauce through the sieve."
+ },
+ {
+  "w": "a colher de pau",
+  "en": "wooden spoon",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Mexa com a colher de pau.",
+  "exEn": "Stir with the wooden spoon.",
+  "icon": "🥄"
+ },
+ {
+  "w": "descongelar",
+  "en": "to thaw",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Tire a carne do freezer para descongelar.",
+  "exEn": "Take the meat out of the freezer to thaw."
+ },
+ {
+  "w": "o ponto",
+  "en": "doneness (how cooked)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O bife estava no ponto que eu pedi.",
+  "exEn": "The steak was cooked just the way I ordered."
+ },
+ {
+  "w": "bem passado/a",
+  "en": "well done",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Prefiro o bife bem passado.",
+  "exEn": "I prefer my steak well done."
+ },
+ {
+  "w": "dourar",
+  "en": "to brown",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Deixe dourar dos dois lados.",
+  "exEn": "Let it brown on both sides."
+ },
+ {
+  "w": "a massa de pão",
+  "en": "bread dough",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Deixe a massa de pão descansar por uma hora.",
+  "exEn": "Let the bread dough rest for an hour.",
+  "icon": "🍞"
+ },
+ {
+  "w": "o fermento",
+  "en": "yeast, baking powder",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "'Fermento em pó' is baking powder; plain 'fermento' is yeast.",
+  "ex": "Coloque um fermento em pó na massa.",
+  "exEn": "Add some baking powder to the batter."
+ },
+ {
+  "w": "a pitada",
+  "en": "pinch",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Uma pitada de sal basta.",
+  "exEn": "A pinch of salt is enough."
+ },
+ {
+  "w": "o caldo",
+  "en": "broth, stock",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Faça um caldo de legumes.",
+  "exEn": "Make a vegetable broth.",
+  "icon": "🥣"
+ },
+ {
+  "w": "ralado/a",
+  "en": "grated",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Queijo ralado por cima.",
+  "exEn": "Grated cheese on top."
+ },
+ {
+  "w": "fatiar",
+  "en": "to slice",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Fatie o pão bem fino.",
+  "exEn": "Slice the bread very thin."
+ },
+ {
+  "w": "descascar",
+  "en": "to peel",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Descasque as batatas antes.",
+  "exEn": "Peel the potatoes first."
+ },
+ {
+  "w": "o escorredor",
+  "en": "colander",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Escorra o macarrão no escorredor.",
+  "exEn": "Drain the pasta in the colander."
+ },
+ {
+  "w": "a travessa",
+  "en": "serving platter",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sirva na travessa grande.",
+  "exEn": "Serve it on the big platter."
+ },
+ {
+  "w": "a farofa",
+  "en": "farofa (toasted cassava flour)",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Brazilian side dish of toasted cassava flour.",
+  "ex": "A farofa de manteiga acompanha o feijão.",
+  "exEn": "Butter farofa goes well with the beans."
+ },
+ {
+  "w": "o coentro",
+  "en": "coriander, cilantro",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "In Brazil 'coentro' is the herb Americans call cilantro.",
+  "ex": "Coloque coentro picado por cima.",
+  "exEn": "Add some chopped coriander on top.",
+  "icon": "🌿"
+ },
+ {
+  "w": "o cheiro-verde",
+  "en": "mixed fresh herbs",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian mix of parsley and chives, used as a seasoning.",
+  "ex": "Pique o cheiro-verde para o arroz.",
+  "exEn": "Chop the fresh herbs for the rice."
+ },
+ {
+  "w": "a cumbuca",
+  "en": "small bowl",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Brazilian everyday word for a small bowl.",
+  "ex": "Misture tudo numa cumbuca.",
+  "exEn": "Mix everything in a small bowl."
+ },
+ {
+  "w": "a marmita",
+  "en": "packed lunch container",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "In Brazil, a container of home-cooked food taken to work.",
+  "ex": "Levo marmita para o trabalho.",
+  "exEn": "I take a packed lunch to work.",
+  "icon": "🍱"
+ },
+ {
+  "w": "pré-aquecer",
+  "en": "to preheat",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Pré-aqueça o forno a 180 graus.",
+  "exEn": "Preheat the oven to 180 degrees."
+ },
+ {
+  "w": "rechear",
+  "en": "to stuff, fill",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Recheie o pão com queijo.",
+  "exEn": "Fill the bread with cheese."
+ },
+ {
+  "w": "o recheio",
+  "en": "filling",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O recheio é de frango com requeijão.",
+  "exEn": "The filling is chicken with requeijão, a Brazilian cream cheese."
+ },
+ {
+  "w": "a assadeira",
+  "en": "baking tray",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Unte a assadeira antes de colocar a massa.",
+  "exEn": "Grease the baking tray before adding the dough."
+ },
+ {
+  "w": "a vasilha",
+  "en": "bowl, container",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Guarde as sobras numa vasilha.",
+  "exEn": "Store the leftovers in a container."
+ },
+ {
+  "w": "ovos mexidos",
+  "en": "scrambled eggs",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quero ovos mexidos no café da manhã.",
+  "exEn": "I'd like scrambled eggs for breakfast.",
+  "icon": "🍳"
+ },
+ {
+  "w": "a casca",
+  "en": "peel, zest, skin",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Rale a casca do limão.",
+  "exEn": "Grate the lemon zest."
+ },
+ {
+  "w": "ensopado/a",
+  "en": "stewed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Fiz um frango ensopado com quiabo.",
+  "exEn": "I made a stewed chicken with okra."
+ },
+ {
+  "w": "o quiabo",
+  "en": "okra",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Corte o quiabo em rodelas.",
+  "exEn": "Cut the okra into slices."
+ },
+ {
+  "w": "o cozimento",
+  "en": "cooking (process)",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "O cozimento do arroz leva vinte minutos.",
+  "exEn": "Cooking the rice takes twenty minutes."
+ },
+ {
+  "w": "empanar",
+  "en": "to coat in breadcrumbs",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Empane os filés antes de fritar.",
+  "exEn": "Coat the fillets in breadcrumbs before frying."
+ },
+ {
+  "w": "a batedeira",
+  "en": "stand mixer, hand mixer",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "note": "Brazilian word for a mixer.",
+  "ex": "Bata as claras na batedeira.",
+  "exEn": "Beat the egg whites in the mixer."
+ },
+ {
+  "w": "o pão de queijo",
+  "en": "cheese bread",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "note": "Brazilian chewy cheese bread roll from Minas Gerais.",
+  "ex": "Comprei pão de queijo na padaria.",
+  "exEn": "I bought cheese bread at the bakery.",
+  "icon": "🧀"
+ },
+ {
+  "w": "a tábua de cortar",
+  "en": "cutting board",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Corte a cebola na tábua.",
+  "exEn": "Chop the onion on the cutting board."
+ },
+ {
+  "w": "a escumadeira",
+  "en": "skimmer, slotted spoon",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Retire a espuma com a escumadeira.",
+  "exEn": "Skim off the foam with the slotted spoon."
+ }
+]

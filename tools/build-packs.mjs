@@ -1,0 +1,59 @@
+// Baut die Zusatz-Vokabelpakete: data/packs/<kurs>/<paket>.json → js/packs/<kurs>/<paket>.json + index.json
+// Pakete werden erst geladen, wenn ein Nutzer sie hinzufügt. IDs: pk.<paket>.<slug> (nie ändern – Lernstand hängt daran).
+// Aufruf: node tools/build-packs.mjs
+import fs from 'fs';
+import path from 'path';
+
+const { packs } = JSON.parse(fs.readFileSync('data/packs/packs.json', 'utf8'));
+const POS = ['noun', 'verb', 'adj', 'adv', 'prep', 'conj', 'pron', 'num', 'phrase', 'other'];
+const LVL = ['A1', 'A2', 'B1', 'B2'];
+const slug = (s) => s.toLowerCase().replace(/^(el\/la|los\/las|el|la|los|las|o|a|os|as|le|les|l'|il|lo|i|gli)\s+/, '').replace(/^l'/, '')
+  .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+
+// vorhandener Grundwortschatz je Kurs (Duplikate vermeiden)
+function baseWords(course) {
+  const dir = course === 'es' ? 'data/vocab' : `data/${course}/vocab`;
+  const set = new Set();
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+    for (const w of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) set.add((w.es || w.w).toLowerCase() + '|' + w.pos);
+  }
+  return set;
+}
+
+for (const course of ['es', 'pt', 'fr', 'it']) {
+  const src = `data/packs/${course}`;
+  if (!fs.existsSync(src)) continue;
+  const base = baseWords(course), index = [], problems = [];
+  fs.mkdirSync(`js/packs/${course}`, { recursive: true });
+  for (const p of packs) {
+    const file = path.join(src, p.id + '.json');
+    if (!fs.existsSync(file)) { problems.push(`${p.id}: Datei fehlt`); continue; }
+    let list;
+    try { list = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { problems.push(`${p.id}: ungültiges JSON`); continue; }
+    const out = [], ids = new Set();
+    for (const w of list) {
+      const need = ['w', 'en', 'pos', 'lvl', ...(course === 'es' ? ['de'] : [])];
+      const miss = need.filter((k) => !w[k]);
+      if (miss.length) { problems.push(`${p.id}: ${w.w || '?'} – fehlt ${miss.join(', ')}`); continue; }
+      if (!POS.includes(w.pos) || !LVL.includes(w.lvl)) { problems.push(`${p.id}: ${w.w} – pos/lvl ungültig`); continue; }
+      if (w.pos === 'noun' && !w.g) problems.push(`${p.id}: ${w.w} – Nomen ohne Genus`);
+      if (base.has(w.w.toLowerCase() + '|' + w.pos)) { problems.push(`${p.id}: ${w.w} – schon im Grundwortschatz, übersprungen`); continue; }
+      let id = `pk.${p.id}.${slug(w.w)}`, n = 2;
+      while (ids.has(id)) id = `pk.${p.id}.${slug(w.w)}${n++}`;
+      ids.add(id);
+      const e = { id, es: w.w, en: w.en, pos: w.pos };
+      if (w.g) e.g = w.g;
+      e.lvl = w.lvl;
+      e.topic = 'pack:' + p.id;
+      for (const [k, to] of [['de', 'de'], ['ex', 'ex'], ['exEn', 'exEn'], ['exDe', 'exDe'], ['icon', 'icon']]) if (w[k]) e[to] = w[k];
+      if (w.note) e.noteEn = w.note;
+      if (w.noteDe) e.note = w.noteDe;
+      out.push(e);
+    }
+    fs.writeFileSync(`js/packs/${course}/${p.id}.json`, JSON.stringify(out));
+    index.push({ ...p, count: out.length });
+  }
+  fs.writeFileSync(`js/packs/${course}/index.json`, JSON.stringify({ packs: index }));
+  console.log(`${course}: ${index.map((p) => `${p.id} ${p.count}`).join(' · ')}`);
+  if (problems.length) console.log('  - ' + problems.join('\n  - '));
+}

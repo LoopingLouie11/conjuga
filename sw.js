@@ -1,5 +1,7 @@
 // Offline-Cache. Bei Änderungen an der App VERSION erhöhen.
-const VERSION = 'conjuga-v15';
+// Vorab nur der gemeinsame Kern; das Sprachpaket des genutzten Kurses (und hinzugefügte Vokabelpakete)
+// meldet die App per postMessage → wird dann gecacht. So lädt niemand alle vier Sprachen herunter.
+const VERSION = 'conjuga-v16';
 const ASSETS = [
   './',
   './index.html',
@@ -9,19 +11,12 @@ const ASSETS = [
   './css/social.css',
   './js/course.js',
   './js/i18n.js',
-  './js/verbs.js',
-  './js/conjugate.js',
-  './js/grammar.js',
-  './js/grammar-en.js',
   './js/sync.js',
   './js/app.js',
-  './js/vocab-data.js',
   './js/vocab.js',
   './js/speech.js',
   './js/exercises.js',
   './js/social.js',
-  // Sprachpakete der weiteren Kurse (damit der Kurswechsel auch offline geht)
-  ...['pt', 'fr', 'it'].flatMap((c) => ['verbs', 'conjugate', 'grammar', 'vocab-data'].map((f) => `./js/${c}/${f}.js`)),
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -62,4 +57,15 @@ self.addEventListener('fetch', (e) => {
       return cached || network;
     })
   );
+});
+
+// Von der App gemeldete Dateien (Sprachpaket des aktiven Kurses, Vokabelpakete) für offline vorhalten
+self.addEventListener('message', (e) => {
+  const urls = e.data && e.data.cache;
+  if (!Array.isArray(urls)) return;
+  e.waitUntil(caches.open(VERSION).then(async (cache) => {
+    for (const u of urls) {
+      if (!(await cache.match(u))) await cache.add(new Request(u, { cache: 'reload' })).catch(() => {});
+    }
+  }));
 });

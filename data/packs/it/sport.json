@@ -1,0 +1,346 @@
+[
+ {
+  "w": "la scheda",
+  "en": "workout plan",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Il trainer mi ha dato una nuova scheda.",
+  "exEn": "The trainer gave me a new workout plan."
+ },
+ {
+  "w": "lo stretching",
+  "en": "stretching",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Lo stretching aiuta la schiena.",
+  "exEn": "Stretching helps your back."
+ },
+ {
+  "w": "la resistenza",
+  "en": "endurance",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Devo migliorare la resistenza.",
+  "exEn": "I need to improve my endurance."
+ },
+ {
+  "w": "la flessibilità",
+  "en": "flexibility",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La flessibilità è importante per la corsa.",
+  "exEn": "Flexibility matters for running."
+ },
+ {
+  "w": "il sudore",
+  "en": "sweat",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Sono coperto di sudore.",
+  "exEn": "I'm covered in sweat."
+ },
+ {
+  "w": "il bilanciere",
+  "en": "barbell",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Solleva il bilanciere lentamente.",
+  "exEn": "Lift the barbell slowly."
+ },
+ {
+  "w": "il manubrio",
+  "en": "dumbbell",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Prendi un manubrio da cinque chili.",
+  "exEn": "Pick up a five-kilo dumbbell."
+ },
+ {
+  "w": "il tapis roulant",
+  "en": "treadmill",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Corro sul tapis roulant.",
+  "exEn": "I run on the treadmill."
+ },
+ {
+  "w": "il traguardo",
+  "en": "finish line",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ha tagliato il traguardo per primo.",
+  "exEn": "He crossed the finish line first."
+ },
+ {
+  "w": "l'arbitro",
+  "en": "referee",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "L'arbitro ha fischiato il rigore.",
+  "exEn": "The referee blew the whistle for the penalty."
+ },
+ {
+  "w": "la panchina",
+  "en": "bench, substitutes' bench",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Sono seduto in panchina.",
+  "exEn": "I'm sitting on the bench."
+ },
+ {
+  "w": "il pareggio",
+  "en": "draw",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "La partita è finita in pareggio.",
+  "exEn": "The match ended in a draw."
+ },
+ {
+  "w": "la sconfitta",
+  "en": "defeat",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La sconfitta fa molto male.",
+  "exEn": "Defeat hurts a lot."
+ },
+ {
+  "w": "l'infortunio",
+  "en": "injury",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ha un infortunio al ginocchio.",
+  "exEn": "He has a knee injury."
+ },
+ {
+  "w": "il riposo",
+  "en": "rest",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il riposo è importante dopo la gara.",
+  "exEn": "Rest is important after the race."
+ },
+ {
+  "w": "il doping",
+  "en": "doping",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il doping è vietato nello sport.",
+  "exEn": "Doping is banned in sport."
+ },
+ {
+  "w": "il tifoso",
+  "en": "fan, supporter",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "I tifosi cantano per tutta la partita.",
+  "exEn": "The fans sing for the whole match."
+ },
+ {
+  "w": "l'abbonamento",
+  "en": "membership, subscription",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ho un abbonamento in palestra.",
+  "exEn": "I have a gym membership."
+ },
+ {
+  "w": "il campionato",
+  "en": "championship, league",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Il campionato inizia ad agosto.",
+  "exEn": "The championship starts in August."
+ },
+ {
+  "w": "l'allenatore",
+  "en": "coach",
+  "pos": "noun",
+  "g": "mf",
+  "lvl": "B1",
+  "ex": "L'allenatore è molto esigente.",
+  "exEn": "The coach is very demanding."
+ },
+ {
+  "w": "la preparazione atletica",
+  "en": "fitness training",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "La preparazione atletica è appena cominciata.",
+  "exEn": "Fitness training has just started."
+ },
+ {
+  "w": "la fatica",
+  "en": "effort, exhaustion",
+  "pos": "noun",
+  "g": "f",
+  "lvl": "B1",
+  "ex": "Dopo la corsa sento una grande fatica.",
+  "exEn": "After the run I feel very exhausted."
+ },
+ {
+  "w": "allenarsi",
+  "en": "to train",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi alleno tre volte a settimana.",
+  "exEn": "I train three times a week."
+ },
+ {
+  "w": "sollevare",
+  "en": "to lift",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Solleva i pesi con cautela.",
+  "exEn": "Lift the weights carefully."
+ },
+ {
+  "w": "pareggiare",
+  "en": "to draw (a match)",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Abbiamo pareggiato due a due.",
+  "exEn": "We drew two-all."
+ },
+ {
+  "w": "riscaldarsi",
+  "en": "to warm up",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi riscaldo prima di correre.",
+  "exEn": "I warm up before running."
+ },
+ {
+  "w": "infortunarsi",
+  "en": "to get injured",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Si è infortunato durante l'allenamento.",
+  "exEn": "He got injured during training."
+ },
+ {
+  "w": "stancarsi",
+  "en": "to get tired",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi stanco in fretta.",
+  "exEn": "I get tired quickly."
+ },
+ {
+  "w": "segnare",
+  "en": "to score",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ha segnato due gol.",
+  "exEn": "He scored two goals."
+ },
+ {
+  "w": "dimagrire",
+  "en": "to lose weight",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Voglio dimagrire due chili.",
+  "exEn": "I want to lose two kilos."
+ },
+ {
+  "w": "atletico",
+  "en": "athletic",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È un ragazzo molto atletico.",
+  "exEn": "He's a very athletic boy."
+ },
+ {
+  "w": "allenato",
+  "en": "trained, fit",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sei molto allenato.",
+  "exEn": "You're very fit."
+ },
+ {
+  "w": "flessibile",
+  "en": "flexible",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sono molto flessibile.",
+  "exEn": "I'm very flexible."
+ },
+ {
+  "w": "agile",
+  "en": "agile, nimble",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il portiere è molto agile.",
+  "exEn": "The goalkeeper is very agile."
+ },
+ {
+  "w": "in forma",
+  "en": "in shape, fit",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Sono in forma da mesi.",
+  "exEn": "I've been in shape for months."
+ },
+ {
+  "w": "tenersi in forma",
+  "en": "to keep fit",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi tengo in forma andando in bicicletta.",
+  "exEn": "I keep fit by cycling."
+ },
+ {
+  "w": "fare sport",
+  "en": "to do sport",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Devi fare più sport.",
+  "exEn": "You need to do more sport."
+ },
+ {
+  "w": "perdere peso",
+  "en": "to lose weight",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho perso due chili in un mese.",
+  "exEn": "I lost two kilos in a month."
+ },
+ {
+  "w": "il fallo",
+  "en": "foul",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "L'arbitro ha fischiato un fallo.",
+  "exEn": "The referee called a foul."
+ },
+ {
+  "w": "lo sprint",
+  "en": "sprint",
+  "pos": "noun",
+  "g": "m",
+  "lvl": "B1",
+  "ex": "Ha fatto uno sprint nell'ultimo chilometro.",
+  "exEn": "He sprinted over the final kilometre."
+ }
+]

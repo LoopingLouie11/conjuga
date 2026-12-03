@@ -17,6 +17,9 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 - **Freunde**: Wochen-Rangliste über alle Sprachen, „heute geübt“-Zeile im Tab „Üben“, Profilbild und Anzeigename
   (Tab „Statistik“; Rangliste lässt sich abschalten).
 - **Lückensätze**: Verbform im Beispielsatz ergänzen · **Hören**: Wort oder Satz anhören und aufschreiben.
+- **Fehleranalyse** (Tab „Statistik“): Schwachstellen nach Zeitform, Person, Sonderfall und Verb, mit „Üben ›“.
+- **Zusatzpakete** (Vokabeln → Kategorien): 8 Themenpakete à 40 Wörter (A2–B2) je Sprache, nach Belieben hinzufügbar.
+  Quellen in `data/packs/<kurs>/`, Paketliste `data/packs/packs.json` → `node tools/build-packs.mjs`.
 
 ## Vokabeln
 - ~1.770 Wörter (A1–B1) mit Beispielsätzen, Genus, Niveau, 25 Themen und 107 Kategorien, ~530 mit Emoji-Icon.

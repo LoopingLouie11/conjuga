@@ -14,7 +14,7 @@
   const tr = (w) => I18N.pick(w.de, w.en) || '';
   const exTr = (w) => I18N.pick(w.exDe, w.exEn) || '';
   const noteTr = (w) => I18N.pick(w.note, w.noteEn) || '';
-  const topicName = (tp) => I18N.topic(tp);
+  const topicName = (tp) => (String(tp).startsWith('pack:') ? packTitle(tp.slice(5)) : I18N.topic(tp));
   const POS = Object.fromEntries(['noun', 'verb', 'adj', 'adv', 'prep', 'conj', 'pron', 'num', 'phrase', 'other'].map((k) => [k, t('pos.' + k)]));
   const POS_GROUPS = [
     ['noun', t('posg.noun'), ['noun']],
@@ -25,7 +25,7 @@
     ['small', t('posg.small'), ['prep', 'conj', 'pron', 'num', 'other']],
   ];
   const POS_GROUP = Object.fromEntries(POS_GROUPS.map(([id, , list]) => [id, list]));
-  const LEVELS = ['A1', 'A2', 'B1'];
+  const LEVELS = ['A1', 'A2', 'B1', 'B2'];
   const CUSTOM_TOPIC = 'Eigene Wörter';
   const STATUS = Object.fromEntries(['new', 'learning', 'known', 'mastered', 'deleted'].map((k) => [k, t('status.' + k)]));
 
@@ -74,12 +74,50 @@
     return (mergedCustom = m);
   }
 
+  // ——— Zusatzpakete (js/packs/<kurs>/…): werden erst geladen, wenn hinzugefügt ———
+  // Auswahl liegt im eigenen Lernstand (vs().packs = { id: { on, t } }) und wird über alle Geräte abgeglichen.
+  const PACK_DIR = 'js/packs/' + ((window.COURSE && window.COURSE.id) || 'es') + '/';
+  let packIndex = null;          // [{ id, icon, en, de, count }]
+  const packWords = {};          // id → Wörter
+  function packState() {
+    const m = {};
+    for (const sl of slices()) for (const [id, p] of Object.entries(sl.packs || {})) if (!m[id] || (p.t || 0) > (m[id].t || 0)) m[id] = p;
+    return m;
+  }
+  const packOn = (id) => !!(packState()[id] || {}).on;
+  function packTitle(id) {
+    const p = (packIndex || []).find((x) => x.id === id);
+    return p ? I18N.pick(p.de, p.en) : id;
+  }
+  async function loadPacks() {
+    try {
+      if (!packIndex) packIndex = (await (await fetch(PACK_DIR + 'index.json')).json()).packs || [];
+      const want = packIndex.filter((p) => packOn(p.id) && !packWords[p.id]);
+      if (!want.length) return false;
+      await Promise.all(want.map(async (p) => { packWords[p.id] = await (await fetch(PACK_DIR + p.id + '.json')).json(); }));
+      invalidate();
+      return true;
+    } catch (e) { return false; }
+  }
+  function setPack(id, on) {
+    const st = vs();
+    st.packs = st.packs || {};
+    st.packs[id] = { on, t: Date.now() };
+    A.state.statsUpdated = Date.now();
+    invalidate(); built = false;
+    A.save();
+    loadPacks().then(() => { invalidate(); built = false; render(); });
+    if (on && navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ cache: [PACK_DIR + id + '.json'] });
+  }
+
   // Wortliste: mitgelieferte Daten + eigene Wörter; Rang innerhalb des Themas für die Reihenfolge
   function words() {
     if (WORDS) return WORDS;
     const base = (window.VOCAB || []).map((w) => ({ ...w }));
     const custom = Object.entries(allCustom()).map(([id, w]) => ({ ...w, id: 'c:' + id, topic: CUSTOM_TOPIC, lvl: w.lvl || 'A1', custom: true }));
-    WORDS = base.concat(custom);
+    const packs = Object.entries(packWords).filter(([id]) => packOn(id))
+      .flatMap(([id, list]) => list.map((w) => ({ ...w, cat: 'pack:' + id, pack: id })));
+    WORDS = base.concat(packs, custom);
     const rank = {};
     for (const w of WORDS) { rank[w.topic] = (rank[w.topic] || 0) + 1; w.rank = rank[w.topic]; }
     BY_ID = Object.fromEntries(WORDS.map((w) => [w.id, w]));
@@ -104,6 +142,7 @@
   const CUSTOM_CAT = '__custom';
   function cats() {
     const list = (window.VOCAB_CATS || []).slice();
+    for (const p of packIndex || []) if (packOn(p.id)) list.push({ id: 'pack:' + p.id, topic: 'pack:' + p.id, de: p.de, en: p.en, icon: p.icon });
     if (Object.keys(allCustom()).length) list.push({ id: CUSTOM_CAT, topic: CUSTOM_TOPIC, de: 'Eigene Wörter', en: 'My words', icon: '✍️' });
     return list;
   }
@@ -756,7 +795,19 @@
     }
     if (topic !== null) h += '</div>';
     if (topic === null) h += `<div class="empty">${esc(t('vocab.noWords'))}</div>`;
+    // Zusatzpakete zum Hinzufügen/Entfernen
+    if (packIndex && packIndex.length) {
+      h += `<div class="gcat">${esc(t('vocab.packs'))}</div><p class="hint">${esc(t('vocab.packsHint'))}</p><div class="vpacks">` +
+        packIndex.map((p) => `<div class="vpack${packOn(p.id) ? ' on' : ''}"><span class="vcat-icon">${esc(p.icon)}</span>
+          <span class="vpack-name"><b>${esc(I18N.pick(p.de, p.en))}</b><small>${esc(t('vocab.catWords', { n: p.count }))} · A2–B2</small></span>
+          <button class="btn small ${packOn(p.id) ? 'ghost' : 'primary'}" data-pack="${esc(p.id)}">${esc(packOn(p.id) ? t('vocab.packRemove') : t('vocab.packAdd'))}</button></div>`).join('') + '</div>';
+    } else if (!packIndex) loadPacks().then(() => { if (mode === 'cats') renderCats(); });
     root.innerHTML = h;
+    root.querySelectorAll('[data-pack]').forEach((b) => b.onclick = () => {
+      const id = b.dataset.pack;
+      if (packOn(id) && !confirm(t('vocab.packRemoveConfirm'))) return;
+      setPack(id, !packOn(id));
+    });
     root.querySelectorAll('[data-cat]').forEach((b) => b.onclick = () => {
       VS().focusCat = b.dataset.cat;
       built = false; extraNew = 0; listLimit = 200;
@@ -808,7 +859,9 @@
     show() { render(); },
     openSettings,
     invalidate() { invalidate(); },
-    onSync() { invalidate(); if (A.currentTab() === 'vocab' && mode === 'list') renderList(); },
+    onSync() { loadPacks().then((changed) => { if (changed && A.currentTab() === 'vocab') { built = false; render(); } }); invalidate(); if (A.currentTab() === 'vocab' && mode === 'list') renderList(); },
     statsHtml,
   };
+  // Hinzugefügte Zusatzpakete beim Start laden
+  loadPacks().then((changed) => { if (changed && A.currentTab() === 'vocab') { built = false; render(); } });
 })();

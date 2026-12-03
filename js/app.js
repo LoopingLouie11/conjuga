@@ -87,7 +87,7 @@
       for (const [k, it] of Object.entries(s.items || {})) {
         const x = m.items[k];
         if (!x) { m.items[k] = { ...it }; continue; }
-        x.r += it.r || 0; x.w += it.w || 0;
+        x.r += it.r || 0; x.w += it.w || 0; x.a = (x.a || 0) + (it.a || 0);
         if (it.f && (!x.f || it.f < x.f)) x.f = it.f;
         // Wiederholungsplan: der zuletzt geübte Stand gewinnt
         if ((it.t || 0) > (x.t || 0)) { x.last = it.last; x.t = it.t; x.iv = it.iv; x.due = it.due; }
@@ -389,7 +389,7 @@
     return { res: 'bad', expected };
   }
 
-  function record(verb, tense, person, correct) {
+  function record(verb, tense, person, correct, accentSlip) {
     const st = state.stats;
     const key = `${verb}|${tense}|${person}`;
     const now = Date.now();
@@ -397,6 +397,7 @@
     const prev = known ? srsOf(known) : null;
     const it = st.items[key] || (st.items[key] = { r: 0, w: 0, last: null, f: (known && known.f) || now });
     it[correct ? 'r' : 'w']++;
+    if (accentSlip) it.a = (it.a || 0) + 1; // nur der Akzent war falsch (für die Fehleranalyse)
     it.last = correct;
     it.t = now;
     state.statsUpdated = now;
@@ -522,7 +523,7 @@
       if (!correct) allOk = false;
       const goal = S().dailyGoal || 30;
       const before = (allStats().days || {})[dayKey()] || 0;
-      const rec = record(verb, tense, p, correct);
+      const rec = record(verb, tense, p, correct, r.res === 'accent');
       if (before < goal && before + 1 >= goal) extra.push(`<span class="ok">${esc(t('fb.goalReached'))}</span>`);
       if (current.single && S().practiceMode !== 'free' && rec.changed) {
         extra.push(`<span class="next-review">${esc(t('fb.nextReview', { when: ivLabel(rec.iv) }))}</span>`);
@@ -941,6 +942,7 @@
       <div class="stat"><div class="v">${st.best || 0}</div><div class="l">${esc(t('stats.best'))}</div></div>
     </div>`;
     html += srsStatsHtml(st);
+    html += analysisHtml(st);
     if (window.Vocab) html += window.Vocab.statsHtml();
     const tenseRows = TENSES.filter((tn) => st.byTense[tn.id]);
     if (tenseRows.length) {
@@ -993,6 +995,7 @@
     }));
     renderSyncCard();
     if (window.Social) window.Social.bindStats();
+    document.querySelectorAll('[data-drill]').forEach((b) => b.addEventListener('click', () => drill(b.dataset.drill)));
     const r = $('#resetStats');
     if (r) r.addEventListener('click', () => {
       const synced = !!Sync.load();
@@ -1006,6 +1009,66 @@
       renderScore();
       renderStats();
     });
+  }
+
+  // ——— Fehleranalyse: Schwachstellen nach Zeitform, Person, Sonderfall-Gruppe und Verb ———
+  function analysis(st) {
+    const add = (map, key, it) => { const x = map[key] || (map[key] = { r: 0, w: 0 }); x.r += it.r || 0; x.w += it.w || 0; };
+    const by = { tense: {}, person: {}, group: {}, verb: {} };
+    let accent = 0;
+    for (const [k, it] of Object.entries(st.items || {})) {
+      const [v, tid, p] = k.split('|');
+      if (!TENSE[tid]) continue;
+      accent += it.a || 0;
+      add(by.tense, tid, it);
+      add(by.person, p, it);
+      add(by.verb, v, it);
+      for (const g of groupsOfVerb(v)) if (!g.startsWith('reg-') && GROUP[g]) add(by.group, g, it);
+    }
+    const rows = [];
+    for (const [type, map] of Object.entries(by)) {
+      for (const [id, x] of Object.entries(map)) {
+        const n = x.r + x.w;
+        if (n >= (type === 'verb' ? 4 : 6) && x.w / n >= 0.12) rows.push({ type, id, n, w: x.w, rate: x.w / n });
+      }
+    }
+    // schlechteste Quote zuerst, bei Gleichstand die häufigeren Fehler
+    rows.sort((a, b) => b.rate - a.rate || b.w - a.w);
+    return { rows: rows.slice(0, 8), accent };
+  }
+  function drillLabel(type, id) {
+    if (type === 'tense') return TENSE[id].name;
+    if (type === 'person') return PERSONS[id];
+    if (type === 'group') return groupText(GROUP[id], 'name');
+    return id;
+  }
+  function analysisHtml(st) {
+    const { rows, accent } = analysis(st);
+    if (!rows.length && !accent) return '';
+    let h = `<div class="section-title">${esc(t('an.title'))}</div><div class="card analysis">`;
+    if (rows.length) {
+      h += `<p class="hint">${esc(t('an.intro'))}</p><ul class="weak">` + rows.map((r) => `<li>
+        <div class="weak-main"><span class="weak-type">${esc(t('an.' + r.type))}</span><b>${esc(drillLabel(r.type, r.id))}</b>
+          <div class="bar bad"><i style="width:${Math.round(r.rate * 100)}%"></i></div>
+          <small>${esc(t('an.rate', { p: Math.round(r.rate * 100), w: r.w, n: r.n }))}</small></div>
+        <button class="btn small" data-drill="${r.type}|${esc(r.id)}">${esc(t('an.practice'))}</button></li>`).join('') + '</ul>';
+    } else h += `<p class="hint">${esc(t('an.none'))}</p>`;
+    if (accent) h += `<p class="hint">✍️ ${esc(t('an.accent', { n: accent }))}</p>`;
+    return h + '</div>';
+  }
+  // Gezielt üben: Auswahl auf die Schwachstelle setzen und zum Üben wechseln
+  function drill(spec) {
+    const [type, id] = spec.split('|');
+    const s = S();
+    if (type === 'tense') s.tenses = [id];
+    if (type === 'person') s.persons = [Number(id)];
+    if (type === 'group') { s.verbSet = 'group:' + id; s.focusVerb = null; }
+    if (type === 'verb') s.focusVerb = id;
+    if (window.Exercises && window.Exercises.handles(s.practiceMode)) s.practiceMode = 'srs';
+    save();
+    renderPracticeSeg();
+    setTab('practice');
+    nextQuestion();
   }
 
   function colChart(cols) {
@@ -1348,6 +1411,8 @@
     });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
       .then((reg) => {
+        // Sprachpaket dieses Kurses offline vorhalten (der Service Worker cacht vorab nur den Kern)
+        navigator.serviceWorker.ready.then((r) => r.active && r.active.postMessage({ cache: COURSE.files.map((f) => './' + f) }));
         // Beim Zurückkehren in die App nach Updates suchen
         document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
       })
