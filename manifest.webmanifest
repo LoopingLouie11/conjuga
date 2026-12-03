@@ -1,8 +1,8 @@
 {
-  "name": "Conjuga – Spanische Verben",
+  "name": "Conjuga – Verb Trainer",
   "short_name": "Conjuga",
-  "description": "Spanische Verben konjugieren und üben – offline.",
-  "lang": "de",
+  "description": "Conjugate and practice Spanish verbs – offline.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -11,7 +11,7 @@ for (const c of courses) {
     const w = `${c}/${l.id}`;
     if (!l.id || ids.has(l.id)) p.push(`${w}: id fehlt/doppelt`); ids.add(l.id);
     if (!['A1', 'A2', 'B1', 'B2'].includes(l.level)) p.push(`${w}: level`);
-    for (const k of ['title', 'intro']) { if (!l[k]?.en) p.push(`${w}: ${k}.en fehlt`); if (c === 'es' && !l[k]?.de) p.push(`${w}: ${k}.de fehlt`); }
+    for (const k of ['title', 'intro']) { if (!l[k]?.en) p.push(`${w}: ${k}.en fehlt`); }
     if (!Array.isArray(l.exercises) || l.exercises.length < 8) p.push(`${w}: zu wenige Übungen`);
     (l.exercises || []).forEach((e, i) => {
       ex++;
@@ -20,7 +20,6 @@ for (const c of courses) {
       if (e.type === 'choice') { if (!Array.isArray(e.options) || e.options.length < 2 || !(e.answer >= 0 && e.answer < e.options.length)) p.push(`${q}: choice ungültig`); }
       else if (e.type === 'gap') { if (!Array.isArray(e.answer) || !e.answer.length) p.push(`${q}: gap braucht answer-Liste`); }
       else p.push(`${q}: unbekannter Typ ${e.type}`);
-      if (c === 'es' && e.explain && !e.explain.de) p.push(`${q}: explain.de fehlt`);
     });
   }
   console.log(`${c}: ${(d.lessons || []).length} Lektionen, ${ex} Übungen${p.length ? ` – ${p.length} Probleme` : ' – ok'}`);

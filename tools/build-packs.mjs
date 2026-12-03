@@ -1,4 +1,5 @@
 // Baut die Zusatz-Vokabelpakete: data/packs/<kurs>/<paket>.json → js/packs/<kurs>/<paket>.json + index.json
+// Output has English fields only (en/exEn/noteEn); German fields (de/exDe/noteDe) in the es sources are ignored (archived in archive/german-ui).
 // Pakete werden erst geladen, wenn ein Nutzer sie hinzufügt. IDs: pk.<paket>.<slug> (nie ändern – Lernstand hängt daran).
 // Aufruf: node tools/build-packs.mjs
 import fs from 'fs';
@@ -32,7 +33,7 @@ for (const course of ['es', 'pt', 'fr', 'it']) {
     try { list = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { problems.push(`${p.id}: ungültiges JSON`); continue; }
     const out = [], ids = new Set();
     for (const w of list) {
-      const need = ['w', 'en', 'pos', 'lvl', ...(course === 'es' ? ['de'] : [])];
+      const need = ['w', 'en', 'pos', 'lvl'];
       const miss = need.filter((k) => !w[k]);
       if (miss.length) { problems.push(`${p.id}: ${w.w || '?'} – fehlt ${miss.join(', ')}`); continue; }
       if (!POS.includes(w.pos) || !LVL.includes(w.lvl)) { problems.push(`${p.id}: ${w.w} – pos/lvl ungültig`); continue; }
@@ -45,9 +46,8 @@ for (const course of ['es', 'pt', 'fr', 'it']) {
       if (w.g) e.g = w.g;
       e.lvl = w.lvl;
       e.topic = 'pack:' + p.id;
-      for (const [k, to] of [['de', 'de'], ['ex', 'ex'], ['exEn', 'exEn'], ['exDe', 'exDe'], ['icon', 'icon']]) if (w[k]) e[to] = w[k];
+      for (const [k, to] of [['ex', 'ex'], ['exEn', 'exEn'], ['icon', 'icon']]) if (w[k]) e[to] = w[k];
       if (w.note) e.noteEn = w.note;
-      if (w.noteDe) e.note = w.noteDe;
       out.push(e);
     }
     fs.writeFileSync(`js/packs/${course}/${p.id}.json`, JSON.stringify(out));

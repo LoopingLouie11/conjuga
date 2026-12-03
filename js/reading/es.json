@@ -5,144 +5,113 @@
    "level": "A1",
    "icon": "☕",
    "title": {
-    "en": "Morning at the café",
-    "de": "Morgens im Café"
+    "en": "Morning at the café"
    },
    "text": "Cada mañana, Lucía va al café de la esquina. Siempre pide un café con leche y una tostada con tomate. El camarero se llama Pablo y es muy simpático. Lucía lee el periódico mientras desayuna.\n\nA las ocho y media paga la cuenta y sale del café. Después va al trabajo en autobús. Trabaja en una oficina del centro. Por la tarde, a veces vuelve al mismo café con su amiga Marta para tomar un zumo de naranja y charlar un rato.",
    "gloss": {
     "mañana": {
-     "en": "morning",
-     "de": "Morgen"
+     "en": "morning"
     },
     "esquina": {
-     "en": "corner",
-     "de": "Ecke"
+     "en": "corner"
     },
     "pide": {
-     "en": "orders (pedir)",
-     "de": "bestellt (pedir)"
+     "en": "orders (pedir)"
     },
     "tostada": {
-     "en": "toast",
-     "de": "Toast"
+     "en": "toast"
     },
     "camarero": {
-     "en": "waiter",
-     "de": "Kellner"
+     "en": "waiter"
     },
     "simpático": {
-     "en": "nice, friendly",
-     "de": "sympathisch"
+     "en": "nice, friendly"
     },
     "periódico": {
-     "en": "newspaper",
-     "de": "Zeitung"
+     "en": "newspaper"
     },
     "mientras": {
-     "en": "while",
-     "de": "während"
+     "en": "while"
     },
     "desayuna": {
-     "en": "has breakfast (desayunar)",
-     "de": "frühstückt (desayunar)"
+     "en": "has breakfast (desayunar)"
     },
     "paga": {
-     "en": "pays (pagar)",
-     "de": "bezahlt (pagar)"
+     "en": "pays (pagar)"
     },
     "cuenta": {
-     "en": "bill",
-     "de": "Rechnung"
+     "en": "bill"
     },
     "sale": {
-     "en": "leaves (salir)",
-     "de": "verlässt (salir)"
+     "en": "leaves (salir)"
     },
     "después": {
-     "en": "afterwards",
-     "de": "danach"
+     "en": "afterwards"
     },
     "trabajo": {
-     "en": "work",
-     "de": "Arbeit"
+     "en": "work"
     },
     "oficina": {
-     "en": "office",
-     "de": "Büro"
+     "en": "office"
     },
     "tarde": {
-     "en": "afternoon",
-     "de": "Nachmittag"
+     "en": "afternoon"
     },
     "zumo": {
-     "en": "juice",
-     "de": "Saft"
+     "en": "juice"
     },
     "charlar": {
-     "en": "to chat",
-     "de": "plaudern"
+     "en": "to chat"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "Where does Lucía go every morning?",
-      "de": "Wohin geht Lucía jeden Morgen?"
+      "en": "Where does Lucía go every morning?"
      },
      "options": [
       {
-       "en": "To her office",
-       "de": "In ihr Büro"
+       "en": "To her office"
       },
       {
-       "en": "To Marta's house",
-       "de": "Zu Martas Haus"
+       "en": "To Marta's house"
       },
       {
-       "en": "To the café on the corner",
-       "de": "In das Café an der Ecke"
+       "en": "To the café on the corner"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What does she read at breakfast?",
-      "de": "Was liest sie beim Frühstück?"
+      "en": "What does she read at breakfast?"
      },
      "options": [
       {
-       "en": "A menu",
-       "de": "Eine Speisekarte"
+       "en": "A menu"
       },
       {
-       "en": "The newspaper",
-       "de": "Die Zeitung"
+       "en": "The newspaper"
       },
       {
-       "en": "A book",
-       "de": "Ein Buch"
+       "en": "A book"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "Who does she sometimes meet in the afternoon?",
-      "de": "Wen trifft sie nachmittags manchmal?"
+      "en": "Who does she sometimes meet in the afternoon?"
      },
      "options": [
       {
-       "en": "Her friend Marta",
-       "de": "Ihre Freundin Marta"
+       "en": "Her friend Marta"
       },
       {
-       "en": "The waiter Pablo",
-       "de": "Den Kellner Pablo"
+       "en": "The waiter Pablo"
       },
       {
-       "en": "Her boss",
-       "de": "Ihre Chefin"
+       "en": "Her boss"
       }
      ],
      "answer": 0
@@ -154,144 +123,113 @@
    "level": "A1",
    "icon": "👨‍👩‍👧‍👦",
    "title": {
-    "en": "My family",
-    "de": "Meine Familie"
+    "en": "My family"
    },
    "text": "Me llamo Carlos y tengo veintiocho años. Vivo en Valencia con mi mujer, Ana, y nuestros dos hijos. Mi hija se llama Sofía y tiene cinco años. Mi hijo Mateo tiene tres.\n\nLos fines de semana vamos a la playa si hace buen tiempo. Mis padres viven en un pueblo cerca de la ciudad y los visitamos los domingos. Mi madre cocina una paella riquísima. Mi padre es mayor, pero todavía trabaja en el huerto. Tengo también un hermano, Javier, que vive en Madrid y trabaja como ingeniero.",
    "gloss": {
     "años": {
-     "en": "years",
-     "de": "Jahre"
+     "en": "years"
     },
     "vivo": {
-     "en": "live (vivir)",
-     "de": "wohne (vivir)"
+     "en": "live (vivir)"
     },
     "mujer": {
-     "en": "wife, woman",
-     "de": "Frau"
+     "en": "wife, woman"
     },
     "hijos": {
-     "en": "children, sons",
-     "de": "Kinder, Söhne"
+     "en": "children, sons"
     },
     "hija": {
-     "en": "daughter",
-     "de": "Tochter"
+     "en": "daughter"
     },
     "fines": {
-     "en": "ends",
-     "de": "Enden"
+     "en": "ends"
     },
     "semana": {
-     "en": "week",
-     "de": "Woche"
+     "en": "week"
     },
     "playa": {
-     "en": "beach",
-     "de": "Strand"
+     "en": "beach"
     },
     "tiempo": {
-     "en": "weather, time",
-     "de": "Wetter, Zeit"
+     "en": "weather, time"
     },
     "pueblo": {
-     "en": "village",
-     "de": "Dorf"
+     "en": "village"
     },
     "cerca": {
-     "en": "near",
-     "de": "nahe"
+     "en": "near"
     },
     "visitamos": {
-     "en": "we visit (visitar)",
-     "de": "wir besuchen (visitar)"
+     "en": "we visit (visitar)"
     },
     "cocina": {
-     "en": "cooks (cocinar)",
-     "de": "kocht (cocinar)"
+     "en": "cooks (cocinar)"
     },
     "riquísima": {
-     "en": "delicious",
-     "de": "köstlich"
+     "en": "delicious"
     },
     "mayor": {
-     "en": "old, elderly",
-     "de": "älter"
+     "en": "old, elderly"
     },
     "huerto": {
-     "en": "vegetable garden",
-     "de": "Gemüsegarten"
+     "en": "vegetable garden"
     },
     "hermano": {
-     "en": "brother",
-     "de": "Bruder"
+     "en": "brother"
     },
     "ingeniero": {
-     "en": "engineer",
-     "de": "Ingenieur"
+     "en": "engineer"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "How many children does Carlos have?",
-      "de": "Wie viele Kinder hat Carlos?"
+      "en": "How many children does Carlos have?"
      },
      "options": [
       {
-       "en": "Three",
-       "de": "Drei"
+       "en": "Three"
       },
       {
-       "en": "Five",
-       "de": "Fünf"
+       "en": "Five"
       },
       {
-       "en": "Two",
-       "de": "Zwei"
+       "en": "Two"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "When do they visit his parents?",
-      "de": "Wann besuchen sie seine Eltern?"
+      "en": "When do they visit his parents?"
      },
      "options": [
       {
-       "en": "Every day",
-       "de": "Jeden Tag"
+       "en": "Every day"
       },
       {
-       "en": "On Sundays",
-       "de": "Sonntags"
+       "en": "On Sundays"
       },
       {
-       "en": "On Saturdays",
-       "de": "Samstags"
+       "en": "On Saturdays"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "Where does his brother live?",
-      "de": "Wo wohnt sein Bruder?"
+      "en": "Where does his brother live?"
      },
      "options": [
       {
-       "en": "In Madrid",
-       "de": "In Madrid"
+       "en": "In Madrid"
       },
       {
-       "en": "In Valencia",
-       "de": "In Valencia"
+       "en": "In Valencia"
       },
       {
-       "en": "In a village",
-       "de": "In einem Dorf"
+       "en": "In a village"
       }
      ],
      "answer": 0
@@ -303,152 +241,119 @@
    "level": "A1",
    "icon": "🍅",
    "title": {
-    "en": "At the market",
-    "de": "Auf dem Markt"
+    "en": "At the market"
    },
    "text": "Hoy es sábado y voy al mercado con mi abuela. Hay muchas frutas y verduras: manzanas, naranjas, tomates y patatas. La vendedora es amable y nos saluda: «Buenos días, ¿qué desean?».\n\nMi abuela compra un kilo de tomates y medio kilo de uvas. Yo quiero fresas, pero son caras. Al final compramos un poco de queso y pan fresco. En total son doce euros. Volvemos a casa con las bolsas llenas y preparamos una ensalada para comer.",
    "gloss": {
     "mercado": {
-     "en": "market",
-     "de": "Markt"
+     "en": "market"
     },
     "abuela": {
-     "en": "grandmother",
-     "de": "Großmutter"
+     "en": "grandmother"
     },
     "frutas": {
-     "en": "fruits",
-     "de": "Obst"
+     "en": "fruits"
     },
     "verduras": {
-     "en": "vegetables",
-     "de": "Gemüse"
+     "en": "vegetables"
     },
     "manzanas": {
-     "en": "apples",
-     "de": "Äpfel"
+     "en": "apples"
     },
     "patatas": {
-     "en": "potatoes",
-     "de": "Kartoffeln"
+     "en": "potatoes"
     },
     "vendedora": {
-     "en": "saleswoman",
-     "de": "Verkäuferin"
+     "en": "saleswoman"
     },
     "amable": {
-     "en": "kind",
-     "de": "freundlich"
+     "en": "kind"
     },
     "saluda": {
-     "en": "greets (saludar)",
-     "de": "begrüßt (saludar)"
+     "en": "greets (saludar)"
     },
     "desean": {
-     "en": "you wish (desear)",
-     "de": "wünschen (desear)"
+     "en": "you wish (desear)"
     },
     "kilo": {
-     "en": "kilo",
-     "de": "Kilo"
+     "en": "kilo"
     },
     "uvas": {
-     "en": "grapes",
-     "de": "Trauben"
+     "en": "grapes"
     },
     "fresas": {
-     "en": "strawberries",
-     "de": "Erdbeeren"
+     "en": "strawberries"
     },
     "caras": {
-     "en": "expensive",
-     "de": "teuer"
+     "en": "expensive"
     },
     "queso": {
-     "en": "cheese",
-     "de": "Käse"
+     "en": "cheese"
     },
     "pan": {
-     "en": "bread",
-     "de": "Brot"
+     "en": "bread"
     },
     "fresco": {
-     "en": "fresh",
-     "de": "frisch"
+     "en": "fresh"
     },
     "bolsas": {
-     "en": "bags",
-     "de": "Taschen"
+     "en": "bags"
     },
     "llenas": {
-     "en": "full",
-     "de": "voll"
+     "en": "full"
     },
     "ensalada": {
-     "en": "salad",
-     "de": "Salat"
+     "en": "salad"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "Who goes to the market?",
-      "de": "Wer geht auf den Markt?"
+      "en": "Who goes to the market?"
      },
      "options": [
       {
-       "en": "The narrator and a friend",
-       "de": "Die Erzählerin und eine Freundin"
+       "en": "The narrator and a friend"
       },
       {
-       "en": "Only the saleswoman",
-       "de": "Nur die Verkäuferin"
+       "en": "Only the saleswoman"
       },
       {
-       "en": "The narrator and her grandmother",
-       "de": "Die Erzählerin und ihre Großmutter"
+       "en": "The narrator and her grandmother"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "Why doesn't the narrator buy strawberries?",
-      "de": "Warum kauft die Erzählerin keine Erdbeeren?"
+      "en": "Why doesn't the narrator buy strawberries?"
      },
      "options": [
       {
-       "en": "There are none",
-       "de": "Es gibt keine"
+       "en": "There are none"
       },
       {
-       "en": "They are expensive",
-       "de": "Sie sind teuer"
+       "en": "They are expensive"
       },
       {
-       "en": "They are not fresh",
-       "de": "Sie sind nicht frisch"
+       "en": "They are not fresh"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What do they prepare at home?",
-      "de": "Was bereiten sie zu Hause zu?"
+      "en": "What do they prepare at home?"
      },
      "options": [
       {
-       "en": "A salad",
-       "de": "Einen Salat"
+       "en": "A salad"
       },
       {
-       "en": "A paella",
-       "de": "Eine Paella"
+       "en": "A paella"
       },
       {
-       "en": "A cake",
-       "de": "Einen Kuchen"
+       "en": "A cake"
       }
      ],
      "answer": 0
@@ -460,156 +365,122 @@
    "level": "A1",
    "icon": "🌇",
    "title": {
-    "en": "My city: Seville",
-    "de": "Meine Stadt: Sevilla"
+    "en": "My city: Seville"
    },
    "text": "Sevilla es una ciudad grande en el sur de España. En verano hace mucho calor, a veces más de cuarenta grados. Por eso la gente sale a la calle por la noche. En primavera el tiempo es perfecto y la ciudad huele a azahar.\n\nHay un río, el Guadalquivir, y muchos edificios antiguos. Mi lugar favorito es la plaza de España. Los turistas hacen fotos y los niños juegan junto a la fuente. En invierno llueve un poco, pero casi nunca hace frío. Me encanta vivir aquí.",
    "gloss": {
     "sur": {
-     "en": "south",
-     "de": "Süden"
+     "en": "south"
     },
     "verano": {
-     "en": "summer",
-     "de": "Sommer"
+     "en": "summer"
     },
     "calor": {
-     "en": "heat",
-     "de": "Hitze"
+     "en": "heat"
     },
     "grados": {
-     "en": "degrees",
-     "de": "Grad"
+     "en": "degrees"
     },
     "gente": {
-     "en": "people",
-     "de": "Leute"
+     "en": "people"
     },
     "calle": {
-     "en": "street",
-     "de": "Straße"
+     "en": "street"
     },
     "noche": {
-     "en": "night",
-     "de": "Nacht"
+     "en": "night"
     },
     "primavera": {
-     "en": "spring",
-     "de": "Frühling"
+     "en": "spring"
     },
     "huele": {
-     "en": "smells (oler)",
-     "de": "riecht (oler)"
+     "en": "smells (oler)"
     },
     "azahar": {
-     "en": "orange blossom",
-     "de": "Orangenblüte"
+     "en": "orange blossom"
     },
     "río": {
-     "en": "river",
-     "de": "Fluss"
+     "en": "river"
     },
     "edificios": {
-     "en": "buildings",
-     "de": "Gebäude"
+     "en": "buildings"
     },
     "antiguos": {
-     "en": "old, ancient",
-     "de": "alt"
+     "en": "old, ancient"
     },
     "lugar": {
-     "en": "place",
-     "de": "Ort"
+     "en": "place"
     },
     "plaza": {
-     "en": "square",
-     "de": "Platz"
+     "en": "square"
     },
     "turistas": {
-     "en": "tourists",
-     "de": "Touristen"
+     "en": "tourists"
     },
     "juegan": {
-     "en": "play (jugar)",
-     "de": "spielen (jugar)"
+     "en": "play (jugar)"
     },
     "fuente": {
-     "en": "fountain",
-     "de": "Brunnen"
+     "en": "fountain"
     },
     "invierno": {
-     "en": "winter",
-     "de": "Winter"
+     "en": "winter"
     },
     "llueve": {
-     "en": "rains (llover)",
-     "de": "regnet (llover)"
+     "en": "rains (llover)"
     },
     "frío": {
-     "en": "cold",
-     "de": "Kälte"
+     "en": "cold"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "When do people go out into the street?",
-      "de": "Wann gehen die Leute auf die Straße?"
+      "en": "When do people go out into the street?"
      },
      "options": [
       {
-       "en": "In winter mornings",
-       "de": "Im Winter morgens"
+       "en": "In winter mornings"
       },
       {
-       "en": "Only in spring",
-       "de": "Nur im Frühling"
+       "en": "Only in spring"
       },
       {
-       "en": "At night in summer",
-       "de": "Im Sommer nachts"
+       "en": "At night in summer"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What does the city smell like in spring?",
-      "de": "Wonach riecht die Stadt im Frühling?"
+      "en": "What does the city smell like in spring?"
      },
      "options": [
       {
-       "en": "The sea",
-       "de": "Nach dem Meer"
+       "en": "The sea"
       },
       {
-       "en": "Orange blossom",
-       "de": "Nach Orangenblüten"
+       "en": "Orange blossom"
       },
       {
-       "en": "Coffee",
-       "de": "Nach Kaffee"
+       "en": "Coffee"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What is the weather like in winter?",
-      "de": "Wie ist das Wetter im Winter?"
+      "en": "What is the weather like in winter?"
      },
      "options": [
       {
-       "en": "It rains a little, but it is rarely cold",
-       "de": "Es regnet etwas, aber es ist selten kalt"
+       "en": "It rains a little, but it is rarely cold"
       },
       {
-       "en": "It snows a lot",
-       "de": "Es schneit viel"
+       "en": "It snows a lot"
       },
       {
-       "en": "It is very hot",
-       "de": "Es ist sehr heiß"
+       "en": "It is very hot"
       }
      ],
      "answer": 0
@@ -621,152 +492,119 @@
    "level": "A2",
    "icon": "🏰",
    "title": {
-    "en": "A weekend in Toledo",
-    "de": "Ein Wochenende in Toledo"
+    "en": "A weekend in Toledo"
    },
    "text": "El fin de semana pasado mis amigos y yo fuimos a Toledo en tren. Salimos de Madrid a las nueve de la mañana y llegamos en media hora. Primero visitamos la catedral, que me pareció impresionante.\n\nDespués comimos en un restaurante pequeño del casco antiguo: pedimos cochinillo y unas judías con chorizo. Por la tarde paseamos por las calles estrechas y compré un recuerdo para mi madre. Hacía mucho viento, así que tomamos un chocolate caliente en una cafetería. Volvimos a Madrid muy cansados, pero contentos. Quiero regresar en otoño, porque hay menos turistas.",
    "gloss": {
     "pasado": {
-     "en": "last",
-     "de": "letzte"
+     "en": "last"
     },
     "fuimos": {
-     "en": "we went (ir)",
-     "de": "wir gingen (ir)"
+     "en": "we went (ir)"
     },
     "salimos": {
-     "en": "we left (salir)",
-     "de": "wir fuhren ab (salir)"
+     "en": "we left (salir)"
     },
     "llegamos": {
-     "en": "we arrived (llegar)",
-     "de": "wir kamen an (llegar)"
+     "en": "we arrived (llegar)"
     },
     "catedral": {
-     "en": "cathedral",
-     "de": "Kathedrale"
+     "en": "cathedral"
     },
     "pareció": {
-     "en": "seemed (parecer)",
-     "de": "erschien (parecer)"
+     "en": "seemed (parecer)"
     },
     "impresionante": {
-     "en": "impressive",
-     "de": "beeindruckend"
+     "en": "impressive"
     },
     "casco": {
-     "en": "old town (lit. helmet)",
-     "de": "Altstadt (wörtl. Helm)"
+     "en": "old town (lit. helmet)"
     },
     "antiguo": {
-     "en": "old",
-     "de": "alt"
+     "en": "old"
     },
     "pedimos": {
-     "en": "we ordered (pedir)",
-     "de": "wir bestellten (pedir)"
+     "en": "we ordered (pedir)"
     },
     "cochinillo": {
-     "en": "roast suckling pig",
-     "de": "Spanferkel"
+     "en": "roast suckling pig"
     },
     "judías": {
-     "en": "beans",
-     "de": "Bohnen"
+     "en": "beans"
     },
     "paseamos": {
-     "en": "we strolled (pasear)",
-     "de": "wir spazierten (pasear)"
+     "en": "we strolled (pasear)"
     },
     "estrechas": {
-     "en": "narrow",
-     "de": "eng"
+     "en": "narrow"
     },
     "recuerdo": {
-     "en": "souvenir",
-     "de": "Andenken"
+     "en": "souvenir"
     },
     "viento": {
-     "en": "wind",
-     "de": "Wind"
+     "en": "wind"
     },
     "cansados": {
-     "en": "tired",
-     "de": "müde"
+     "en": "tired"
     },
     "contentos": {
-     "en": "happy",
-     "de": "zufrieden"
+     "en": "happy"
     },
     "regresar": {
-     "en": "to return",
-     "de": "zurückkehren"
+     "en": "to return"
     },
     "otoño": {
-     "en": "autumn",
-     "de": "Herbst"
+     "en": "autumn"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "How did they travel to Toledo?",
-      "de": "Wie sind sie nach Toledo gefahren?"
+      "en": "How did they travel to Toledo?"
      },
      "options": [
       {
-       "en": "By car",
-       "de": "Mit dem Auto"
+       "en": "By car"
       },
       {
-       "en": "By bus",
-       "de": "Mit dem Bus"
+       "en": "By bus"
       },
       {
-       "en": "By train",
-       "de": "Mit dem Zug"
+       "en": "By train"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What did they eat?",
-      "de": "Was haben sie gegessen?"
+      "en": "What did they eat?"
      },
      "options": [
       {
-       "en": "Only tapas",
-       "de": "Nur Tapas"
+       "en": "Only tapas"
       },
       {
-       "en": "Roast pig and beans with chorizo",
-       "de": "Spanferkel und Bohnen mit Chorizo"
+       "en": "Roast pig and beans with chorizo"
       },
       {
-       "en": "Paella",
-       "de": "Paella"
+       "en": "Paella"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "Why does the narrator want to return in autumn?",
-      "de": "Warum will der Erzähler im Herbst zurückkommen?"
+      "en": "Why does the narrator want to return in autumn?"
      },
      "options": [
       {
-       "en": "There are fewer tourists",
-       "de": "Es gibt weniger Touristen"
+       "en": "There are fewer tourists"
       },
       {
-       "en": "It is warmer",
-       "de": "Es ist wärmer"
+       "en": "It is warmer"
       },
       {
-       "en": "The cathedral is open",
-       "de": "Die Kathedrale ist geöffnet"
+       "en": "The cathedral is open"
       }
      ],
      "answer": 0
@@ -778,152 +616,119 @@
    "level": "A2",
    "icon": "🏠",
    "title": {
-    "en": "Looking for a flat",
-    "de": "Auf Wohnungssuche"
+    "en": "Looking for a flat"
    },
    "text": "Llevo dos meses buscando piso en Barcelona. Quiero algo no muy caro, cerca del metro y con luz natural. Ayer vi un piso en el barrio de Gràcia: tiene dos habitaciones, un salón pequeño y una cocina bastante moderna. El alquiler es de ochocientos euros al mes, sin incluir los gastos.\n\nLo malo es que está en un cuarto piso y no hay ascensor. El propietario, un señor mayor, me dijo que puedo mudarme el mes que viene si firmo el contrato esta semana. Todavía no sé qué hacer. Mañana voy a ver otro piso más barato en el Poblenou, aunque está un poco más lejos del centro. Voy a comparar los dos antes de decidir.",
    "gloss": {
     "buscando": {
-     "en": "looking for (buscar)",
-     "de": "suchend (buscar)"
+     "en": "looking for (buscar)"
     },
     "piso": {
-     "en": "flat",
-     "de": "Wohnung"
+     "en": "flat"
     },
     "caro": {
-     "en": "expensive",
-     "de": "teuer"
+     "en": "expensive"
     },
     "luz": {
-     "en": "light",
-     "de": "Licht"
+     "en": "light"
     },
     "barrio": {
-     "en": "neighbourhood",
-     "de": "Viertel"
+     "en": "neighbourhood"
     },
     "habitaciones": {
-     "en": "bedrooms, rooms",
-     "de": "Zimmer"
+     "en": "bedrooms, rooms"
     },
     "salón": {
-     "en": "living room",
-     "de": "Wohnzimmer"
+     "en": "living room"
     },
     "cocina": {
-     "en": "kitchen",
-     "de": "Küche"
+     "en": "kitchen"
     },
     "alquiler": {
-     "en": "rent",
-     "de": "Miete"
+     "en": "rent"
     },
     "gastos": {
-     "en": "expenses, bills",
-     "de": "Nebenkosten"
+     "en": "expenses, bills"
     },
     "ascensor": {
-     "en": "lift",
-     "de": "Aufzug"
+     "en": "lift"
     },
     "propietario": {
-     "en": "owner",
-     "de": "Eigentümer"
+     "en": "owner"
     },
     "dijo": {
-     "en": "said (decir)",
-     "de": "sagte (decir)"
+     "en": "said (decir)"
     },
     "mudarme": {
-     "en": "to move (mudarse)",
-     "de": "umziehen (mudarse)"
+     "en": "to move (mudarse)"
     },
     "firmo": {
-     "en": "I sign (firmar)",
-     "de": "ich unterschreibe (firmar)"
+     "en": "I sign (firmar)"
     },
     "contrato": {
-     "en": "contract",
-     "de": "Vertrag"
+     "en": "contract"
     },
     "barato": {
-     "en": "cheap",
-     "de": "billig"
+     "en": "cheap"
     },
     "lejos": {
-     "en": "far",
-     "de": "weit"
+     "en": "far"
     },
     "comparar": {
-     "en": "to compare",
-     "de": "vergleichen"
+     "en": "to compare"
     },
     "decidir": {
-     "en": "to decide",
-     "de": "entscheiden"
+     "en": "to decide"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What is the problem with the flat in Gràcia?",
-      "de": "Was ist das Problem mit der Wohnung in Gràcia?"
+      "en": "What is the problem with the flat in Gràcia?"
      },
      "options": [
       {
-       "en": "It has no kitchen",
-       "de": "Sie hat keine Küche"
+       "en": "It has no kitchen"
       },
       {
-       "en": "It is too big",
-       "de": "Sie ist zu groß"
+       "en": "It is too big"
       },
       {
-       "en": "There is no lift",
-       "de": "Es gibt keinen Aufzug"
+       "en": "There is no lift"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What does the owner say?",
-      "de": "Was sagt der Eigentümer?"
+      "en": "What does the owner say?"
      },
      "options": [
       {
-       "en": "The flat is already rented",
-       "de": "Die Wohnung ist schon vermietet"
+       "en": "The flat is already rented"
       },
       {
-       "en": "She can move next month if she signs this week",
-       "de": "Sie kann nächsten Monat einziehen, wenn sie diese Woche unterschreibt"
+       "en": "She can move next month if she signs this week"
       },
       {
-       "en": "The rent will go up",
-       "de": "Die Miete steigt"
+       "en": "The rent will go up"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What will she do tomorrow?",
-      "de": "Was macht sie morgen?"
+      "en": "What will she do tomorrow?"
      },
      "options": [
       {
-       "en": "View a cheaper flat",
-       "de": "Eine günstigere Wohnung ansehen"
+       "en": "View a cheaper flat"
       },
       {
-       "en": "Sign the contract",
-       "de": "Den Vertrag unterschreiben"
+       "en": "Sign the contract"
       },
       {
-       "en": "Move house",
-       "de": "Umziehen"
+       "en": "Move house"
       }
      ],
      "answer": 0
@@ -935,148 +740,116 @@
    "level": "A2",
    "icon": "🩺",
    "title": {
-    "en": "A visit to the doctor",
-    "de": "Ein Arztbesuch"
+    "en": "A visit to the doctor"
    },
    "text": "La semana pasada me encontraba fatal: tenía fiebre, me dolía la garganta y estaba muy cansado. El jueves pedí cita en el centro de salud y, por suerte, me atendieron esa misma tarde.\n\nLa doctora me examinó y me preguntó si tenía tos o dolor de cabeza. Me dijo que tenía una infección de garganta y me recetó un antibiótico. También me recomendó beber mucha agua, descansar y no ir al trabajo durante tres días. En la farmacia compré la medicina y unas pastillas para la garganta. Ahora me siento mucho mejor, pero todavía tengo que tomar las pastillas cada ocho horas.",
    "gloss": {
     "encontraba": {
-     "en": "felt (encontrarse)",
-     "de": "fühlte (encontrarse)"
+     "en": "felt (encontrarse)"
     },
     "fatal": {
-     "en": "terrible",
-     "de": "schrecklich"
+     "en": "terrible"
     },
     "fiebre": {
-     "en": "fever",
-     "de": "Fieber"
+     "en": "fever"
     },
     "dolía": {
-     "en": "hurt (doler)",
-     "de": "tat weh (doler)"
+     "en": "hurt (doler)"
     },
     "garganta": {
-     "en": "throat",
-     "de": "Hals"
+     "en": "throat"
     },
     "cita": {
-     "en": "appointment",
-     "de": "Termin"
+     "en": "appointment"
     },
     "atendieron": {
-     "en": "they saw me (atender)",
-     "de": "sie behandelten mich (atender)"
+     "en": "they saw me (atender)"
     },
     "examinó": {
-     "en": "examined (examinar)",
-     "de": "untersuchte (examinar)"
+     "en": "examined (examinar)"
     },
     "tos": {
-     "en": "cough",
-     "de": "Husten"
+     "en": "cough"
     },
     "dolor": {
-     "en": "pain",
-     "de": "Schmerz"
+     "en": "pain"
     },
     "cabeza": {
-     "en": "head",
-     "de": "Kopf"
+     "en": "head"
     },
     "infección": {
-     "en": "infection",
-     "de": "Infektion"
+     "en": "infection"
     },
     "recetó": {
-     "en": "prescribed (recetar)",
-     "de": "verschrieb (recetar)"
+     "en": "prescribed (recetar)"
     },
     "antibiótico": {
-     "en": "antibiotic",
-     "de": "Antibiotikum"
+     "en": "antibiotic"
     },
     "recomendó": {
-     "en": "recommended (recomendar)",
-     "de": "empfahl (recomendar)"
+     "en": "recommended (recomendar)"
     },
     "descansar": {
-     "en": "to rest",
-     "de": "sich ausruhen"
+     "en": "to rest"
     },
     "farmacia": {
-     "en": "pharmacy",
-     "de": "Apotheke"
+     "en": "pharmacy"
     },
     "pastillas": {
-     "en": "pills, lozenges",
-     "de": "Tabletten"
+     "en": "pills, lozenges"
     },
     "mejor": {
-     "en": "better",
-     "de": "besser"
+     "en": "better"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What was wrong with the narrator?",
-      "de": "Was fehlte dem Erzähler?"
+      "en": "What was wrong with the narrator?"
      },
      "options": [
       {
-       "en": "A broken leg",
-       "de": "Ein gebrochenes Bein"
+       "en": "A broken leg"
       },
       {
-       "en": "An allergy",
-       "de": "Eine Allergie"
+       "en": "An allergy"
       },
       {
-       "en": "A throat infection",
-       "de": "Eine Halsentzündung"
+       "en": "A throat infection"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What did the doctor recommend?",
-      "de": "Was empfahl die Ärztin?"
+      "en": "What did the doctor recommend?"
      },
      "options": [
       {
-       "en": "Doing sport",
-       "de": "Sport treiben"
+       "en": "Doing sport"
       },
       {
-       "en": "Drinking water and resting",
-       "de": "Viel Wasser trinken und sich ausruhen"
+       "en": "Drinking water and resting"
       },
       {
-       "en": "Going to work as usual",
-       "de": "Wie gewohnt arbeiten gehen"
+       "en": "Going to work as usual"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "How often must he take the pills?",
-      "de": "Wie oft muss er die Tabletten nehmen?"
+      "en": "How often must he take the pills?"
      },
      "options": [
       {
-       "en": "Every eight hours",
-       "de": "Alle acht Stunden"
+       "en": "Every eight hours"
       },
       {
-       "en": "Once a week",
-       "de": "Einmal pro Woche"
+       "en": "Once a week"
       },
       {
-       "en": "Every three days",
-       "de": "Alle drei Tage"
+       "en": "Every three days"
       }
      ],
      "answer": 0
@@ -1088,156 +861,122 @@
    "level": "A2",
    "icon": "🎆",
    "title": {
-    "en": "The Fallas in Valencia",
-    "de": "Die Fallas in Valencia"
+    "en": "The Fallas in Valencia"
    },
    "text": "En marzo se celebran las Fallas en Valencia, una de las fiestas más famosas de España. Durante varios días, los barrios construyen enormes figuras de cartón y madera, llamadas fallas. Algunas son tan altas como un edificio y cuestan mucho dinero.\n\nTodos los días, a las dos de la tarde, se oye la mascletà: un espectáculo de petardos y ruido que hace temblar el suelo. Por la noche la gente cena en la calle, pasea y se divierte con la música. La última noche, que se llama la Cremà, se queman todas las fallas menos la que gana el premio. Es una tradición muy emocionante, aunque también un poco triste, porque tanto trabajo desaparece en pocas horas.",
    "gloss": {
     "celebran": {
-     "en": "are celebrated (celebrar)",
-     "de": "werden gefeiert (celebrar)"
+     "en": "are celebrated (celebrar)"
     },
     "fiestas": {
-     "en": "festivals",
-     "de": "Feste"
+     "en": "festivals"
     },
     "figuras": {
-     "en": "figures",
-     "de": "Figuren"
+     "en": "figures"
     },
     "cartón": {
-     "en": "cardboard",
-     "de": "Pappe"
+     "en": "cardboard"
     },
     "madera": {
-     "en": "wood",
-     "de": "Holz"
+     "en": "wood"
     },
     "altas": {
-     "en": "tall",
-     "de": "hoch"
+     "en": "tall"
     },
     "cuestan": {
-     "en": "cost (costar)",
-     "de": "kosten (costar)"
+     "en": "cost (costar)"
     },
     "dinero": {
-     "en": "money",
-     "de": "Geld"
+     "en": "money"
     },
     "oye": {
-     "en": "is heard (oír)",
-     "de": "hört man (oír)"
+     "en": "is heard (oír)"
     },
     "espectáculo": {
-     "en": "spectacle, show",
-     "de": "Spektakel"
+     "en": "spectacle, show"
     },
     "petardos": {
-     "en": "firecrackers",
-     "de": "Knallkörper"
+     "en": "firecrackers"
     },
     "ruido": {
-     "en": "noise",
-     "de": "Lärm"
+     "en": "noise"
     },
     "temblar": {
-     "en": "to shake",
-     "de": "beben"
+     "en": "to shake"
     },
     "suelo": {
-     "en": "ground",
-     "de": "Boden"
+     "en": "ground"
     },
     "divierte": {
-     "en": "has fun (divertirse)",
-     "de": "amüsiert sich (divertirse)"
+     "en": "has fun (divertirse)"
     },
     "queman": {
-     "en": "burn (quemar)",
-     "de": "verbrennen (quemar)"
+     "en": "burn (quemar)"
     },
     "premio": {
-     "en": "prize",
-     "de": "Preis"
+     "en": "prize"
     },
     "tradición": {
-     "en": "tradition",
-     "de": "Tradition"
+     "en": "tradition"
     },
     "emocionante": {
-     "en": "exciting",
-     "de": "aufregend"
+     "en": "exciting"
     },
     "triste": {
-     "en": "sad",
-     "de": "traurig"
+     "en": "sad"
     },
     "desaparece": {
-     "en": "disappears (desaparecer)",
-     "de": "verschwindet (desaparecer)"
+     "en": "disappears (desaparecer)"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What are the fallas made of?",
-      "de": "Woraus bestehen die Fallas?"
+      "en": "What are the fallas made of?"
      },
      "options": [
       {
-       "en": "Stone and metal",
-       "de": "Stein und Metall"
+       "en": "Stone and metal"
       },
       {
-       "en": "Flowers",
-       "de": "Blumen"
+       "en": "Flowers"
       },
       {
-       "en": "Cardboard and wood",
-       "de": "Pappe und Holz"
+       "en": "Cardboard and wood"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What happens on the last night?",
-      "de": "Was passiert in der letzten Nacht?"
+      "en": "What happens on the last night?"
      },
      "options": [
       {
-       "en": "There is a football match",
-       "de": "Es gibt ein Fußballspiel"
+       "en": "There is a football match"
       },
       {
-       "en": "The fallas are burned, except the prizewinner",
-       "de": "Die Fallas werden verbrannt, außer dem Preisträger"
+       "en": "The fallas are burned, except the prizewinner"
       },
       {
-       "en": "All fallas are sold",
-       "de": "Alle Fallas werden verkauft"
+       "en": "All fallas are sold"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "Why is the tradition a bit sad?",
-      "de": "Warum ist die Tradition etwas traurig?"
+      "en": "Why is the tradition a bit sad?"
      },
      "options": [
       {
-       "en": "So much work disappears in a few hours",
-       "de": "So viel Arbeit verschwindet in wenigen Stunden"
+       "en": "So much work disappears in a few hours"
       },
       {
-       "en": "It rains every year",
-       "de": "Es regnet jedes Jahr"
+       "en": "It rains every year"
       },
       {
-       "en": "It is very expensive for tourists",
-       "de": "Sie ist für Touristen sehr teuer"
+       "en": "It is very expensive for tourists"
       }
      ],
      "answer": 0
@@ -1249,148 +988,116 @@
    "level": "A2",
    "icon": "🛍️",
    "title": {
-    "en": "My first job",
-    "de": "Mein erster Job"
+    "en": "My first job"
    },
    "text": "Hace un año empecé a trabajar en una tienda de ropa del centro de Zaragoza. Al principio estaba nervioso porque no tenía experiencia y no conocía a nadie. Mi jefa, Carmen, me explicó todo con paciencia: cómo usar la caja, cómo doblar la ropa y cómo atender a los clientes.\n\nTrabajo de lunes a viernes, de diez a seis, con una pausa de una hora para comer. Lo mejor es que mis compañeros son muy buena gente y siempre nos ayudamos. Lo peor son las rebajas de enero, cuando hay muchísima gente y casi no tengo tiempo de sentarme. Con mi primer sueldo me compré unas zapatillas e invité a mis padres a cenar.",
    "gloss": {
     "empecé": {
-     "en": "I started (empezar)",
-     "de": "ich begann (empezar)"
+     "en": "I started (empezar)"
     },
     "tienda": {
-     "en": "shop",
-     "de": "Laden"
+     "en": "shop"
     },
     "ropa": {
-     "en": "clothes",
-     "de": "Kleidung"
+     "en": "clothes"
     },
     "principio": {
-     "en": "beginning",
-     "de": "Anfang"
+     "en": "beginning"
     },
     "nervioso": {
-     "en": "nervous",
-     "de": "nervös"
+     "en": "nervous"
     },
     "experiencia": {
-     "en": "experience",
-     "de": "Erfahrung"
+     "en": "experience"
     },
     "jefa": {
-     "en": "boss (female)",
-     "de": "Chefin"
+     "en": "boss (female)"
     },
     "paciencia": {
-     "en": "patience",
-     "de": "Geduld"
+     "en": "patience"
     },
     "caja": {
-     "en": "till",
-     "de": "Kasse"
+     "en": "till"
     },
     "doblar": {
-     "en": "to fold",
-     "de": "falten"
+     "en": "to fold"
     },
     "clientes": {
-     "en": "customers",
-     "de": "Kunden"
+     "en": "customers"
     },
     "pausa": {
-     "en": "break",
-     "de": "Pause"
+     "en": "break"
     },
     "compañeros": {
-     "en": "colleagues",
-     "de": "Kollegen"
+     "en": "colleagues"
     },
     "ayudamos": {
-     "en": "we help (ayudar)",
-     "de": "wir helfen (ayudar)"
+     "en": "we help (ayudar)"
     },
     "rebajas": {
-     "en": "sales",
-     "de": "Schlussverkauf"
+     "en": "sales"
     },
     "sentarme": {
-     "en": "to sit down (sentarse)",
-     "de": "mich hinsetzen (sentarse)"
+     "en": "to sit down (sentarse)"
     },
     "sueldo": {
-     "en": "salary",
-     "de": "Gehalt"
+     "en": "salary"
     },
     "zapatillas": {
-     "en": "trainers",
-     "de": "Turnschuhe"
+     "en": "trainers"
     },
     "invité": {
-     "en": "I invited (invitar)",
-     "de": "ich lud ein (invitar)"
+     "en": "I invited (invitar)"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "Why was the narrator nervous at first?",
-      "de": "Warum war der Erzähler anfangs nervös?"
+      "en": "Why was the narrator nervous at first?"
      },
      "options": [
       {
-       "en": "The boss was strict",
-       "de": "Die Chefin war streng"
+       "en": "The boss was strict"
       },
       {
-       "en": "The shop was far away",
-       "de": "Der Laden war weit weg"
+       "en": "The shop was far away"
       },
       {
-       "en": "No experience and knew nobody",
-       "de": "Keine Erfahrung und er kannte niemanden"
+       "en": "No experience and knew nobody"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What is the worst part of the job?",
-      "de": "Was ist das Schlimmste an der Arbeit?"
+      "en": "What is the worst part of the job?"
      },
      "options": [
       {
-       "en": "The lunch break",
-       "de": "Die Mittagspause"
+       "en": "The lunch break"
       },
       {
-       "en": "The January sales",
-       "de": "Der Januar-Schlussverkauf"
+       "en": "The January sales"
       },
       {
-       "en": "The colleagues",
-       "de": "Die Kollegen"
+       "en": "The colleagues"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What did he do with his first salary?",
-      "de": "Was machte er mit seinem ersten Gehalt?"
+      "en": "What did he do with his first salary?"
      },
      "options": [
       {
-       "en": "Bought trainers and took his parents to dinner",
-       "de": "Kaufte Turnschuhe und lud seine Eltern zum Essen ein"
+       "en": "Bought trainers and took his parents to dinner"
       },
       {
-       "en": "Saved it all",
-       "de": "Sparte alles"
+       "en": "Saved it all"
       },
       {
-       "en": "Went on holiday",
-       "de": "Machte Urlaub"
+       "en": "Went on holiday"
       }
      ],
      "answer": 0
@@ -1402,168 +1109,131 @@
    "level": "B1",
    "icon": "🐂",
    "title": {
-    "en": "San Fermín in Pamplona",
-    "de": "San Fermín in Pamplona"
+    "en": "San Fermín in Pamplona"
    },
    "text": "Cada año, del 6 al 14 de julio, Pamplona se llena de gente vestida de blanco con un pañuelo rojo al cuello. Son las fiestas de San Fermín, conocidas en todo el mundo por los encierros, en los que seis toros corren por las calles del casco viejo mientras cientos de personas intentan correr delante de ellos. Aunque la imagen más famosa es la del encierro, los pamploneses aseguran que la fiesta es mucho más: hay desfiles de gigantes y cabezudos, conciertos, fuegos artificiales y comidas populares en las peñas, que son grupos de amigos que se reúnen durante todo el año para organizarse.\n\nEl encierro es peligroso y cada verano hay heridos, por lo que las autoridades insisten en que solo deben participar los que estén preparados. Mi tío, que corrió varios años cuando era joven, cuenta que lo más difícil no es correr, sino mantener la calma cuando ves al toro detrás de ti. Yo no me atrevería nunca, pero me encantaría vivir el ambiente al menos una vez, aunque fuera como espectador desde un balcón.",
    "gloss": {
     "pañuelo": {
-     "en": "scarf, neckerchief",
-     "de": "Halstuch"
+     "en": "scarf, neckerchief"
     },
     "cuello": {
-     "en": "neck",
-     "de": "Hals"
+     "en": "neck"
     },
     "encierros": {
-     "en": "bull runs",
-     "de": "Stiertreiben"
+     "en": "bull runs"
     },
     "toros": {
-     "en": "bulls",
-     "de": "Stiere"
+     "en": "bulls"
     },
     "casco": {
-     "en": "old town (lit. helmet)",
-     "de": "Altstadt (wörtl. Helm)"
+     "en": "old town (lit. helmet)"
     },
     "viejo": {
-     "en": "old",
-     "de": "alt"
+     "en": "old"
     },
     "intentan": {
-     "en": "try (intentar)",
-     "de": "versuchen (intentar)"
+     "en": "try (intentar)"
     },
     "delante": {
-     "en": "in front",
-     "de": "davor"
+     "en": "in front"
     },
     "aseguran": {
-     "en": "claim (asegurar)",
-     "de": "versichern (asegurar)"
+     "en": "claim (asegurar)"
     },
     "desfiles": {
-     "en": "parades",
-     "de": "Umzüge"
+     "en": "parades"
     },
     "gigantes": {
-     "en": "giants",
-     "de": "Riesen"
+     "en": "giants"
     },
     "cabezudos": {
-     "en": "big-head figures",
-     "de": "Riesenkopf-Figuren"
+     "en": "big-head figures"
     },
     "fuegos": {
-     "en": "fire, fireworks",
-     "de": "Feuer"
+     "en": "fire, fireworks"
     },
     "artificiales": {
-     "en": "artificial",
-     "de": "künstlich"
+     "en": "artificial"
     },
     "peñas": {
-     "en": "supporters' clubs",
-     "de": "Festclubs"
+     "en": "supporters' clubs"
     },
     "reúnen": {
-     "en": "meet (reunirse)",
-     "de": "treffen sich (reunirse)"
+     "en": "meet (reunirse)"
     },
     "peligroso": {
-     "en": "dangerous",
-     "de": "gefährlich"
+     "en": "dangerous"
     },
     "heridos": {
-     "en": "injured people",
-     "de": "Verletzte"
+     "en": "injured people"
     },
     "autoridades": {
-     "en": "authorities",
-     "de": "Behörden"
+     "en": "authorities"
     },
     "calma": {
-     "en": "calm",
-     "de": "Ruhe"
+     "en": "calm"
     },
     "atrevería": {
-     "en": "would dare (atreverse)",
-     "de": "würde sich trauen (atreverse)"
+     "en": "would dare (atreverse)"
     },
     "ambiente": {
-     "en": "atmosphere",
-     "de": "Atmosphäre"
+     "en": "atmosphere"
     },
     "espectador": {
-     "en": "spectator",
-     "de": "Zuschauer"
+     "en": "spectator"
     },
     "balcón": {
-     "en": "balcony",
-     "de": "Balkon"
+     "en": "balcony"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What do participants wear?",
-      "de": "Was tragen die Teilnehmer?"
+      "en": "What do participants wear?"
      },
      "options": [
       {
-       "en": "Black suits",
-       "de": "Schwarze Anzüge"
+       "en": "Black suits"
       },
       {
-       "en": "Costumes of giants",
-       "de": "Riesenkostüme"
+       "en": "Costumes of giants"
       },
       {
-       "en": "White clothes and a red scarf",
-       "de": "Weiße Kleidung und ein rotes Halstuch"
+       "en": "White clothes and a red scarf"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "According to the narrator's uncle, what is hardest?",
-      "de": "Was ist laut dem Onkel am schwersten?"
+      "en": "According to the narrator's uncle, what is hardest?"
      },
      "options": [
       {
-       "en": "Finding a place to sleep",
-       "de": "Eine Schlafgelegenheit zu finden"
+       "en": "Finding a place to sleep"
       },
       {
-       "en": "Staying calm with the bull behind you",
-       "de": "Ruhig zu bleiben, wenn der Stier hinter einem ist"
+       "en": "Staying calm with the bull behind you"
       },
       {
-       "en": "Running fast",
-       "de": "Schnell zu rennen"
+       "en": "Running fast"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "Would the narrator run in the bull run?",
-      "de": "Würde der Erzähler beim Stiertreiben mitlaufen?"
+      "en": "Would the narrator run in the bull run?"
      },
      "options": [
       {
-       "en": "No, but he'd like to watch from a balcony",
-       "de": "Nein, aber er würde gern vom Balkon zusehen"
+       "en": "No, but he'd like to watch from a balcony"
       },
       {
-       "en": "Yes, every year",
-       "de": "Ja, jedes Jahr"
+       "en": "Yes, every year"
       },
       {
-       "en": "He has already run twice",
-       "de": "Er ist schon zweimal gelaufen"
+       "en": "He has already run twice"
       }
      ],
      "answer": 0
@@ -1575,156 +1245,122 @@
    "level": "B1",
    "icon": "💻",
    "title": {
-    "en": "Working from home",
-    "de": "Von zu Hause arbeiten"
+    "en": "Working from home"
    },
    "text": "Desde que mi empresa permitió el teletrabajo tres días a la semana, mi vida ha cambiado bastante. Antes tenía que levantarme a las seis y media y pasar casi una hora en el metro para llegar a la oficina. Ahora, los lunes, miércoles y viernes trabajo desde casa, y he descubierto que soy mucho más productivo cuando nadie me interrumpe. Además, ahorro dinero en transporte y como mejor, porque cocino en casa en vez de comprar un menú del día.\n\nSin embargo, no todo son ventajas. A veces echo de menos charlar con mis compañeros y tomar café con ellos. Cuando trabajas solo, es fácil que se mezclen la vida laboral y la personal: me he sorprendido contestando correos a las diez de la noche. Por eso he decidido ponerme un horario fijo y apagar el ordenador a las seis en punto. Si tuviera que elegir, creo que la mejor opción es la mezcla que tengo ahora: unos días en casa y otros en la oficina.",
    "gloss": {
     "teletrabajo": {
-     "en": "remote work",
-     "de": "Homeoffice"
+     "en": "remote work"
     },
     "levantarme": {
-     "en": "to get up (levantarse)",
-     "de": "aufstehen (levantarse)"
+     "en": "to get up (levantarse)"
     },
     "descubierto": {
-     "en": "discovered (descubrir)",
-     "de": "entdeckt (descubrir)"
+     "en": "discovered (descubrir)"
     },
     "productivo": {
-     "en": "productive",
-     "de": "produktiv"
+     "en": "productive"
     },
     "interrumpe": {
-     "en": "interrupts (interrumpir)",
-     "de": "unterbricht (interrumpir)"
+     "en": "interrupts (interrumpir)"
     },
     "ahorro": {
-     "en": "I save (ahorrar)",
-     "de": "ich spare (ahorrar)"
+     "en": "I save (ahorrar)"
     },
     "transporte": {
-     "en": "transport",
-     "de": "Verkehrsmittel"
+     "en": "transport"
     },
     "menú": {
-     "en": "set menu",
-     "de": "Menü"
+     "en": "set menu"
     },
     "ventajas": {
-     "en": "advantages",
-     "de": "Vorteile"
+     "en": "advantages"
     },
     "echo": {
-     "en": "I miss, throw (echar)",
-     "de": "ich vermisse (echar de menos)"
+     "en": "I miss, throw (echar)"
     },
     "charlar": {
-     "en": "to chat",
-     "de": "plaudern"
+     "en": "to chat"
     },
     "mezclen": {
-     "en": "get mixed (mezclarse)",
-     "de": "vermischen sich (mezclarse)"
+     "en": "get mixed (mezclarse)"
     },
     "laboral": {
-     "en": "work-related",
-     "de": "beruflich"
+     "en": "work-related"
     },
     "sorprendido": {
-     "en": "surprised (sorprenderse)",
-     "de": "überrascht (sorprenderse)"
+     "en": "surprised (sorprenderse)"
     },
     "correos": {
-     "en": "emails",
-     "de": "E-Mails"
+     "en": "emails"
     },
     "horario": {
-     "en": "schedule",
-     "de": "Zeitplan"
+     "en": "schedule"
     },
     "fijo": {
-     "en": "fixed",
-     "de": "fest"
+     "en": "fixed"
     },
     "apagar": {
-     "en": "to switch off",
-     "de": "ausschalten"
+     "en": "to switch off"
     },
     "ordenador": {
-     "en": "computer",
-     "de": "Computer"
+     "en": "computer"
     },
     "elegir": {
-     "en": "to choose",
-     "de": "wählen"
+     "en": "to choose"
     },
     "mezcla": {
-     "en": "mix",
-     "de": "Mischung"
+     "en": "mix"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "How many days a week does he work from home?",
-      "de": "An wie vielen Tagen arbeitet er von zu Hause?"
+      "en": "How many days a week does he work from home?"
      },
      "options": [
       {
-       "en": "Five",
-       "de": "An fünf"
+       "en": "Five"
       },
       {
-       "en": "One",
-       "de": "An einem"
+       "en": "One"
       },
       {
-       "en": "Three",
-       "de": "An drei"
+       "en": "Three"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What problem has he noticed?",
-      "de": "Welches Problem hat er bemerkt?"
+      "en": "What problem has he noticed?"
      },
      "options": [
       {
-       "en": "He has no coffee",
-       "de": "Er hat keinen Kaffee"
+       "en": "He has no coffee"
       },
       {
-       "en": "Work and private life get mixed up",
-       "de": "Beruf und Privatleben vermischen sich"
+       "en": "Work and private life get mixed up"
       },
       {
-       "en": "His internet is slow",
-       "de": "Sein Internet ist langsam"
+       "en": "His internet is slow"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What has he decided to do?",
-      "de": "Was hat er beschlossen?"
+      "en": "What has he decided to do?"
      },
      "options": [
       {
-       "en": "Set fixed working hours",
-       "de": "Feste Arbeitszeiten festzulegen"
+       "en": "Set fixed working hours"
       },
       {
-       "en": "Work only at home",
-       "de": "Nur noch zu Hause zu arbeiten"
+       "en": "Work only at home"
       },
       {
-       "en": "Change company",
-       "de": "Die Firma zu wechseln"
+       "en": "Change company"
       }
      ],
      "answer": 0
@@ -1736,164 +1372,128 @@
    "level": "B1",
    "icon": "🚄",
    "title": {
-    "en": "Travelling by train",
-    "de": "Mit dem Zug reisen"
+    "en": "Travelling by train"
    },
    "text": "Viajar en tren por España se ha vuelto cada vez más popular. La red de alta velocidad, conocida como AVE, une Madrid con ciudades como Sevilla, Barcelona, Valencia o Málaga en un tiempo que hace unos años parecía imposible: de Madrid a Sevilla se tarda unas dos horas y media. Mucha gente prefiere el tren al avión porque no hace falta llegar con dos horas de antelación, no hay que facturar la maleta y las estaciones suelen estar en el centro de la ciudad.\n\nPara comprar los billetes conviene reservar con tiempo, ya que los precios suben cuando se acerca la fecha del viaje. Las compañías de bajo coste han hecho bajar los precios en algunas rutas. Yo suelo viajar en tren cuando voy a ver a mi familia en Andalucía. Llevo un libro, escucho música y, si tengo suerte, disfruto del paisaje: campos de olivos hasta donde alcanza la vista. Lo único que no me gusta es cuando hay retrasos, aunque, para ser sincero, ocurre bastante menos que en otros países.",
    "gloss": {
     "red": {
-     "en": "network",
-     "de": "Netz"
+     "en": "network"
     },
     "velocidad": {
-     "en": "speed",
-     "de": "Geschwindigkeit"
+     "en": "speed"
     },
     "une": {
-     "en": "connects (unir)",
-     "de": "verbindet (unir)"
+     "en": "connects (unir)"
     },
     "tarda": {
-     "en": "takes (tardar)",
-     "de": "dauert (tardar)"
+     "en": "takes (tardar)"
     },
     "prefiere": {
-     "en": "prefers (preferir)",
-     "de": "bevorzugt (preferir)"
+     "en": "prefers (preferir)"
     },
     "antelación": {
-     "en": "advance, notice",
-     "de": "Vorlauf"
+     "en": "advance, notice"
     },
     "facturar": {
-     "en": "to check in (luggage)",
-     "de": "aufgeben (Gepäck)"
+     "en": "to check in (luggage)"
     },
     "maleta": {
-     "en": "suitcase",
-     "de": "Koffer"
+     "en": "suitcase"
     },
     "estaciones": {
-     "en": "stations",
-     "de": "Bahnhöfe"
+     "en": "stations"
     },
     "billetes": {
-     "en": "tickets",
-     "de": "Fahrkarten"
+     "en": "tickets"
     },
     "conviene": {
-     "en": "it is advisable (convenir)",
-     "de": "es empfiehlt sich (convenir)"
+     "en": "it is advisable (convenir)"
     },
     "reservar": {
-     "en": "to book",
-     "de": "buchen"
+     "en": "to book"
     },
     "suben": {
-     "en": "go up (subir)",
-     "de": "steigen (subir)"
+     "en": "go up (subir)"
     },
     "fecha": {
-     "en": "date",
-     "de": "Datum"
+     "en": "date"
     },
     "compañías": {
-     "en": "companies",
-     "de": "Gesellschaften"
+     "en": "companies"
     },
     "coste": {
-     "en": "cost",
-     "de": "Kosten"
+     "en": "cost"
     },
     "rutas": {
-     "en": "routes",
-     "de": "Strecken"
+     "en": "routes"
     },
     "paisaje": {
-     "en": "landscape",
-     "de": "Landschaft"
+     "en": "landscape"
     },
     "olivos": {
-     "en": "olive trees",
-     "de": "Olivenbäume"
+     "en": "olive trees"
     },
     "alcanza": {
-     "en": "reaches (alcanzar)",
-     "de": "reicht (alcanzar)"
+     "en": "reaches (alcanzar)"
     },
     "vista": {
-     "en": "view, sight",
-     "de": "Sicht"
+     "en": "view, sight"
     },
     "retrasos": {
-     "en": "delays",
-     "de": "Verspätungen"
+     "en": "delays"
     },
     "sincero": {
-     "en": "honest",
-     "de": "ehrlich"
+     "en": "honest"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "How long does the AVE take from Madrid to Seville?",
-      "de": "Wie lange braucht der AVE von Madrid nach Sevilla?"
+      "en": "How long does the AVE take from Madrid to Seville?"
      },
      "options": [
       {
-       "en": "About five hours",
-       "de": "Etwa fünf Stunden"
+       "en": "About five hours"
       },
       {
-       "en": "About one hour",
-       "de": "Etwa eine Stunde"
+       "en": "About one hour"
       },
       {
-       "en": "About two and a half hours",
-       "de": "Etwa zweieinhalb Stunden"
+       "en": "About two and a half hours"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "Why do many people prefer the train to the plane?",
-      "de": "Warum bevorzugen viele den Zug gegenüber dem Flugzeug?"
+      "en": "Why do many people prefer the train to the plane?"
      },
      "options": [
       {
-       "en": "It is faster than any plane",
-       "de": "Er ist schneller als jedes Flugzeug"
+       "en": "It is faster than any plane"
       },
       {
-       "en": "No early arrival or luggage check-in; central stations",
-       "de": "Keine frühe Ankunft und kein Gepäck aufgeben; zentrale Bahnhöfe"
+       "en": "No early arrival or luggage check-in; central stations"
       },
       {
-       "en": "It is always cheaper",
-       "de": "Er ist immer billiger"
+       "en": "It is always cheaper"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What is the one thing the narrator dislikes?",
-      "de": "Was mag der Erzähler nicht?"
+      "en": "What is the one thing the narrator dislikes?"
      },
      "options": [
       {
-       "en": "Delays",
-       "de": "Verspätungen"
+       "en": "Delays"
       },
       {
-       "en": "The landscape",
-       "de": "Die Landschaft"
+       "en": "The landscape"
       },
       {
-       "en": "Reading on trains",
-       "de": "Im Zug zu lesen"
+       "en": "Reading on trains"
       }
      ],
      "answer": 0
@@ -1905,160 +1505,125 @@
    "level": "B1",
    "icon": "🍤",
    "title": {
-    "en": "Tapas culture",
-    "de": "Tapas-Kultur"
+    "en": "Tapas culture"
    },
    "text": "Las tapas son mucho más que una forma de comer: son una costumbre social. En ciudades como Granada, León o Logroño, cuando pides una bebida te ponen una tapa gratis, y la gente va de bar en bar probando un poco de cada sitio. Se dice que el origen de la palabra está en la costumbre de tapar la copa con una rebanada de pan o de jamón para que no entraran moscas.\n\nHay tapas clásicas que casi todo el mundo conoce: la tortilla de patatas, las croquetas, las patatas bravas, el pulpo a la gallega o el jamón ibérico. Pero cada región tiene sus especialidades. En el País Vasco las llaman pintxos y suelen estar clavadas con un palillo sobre una rebanada de pan; en Andalucía es habitual pedir media ración para compartir. Lo bonito de este ritual es que se come de pie, se habla alto y nadie tiene prisa. Si visitas España, te recomiendo que cenes de tapas al menos una vez, preferiblemente con amigos y sin mirar el reloj.",
    "gloss": {
     "costumbre": {
-     "en": "custom",
-     "de": "Brauch"
+     "en": "custom"
     },
     "bebida": {
-     "en": "drink",
-     "de": "Getränk"
+     "en": "drink"
     },
     "gratis": {
-     "en": "free",
-     "de": "gratis"
+     "en": "free"
     },
     "probando": {
-     "en": "trying (probar)",
-     "de": "probierend (probar)"
+     "en": "trying (probar)"
     },
     "origen": {
-     "en": "origin",
-     "de": "Ursprung"
+     "en": "origin"
     },
     "tapar": {
-     "en": "to cover",
-     "de": "abdecken"
+     "en": "to cover"
     },
     "copa": {
-     "en": "glass",
-     "de": "Glas"
+     "en": "glass"
     },
     "rebanada": {
-     "en": "slice",
-     "de": "Scheibe"
+     "en": "slice"
     },
     "jamón": {
-     "en": "ham",
-     "de": "Schinken"
+     "en": "ham"
     },
     "moscas": {
-     "en": "flies",
-     "de": "Fliegen"
+     "en": "flies"
     },
     "croquetas": {
-     "en": "croquettes",
-     "de": "Kroketten"
+     "en": "croquettes"
     },
     "pulpo": {
-     "en": "octopus",
-     "de": "Oktopus"
+     "en": "octopus"
     },
     "especialidades": {
-     "en": "specialities",
-     "de": "Spezialitäten"
+     "en": "specialities"
     },
     "clavadas": {
-     "en": "pinned (clavar)",
-     "de": "aufgespießt (clavar)"
+     "en": "pinned (clavar)"
     },
     "palillo": {
-     "en": "toothpick",
-     "de": "Zahnstocher"
+     "en": "toothpick"
     },
     "habitual": {
-     "en": "usual",
-     "de": "üblich"
+     "en": "usual"
     },
     "ración": {
-     "en": "portion",
-     "de": "Portion"
+     "en": "portion"
     },
     "compartir": {
-     "en": "to share",
-     "de": "teilen"
+     "en": "to share"
     },
     "ritual": {
-     "en": "ritual",
-     "de": "Ritual"
+     "en": "ritual"
     },
     "prisa": {
-     "en": "hurry",
-     "de": "Eile"
+     "en": "hurry"
     },
     "preferiblemente": {
-     "en": "preferably",
-     "de": "am besten"
+     "en": "preferably"
     },
     "reloj": {
-     "en": "clock, watch",
-     "de": "Uhr"
+     "en": "clock, watch"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What do you get in some cities when you order a drink?",
-      "de": "Was bekommt man in manchen Städten zu einem Getränk?"
+      "en": "What do you get in some cities when you order a drink?"
      },
      "options": [
       {
-       "en": "A discount",
-       "de": "Einen Rabatt"
+       "en": "A discount"
       },
       {
-       "en": "A free dessert",
-       "de": "Einen kostenlosen Nachtisch"
+       "en": "A free dessert"
       },
       {
-       "en": "A free tapa",
-       "de": "Eine kostenlose Tapa"
+       "en": "A free tapa"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What are pintxos?",
-      "de": "Was sind Pintxos?"
+      "en": "What are pintxos?"
      },
      "options": [
       {
-       "en": "A dessert from Andalusia",
-       "de": "Ein Dessert aus Andalusien"
+       "en": "A dessert from Andalusia"
       },
       {
-       "en": "Basque tapas held with a toothpick",
-       "de": "Baskische Tapas, mit einem Zahnstocher zusammengehalten"
+       "en": "Basque tapas held with a toothpick"
       },
       {
-       "en": "A type of wine",
-       "de": "Eine Weinsorte"
+       "en": "A type of wine"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What does the narrator recommend?",
-      "de": "Was empfiehlt der Erzähler?"
+      "en": "What does the narrator recommend?"
      },
      "options": [
       {
-       "en": "Having dinner with tapas with friends",
-       "de": "Mit Freunden Tapas zum Abendessen zu essen"
+       "en": "Having dinner with tapas with friends"
       },
       {
-       "en": "Eating alone quickly",
-       "de": "Allein und schnell zu essen"
+       "en": "Eating alone quickly"
       },
       {
-       "en": "Avoiding bars",
-       "de": "Bars zu meiden"
+       "en": "Avoiding bars"
       }
      ],
      "answer": 0
@@ -2070,152 +1635,119 @@
    "level": "B1",
    "icon": "🥾",
    "title": {
-    "en": "The Camino de Santiago",
-    "de": "Der Jakobsweg"
+    "en": "The Camino de Santiago"
    },
    "text": "El Camino de Santiago es una ruta de peregrinación que recorren miles de personas cada año para llegar a la catedral de Santiago de Compostela, donde, según la tradición, está enterrado el apóstol Santiago. Existen muchos caminos, pero el más popular es el Camino Francés, que empieza en los Pirineos y atraviesa unos ochocientos kilómetros de montañas, llanuras y pueblos pequeños.\n\nHace diez años la mayoría de los peregrinos eran creyentes, pero hoy hay gente de todas las edades y por motivos muy distintos: deporte, aventura, curiosidad o simplemente la necesidad de desconectar. Los peregrinos duermen en albergues baratos, caminan unos veinticinco kilómetros al día y llevan una credencial en la que les sellan cada etapa. Al llegar a Santiago reciben un certificado llamado la Compostela.\n\nUna amiga mía lo hizo el año pasado y me contó que, aunque le dolían los pies y llovió durante días, fue una de las mejores experiencias de su vida. Dice que lo más valioso no fue el destino, sino la gente que conoció por el camino y la sensación de tener tiempo para pensar.",
    "gloss": {
     "ruta": {
-     "en": "route",
-     "de": "Route"
+     "en": "route"
     },
     "peregrinación": {
-     "en": "pilgrimage",
-     "de": "Pilgerreise"
+     "en": "pilgrimage"
     },
     "recorren": {
-     "en": "travel along (recorrer)",
-     "de": "legen zurück (recorrer)"
+     "en": "travel along (recorrer)"
     },
     "enterrado": {
-     "en": "buried (enterrar)",
-     "de": "begraben (enterrar)"
+     "en": "buried (enterrar)"
     },
     "apóstol": {
-     "en": "apostle",
-     "de": "Apostel"
+     "en": "apostle"
     },
     "atraviesa": {
-     "en": "crosses (atravesar)",
-     "de": "durchquert (atravesar)"
+     "en": "crosses (atravesar)"
     },
     "llanuras": {
-     "en": "plains",
-     "de": "Ebenen"
+     "en": "plains"
     },
     "peregrinos": {
-     "en": "pilgrims",
-     "de": "Pilger"
+     "en": "pilgrims"
     },
     "creyentes": {
-     "en": "believers",
-     "de": "Gläubige"
+     "en": "believers"
     },
     "aventura": {
-     "en": "adventure",
-     "de": "Abenteuer"
+     "en": "adventure"
     },
     "desconectar": {
-     "en": "to switch off",
-     "de": "abschalten"
+     "en": "to switch off"
     },
     "albergues": {
-     "en": "hostels",
-     "de": "Herbergen"
+     "en": "hostels"
     },
     "credencial": {
-     "en": "pilgrim passport",
-     "de": "Pilgerpass"
+     "en": "pilgrim passport"
     },
     "sellan": {
-     "en": "stamp (sellar)",
-     "de": "stempeln (sellar)"
+     "en": "stamp (sellar)"
     },
     "etapa": {
-     "en": "stage",
-     "de": "Etappe"
+     "en": "stage"
     },
     "certificado": {
-     "en": "certificate",
-     "de": "Urkunde"
+     "en": "certificate"
     },
     "pies": {
-     "en": "feet",
-     "de": "Füße"
+     "en": "feet"
     },
     "valioso": {
-     "en": "valuable",
-     "de": "wertvoll"
+     "en": "valuable"
     },
     "destino": {
-     "en": "destination",
-     "de": "Ziel"
+     "en": "destination"
     },
     "sensación": {
-     "en": "feeling",
-     "de": "Gefühl"
+     "en": "feeling"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "Where does the Camino Francés start?",
-      "de": "Wo beginnt der Camino Francés?"
+      "en": "Where does the Camino Francés start?"
      },
      "options": [
       {
-       "en": "In Madrid",
-       "de": "In Madrid"
+       "en": "In Madrid"
       },
       {
-       "en": "In Seville",
-       "de": "In Sevilla"
+       "en": "In Seville"
       },
       {
-       "en": "In the Pyrenees",
-       "de": "In den Pyrenäen"
+       "en": "In the Pyrenees"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "Who walks the Camino today?",
-      "de": "Wer geht heute den Jakobsweg?"
+      "en": "Who walks the Camino today?"
      },
      "options": [
       {
-       "en": "Only young athletes",
-       "de": "Nur junge Sportler"
+       "en": "Only young athletes"
       },
       {
-       "en": "People of all ages with different reasons",
-       "de": "Menschen jeden Alters aus verschiedenen Gründen"
+       "en": "People of all ages with different reasons"
       },
       {
-       "en": "Only religious believers",
-       "de": "Nur religiöse Gläubige"
+       "en": "Only religious believers"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What was most valuable for the narrator's friend?",
-      "de": "Was war für die Freundin des Erzählers am wertvollsten?"
+      "en": "What was most valuable for the narrator's friend?"
      },
      "options": [
       {
-       "en": "The people she met and time to think",
-       "de": "Die Menschen, die sie traf, und Zeit zum Nachdenken"
+       "en": "The people she met and time to think"
       },
       {
-       "en": "Arriving fast",
-       "de": "Schnell anzukommen"
+       "en": "Arriving fast"
       },
       {
-       "en": "The good weather",
-       "de": "Das gute Wetter"
+       "en": "The good weather"
       }
      ],
      "answer": 0
@@ -2227,156 +1759,122 @@
    "level": "B2",
    "icon": "🏙️",
    "title": {
-    "en": "Tourism and its price",
-    "de": "Tourismus und sein Preis"
+    "en": "Tourism and its price"
    },
    "text": "España es uno de los países más visitados del mundo, y el turismo supone en torno al doce por ciento de su economía. Sin embargo, en los últimos años el éxito turístico ha provocado un debate cada vez más intenso, sobre todo en ciudades como Barcelona, Palma o Málaga. Los vecinos de los barrios céntricos denuncian que los pisos turísticos han hecho subir los alquileres hasta niveles inasumibles para quienes trabajan en la ciudad, y que muchos comercios de toda la vida han cerrado para dejar paso a tiendas de recuerdos.\n\nLas administraciones han reaccionado de forma desigual: algunas han limitado las licencias para nuevos apartamentos turísticos, mientras que otras temen que cualquier restricción espante a los visitantes y reduzca los ingresos. Los defensores del sector recuerdan que millones de empleos dependen de él y que, bien gestionado, el turismo puede conservar el patrimonio y financiar servicios públicos.\n\nLa solución, según muchos expertos, no pasa por elegir entre turismo y vecinos, sino por repartir mejor los visitantes a lo largo del año y del territorio, promoviendo destinos menos masificados del interior. Habrá que ver si, de aquí a unos años, se habrá logrado ese equilibrio o si el malestar habrá ido a más.",
    "gloss": {
     "supone": {
-     "en": "represents (suponer)",
-     "de": "macht aus (suponer)"
+     "en": "represents (suponer)"
     },
     "economía": {
-     "en": "economy",
-     "de": "Wirtschaft"
+     "en": "economy"
     },
     "éxito": {
-     "en": "success",
-     "de": "Erfolg"
+     "en": "success"
     },
     "provocado": {
-     "en": "caused (provocar)",
-     "de": "ausgelöst (provocar)"
+     "en": "caused (provocar)"
     },
     "vecinos": {
-     "en": "residents, neighbours",
-     "de": "Anwohner"
+     "en": "residents, neighbours"
     },
     "denuncian": {
-     "en": "denounce, complain (denunciar)",
-     "de": "prangern an (denunciar)"
+     "en": "denounce, complain (denunciar)"
     },
     "alquileres": {
-     "en": "rents",
-     "de": "Mieten"
+     "en": "rents"
     },
     "inasumibles": {
-     "en": "unaffordable",
-     "de": "untragbar"
+     "en": "unaffordable"
     },
     "comercios": {
-     "en": "shops, businesses",
-     "de": "Geschäfte"
+     "en": "shops, businesses"
     },
     "licencias": {
-     "en": "licences",
-     "de": "Lizenzen"
+     "en": "licences"
     },
     "temen": {
-     "en": "fear (temer)",
-     "de": "fürchten (temer)"
+     "en": "fear (temer)"
     },
     "espante": {
-     "en": "scares off (espantar)",
-     "de": "abschreckt (espantar)"
+     "en": "scares off (espantar)"
     },
     "ingresos": {
-     "en": "income",
-     "de": "Einnahmen"
+     "en": "income"
     },
     "empleos": {
-     "en": "jobs",
-     "de": "Arbeitsplätze"
+     "en": "jobs"
     },
     "gestionado": {
-     "en": "managed (gestionar)",
-     "de": "verwaltet (gestionar)"
+     "en": "managed (gestionar)"
     },
     "patrimonio": {
-     "en": "heritage",
-     "de": "Kulturerbe"
+     "en": "heritage"
     },
     "financiar": {
-     "en": "to finance",
-     "de": "finanzieren"
+     "en": "to finance"
     },
     "repartir": {
-     "en": "to distribute",
-     "de": "verteilen"
+     "en": "to distribute"
     },
     "masificados": {
-     "en": "overcrowded",
-     "de": "überlaufen"
+     "en": "overcrowded"
     },
     "equilibrio": {
-     "en": "balance",
-     "de": "Gleichgewicht"
+     "en": "balance"
     },
     "malestar": {
-     "en": "discontent",
-     "de": "Unmut"
+     "en": "discontent"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "What complaint do residents of central districts make?",
-      "de": "Worüber beklagen sich die Anwohner der Zentren?"
+      "en": "What complaint do residents of central districts make?"
      },
      "options": [
       {
-       "en": "Too few tourists come",
-       "de": "Es kommen zu wenige Touristen"
+       "en": "Too few tourists come"
       },
       {
-       "en": "Shops are open too late",
-       "de": "Geschäfte haben zu lange offen"
+       "en": "Shops are open too late"
       },
       {
-       "en": "Tourist flats push rents up",
-       "de": "Ferienwohnungen treiben die Mieten hoch"
+       "en": "Tourist flats push rents up"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "Why are some authorities reluctant to restrict tourism?",
-      "de": "Warum zögern manche Behörden, den Tourismus zu begrenzen?"
+      "en": "Why are some authorities reluctant to restrict tourism?"
      },
      "options": [
       {
-       "en": "Residents ask them not to",
-       "de": "Die Anwohner bitten sie darum"
+       "en": "Residents ask them not to"
       },
       {
-       "en": "They fear losing visitors and income",
-       "de": "Sie fürchten den Verlust von Besuchern und Einnahmen"
+       "en": "They fear losing visitors and income"
       },
       {
-       "en": "They have no laws",
-       "de": "Sie haben keine Gesetze"
+       "en": "They have no laws"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What solution do many experts suggest?",
-      "de": "Welche Lösung schlagen viele Experten vor?"
+      "en": "What solution do many experts suggest?"
      },
      "options": [
       {
-       "en": "Spread visitors more across the year and territory",
-       "de": "Besucher besser über Jahr und Gebiet verteilen"
+       "en": "Spread visitors more across the year and territory"
       },
       {
-       "en": "Ban tourism completely",
-       "de": "Tourismus komplett verbieten"
+       "en": "Ban tourism completely"
       },
       {
-       "en": "Raise hotel prices only",
-       "de": "Nur die Hotelpreise erhöhen"
+       "en": "Raise hotel prices only"
       }
      ],
      "answer": 0
@@ -2388,160 +1886,125 @@
    "level": "B2",
    "icon": "🕒",
    "title": {
-    "en": "Schedules and the siesta myth",
-    "de": "Zeitpläne und der Siesta-Mythos"
+    "en": "Schedules and the siesta myth"
    },
    "text": "Pocos tópicos sobre España están tan extendidos como el de la siesta, y pocos son tan inexactos. Aunque es cierto que en algunos pueblos las tiendas cierran a mediodía, la mayoría de los españoles no duerme la siesta de forma habitual: las jornadas laborales son largas y, a menudo, se parten en dos con una pausa para comer de hasta dos horas. Lo que sí distingue a España de sus vecinos es el desfase horario: se almuerza hacia las dos o las tres de la tarde, se cena a las nueve o más tarde y la vida nocturna empieza cuando en otros países ya se duerme.\n\nLos expertos señalan que el origen de esa anomalía es histórico: en 1940 el país adelantó su reloj para alinearse con la Alemania nazi, y nunca volvió a su huso horario natural, que coincide con el de Portugal y el Reino Unido. Como consecuencia, los españoles duermen de media menos que sus vecinos europeos, lo que algunos relacionan con el estrés y el bajo rendimiento.\n\nDesde hace años se debate una reforma que acabe con la jornada partida y adelante los horarios. Quienes la defienden sostienen que mejoraría la conciliación familiar; sus detractores replican que los hábitos sociales no se cambian por decreto y que el clima, que permite vivir en la calle hasta bien entrada la noche, también cuenta.",
    "gloss": {
     "tópicos": {
-     "en": "clichés",
-     "de": "Klischees"
+     "en": "clichés"
     },
     "extendidos": {
-     "en": "widespread",
-     "de": "verbreitet"
+     "en": "widespread"
     },
     "inexactos": {
-     "en": "inaccurate",
-     "de": "ungenau"
+     "en": "inaccurate"
     },
     "mediodía": {
-     "en": "midday",
-     "de": "Mittag"
+     "en": "midday"
     },
     "jornadas": {
-     "en": "working days",
-     "de": "Arbeitstage"
+     "en": "working days"
     },
     "parten": {
-     "en": "are split (partir)",
-     "de": "werden geteilt (partir)"
+     "en": "are split (partir)"
     },
     "distingue": {
-     "en": "distinguishes (distinguir)",
-     "de": "unterscheidet (distinguir)"
+     "en": "distinguishes (distinguir)"
     },
     "desfase": {
-     "en": "time lag, mismatch",
-     "de": "Verschiebung"
+     "en": "time lag, mismatch"
     },
     "almuerza": {
-     "en": "one has lunch (almorzar)",
-     "de": "man isst zu Mittag (almorzar)"
+     "en": "one has lunch (almorzar)"
     },
     "nocturna": {
-     "en": "nocturnal",
-     "de": "nächtlich"
+     "en": "nocturnal"
     },
     "anomalía": {
-     "en": "anomaly",
-     "de": "Anomalie"
+     "en": "anomaly"
     },
     "adelantó": {
-     "en": "put forward (adelantar)",
-     "de": "stellte vor (adelantar)"
+     "en": "put forward (adelantar)"
     },
     "alinearse": {
-     "en": "to align",
-     "de": "sich anpassen"
+     "en": "to align"
     },
     "huso": {
-     "en": "time zone",
-     "de": "Zeitzone"
+     "en": "time zone"
     },
     "rendimiento": {
-     "en": "performance",
-     "de": "Leistung"
+     "en": "performance"
     },
     "reforma": {
-     "en": "reform",
-     "de": "Reform"
+     "en": "reform"
     },
     "sostienen": {
-     "en": "maintain (sostener)",
-     "de": "behaupten (sostener)"
+     "en": "maintain (sostener)"
     },
     "conciliación": {
-     "en": "work-life balance",
-     "de": "Vereinbarkeit"
+     "en": "work-life balance"
     },
     "detractores": {
-     "en": "critics",
-     "de": "Kritiker"
+     "en": "critics"
     },
     "replican": {
-     "en": "reply (replicar)",
-     "de": "entgegnen (replicar)"
+     "en": "reply (replicar)"
     },
     "hábitos": {
-     "en": "habits",
-     "de": "Gewohnheiten"
+     "en": "habits"
     },
     "decreto": {
-     "en": "decree",
-     "de": "Erlass"
+     "en": "decree"
     }
    },
    "questions": [
     {
      "q": {
-      "en": "Is the siesta habitual for most Spaniards according to the text?",
-      "de": "Ist die Siesta laut Text für die meisten Spanier üblich?"
+      "en": "Is the siesta habitual for most Spaniards according to the text?"
      },
      "options": [
       {
-       "en": "Yes, every day",
-       "de": "Ja, jeden Tag"
+       "en": "Yes, every day"
       },
       {
-       "en": "Only at weekends",
-       "de": "Nur am Wochenende"
+       "en": "Only at weekends"
       },
       {
-       "en": "No, it is a cliché",
-       "de": "Nein, es ist ein Klischee"
+       "en": "No, it is a cliché"
       }
      ],
      "answer": 2
     },
     {
      "q": {
-      "en": "What explains the unusual time zone?",
-      "de": "Was erklärt die ungewöhnliche Zeitzone?"
+      "en": "What explains the unusual time zone?"
      },
      "options": [
       {
-       "en": "The hot climate",
-       "de": "Das heiße Klima"
+       "en": "The hot climate"
       },
       {
-       "en": "A 1940 decision to move the clocks forward",
-       "de": "Eine Entscheidung von 1940, die Uhren vorzustellen"
+       "en": "A 1940 decision to move the clocks forward"
       },
       {
-       "en": "Its colonial history",
-       "de": "Seine Kolonialgeschichte"
+       "en": "Its colonial history"
       }
      ],
      "answer": 1
     },
     {
      "q": {
-      "en": "What do critics of the reform argue?",
-      "de": "Was bringen die Kritiker der Reform vor?"
+      "en": "What do critics of the reform argue?"
      },
      "options": [
       {
-       "en": "Habits can't be changed by decree; the climate matters",
-       "de": "Gewohnheiten lassen sich nicht per Erlass ändern; das Klima zählt"
+       "en": "Habits can't be changed by decree; the climate matters"
       },
       {
-       "en": "Spaniards sleep too much",
-       "de": "Spanier schlafen zu viel"
+       "en": "Spaniards sleep too much"
       },
       {
-       "en": "Shops would close earlier",
-       "de": "Geschäfte würden früher schließen"
+       "en": "Shops would close earlier"
       }
      ],
      "answer": 0

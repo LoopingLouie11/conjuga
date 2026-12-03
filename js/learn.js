@@ -12,18 +12,17 @@
   const I = window.I18N;
 
   const TXT = {
-    de: { lessons: 'Lektionen', reading: 'Lesen', dialogues: 'Dialoge', speaking: 'Sprechen', title: 'Lernen' },
     en: { lessons: 'Lessons', reading: 'Read', dialogues: 'Dialogues', speaking: 'Speak', title: 'Learn' },
   };
   const mk = (dict) => (k, v) => {
-    let s = (dict[I.lang] || dict.en)[k];
-    if (s == null) s = dict.en[k] != null ? dict.en[k] : k;
+    let s = dict.en[k];
+    if (s == null) s = k;
     if (v) for (const [a, b] of Object.entries(v)) s = s.split('{' + a + '}').join(b);
     return s;
   };
   const tx = mk(TXT);
   // Mehrsprachiges Feld { en, de } → Text der Oberflächensprache
-  const L = (o) => (o == null ? '' : typeof o === 'string' ? o : (I.lang === 'de' && o.de) || o.en || o.de || '');
+  const L = (o) => (o == null ? '' : typeof o === 'string' ? o : o.en || o.de || '');
 
   const mods = {};
   const ORDER = ['lessons', 'reading', 'dialogues', 'speaking'];

@@ -10,16 +10,6 @@
   const A = window.App, COURSE = window.COURSE, Sync = window.Sync;
   const { esc, $ } = A;
   const STR = {
-    de: {
-      friends: 'Freunde', week: 'Woche', today: 'heute', you: 'du', noFriends: 'Noch keine anderen Nutzer – lade Freunde ein!',
-      profile: 'Profil', displayName: 'Anzeigename', inRanking: 'In der Rangliste zeigen', photo: 'Foto ändern', removePhoto: 'Foto entfernen',
-      admin: 'Freunde einladen', namePh: 'name (a–z, 0–9)', invite: 'Einladen', inviteFor: 'Einladungslink für {name}:',
-      share: 'Teilen', copy: 'Kopieren', copied: 'Kopiert ✓', newCode: 'Neuer Code', remove: 'Entfernen',
-      removeConfirm: 'Zugang für „{name}“ entfernen? Der Lernstand bleibt auf dem Server.',
-      newCodeConfirm: 'Neuen Code für „{name}“ erzeugen? Der alte Link funktioniert dann nicht mehr.',
-      never: 'noch nie', lastActive: 'zuletzt {when}', loadFail: 'Konnte nicht geladen werden: {msg}', todayLine: 'heute',
-      inviteText: 'Lern mit mir Sprachen mit Conjuga:',
-    },
     en: {
       friends: 'Friends', week: 'Week', today: 'today', you: 'you', noFriends: 'No other users yet – invite your friends!',
       profile: 'Profile', displayName: 'Display name', inRanking: 'Show me in the ranking', photo: 'Change photo', removePhoto: 'Remove photo',
@@ -32,7 +22,7 @@
     },
   };
   const tt = (k, v) => {
-    let s = (STR[I18N.lang] || STR.en)[k] || STR.en[k] || k;
+    let s = STR.en[k] || k;
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };

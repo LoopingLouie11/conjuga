@@ -10,7 +10,7 @@
 
   const I18N = window.I18N;
   const t = I18N.t;
-  // Übersetzung/Beispiel/Notiz in der Oberflächensprache (Fallback: Deutsch; eigene Wörter speichern die Muttersprache in de/exDe/note)
+  // Übersetzung/Beispiel/Notiz in der Oberflächensprache (Fallback: de/exDe/note – eigene Wörter speichern die Übersetzung in de)
   const tr = (w) => I18N.pick(w.de, w.en) || '';
   const exTr = (w) => I18N.pick(w.exDe, w.exEn) || '';
   const noteTr = (w) => I18N.pick(w.note, w.noteEn) || '';
@@ -77,7 +77,7 @@
   // ——— Zusatzpakete (js/packs/<kurs>/…): werden erst geladen, wenn hinzugefügt ———
   // Auswahl liegt im eigenen Lernstand (vs().packs = { id: { on, t } }) und wird über alle Geräte abgeglichen.
   const PACK_DIR = 'js/packs/' + ((window.COURSE && window.COURSE.id) || 'es') + '/';
-  let packIndex = null;          // [{ id, icon, en, de, count }]
+  let packIndex = null;          // [{ id, icon, en, count }]
   const packWords = {};          // id → Wörter
   function packState() {
     const m = {};
@@ -87,7 +87,7 @@
   const packOn = (id) => !!(packState()[id] || {}).on;
   function packTitle(id) {
     const p = (packIndex || []).find((x) => x.id === id);
-    return p ? I18N.pick(p.de, p.en) : id;
+    return p ? p.en : id;
   }
   async function loadPacks() {
     try {
@@ -142,12 +142,12 @@
   const CUSTOM_CAT = '__custom';
   function cats() {
     const list = (window.VOCAB_CATS || []).slice();
-    for (const p of packIndex || []) if (packOn(p.id)) list.push({ id: 'pack:' + p.id, topic: 'pack:' + p.id, de: p.de, en: p.en, icon: p.icon });
-    if (Object.keys(allCustom()).length) list.push({ id: CUSTOM_CAT, topic: CUSTOM_TOPIC, de: 'Eigene Wörter', en: 'My words', icon: '✍️' });
+    for (const p of packIndex || []) if (packOn(p.id)) list.push({ id: 'pack:' + p.id, topic: 'pack:' + p.id, en: p.en, icon: p.icon });
+    if (Object.keys(allCustom()).length) list.push({ id: CUSTOM_CAT, topic: CUSTOM_TOPIC, en: 'My words', icon: '✍️' });
     return list;
   }
   const catById = (id) => cats().find((c) => c.id === id);
-  const catName = (c) => I18N.pick(c.de, c.en);
+  const catName = (c) => c.en;
 
   function matches(w, f) {
     // Gezieltes Lernen einer Kategorie überschreibt die übrigen Filter
@@ -823,7 +823,7 @@
     if (packIndex && packIndex.length) {
       h += `<div class="gcat">${esc(t('vocab.packs'))}</div><p class="hint">${esc(t('vocab.packsHint'))}</p><div class="vpacks">` +
         packIndex.map((p) => `<div class="vpack${packOn(p.id) ? ' on' : ''}"><span class="vcat-icon">${esc(p.icon)}</span>
-          <span class="vpack-name"><b>${esc(I18N.pick(p.de, p.en))}</b><small>${esc(t('vocab.catWords', { n: p.count }))} · A2–B2</small></span>
+          <span class="vpack-name"><b>${esc(p.en)}</b><small>${esc(t('vocab.catWords', { n: p.count }))} · A2–B2</small></span>
           <button class="btn small ${packOn(p.id) ? 'ghost' : 'primary'}" data-pack="${esc(p.id)}">${esc(packOn(p.id) ? t('vocab.packRemove') : t('vocab.packAdd'))}</button></div>`).join('') + '</div>';
     } else if (!packIndex) loadPacks().then(() => { if (mode === 'cats') renderCats(); });
     root.innerHTML = h;

@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Conjuga</title>
-  <meta name="description" data-i18n-content="app.description" content="Spanische Verben konjugieren und üben – offline.">
+  <meta name="description" data-i18n-content="app.description" content="Conjugate and practice Spanish verbs – offline.">
   <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -25,10 +25,10 @@
 </head>
 <body>
   <header class="topbar">
-    <button class="icon-btn hidden" id="backBtn" data-i18n-aria="nav.back" aria-label="Zurück">‹</button>
-    <h1 id="title" data-i18n="view.practice">Üben</h1>
+    <button class="icon-btn hidden" id="backBtn" data-i18n-aria="nav.back" aria-label="Back">‹</button>
+    <h1 id="title" data-i18n="view.practice">Practice</h1>
     <button class="course-flag" id="courseFlag" aria-label="Kurs"></button>
-    <button class="icon-btn" id="settingsBtn" data-i18n-aria="nav.settings" aria-label="Einstellungen">
+    <button class="icon-btn" id="settingsBtn" data-i18n-aria="nav.settings" aria-label="Settings">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
     </button>
   </header>
@@ -37,8 +37,8 @@
     <!-- ÜBEN -->
     <section class="view" id="view-practice">
       <div class="focus-banner hidden" id="focusBanner">
-        <span><span data-i18n="practice.only">Nur:</span> <b id="focusVerbName"></b></span>
-        <button id="focusClear" data-i18n-aria="practice.clearFilter" aria-label="Filter entfernen">✕</button>
+        <span><span data-i18n="practice.only">Only:</span> <b id="focusVerbName"></b></span>
+        <button id="focusClear" data-i18n-aria="practice.clearFilter" aria-label="Remove filter">✕</button>
       </div>
       <div class="segmented" id="practiceSeg"></div>
       <div class="srs-info" id="srsInfo"></div>
@@ -58,8 +58,8 @@
         <div class="feedback" id="feedback" aria-live="polite"></div>
         <div class="accentbar" id="accentbar"></div>
         <div class="quiz-actions">
-          <button class="btn ghost" id="revealBtn" data-i18n="practice.reveal">Lösung</button>
-          <button class="btn primary" id="checkBtn" data-i18n="practice.check">Prüfen</button>
+          <button class="btn ghost" id="revealBtn" data-i18n="practice.reveal">Show answer</button>
+          <button class="btn primary" id="checkBtn" data-i18n="practice.check">Check</button>
         </div>
       </div>
     </section>
@@ -78,11 +78,11 @@
           <div class="detail-inf" id="dInf"></div>
           <div class="detail-de" id="dDe"></div>
         </div>
-        <button class="star" id="dStar" data-i18n-aria="detail.favorite" aria-label="Favorit">☆</button>
+        <button class="star" id="dStar" data-i18n-aria="detail.favorite" aria-label="Favorite">☆</button>
       </div>
       <div class="detail-meta" id="dMeta"></div>
-      <button class="btn primary block" id="dPractice" data-i18n="detail.practice">Dieses Verb üben</button>
-      <p class="legend" data-i18n-html="detail.legend"><span class="irr">Rot</span> = weicht vom Grundmuster ab</p>
+      <button class="btn primary block" id="dPractice" data-i18n="detail.practice">Practice this verb</button>
+      <p class="legend" data-i18n-html="detail.legend"><span class="irr">Red</span> = differs from the basic pattern<span class="irr">Rot</span> = weicht vom Grundmuster ab</p>
       <div id="dTables"></div>
     </section>
 
@@ -108,52 +108,52 @@
   <nav class="tabbar">
     <button data-tab="practice" class="active">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-      <span data-i18n="tab.practice">Üben</span>
+      <span data-i18n="tab.practice">Practice</span>
     </button>
     <button data-tab="vocab">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="13" height="16" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/><path d="M10 9h5M10 13h3"/></svg>
-      <span data-i18n="tab.vocab">Vokabeln</span>
+      <span data-i18n="tab.vocab">Vocab</span>
     </button>
     <button data-tab="lessons">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg>
-      <span data-i18n="tab.lessons">Lernen</span>
+      <span data-i18n="tab.lessons">Learn</span>
     </button>
     <button data-tab="grammar">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 15h7M14 19h5"/></svg>
-      <span data-i18n="tab.grammar">Grammatik</span>
+      <span data-i18n="tab.grammar">Grammar</span>
     </button>
     <button data-tab="stats">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
-      <span data-i18n="tab.stats">Statistik</span>
+      <span data-i18n="tab.stats">Stats</span>
     </button>
   </nav>
 
   <!-- EINSTELLUNGEN -->
   <div class="sheet-backdrop hidden" id="sheetBackdrop"></div>
-  <div class="sheet hidden" id="sheet" role="dialog" data-i18n-aria="settings.title" aria-label="Übungseinstellungen">
+  <div class="sheet hidden" id="sheet" role="dialog" data-i18n-aria="settings.title" aria-label="Practice settings">
     <div class="sheet-grip"></div>
     <div class="sheet-head">
-      <h2 data-i18n="settings.title">Übungseinstellungen</h2>
-      <button class="btn primary small" id="sheetDone" data-i18n="common.done">Fertig</button>
+      <h2 data-i18n="settings.title">Practice settings</h2>
+      <button class="btn primary small" id="sheetDone" data-i18n="common.done">Done</button>
     </div>
     <div class="sheet-body">
-      <h3><span data-i18n="settings.tenses">Zeiten</span> <span class="quick"><button data-preset="basic" data-i18n="settings.basic">Grundlagen</button><button data-preset="all" data-i18n="common.all">Alle</button></span></h3>
+      <h3><span data-i18n="settings.tenses">Tenses</span> <span class="quick"><button data-preset="basic" data-i18n="settings.basic">Basics</button><button data-preset="all" data-i18n="common.all">All</button></span></h3>
       <div id="tenseChips"></div>
-      <h3 data-i18n="settings.persons">Personen</h3>
+      <h3 data-i18n="settings.persons">Persons</h3>
       <div class="chips wrap" id="personChips"></div>
-      <h3 data-i18n="settings.verbs">Verben</h3>
+      <h3 data-i18n="settings.verbs">Verbs</h3>
       <div id="verbSetChips"></div>
-      <h3 data-i18n="settings.review">Wiederholen</h3>
-      <div class="tense-group" data-i18n="settings.dailyGoal">Tagesziel (Antworten pro Tag)</div>
+      <h3 data-i18n="settings.review">Review</h3>
+      <div class="tense-group" data-i18n="settings.dailyGoal">Daily goal (answers per day)</div>
       <div class="segmented" id="goalSeg"></div>
-      <div class="tense-group" data-i18n="settings.newPerDay">Neue Formen pro Tag</div>
+      <div class="tense-group" data-i18n="settings.newPerDay">New forms per day</div>
       <div class="segmented" id="newSeg"></div>
-      <p class="hint" data-i18n="settings.reviewHint">Im Modus „Wiederholen“ kommen fällige Formen zuerst, danach neue. Falsche Antworten kommen nach wenigen Minuten wieder, richtige in wachsenden Abständen (1 → 2–3 → 6 → 15 Tage …).</p>
-      <h3 data-i18n="settings.freeMode">Abfrage bei „Frei üben“</h3>
+      <p class="hint" data-i18n="settings.reviewHint">In “Review” mode, due forms come first, then new ones. Wrong answers come back after a few minutes, correct ones at growing intervals (1 → 2–3 → 6 → 15 days …).</p>
+      <h3 data-i18n="settings.freeMode">Quiz in “Free practice”</h3>
       <div class="segmented" id="modeSeg"></div>
-      <h3 data-i18n="settings.accents">Akzente</h3>
+      <h3 data-i18n="settings.accents">Accents</h3>
       <div class="segmented" id="accentSeg"></div>
-      <p class="hint" data-i18n-html="settings.accentHint">„Tolerant“ wertet <i>hablo</i> statt <i>habló</i> als richtig, zeigt den Akzentfehler aber an.</p>
+      <p class="hint" data-i18n-html="settings.accentHint">“Lenient” accepts <i>hablo</i> instead of <i>habló</i> as correct, but points out the accent mistake.<i>hablo</i> statt <i>habló</i> als richtig, zeigt den Akzentfehler aber an.</p>
     </div>
   </div>
 

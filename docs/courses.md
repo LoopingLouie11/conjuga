@@ -5,7 +5,7 @@ Die App besteht aus einem gemeinsamen Kern (`js/app.js`, `js/vocab.js`, `js/sync
 
 | Kurs | Paket | Oberfläche | Vorlesestimme |
 |---|---|---|---|
-| `es` Spanisch | `js/verbs.js`, `js/conjugate.js`, `js/grammar.js`, `js/grammar-en.js`, `js/vocab-data.js` | Deutsch/Englisch | es-ES |
+| `es` Spanisch | `js/verbs.js`, `js/conjugate.js`, `js/grammar.js`, `js/vocab-data.js` | nur Englisch | es-ES |
 | `pt` Portugiesisch (Brasilien) | `js/pt/…` | nur Englisch | pt-BR |
 | `fr` Französisch | `js/fr/…` | nur Englisch | fr-FR |
 | `it` Italienisch | `js/it/…` | nur Englisch | it-IT |
@@ -19,7 +19,7 @@ Alle Dateien: reines ES2019-JavaScript ohne Abhängigkeiten, Muster wie in den s
 
 ## 1. `js/<kurs>/verbs.js` → `window.VERBS`
 Objekt `{ infinitiv: { en: 'to speak', …Grammatik-Schlüssel } }`, ca. 250 häufigste Verben (A1–B1),
-inkl. der wichtigsten reflexiven/pronominalen Verben. **Nur `en`** als Bedeutung (kein `de`).
+inkl. der wichtigsten reflexiven/pronominalen Verben. **Nur `en`** als Bedeutung (kein `de`; gilt für alle Kurse, auch Spanisch – die deutsche Oberfläche ist archiviert, siehe `archive/german-ui/`).
 Die Grammatik-Schlüssel bestimmt die jeweilige Engine selbst (Kommentar-Legende oben in der Datei,
 wie in `js/verbs.js`). Infinitiv-Schreibweise reflexiver Verben:
 - pt: `levantar-se`  · fr: `se lever`, `s'appeler` · it: `alzarsi`, `mettersi`

@@ -4,7 +4,7 @@ import fs from 'fs';
 const courses = process.argv[2] ? [process.argv[2]] : ['es', 'pt', 'fr', 'it'];
 const LV = ['A1', 'A2', 'B1', 'B2'];
 let bad = 0;
-const tx = (o, c, w, p) => { if (!o || !o.en) p.push(`${w}: en fehlt`); else if (c === 'es' && !o.de) p.push(`${w}: de fehlt`); };
+const tx = (o, c, w, p) => { if (!o || !o.en) p.push(`${w}: en fehlt`);; };
 for (const c of courses) {
   const p = [];
   let r = null, d = null;

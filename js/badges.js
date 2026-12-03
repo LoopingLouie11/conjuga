@@ -10,15 +10,6 @@
   const A = window.App, COURSE = window.COURSE, I18N = window.I18N;
   const { esc } = A;
   const STR = {
-    de: {
-      title: 'Abzeichen', earned: '{n} von {total} verdient',
-      streak3: '3 Tage in Folge', streak7: 'Eine Woche am Stück', streak30: '30 Tage Serie',
-      answers100: '100 Antworten', answers1000: '1000 Antworten', answers5000: '5000 Antworten',
-      vocab50: '50 Wörter', vocab250: '250 Wörter', vocab1000: '1000 Wörter',
-      lessonFirst: 'Erste Lektion', lessons10: '10 Lektionen', lessonsA1: 'Alle A1-Lektionen',
-      duelWin1: 'Erster Sieg', duelWin5: '5 Duellsiege',
-      reading3: 'Leseratte', dialogues3: 'Dialog-Profi', speaking20: 'Sprecher',
-    },
     en: {
       title: 'Badges', earned: '{n} of {total} earned',
       streak3: '3-day streak', streak7: 'A week in a row', streak30: '30-day streak',
@@ -29,7 +20,7 @@
       reading3: 'Bookworm', dialogues3: 'Dialogue pro', speaking20: 'Speaker',
     },
   };
-  const nm = (id) => (STR[I18N.lang] || STR.en)[id] || STR.en[id] || id;
+  const nm = (id) => STR.en[id] || id;
   const tt = (k, v) => nm(k).replace(/\{(\w+)\}/g, (m, x) => (v && x in v ? v[x] : m));
 
   // id, Emoji, Gewicht (für „wichtigste“), Messwert, Ziel

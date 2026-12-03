@@ -12,16 +12,6 @@
   const { L } = U;
 
   const TXT = {
-    de: {
-      loading: 'Lade Texte …', error: 'Texte konnten nicht geladen werden.', retry: 'Nochmal versuchen', empty: 'Für diesen Kurs gibt es noch keine Texte.',
-      progress: '{done} von {total} Texten gelesen', words: '{n} Wörter',
-      hint: 'Tippe auf ein Wort, um es nachzuschlagen.', listen: 'Vorlesen', stop: 'Stopp',
-      questions: 'Fragen beantworten', question: 'Frage {i} von {n}', next: 'Weiter', finish: 'Auswerten',
-      right: 'Richtig!', wrong: 'Leider falsch.', result: '{ok} von {n} richtig', great: 'Sehr gut!', again: 'Übe weiter – lies den Text noch einmal.',
-      readAgain: 'Text noch einmal lesen', toList: 'Zur Liste', nextText: 'Nächster Text',
-      noGloss: 'Keine Übersetzung hinterlegt.', fromVocab: 'aus deinen Vokabeln', add: '+ Zu meinen Wörtern', added: '✓ Hinzugefügt', listenWord: 'Anhören',
-      close: 'Schließen',
-    },
     en: {
       loading: 'Loading texts …', error: 'Could not load the texts.', retry: 'Try again', empty: 'There are no texts for this course yet.',
       progress: '{done} of {total} texts read', words: '{n} words',

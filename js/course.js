@@ -1,6 +1,6 @@
 /*
  * Kurse (Zielsprachen). Bestimmt, welches Sprachpaket geladen wird, wo der Lernstand liegt
- * und welche Oberflächensprachen möglich sind. Muss vor i18n.js geladen werden.
+ * (die Oberfläche ist immer Englisch). Muss vor i18n.js geladen werden.
  * Spanisch behält seinen bisherigen Speicherschlüssel conjuga:v1 – nie ändern!
  */
 (function (root) {
@@ -8,14 +8,14 @@
   const KEY = 'conjuga:course';
   const COURSES = {
     es: {
-      id: 'es', name: 'Español', en: 'Spanish', de: 'Spanisch', flag: '🇪🇸', speech: 'es-ES',
-      storeKey: 'conjuga:v1', ui: ['de', 'en'],
-      files: ['js/verbs.js', 'js/conjugate.js', 'js/grammar.js', 'js/grammar-en.js', 'js/vocab-data.js'],
+      id: 'es', name: 'Español', en: 'Spanish', flag: '🇪🇸', speech: 'es-ES',
+      storeKey: 'conjuga:v1',
+      files: ['js/verbs.js', 'js/conjugate.js', 'js/grammar.js', 'js/vocab-data.js'],
       strings: {},
     },
     pt: {
-      id: 'pt', name: 'Português', en: 'Portuguese', de: 'Portugiesisch', flag: '🇧🇷', speech: 'pt-BR',
-      storeKey: 'conjuga:pt:v1', ui: ['en'],
+      id: 'pt', name: 'Português', en: 'Portuguese', flag: '🇧🇷', speech: 'pt-BR',
+      storeKey: 'conjuga:pt:v1',
       files: ['js/pt/verbs.js', 'js/pt/conjugate.js', 'js/pt/grammar.js', 'js/pt/vocab-data.js'],
       strings: {
         'practice.reflNote': 'Reflexive – include the pronoun (e.g. “me levanto”, “levanta-te”)',
@@ -26,7 +26,7 @@
     },
     fr: {
       id: 'fr', name: 'Français', en: 'French', de: 'Französisch', flag: '🇫🇷', speech: 'fr-FR',
-      storeKey: 'conjuga:fr:v1', ui: ['en'],
+      storeKey: 'conjuga:fr:v1',
       files: ['js/fr/verbs.js', 'js/fr/conjugate.js', 'js/fr/grammar.js', 'js/fr/vocab-data.js'],
       strings: {
         'practice.reflNote': 'Pronominal – include the pronoun (e.g. “me lève”, “lève-toi”)',
@@ -36,8 +36,8 @@
       },
     },
     it: {
-      id: 'it', name: 'Italiano', en: 'Italian', de: 'Italienisch', flag: '🇮🇹', speech: 'it-IT',
-      storeKey: 'conjuga:it:v1', ui: ['en'],
+      id: 'it', name: 'Italiano', en: 'Italian', flag: '🇮🇹', speech: 'it-IT',
+      storeKey: 'conjuga:it:v1',
       files: ['js/it/verbs.js', 'js/it/conjugate.js', 'js/it/grammar.js', 'js/it/vocab-data.js'],
       strings: {
         'practice.reflNote': 'Reflexive – include the pronoun (e.g. “mi alzo”, “alzati”)',

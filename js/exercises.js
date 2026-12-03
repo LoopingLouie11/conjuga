@@ -10,16 +10,6 @@
   const I = window.I18N;
 
   const TXT = {
-    de: {
-      cloze: 'Lücken', listen: 'Hören',
-      clozeTitle: 'Setze die richtige Form ein', listenWord: 'Wort', listenSentence: 'Satz',
-      listenTitle: 'Tippe, was du hörst ({lang})',
-      check: 'Prüfen', next: 'Weiter', skip: 'Überspringen',
-      ok: 'Richtig!', accentOk: 'Fast – achte auf die Akzente.', accentBad: 'Akzent falsch.',
-      wrong: 'Leider falsch.', solution: 'Lösung:', empty: 'Zu wenig Beispiele für diesen Kurs.',
-      replay: 'Nochmal hören', slow: 'Langsamer', noAudio: 'Keine Sprachausgabe verfügbar.',
-      placeholder: 'Antwort', yourAnswer: 'Deine Antwort:',
-    },
     en: {
       cloze: 'Gaps', listen: 'Listen',
       clozeTitle: 'Fill in the correct form', listenWord: 'Word', listenSentence: 'Sentence',
@@ -32,11 +22,11 @@
     },
   };
   const tx = (k, v) => {
-    let s = (TXT[I.lang] || TXT.en)[k] || TXT.en[k] || k;
+    let s = TXT.en[k] || k;
     if (v) for (const [a, b] of Object.entries(v)) s = s.replace('{' + a + '}', b);
     return s;
   };
-  const courseName = () => (I.lang === 'de' && window.COURSE.de) || window.COURSE.en || '';
+  const courseName = () => window.COURSE.en || '';
 
   const norm = (s) => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim();
   // Satzzeichen ignorieren: nur Buchstaben, Ziffern, Apostroph, Bindestrich

@@ -12,20 +12,20 @@
   const REFL = ['me', 'te', 'se', 'nos', 'os', 'se'];
 
   const TENSES = [
-    { id: 'presente', name: 'Presente', de: 'Präsens', mood: 'Indicativo' },
-    { id: 'indefinido', name: 'Pretérito indefinido', de: 'abgeschlossene Vergangenheit', mood: 'Indicativo' },
-    { id: 'imperfecto', name: 'Pretérito imperfecto', de: 'Imperfekt', mood: 'Indicativo' },
-    { id: 'perfecto', name: 'Pretérito perfecto', de: 'Perfekt', mood: 'Indicativo' },
-    { id: 'pluscuamperfecto', name: 'Pluscuamperfecto', de: 'Plusquamperfekt', mood: 'Indicativo' },
-    { id: 'futuro', name: 'Futuro simple', de: 'Futur I', mood: 'Indicativo' },
-    { id: 'futuroPerfecto', name: 'Futuro perfecto', de: 'Futur II', mood: 'Indicativo' },
-    { id: 'condicional', name: 'Condicional simple', de: 'Konditional I', mood: 'Indicativo' },
-    { id: 'condicionalPerfecto', name: 'Condicional compuesto', de: 'Konditional II', mood: 'Indicativo' },
-    { id: 'subjuntivo', name: 'Presente de subjuntivo', de: 'Subjuntivo Präsens', mood: 'Subjuntivo' },
-    { id: 'subjuntivoImperfecto', name: 'Imperfecto de subjuntivo', de: 'Subjuntivo Imperfekt', mood: 'Subjuntivo' },
-    { id: 'subjuntivoPerfecto', name: 'Pretérito perfecto de subjuntivo', de: 'Subjuntivo Perfekt', mood: 'Subjuntivo' },
-    { id: 'imperativo', name: 'Imperativo afirmativo', de: 'Imperativ bejaht', mood: 'Imperativo' },
-    { id: 'imperativoNegativo', name: 'Imperativo negativo', de: 'Imperativ verneint', mood: 'Imperativo' },
+    { id: 'presente', name: 'Presente', en: 'Present', mood: 'Indicativo' },
+    { id: 'indefinido', name: 'Pretérito indefinido', en: 'Simple past (completed)', mood: 'Indicativo' },
+    { id: 'imperfecto', name: 'Pretérito imperfecto', en: 'Imperfect', mood: 'Indicativo' },
+    { id: 'perfecto', name: 'Pretérito perfecto', en: 'Present perfect', mood: 'Indicativo' },
+    { id: 'pluscuamperfecto', name: 'Pluscuamperfecto', en: 'Past perfect', mood: 'Indicativo' },
+    { id: 'futuro', name: 'Futuro simple', en: 'Future', mood: 'Indicativo' },
+    { id: 'futuroPerfecto', name: 'Futuro perfecto', en: 'Future perfect', mood: 'Indicativo' },
+    { id: 'condicional', name: 'Condicional simple', en: 'Conditional', mood: 'Indicativo' },
+    { id: 'condicionalPerfecto', name: 'Condicional compuesto', en: 'Conditional perfect', mood: 'Indicativo' },
+    { id: 'subjuntivo', name: 'Presente de subjuntivo', en: 'Present subjunctive', mood: 'Subjuntivo' },
+    { id: 'subjuntivoImperfecto', name: 'Imperfecto de subjuntivo', en: 'Imperfect subjunctive', mood: 'Subjuntivo' },
+    { id: 'subjuntivoPerfecto', name: 'Pretérito perfecto de subjuntivo', en: 'Present perfect subjunctive', mood: 'Subjuntivo' },
+    { id: 'imperativo', name: 'Imperativo afirmativo', en: 'Affirmative imperative', mood: 'Imperativo' },
+    { id: 'imperativoNegativo', name: 'Imperativo negativo', en: 'Negative imperative', mood: 'Imperativo' },
   ];
 
   const END = {
@@ -307,7 +307,7 @@
     let grammar = def || {};
     if (reflexive && db[base]) {
       // Grammatik vom Grundverb erben, eigene Angaben haben Vorrang
-      const { de, ...baseGrammar } = db[base];
+      const { en, de, ...baseGrammar } = db[base];
       grammar = Object.assign({}, baseGrammar, def || {});
     }
     return { def, grammar, reflexive, base };
@@ -349,7 +349,7 @@
     if (!r) return null;
     const out = {
       inf,
-      de: def ? def.de : null,
+      en: def ? def.en : null,
       known: !!def,
       reflexive,
       irregular: isIrregular(inf, db),

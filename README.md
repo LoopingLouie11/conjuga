@@ -1,12 +1,14 @@
 # Conjuga – Spanische Verben (PWA)
 
+Die Oberfläche ist ausschließlich Englisch; alle Kurse (es, pt, fr, it) richten sich an Englisch-Sprechende (deutsche Oberfläche: siehe `archive/german-ui/`).
+
 Konjugationstrainer für Spanisch. Läuft offline, lässt sich auf dem iPhone wie eine App installieren
 und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi).
 
 ## Funktionen
 - **Üben**: Einzelform oder ganze Tabelle abfragen; Zeiten, Personen und Verbauswahl einstellbar;
   Akzente streng oder tolerant; Akzenttasten (á é í ó ú ñ ü); Fehler werden gezielt wiederholt.
-- **Verben**: ~270 Verben mit deutscher Bedeutung, Suche (spanisch/deutsch), Favoriten,
+- **Verben**: ~270 Verben mit englischer Bedeutung, Suche (spanisch/englisch), Favoriten,
   vollständige Konjugationstabellen (unregelmäßige Formen rot markiert). Unbekannte Infinitive
   werden nach den Regeln konjugiert.
 - **Statistik**: Trefferquote pro Zeitform, häufigste Fehler.
@@ -36,16 +38,18 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 
 ## Vokabeln
 - ~1.770 Wörter (A1–B1) mit Beispielsätzen, Genus, Niveau, 25 Themen und 107 Kategorien, ~530 mit Emoji-Icon.
-- Quelldaten: `data/vocab/*.json` (Deutsch), `data/vocab-en/*.json` (Englisch), `data/vocab-icons/`, `data/vocab-cats/`.
-- Nach Änderungen: `node tools/build-vocab.mjs` → erzeugt `js/vocab-data.js` (prüft Format, entfernt Duplikate).
+- Quelldaten: `data/vocab/*.json` (Deutsch, nur noch Build-Quelle), `data/vocab-en/*.json` (Englisch, wird ausgeliefert), `data/vocab-icons/`, `data/vocab-cats/`.
+- Nach Änderungen: `node tools/build-vocab.mjs` → erzeugt `js/vocab-data.js` nur mit englischen Feldern (`en`/`exEn`/`noteEn`; fehlt Englisch, wird auf Deutsch zurückgefallen), prüft Format, entfernt Duplikate.
 - **Das Feld `id` eines Worts nie ändern** – daran hängt der Lernfortschritt. Neue Wörter bekommen beim Build automatisch eine id.
 
 ## Sprachen (Kurse)
 Die App gibt es für **Spanisch**, **Portugiesisch (Brasilien)**, **Französisch** und **Italienisch** – umschaltbar
 im Tab „Statistik“ unter „Ich lerne“ oder per Link `…/?course=pt` (`es`, `pt`, `fr`, `it`).
 Jeder Kurs hat seinen eigenen Lernstand (lokal und auf dem Server).
-- Spanisch: Oberfläche Deutsch/Englisch (`js/i18n.js`)
-- Portugiesisch, Französisch, Italienisch: nur Englisch; Sprachpakete in `js/pt/`, `js/fr/`, `js/it/`,
+- **Oberfläche und Inhalte sind ausschließlich Englisch** – alle Kurse richten sich an Englisch-Sprechende (`js/i18n.js`, immer `en`).
+  Die frühere deutsche Oberfläche ist in [`archive/german-ui/`](archive/german-ui/README.md) archiviert und nicht mehr Teil der App.
+- Spanisch: Sprachpaket `js/verbs.js`, `js/conjugate.js`, `js/grammar.js` (englische Grammatiktexte), `js/vocab-data.js`; Lernstand bleibt unter `conjuga:v1`
+- Portugiesisch, Französisch, Italienisch: Sprachpakete in `js/pt/`, `js/fr/`, `js/it/`,
   Vokabel-Quellen in `data/<kurs>/vocab/` → `node tools/build-vocab-course.mjs <kurs>`
 - Aufbau und Schnittstelle der Sprachpakete: [docs/courses.md](docs/courses.md)
 
@@ -120,6 +124,6 @@ Die neue Adresse hat einen eigenen Speicher. Daher: in der alten App unter „St
 in der neuen App anmelden → **Importieren**. Der Lernstand wird zusammengeführt und auf den Server übertragen.
 
 ## Verben hinzufügen
-In `js/verbs.js` eintragen. Regelmäßige Verben brauchen nur `de`; Rechtschreibänderungen
+In `js/verbs.js` eintragen. Regelmäßige Verben brauchen nur `en` (englische Bedeutung); Rechtschreibänderungen
 (buscar → busqué, coger → cojo, conocer → conozco, construir → construyo, leer → leyó) erkennt die Engine selbst.
 Für Unregelmäßigkeiten siehe die Kommentar-Legende oben in der Datei.

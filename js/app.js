@@ -19,13 +19,11 @@
   // ——— Sprache ———
   const I18N = window.I18N;
   const t = I18N.t;
-  const EN = I18N.lang === 'en';
-  const GEN = () => (EN && window.GRAMMAR_EN) || null;
-  // Kurzbeschreibung einer Zeitform, Bedeutung eines Verbs, Texte einer Sonderfall-Gruppe (Fallback: Deutsch)
-  const tenseDesc = (tt) => (GEN() && GEN().tenses && GEN().tenses[tt.id]) || tt.en || tt.de;
-  const meaning = (inf, c) => I18N.pick((c ? c.de : DB[inf] && DB[inf].de) || '', DB[inf] && DB[inf].en);
-  const groupText = (g, f) => (GEN() && GEN().groups && GEN().groups[g.id] && GEN().groups[g.id][f]) || g[f];
-  const tenseInfo = (id, f) => (GEN() && GEN().info && GEN().info[id] && GEN().info[id][f]) || Grammar.TENSE_INFO[id][f];
+  // Short tense description, verb meaning, texts of a special-case group
+  const tenseDesc = (tt) => tt.en;
+  const meaning = (inf, c) => (c ? c.en : DB[inf] && DB[inf].en) || '';
+  const groupText = (g, f) => g[f];
+  const tenseInfo = (id, f) => Grammar.TENSE_INFO[id][f];
 
   // ——— Speicher ———
   const STORE_KEY = COURSE.storeKey; // Spanisch: conjuga:v1 – nie ändern
@@ -742,9 +740,9 @@
     if (q) {
       const starts = [], contains = [];
       list.forEach((v) => {
-        const inf = stripAccents(v), de = stripAccents((DB[v]?.de || '').toLowerCase()), en = stripAccents((DB[v]?.en || '').toLowerCase());
+        const inf = stripAccents(v), en = stripAccents((DB[v]?.en || '').toLowerCase());
         if (inf.startsWith(q)) starts.push(v);
-        else if (inf.includes(q) || de.includes(q) || en.includes(q)) contains.push(v);
+        else if (inf.includes(q) || en.includes(q)) contains.push(v);
       });
       list = starts.concat(contains);
     }
@@ -1004,10 +1002,6 @@
     html += `<div class="section-title">${esc(t('course.title'))}</div><div class="card lang-card"><div class="segmented course-seg" id="courseSeg">${
       COURSE.ORDER.map((id) => { const c = COURSE.ALL[id]; return `<button class="${COURSE.id === id ? 'on' : ''}" data-course="${id}" lang="${id}"><span class="flag">${c.flag}</span>${esc(c.name)}</button>`; }).join('')}</div>
       <p class="hint">${esc(t('course.hint'))}</p></div>`;
-    if (I18N.LANGS.length > 1) {
-      html += `<div class="section-title">${esc(t('lang.title'))}</div><div class="card lang-card"><div class="segmented" id="langSeg">${
-        [['de', 'Deutsch'], ['en', 'English']].map(([v, l]) => `<button class="${I18N.lang === v ? 'on' : ''}" data-lang="${v}" lang="${v}">${l}</button>`).join('')}</div></div>`;
-    }
     html += `<div class="section-title">${esc(t('stats.backup'))}</div><div class="card sync-card" id="syncCard"></div>`;
     if (total) html += `<button class="danger" id="resetStats">${esc(t('stats.reset'))}</button>`;
     $('#view-stats').innerHTML = html;
@@ -1016,11 +1010,6 @@
       if (id === COURSE.id) return;
       if (Sync.load() && syncTimer) await syncNow(); // offene Änderungen vorher sichern
       COURSE.select(id);
-      location.reload();
-    }));
-    if ($('#langSeg')) $('#langSeg').querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
-      if (b.dataset.lang === I18N.lang) return;
-      I18N.setLang(b.dataset.lang);
       location.reload();
     }));
     renderSyncCard();

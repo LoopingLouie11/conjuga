@@ -1,275 +1,18 @@
 /*
- * Oberflächensprache (Deutsch / Englisch).
- * Die Sprache liegt unter einem eigenen Schlüssel, nicht im Lernstand (conjuga:v1).
- * Spanische Inhalte und die spanischen Namen der Zeitformen bleiben in beiden Sprachen gleich.
+ * UI language: English only (the German UI is archived in archive/german-ui/).
+ * Course content (Spanish, Portuguese, French, Italian) is offered to English speakers.
+ * The strings of the shared dictionary say "Spanish"; for other courses t() swaps in the course language.
  */
 (function (root) {
   'use strict';
-  const KEY = 'conjuga:lang';
-  const LANGS = ['de', 'en'];
 
   const DICT = {
-    de: {
-      'app.description': 'Spanische Verben konjugieren und üben – offline.',
-      'lang.native': 'Deutsch',
-      'lang.spanish': 'Spanisch',
-      'lang.title': 'Sprache · Language',
-      'course.title': 'Ich lerne · I\'m learning',
-      'course.hint': 'Jede Sprache hat ihren eigenen Lernstand. Portugiesisch (Brasilien), Französisch und Italienisch gibt es nur mit englischer Oberfläche.',
-
-      // Navigation
-      'tab.practice': 'Üben', 'tab.vocab': 'Vokabeln', 'tab.verbs': 'Verben', 'tab.grammar': 'Grammatik', 'tab.stats': 'Statistik', 'tab.lessons': 'Lernen',
-      'view.practice': 'Üben', 'view.vocab': 'Vokabeln', 'view.verbs': 'Verben', 'view.detail': 'Konjugation', 'view.grammar': 'Grammatik', 'view.stats': 'Statistik', 'view.lessons': 'Lernen',
-      'les.progress': '{done} von {total} Lektionen abgeschlossen', 'les.exercises': '{n} Übungen', 'les.new': 'Neu', 'les.refresh': 'Auffrischen', 'les.due': 'Fällig',
-      'les.refreshOk': 'Stark! Nächste Auffrischung in {d} Tagen.', 'les.refreshBad': 'Noch nicht ganz sicher – wir fragen in {d} Tagen nochmal.',
-      'les.start': 'Los geht’s', 'les.loading': 'Lektionen werden geladen …', 'les.error': 'Lektionen konnten nicht geladen werden.', 'les.retryLoad': 'Nochmal versuchen',
-      'les.empty': 'Für diesen Kurs gibt es noch keine Lektionen.', 'les.check': 'Prüfen', 'les.next': 'Weiter', 'les.finish': 'Ergebnis',
-      'les.ok': 'Richtig!', 'les.accent': 'Richtig – achte auf die Akzente.', 'les.wrong': 'Leider falsch.', 'les.solution': 'Lösung:',
-      'les.placeholder': 'Antwort', 'les.score': '{ok} von {total} richtig', 'les.passed': 'Lektion abgeschlossen!', 'les.failed': 'Zum Abschließen brauchst du mindestens 80 %.',
-      'les.best': 'Bestes Ergebnis: {pct} %', 'les.retry': 'Nochmal', 'les.list': 'Zur Liste', 'les.nextLesson': 'Nächste Lektion', 'les.step': 'Übung {i} von {n}',
-      'nav.back': 'Zurück',
-      'nav.settings': 'Einstellungen',
-      'common.done': 'Fertig',
-      'common.all': 'Alle',
-
-      // Zeitangaben
-      'time.soon': 'gleich',
-      'time.inMinutes': 'in {n} Minuten',
-      'time.inHour': 'in 1 Stunde',
-      'time.inHours': 'in {n} Stunden',
-      'time.tomorrow': 'morgen',
-      'time.inDays': 'in {n} Tagen',
-      'time.inMonths': 'in {n} Monaten',
-      'time.againSoon': 'gleich nochmal',
-      'time.today': 'heute',
-      'time.justNow': 'gerade eben',
-      'time.minAgo': 'vor {n} Min.',
-      'time.hAgo': 'vor {n} Std.',
-
-      // Üben
-      'practice.only': 'Nur:',
-      'practice.clearFilter': 'Filter entfernen',
-      'practice.reveal': 'Lösung',
-      'practice.check': 'Prüfen',
-      'practice.next': 'Weiter',
-      'practice.srs': 'Wiederholen',
-      'practice.free': 'Frei',
-      'practice.srsInfo': '{due} fällig · {n} neue übrig heute',
-      'practice.allDone': 'Alles erledigt 🎉',
-      'practice.nothingDue': 'Für heute ist nichts mehr fällig.',
-      'practice.nextReview': ' Nächste Wiederholung {when}.',
-      'practice.moreNew': '10 weitere neue Formen',
-      'practice.noVerbs': 'Keine Verben',
-      'practice.noVerbsHint': 'Markiere Verben unter „Verben“ mit ☆ als Favorit oder wähle eine andere Verbauswahl.',
-      'practice.badge.new': 'Neu', 'practice.badge.review': 'Wiederholung', 'practice.badge.again': 'Nochmal',
-      'practice.placeholder': 'Form eingeben',
-      'practice.reflNote': 'Reflexiv – Pronomen mitschreiben (z. B. „me levanto“, „levántate“)',
-      'practice.reflNoteShort': 'Reflexiv – Pronomen mitschreiben',
-      'practice.streakTitle': 'Lerntage in Folge mit erreichtem Tagesziel',
-      'fb.goalReached': '🎯 Tagesziel erreicht!',
-      'fb.nextReview': 'Nächste Abfrage: {when}',
-      'fb.almost': 'Fast – ',
-      'fb.accentWrong': 'Akzent falsch: ',
-      'fb.correctIs': 'richtig ist',
-      'fb.solution': 'Lösung:',
-      'fb.wrong': 'Leider falsch.',
-      'fb.correct': 'Richtig:',
-      'fb.perfect': '¡Perfecto! Alle {n} richtig.',
-      'fb.nOfM': '{n} von {m} richtig',
-
-      // Übungseinstellungen
-      'settings.title': 'Übungseinstellungen',
-      'settings.tenses': 'Zeiten',
-      'settings.basic': 'Grundlagen',
-      'settings.persons': 'Personen',
-      'settings.verbs': 'Verben',
-      'settings.review': 'Wiederholen',
-      'settings.dailyGoal': 'Tagesziel (Antworten pro Tag)',
-      'settings.newPerDay': 'Neue Formen pro Tag',
-      'settings.reviewHint': 'Im Modus „Wiederholen“ kommen fällige Formen zuerst, danach neue. Falsche Antworten kommen nach wenigen Minuten wieder, richtige in wachsenden Abständen (1 → 2–3 → 6 → 15 Tage …).',
-      'settings.freeMode': 'Abfrage bei „Frei üben“',
-      'settings.accents': 'Akzente',
-      'settings.accentHint': '„Tolerant“ wertet <i>hablo</i> statt <i>habló</i> als richtig, zeigt den Akzentfehler aber an.',
-      'settings.single': 'Einzelform', 'settings.table': 'Ganze Tabelle',
-      'settings.lenient': 'Tolerant', 'settings.strict': 'Streng',
-      'settings.groupsPrefix': 'Sonderfälle',
-      'set.all': 'Alle', 'set.irregular': 'Unregelmäßig', 'set.regular': 'Regelmäßig', 'set.reflexive': 'Reflexiv', 'set.favorites': '★ Favoriten',
-
-      // Verben
-      'verbs.search': 'Verb suchen (spanisch oder deutsch)',
-      'verbs.notInList': 'Nicht in der Liste – nach den Regeln konjugieren',
-      'verbs.irrShort': 'unregelm.',
-      'verbs.noFavorites': 'Noch keine Favoriten. Öffne ein Verb und tippe auf ☆.',
-      'verbs.notFound': 'Kein Verb gefunden.',
-      'detail.favorite': 'Favorit',
-      'detail.practice': 'Dieses Verb üben',
-      'detail.legend': '<span class="irr">Rot</span> = weicht vom Grundmuster ab',
-      'detail.participle': 'Partizip:',
-      'detail.gerund': 'Gerundium:',
-      'detail.irregular': 'unregelmäßig',
-      'detail.regular': 'regelmäßig',
-      'detail.unknown': 'Dieses Verb ist nicht in der Liste und wurde nach den Standardregeln konjugiert. Unregelmäßigkeiten können fehlen.',
-
-      // Grammatik
-      'grammar.tenses': 'Zeitformen',
-      'grammar.groups': 'Sonderfälle',
-      'grammar.verbs': 'Verben',
-      'grammar.form': 'Bildung:',
-      'grammar.use': 'Verwendung:',
-      'grammar.signal': 'Signalwörter:',
-      'grammar.groupsInTense': 'Sonderfälle in dieser Zeit',
-      'grammar.practiceTense': 'Diese Zeit üben',
-      'grammar.groupsHint': 'Verben mit denselben Besonderheiten. Tippe auf ein Verb für die komplette Konjugation. <span class="irr">Rot</span> = weicht vom Grundmuster ab.',
-      'grammar.verbCount1': '1 Verb',
-      'grammar.verbCount': '{n} Verben',
-      'grammar.allVerbs': 'Alle Verben dieser Gruppe',
-      'grammar.practiceGroup': 'Diese Gruppe üben',
-
-      // Statistik
-      'stats.answers': 'Antworten',
-      'stats.correct': 'richtig',
-      'stats.best': 'beste Serie',
-      'stats.byTense': 'Nach Zeitform',
-      'an.title': 'Fehleranalyse', 'an.intro': 'Hier machst du die meisten Fehler (Konjugation, alle Geräte):',
-      'an.none': 'Noch keine auffälligen Schwachstellen – weiter so!',
-      'an.tense': 'Zeitform', 'an.person': 'Person', 'an.group': 'Sonderfall', 'an.verb': 'Verb',
-      'an.rate': '{p} % falsch · {w} von {n}', 'an.practice': 'Üben ›',
-      'an.accent': '{n}× war nur der Akzent falsch – achte auf á, é, í, ó, ú.',
-      'stats.mistakes': 'Häufigste Fehler',
-      'stats.empty': 'Noch keine Daten – leg im Tab „Üben“ los!',
-      'stats.backup': 'Sicherung & Synchronisierung',
-      'stats.reset': 'Statistik zurücksetzen',
-      'stats.resetConfirmSync': 'Gesamte Statistik löschen – auf allen verbundenen Geräten?',
-      'stats.resetConfirm': 'Gesamte Statistik löschen?',
-      'stats.review': 'Wiederholen',
-      'stats.dueNow': 'jetzt fällig',
-      'stats.inReview': 'in Wiederholung',
-      'stats.solid': 'gefestigt',
-      'stats.next7': 'Fällig in den nächsten 7 Tagen',
-      'stats.last14': 'Antworten der letzten 14 Tage',
-      'stats.srsHint': '🔥 {n} Tage in Folge · Grün = Tagesziel ({goal}) erreicht · „gefestigt“ = Abstand ≥ 3 Wochen',
-
-      // Synchronisierung
-      'sync.intro': 'Speichert deinen Lernstand auf dem Conjuga-Server und gleicht ihn zwischen deinen Geräten ab (z. B. iPhone und Mac). Gib dazu deinen Zugangscode ein:',
-      'sync.connect': 'Anmelden',
-      'sync.connected': '✓ Angemeldet als {user}',
-      'sync.syncing': 'Synchronisiere …',
-      'sync.lastSync': 'Zuletzt synchronisiert: {when}',
-      'sync.never': 'Noch nicht synchronisiert',
-      'sync.devices': 'Geräte',
-      'sync.thisDevice': 'dieses Gerät',
-      'sync.device': 'Gerät',
-      'sync.now': 'Jetzt synchronisieren',
-      'sync.disconnect': 'Abmelden',
-      'sync.asFile': 'Als Datei',
-      'sync.export': 'Exportieren',
-      'sync.import': 'Importieren',
-      'sync.needToken': 'Bitte zuerst den Zugangscode eingeben.',
-      'sync.connecting': 'Melde an …',
-      'sync.disconnectConfirm': 'Auf diesem Gerät abmelden? Dein Lernstand bleibt hier und auf dem Server erhalten.',
-      'sync.importOk': 'Import erfolgreich. Der Lernstand wurde zusammengeführt.',
-      'sync.importFail': 'Import fehlgeschlagen: {msg}',
-      'sync.invalidFile': 'Ungültige Datei',
-      'sync.fileName': 'conjuga-sicherung',
-      'sync.shareTitle': 'Conjuga-Sicherung',
-      'sync.err.offline': 'Server nicht erreichbar (offline?)',
-      'sync.err.status': 'Serverfehler {status}',
-      'sync.err.code': 'Zugangscode ungültig',
-      'sync.showCode': 'Zugangscode anzeigen',
-      'sync.codeHint': 'Brauchst du z. B. für die App auf dem Home-Bildschirm oder ein weiteres Gerät:',
-      'sync.switchUser': 'Auf diesem Gerät ist noch der Lernstand von „{from}“. Für „{to}“ neu beginnen? (Die Daten von „{from}“ bleiben auf dem Server.)',
-      'sync.welcome': 'Willkommen, {user}! Dein Lernstand wird jetzt auf dem Server gespeichert.',
-      'sync.loginFail': 'Anmeldung fehlgeschlagen: {msg}',
-
-      // Vokabeln
-      'pos.noun': 'Nomen', 'pos.verb': 'Verb', 'pos.adj': 'Adjektiv', 'pos.adv': 'Adverb', 'pos.prep': 'Präposition',
-      'pos.conj': 'Konjunktion', 'pos.pron': 'Pronomen', 'pos.num': 'Zahl', 'pos.phrase': 'Ausdruck', 'pos.other': 'Sonstiges',
-      'posg.noun': 'Nomen', 'posg.verb': 'Verben', 'posg.adj': 'Adjektive', 'posg.adv': 'Adverbien', 'posg.phrase': 'Ausdrücke', 'posg.small': 'Kleine Wörter',
-      'status.new': 'Neu', 'status.learning': 'Lernen', 'status.known': 'Gelernt', 'status.mastered': 'Kann ich sehr gut', 'status.deleted': 'Gelöscht',
-      'status.masteredShort': 'Sehr gut',
-      'gender.m': 'maskulin', 'gender.f': 'feminin', 'gender.mf': 'maskulin/feminin', 'gender.both': 'beides',
-      'vocab.title': 'Vokabeln',
-      'vocab.learn': 'Lernen',
-      'vocab.list': 'Wörterliste',
-      'vocab.speakFailed': 'Kein Ton? Stummschalter am iPhone prüfen. Bessere Stimme: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch.',
-      'vocab.speakUnsupported': 'Dieser Browser unterstützt keine Sprachausgabe.',
-      'ctable.title': 'Alle Formen', 'ctable.ending': 'Endung', 'ctable.irregular': 'unregelmäßig',
-      'vocab.cats': 'Kategorien',
-      'vocab.catsHint': 'Tippe auf eine Kategorie, um gezielt nur diese Wörter zu lernen.',
-      'vocab.catWords': '{n} Wörter',
-      'vocab.catDue': '{n} fällig',
-      'vocab.only': 'Nur',
-      'vocab.deleted': 'Gelöscht',
-      'vocab.undo': 'Rückgängig',
-      'vocab.allPos': 'Alle Wortarten',
-      'vocab.nTopics': '{n} Themen',
-      'vocab.allTopics': 'alle Themen',
-      'vocab.dir.esde': 'ES → DE', 'vocab.dir.dees': 'DE → ES', 'vocab.dir.mixed': 'gemischt', 'vocab.dir.mixedSeg': 'Gemischt',
-      'vocab.ov.again': 'NOCHMAL', 'vocab.ov.know': 'KANN ICH', 'vocab.ov.master': 'SEHR GUT', 'vocab.ov.delete': 'LÖSCHEN',
-      'vocab.badge.new': 'Neu', 'vocab.badge.due': 'Wiederholung', 'vocab.badge.again': 'Nochmal',
-      'vocab.viewConj': 'Konjugation ansehen',
-      'vocab.speak': 'Aussprechen',
-      'vocab.tapToReveal': 'Tippen zum Aufdecken',
-      'vocab.wellDone': 'Super gemacht! 🎉',
-      'vocab.cardsRound1': '1 Karte in dieser Runde. ',
-      'vocab.cardsRound': '{n} Karten in dieser Runde. ',
-      'vocab.moreNew': '10 weitere neue Wörter',
-      'vocab.noMoreNew': 'In dieser Auswahl gibt es keine neuen Wörter mehr.',
-      'vocab.undoLast': '↶ Letzte Karte zurück',
-      'vocab.reviews1': '1 Wiederholung',
-      'vocab.reviews': '{n} Wiederholungen',
-      'vocab.nNew': '{n} neu',
-      'vocab.change': 'Ändern',
-      'vocab.again': 'Kann ich nicht', 'vocab.delete': 'Löschen', 'vocab.master': 'Sehr gut', 'vocab.know': 'Kann ich',
-      'vocab.packs': 'Zusatzpakete', 'vocab.packsHint': 'Fortgeschrittene Themenwörter (A2–B2), die nicht im Grundwortschatz sind. Hinzugefügte Pakete erscheinen als eigene Kategorie und beim Lernen.',
-      'vocab.packAdd': '+ Hinzufügen', 'vocab.packRemove': 'Entfernen', 'vocab.packRemoveConfirm': 'Paket entfernen? Dein Lernstand für diese Wörter bleibt erhalten, falls du es später wieder hinzufügst.',
-      'vocab.search': 'Suchen (spanisch oder deutsch)',
-      'vocab.addWord': '＋ Eigenes Wort',
-      'vocab.bulk': 'Alle {n} neuen als „sehr gut“',
-      'vocab.bulkConfirm': '{n} neue Wörter als „kann ich sehr gut“ markieren? Sie kommen dann erst in etwa 6 Monaten zur Wiederholung.',
-      'vocab.noWords': 'Keine Wörter gefunden.',
-      'vocab.showMore': 'Weitere {n} anzeigen ({m} übrig)',
-      'vocab.direction': 'Abfragerichtung',
-      'vocab.newPerDay': 'Neue Wörter pro Tag',
-      'vocab.newHint': '„Sehr gut“ und „Löschen“ bei neuen Wörtern zählen nicht mit – so kannst du Bekanntes schnell aussortieren.',
-      'vocab.pos': 'Wortarten',
-      'vocab.level': 'Niveau',
-      'vocab.topics': 'Themen',
-      'vocab.selection': 'Nichts ausgewählt = alles. {n} Wörter in deiner Auswahl.',
-      'vocab.pronunciation': 'Aussprache',
-      'vocab.speakTap': 'Nur auf Tippen', 'vocab.speakAuto': 'Automatisch',
-      'vocab.progress': 'Lernstand',
-      'vocab.reset': 'Vokabel-Lernstand zurücksetzen',
-      'vocab.resetConfirm': 'Gesamten Vokabel-Lernstand löschen (auf allen verbundenen Geräten)? Eigene Wörter bleiben erhalten.',
-      'vocab.info.new': 'Noch nicht gelernt',
-      'vocab.info.deleted': 'Gelöscht – wird nicht abgefragt',
-      'vocab.info.learning': 'Wird gerade gelernt',
-      'vocab.info.next': 'Nächste Wiederholung {when} · Abstand {n} Tage',
-      'vocab.info.counts': ' · {r}× gewusst, {w}× nicht',
-      'vocab.relearn': 'Neu lernen', 'vocab.restore': 'Wiederherstellen',
-      'vocab.edit': 'Bearbeiten', 'vocab.remove': 'Wort entfernen',
-      'vocab.removeConfirm': 'Dieses eigene Wort endgültig entfernen?',
-      'vocab.editTitle': 'Wort bearbeiten', 'vocab.customTitle': 'Eigenes Wort',
-      'vocab.f.es': 'Spanisch', 'vocab.f.native': 'Deutsch',
-      'vocab.f.esPh': 'z. B. la playa', 'vocab.f.nativePh': 'z. B. der Strand',
-      'vocab.f.pos': 'Wortart', 'vocab.f.gender': 'Genus (bei Nomen)',
-      'vocab.f.ex': 'Beispielsatz (optional)', 'vocab.f.exPh': 'z. B. Vamos a la playa.',
-      'vocab.f.exTr': 'Übersetzung des Beispiels (optional)', 'vocab.f.note': 'Notiz (optional)',
-      'vocab.save': 'Speichern', 'vocab.add': 'Hinzufügen',
-      'vocab.fillBoth': 'Bitte Spanisch und Deutsch ausfüllen.',
-      'vocab.dup': '„{es}“ ({tr}) gibt es schon in der Liste. Nochmal tippen, um es trotzdem hinzuzufügen.',
-      'vocab.added': 'Wort hinzugefügt – es kommt beim Lernen als neues Wort',
-      'vocab.stats.mastered': 'sehr gut',
-      'vocab.stats.summary': '{n} Wörter insgesamt · {nw} noch neu · {del} gelöscht',
-    },
-
     en: {
       'app.description': 'Conjugate and practice Spanish verbs – offline.',
       'lang.native': 'English',
       'lang.spanish': 'Spanish',
-      'lang.title': 'Sprache · Language',
       'course.title': 'I\'m learning',
-      'course.hint': 'Each language keeps its own progress. Portuguese (Brazil), French and Italian are available with an English interface.',
+      'course.hint': 'Each language keeps its own progress.',
 
       'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.verbs': 'Verbs', 'tab.grammar': 'Grammar', 'tab.stats': 'Stats', 'tab.lessons': 'Learn',
       'view.practice': 'Practice', 'view.vocab': 'Vocabulary', 'view.verbs': 'Verbs', 'view.detail': 'Conjugation', 'view.grammar': 'Grammar', 'view.stats': 'Statistics', 'view.lessons': 'Learn',
@@ -509,8 +252,8 @@
     },
   };
 
-  // Themen der Vokabeln (deutsche Namen bleiben intern die IDs)
-  const TOPICS_EN = {
+  // Topic names. The keys are the stable internal topic ids used in the vocabulary data and in stored filters.
+  const TOPICS = {
     'Familie & Personen': 'Family & People',
     'Körper & Gesundheit': 'Body & Health',
     'Kleidung': 'Clothing',
@@ -539,43 +282,26 @@
     'Eigene Wörter': 'My words',
   };
 
-  // Kurs: neue Sprachen (pt, fr, it) gibt es nur mit englischer Oberfläche
-  const COURSE = root.COURSE || { id: 'es', en: 'Spanish', ui: LANGS, strings: {} };
-  let lang = null;
-  try { lang = localStorage.getItem(KEY); } catch (e) { /* kein Speicher */ }
-  if (!LANGS.includes(lang)) {
-    const nav = (typeof navigator !== 'undefined' && (navigator.language || '')) || '';
-    lang = nav.toLowerCase().startsWith('de') ? 'de' : 'en';
-  }
-  if (!COURSE.ui.includes(lang)) lang = COURSE.ui[0];
+  const COURSE = root.COURSE || { id: 'es', en: 'Spanish', strings: {} };
 
   function t(key, vars) {
-    let s = lang === 'en' ? COURSE.strings[key] : null;
-    if (s == null) s = DICT[lang][key];
-    if (s == null) s = DICT.de[key];
+    let s = COURSE.strings[key];
+    if (s == null) s = DICT.en[key];
     if (s == null) return key;
-    // Englische Texte nennen „Spanish“ – für andere Kurse die jeweilige Sprache einsetzen
-    if (lang === 'en' && COURSE.id !== 'es') s = s.replace(/Spanish/g, COURSE.en).replace(/\bES\b/g, COURSE.id.toUpperCase());
+    // The English texts say "Spanish" – for other courses insert the language of the course
+    if (COURSE.id !== 'es') s = s.replace(/Spanish/g, COURSE.en).replace(/\bES\b/g, COURSE.id.toUpperCase());
     if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
     return s;
   }
 
-  function setLang(l) {
-    if (!LANGS.includes(l)) return;
-    try { localStorage.setItem(KEY, l); } catch (e) { /* kein Speicher */ }
-    lang = l;
-    api.lang = l;
-    api.locale = l === 'de' ? 'de-DE' : 'en-US';
-  }
+  // Translation field: the English text; the fallback (the learner's own words store their translation in `de`)
+  const pick = (de, en) => en || de;
+  const topic = (name) => TOPICS[name] || name;
 
-  // Inhalt in der gewählten Sprache, sonst Deutsch
-  const pick = (de, en) => (lang === 'en' && en ? en : de);
-  const topic = (name) => (lang === 'en' && TOPICS_EN[name]) || name;
-
-  // Statische Texte in index.html (data-i18n, data-i18n-html, data-i18n-placeholder, data-i18n-aria, data-i18n-content)
+  // Static texts in index.html (data-i18n, data-i18n-html, data-i18n-placeholder, data-i18n-aria, data-i18n-content)
   function apply(scope) {
     const r = scope || document;
-    if (!scope) document.documentElement.lang = lang;
+    if (!scope) document.documentElement.lang = 'en';
     r.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
     r.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
     r.querySelectorAll('[data-i18n-placeholder]').forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
@@ -583,6 +309,5 @@
     r.querySelectorAll('[data-i18n-content]').forEach((el) => { el.setAttribute('content', t(el.dataset.i18nContent)); });
   }
 
-  const api = { lang, locale: lang === 'de' ? 'de-DE' : 'en-US', t, setLang, apply, pick, topic, LANGS: COURSE.ui };
-  root.I18N = api;
+  root.I18N = { lang: 'en', locale: 'en-US', t, apply, pick, topic };
 })(typeof self !== 'undefined' ? self : this);

@@ -1,18 +1,18 @@
 # Lesetexte und Dialoge (Tab „Lernen“)
 
 Pro Kurs `js/reading/<kurs>.json` und `js/dialogues/<kurs>.json` (es, pt, fr, it), erst bei Bedarf geladen.
-Texte für Lernende: `en` (Englisch) immer, `de` (Deutsch) zusätzlich nur im Spanischkurs.
+Texte für Lernende: nur `en` (Englisch) – für alle Kurse. (Deutsche Felder `de` wurden entfernt und liegen archiviert in `archive/german-ui/`.)
 `id`s sind stabil (Fortschritt hängt daran). Prüfen: `node tools/check-content.mjs`.
 
 ## Lesetexte
 ```json
 { "texts": [ {
   "id": "cafe-morning", "level": "A1", "icon": "☕",
-  "title": { "en": "Morning at the café", "de": "Morgens im Café" },
+  "title": { "en": "Morning at the café" },
   "text": "Cada mañana, Lucía va al café de la esquina. Pide un café con leche …",
-  "gloss": { "mañana": { "en": "morning", "de": "Morgen" }, "pide": { "en": "orders (pedir)", "de": "bestellt (pedir)" } },
-  "questions": [ { "q": { "en": "Where does Lucía go?", "de": "Wohin geht Lucía?" },
-                   "options": [ { "en": "To the café", "de": "Ins Café" }, { "en": "…", "de": "…" }, { "en": "…", "de": "…" } ],
+  "gloss": { "mañana": { "en": "morning" }, "pide": { "en": "orders (pedir)" } },
+  "questions": [ { "q": { "en": "Where does Lucía go?" },
+                   "options": [ { "en": "To the café" }, { "en": "…" }, { "en": "…" } ],
                    "answer": 0 } ]
 } ] }
 ```
@@ -25,15 +25,15 @@ Texte für Lernende: `en` (Englisch) immer, `de` (Deutsch) zusätzlich nur im Sp
 ```json
 { "dialogues": [ {
   "id": "order-coffee", "level": "A1", "icon": "☕",
-  "title": { "en": "Ordering a coffee", "de": "Einen Kaffee bestellen" },
-  "roles": { "A": { "en": "Waiter", "de": "Kellner" }, "B": { "en": "You", "de": "Du" } },
+  "title": { "en": "Ordering a coffee" },
+  "roles": { "A": { "en": "Waiter" }, "B": { "en": "You" } },
   "lines": [
-    { "who": "A", "text": "¡Hola! ¿Qué le pongo?", "tr": { "en": "Hi! What can I get you?", "de": "Hallo! Was darf es sein?" } },
+    { "who": "A", "text": "¡Hola! ¿Qué le pongo?", "tr": { "en": "Hi! What can I get you?" } },
     { "who": "B", "choices": [
-        { "text": "Un café con leche, por favor.", "ok": true,  "tr": { "en": "A white coffee, please.", "de": "Einen Milchkaffee, bitte." } },
-        { "text": "Estoy cansado.",               "ok": false, "tr": { "en": "I'm tired.", "de": "Ich bin müde." }, "why": { "en": "Doesn't answer the question.", "de": "Beantwortet die Frage nicht." } },
-        { "text": "Adiós.",                        "ok": false, "tr": { "en": "Bye.", "de": "Tschüss." }, "why": { "en": "…", "de": "…" } } ] },
-    { "who": "A", "text": "Muy bien. ¿Algo más?", "tr": { "en": "…", "de": "…" } }
+        { "text": "Un café con leche, por favor.", "ok": true,  "tr": { "en": "A white coffee, please." } },
+        { "text": "Estoy cansado.",               "ok": false, "tr": { "en": "I'm tired." }, "why": { "en": "Doesn't answer the question." } },
+        { "text": "Adiós.",                        "ok": false, "tr": { "en": "Bye." }, "why": { "en": "…" } } ] },
+    { "who": "A", "text": "Muy bien. ¿Algo más?", "tr": { "en": "…" } }
   ]
 } ] }
 ```

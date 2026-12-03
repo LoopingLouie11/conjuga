@@ -59,6 +59,6 @@ fs.mkdirSync(`js/${course}`, { recursive: true });
 fs.writeFileSync(`js/${course}/vocab-data.js`,
   `// Automatisch erzeugt aus data/${course}/vocab/*.json – nicht von Hand bearbeiten (node tools/build-vocab-course.mjs ${course})\n` +
   `self.VOCAB = ${JSON.stringify(out)};\n` +
-  `self.VOCAB_CATS = ${JSON.stringify(CATS.categories.filter((c) => out.some((w) => w.cat === c.id)))};\n`);
+  `self.VOCAB_CATS = ${JSON.stringify(CATS.categories.filter((c) => out.some((w) => w.cat === c.id)).map(({ de, ...c }) => c))};\n`);
 console.log(`${course}: ${out.length} Wörter aus ${files.length} Dateien · Icons: ${out.filter((w) => w.icon).length} · ohne Kategorie: ${out.filter((w) => !w.cat).length}`);
 if (problems.length) console.log('Hinweise:\n- ' + problems.join('\n- '));

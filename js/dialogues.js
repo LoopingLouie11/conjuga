@@ -11,14 +11,6 @@
   const { L } = U;
 
   const TXT = {
-    de: {
-      loading: 'Lade Dialoge …', error: 'Dialoge konnten nicht geladen werden.', retry: 'Nochmal versuchen', empty: 'Für diesen Kurs gibt es noch keine Dialoge.',
-      progress: '{done} von {total} Dialogen abgeschlossen', lines: '{n} Zeilen',
-      start: 'Dialog starten', you: 'Du', pick: 'Was antwortest du?', tapTr: 'Tippe auf eine Sprechblase für die Übersetzung.',
-      wrong: 'Nicht ganz.', why: 'Warum?', tryAgain: 'Versuche es noch einmal.', right: 'Richtig!',
-      result: '{ok} von {n} gleich richtig', great: 'Sehr gut!', again: 'Nochmal versuchen lohnt sich.',
-      replay: 'Nochmal spielen', toList: 'Zur Liste', nextD: 'Nächster Dialog', best: 'Bestes Ergebnis: {pct}%',
-    },
     en: {
       loading: 'Loading dialogues …', error: 'Could not load the dialogues.', retry: 'Try again', empty: 'There are no dialogues for this course yet.',
       progress: '{done} of {total} dialogues completed', lines: '{n} lines',

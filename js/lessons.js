@@ -23,7 +23,7 @@
   const DAY = 864e5, STEPS = [7, 21, 60, 150, 365], MAX_DUE = 3, REFRESH_N = 5;
 
   const norm = (s) => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim();
-  const L = (o) => (o == null ? '' : typeof o === 'string' ? o : (I.lang === 'de' && o.de) || o.en || o.de || '');
+  const L = (o) => (o == null ? '' : typeof o === 'string' ? o : o.en || o.de || '');
   const progress = () => (A.allStats().lessons || {});
 
   function load() {

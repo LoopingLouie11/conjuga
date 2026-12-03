@@ -9,18 +9,6 @@
   const A = window.App, COURSE = window.COURSE, Sync = window.Sync, I18N = window.I18N, Conj = window.Conj;
   const { esc, $ } = A;
   const STR = {
-    de: {
-      title: 'Duelle', challenge: 'Zum Duell herausfordern', challenged: '{name} hat dich herausgefordert', play: 'Spielen',
-      you: 'Du', vs: 'gegen {name}', waiting: 'wartet auf {name}', waitingYou: 'du bist dran', won: 'Gewonnen', lost: 'Verloren', draw: 'Unentschieden',
-      winsLine: '🏆 {name} gewinnt', youWin: '🏆 Du hast gewonnen!', youLose: '{name} gewinnt diesmal.', itsDraw: 'Unentschieden!',
-      question: 'Frage {n}/{total}', check: 'Prüfen', next: 'Weiter', finish: 'Ergebnis', close: 'Schließen', quit: 'Abbrechen',
-      correct: 'Richtig', accent: 'Richtig (Akzent beachten): {x}', wrong: 'Richtig wäre: {x}', answerPh: 'Form eingeben',
-      yourScore: 'Dein Ergebnis', score: '{n}/{total} richtig', saving: 'Speichere …', retry: 'Nochmal senden', failed: 'Konnte nicht gesendet werden: {msg}',
-      otherCourse: 'Dieses Duell läuft im Kurs {course}.', switchCourse: 'Zu {course} wechseln', creating: 'Duell wird erstellt …',
-      noQuestions: 'Für dieses Duell fehlen Verben oder Wörter.', recent: 'Letzte Duelle', none: 'Noch keine Duelle – tippe in der Rangliste auf ⚔️.',
-      sent: 'Duell an {name} gesendet. Du siehst das Ergebnis hier, sobald {name} gespielt hat.', seen: 'Ausblenden',
-      hint: '⚔️ fordert zu einem Duell mit 10 Fragen heraus.', secs: 'Sek.',
-    },
     en: {
       title: 'Duels', challenge: 'Challenge to a duel', challenged: '{name} challenged you', play: 'Play',
       you: 'You', vs: 'vs {name}', waiting: 'waiting for {name}', waitingYou: 'your turn', won: 'Won', lost: 'Lost', draw: 'Draw',
@@ -35,7 +23,7 @@
     },
   };
   const tt = (k, v) => {
-    let s = (STR[I18N.lang] || STR.en)[k] || STR.en[k] || k;
+    let s = STR.en[k] || k;
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };
@@ -76,7 +64,7 @@
   const rnd = (n) => Math.floor(Math.random() * n);
   const pickOf = (arr) => arr[rnd(arr.length)];
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-  const trOf = (w) => (I18N.lang === 'de' && w.de) || w.en || w.de || '';
+  const trOf = (w) => w.en || w.de || '';
 
   function makeQuestions() {
     const S = A.S(), IMP = Conj.IMP_TENSES || [];
@@ -227,7 +215,7 @@
       const c = A.conj(q.v), tn = Conj.TENSES.find((x) => x.id === q.t);
       const labels = IMP.includes(q.t) ? Conj.IMP_PERSONS : Conj.PERSONS;
       card.innerHTML = `<div class="duel-kind">${esc(tn.name)}</div><div class="duel-word">${esc(q.v)}</div>
-        <div class="duel-sub">${esc(I18N.pick(window.VERBS[q.v].de || '', window.VERBS[q.v].en || ''))}</div>
+        <div class="duel-sub">${esc(window.VERBS[q.v].en || '')}</div>
         <div class="duel-person">${esc(labels[q.p])}</div>
         <input class="answer" id="duelAns" type="text" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" lang="${COURSE.id}" placeholder="${esc(tt('answerPh'))}">
         <div class="duel-fb" id="duelFb" aria-live="polite"></div>

@@ -1,0 +1,100 @@
+{
+ "packs": [
+  {
+   "id": "travel",
+   "icon": "✈️",
+   "en": "Travel & airport",
+   "de": "Reisen & Flughafen"
+  },
+  {
+   "id": "work",
+   "icon": "💼",
+   "en": "Work & office",
+   "de": "Arbeit & Büro"
+  },
+  {
+   "id": "kitchen",
+   "icon": "🍳",
+   "en": "Cooking & kitchen",
+   "de": "Kochen & Küche"
+  },
+  {
+   "id": "health",
+   "icon": "🩺",
+   "en": "Health & doctor",
+   "de": "Gesundheit & Arzt"
+  },
+  {
+   "id": "tech",
+   "icon": "💻",
+   "en": "Technology & internet",
+   "de": "Technik & Internet"
+  },
+  {
+   "id": "feelings",
+   "icon": "❤️",
+   "en": "Feelings & relationships",
+   "de": "Gefühle & Beziehungen"
+  },
+  {
+   "id": "nature",
+   "icon": "🌿",
+   "en": "Nature & environment",
+   "de": "Natur & Umwelt"
+  },
+  {
+   "id": "sport",
+   "icon": "🏋️",
+   "en": "Sports & fitness",
+   "de": "Sport & Fitness"
+  },
+  {
+   "id": "idioms",
+   "icon": "💬",
+   "en": "Idioms & sayings",
+   "de": "Redewendungen"
+  },
+  {
+   "id": "travelphrases",
+   "icon": "🧳",
+   "en": "Travel phrases",
+   "de": "Sätze für die Reise"
+  },
+  {
+   "id": "restaurant",
+   "icon": "🍽️",
+   "en": "At the restaurant",
+   "de": "Im Restaurant"
+  },
+  {
+   "id": "shopping",
+   "icon": "🛍️",
+   "en": "Shopping",
+   "de": "Einkaufen"
+  },
+  {
+   "id": "smalltalk",
+   "icon": "👋",
+   "en": "Small talk",
+   "de": "Smalltalk"
+  },
+  {
+   "id": "emergency",
+   "icon": "🚨",
+   "en": "Emergencies",
+   "de": "Notfälle"
+  },
+  {
+   "id": "household",
+   "icon": "🏠",
+   "en": "Everyday life & household",
+   "de": "Alltag & Haushalt"
+  },
+  {
+   "id": "slang",
+   "icon": "😎",
+   "en": "Colloquial speech",
+   "de": "Umgangssprache"
+  }
+ ]
+}

@@ -33,6 +33,7 @@ if (fs.existsSync('data/vocab-icons')) {
 }
 // Feine Kategorien: data/vocab-cats/cats.json = { categories: [...], words: { id: catId } }
 const CATS = fs.existsSync('data/vocab-cats/cats.json') ? JSON.parse(fs.readFileSync('data/vocab-cats/cats.json', 'utf8')) : {};
+let fallback = 0;
 const out = [], seen = new Map(), ids = new Set(), problems = [];
 // vorhandene IDs zuerst einsammeln, damit neue nicht kollidieren
 const data = files.map((f) => [f, JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'))]);
@@ -54,14 +55,18 @@ for (const [file, list] of data) {
     const key = `${normKey(w.es)}|${w.pos}`;
     if (seen.has(key)) { problems.push(`Duplikat entfernt: ${w.es} (${file}, schon in ${seen.get(key)})`); w._dup = true; changed = true; continue; }
     seen.set(key, file);
-    const e = { id: w.id, es: w.es, de: w.de, pos: w.pos };
+    // Output is English-only: en/exEn/noteEn (German de/exDe/note stay in the source files; used only as a fallback if English is missing)
+    const en = EN[w.id] || {};
+    const e = { id: w.id, es: w.es, pos: w.pos };
     if (w.g) e.g = w.g;
     Object.assign(e, { lvl: w.lvl, topic: w.topic });
-    for (const k of ['ex', 'exDe', 'note']) if (w[k]) e[k] = w[k];
+    if (w.ex) e.ex = w.ex;
     if (ICONS[w.id]) e.icon = ICONS[w.id];
     if (CATS.words && CATS.words[w.id]) e.cat = CATS.words[w.id];
-    const en = EN[w.id];
-    if (en) for (const k of ['en', 'exEn', 'noteEn']) if (en[k]) e[k] = en[k];
+    e.en = en.en || w.de;
+    if (w.ex) e.exEn = en.exEn || w.exDe;
+    if (en.noteEn || w.note) e.noteEn = en.noteEn || w.note;
+    if (!en.en) fallback++;
     out.push(e);
   }
   if (changed) fs.writeFileSync(path.join(DIR, file), JSON.stringify(list.filter((w) => !w._dup), null, 1) + '\n');
@@ -70,12 +75,11 @@ for (const [file, list] of data) {
 fs.writeFileSync('js/vocab-data.js',
   '// Automatisch erzeugt aus data/vocab/*.json – nicht von Hand bearbeiten (node tools/build-vocab.mjs)\n' +
   `self.VOCAB = ${JSON.stringify(out)};\n` +
-  `self.VOCAB_CATS = ${JSON.stringify((CATS.categories || []).filter((c) => out.some((w) => w.cat === c.id)))};\n`);
+  `self.VOCAB_CATS = ${JSON.stringify((CATS.categories || []).filter((c) => out.some((w) => w.cat === c.id)).map(({ de, ...c }) => c))};\n`);
 const byTopic = {};
 for (const w of out) byTopic[w.topic] = (byTopic[w.topic] || 0) + 1;
-console.log(`${out.length} Wörter aus ${files.length} Dateien · Englisch: ${out.filter((w) => w.en).length} · Icons: ${out.filter((w) => w.icon).length} · Kategorien: ${(CATS.categories || []).length}`);
+console.log(`${out.length} Wörter aus ${files.length} Dateien · Englisch (Quelle): ${out.length - fallback} · Icons: ${out.filter((w) => w.icon).length} · Kategorien: ${(CATS.categories || []).length}`);
 if (CATS.words) { const n = out.filter((w) => !w.cat).length; if (n) problems.push(`${n} Wörter ohne Kategorie`); }
-const missingEn = out.filter((w) => !w.en).length;
-if (Object.keys(EN).length && missingEn) problems.push(`${missingEn} Wörter ohne englische Übersetzung`);
+if (fallback) problems.push(`${fallback} Wörter ohne englische Übersetzung (Fallback auf Deutsch)`);
 console.log(byTopic);
 if (problems.length) console.log('Hinweise:\n- ' + problems.join('\n- '));

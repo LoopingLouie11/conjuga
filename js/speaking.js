@@ -11,18 +11,6 @@
   const U = window.Learn.util;
 
   const TXT = {
-    de: {
-      title: 'Sprich den Satz nach', listen: 'Anhören', slow: 'Langsam', next: 'Weiter', skip: 'Anderer Satz', tapMic: 'Tippe zum Sprechen',
-      listening: 'Ich höre zu … sprich jetzt', processing: 'Einen Moment …',
-      score: '{pct}% richtig', good: 'Gut gesprochen!', retry: 'Fast – versuche es noch einmal.', heard: 'Erkannt:',
-      stats: 'Versuche: {tries} · gut: {good}', retryBtn: 'Nochmal sprechen',
-      noSpeech: 'Ich habe nichts gehört. Tippe noch einmal und sprich etwas lauter.',
-      denied: 'Kein Zugriff auf das Mikrofon oder die Spracherkennung. Erlaube sie in den Einstellungen deines Geräts bzw. Browsers.',
-      audio: 'Kein Mikrofon gefunden.', network: 'Die Spracherkennung braucht eine Internetverbindung.', other: 'Die Spracherkennung hat nicht geklappt. Versuche es noch einmal.',
-      unsupportedT: 'Spracherkennung nicht verfügbar',
-      unsupported: 'Dieser Browser kann Gesprochenes nicht erkennen. Auf dem iPhone funktioniert es in Safari (auch als App auf dem Home-Bildschirm); dafür müssen Siri und Diktierfunktion in den iOS-Einstellungen aktiviert sein. Unter Android nutze Chrome. Du kannst die Sätze trotzdem anhören und laut nachsprechen.',
-      empty: 'Für diesen Kurs gibt es noch keine Sätze zum Üben.',
-    },
     en: {
       title: 'Say the sentence', listen: 'Listen', slow: 'Slow', next: 'Next', skip: 'Another sentence', tapMic: 'Tap to speak',
       listening: 'Listening … speak now', processing: 'One moment …',

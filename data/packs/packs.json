@@ -3,98 +3,82 @@
   {
    "id": "travel",
    "icon": "✈️",
-   "en": "Travel & airport",
-   "de": "Reisen & Flughafen"
+   "en": "Travel & airport"
   },
   {
    "id": "work",
    "icon": "💼",
-   "en": "Work & office",
-   "de": "Arbeit & Büro"
+   "en": "Work & office"
   },
   {
    "id": "kitchen",
    "icon": "🍳",
-   "en": "Cooking & kitchen",
-   "de": "Kochen & Küche"
+   "en": "Cooking & kitchen"
   },
   {
    "id": "health",
    "icon": "🩺",
-   "en": "Health & doctor",
-   "de": "Gesundheit & Arzt"
+   "en": "Health & doctor"
   },
   {
    "id": "tech",
    "icon": "💻",
-   "en": "Technology & internet",
-   "de": "Technik & Internet"
+   "en": "Technology & internet"
   },
   {
    "id": "feelings",
    "icon": "❤️",
-   "en": "Feelings & relationships",
-   "de": "Gefühle & Beziehungen"
+   "en": "Feelings & relationships"
   },
   {
    "id": "nature",
    "icon": "🌿",
-   "en": "Nature & environment",
-   "de": "Natur & Umwelt"
+   "en": "Nature & environment"
   },
   {
    "id": "sport",
    "icon": "🏋️",
-   "en": "Sports & fitness",
-   "de": "Sport & Fitness"
+   "en": "Sports & fitness"
   },
   {
    "id": "idioms",
    "icon": "💬",
-   "en": "Idioms & sayings",
-   "de": "Redewendungen"
+   "en": "Idioms & sayings"
   },
   {
    "id": "travelphrases",
    "icon": "🧳",
-   "en": "Travel phrases",
-   "de": "Sätze für die Reise"
+   "en": "Travel phrases"
   },
   {
    "id": "restaurant",
    "icon": "🍽️",
-   "en": "At the restaurant",
-   "de": "Im Restaurant"
+   "en": "At the restaurant"
   },
   {
    "id": "shopping",
    "icon": "🛍️",
-   "en": "Shopping",
-   "de": "Einkaufen"
+   "en": "Shopping"
   },
   {
    "id": "smalltalk",
    "icon": "👋",
-   "en": "Small talk",
-   "de": "Smalltalk"
+   "en": "Small talk"
   },
   {
    "id": "emergency",
    "icon": "🚨",
-   "en": "Emergencies",
-   "de": "Notfälle"
+   "en": "Emergencies"
   },
   {
    "id": "household",
    "icon": "🏠",
-   "en": "Everyday life & household",
-   "de": "Alltag & Haushalt"
+   "en": "Everyday life & household"
   },
   {
    "id": "slang",
    "icon": "😎",
-   "en": "Colloquial speech",
-   "de": "Umgangssprache"
+   "en": "Colloquial speech"
   }
  ]
 }

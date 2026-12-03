@@ -10,14 +10,14 @@ Prüfen: `node tools/check-lessons.mjs`.
    "id": "comparisons",                 // stabil, nie ändern (Fortschritt hängt daran)
    "icon": "⚖️",
    "level": "A2",                       // A1 | A2 | B1 | B2
-   "title": { "en": "Comparisons", "de": "Vergleiche" },      // "de" nur im Spanischkurs
-   "intro": { "en": "<p>HTML explanation …</p>", "de": "…" },  // kurz: Regel, Tabelle, 2–3 Beispiele
+   "title": { "en": "Comparisons" },
+   "intro": { "en": "<p>HTML explanation …</p>" },  // kurz: Regel, Tabelle, 2–3 Beispiele
    "exercises": [
     { "type": "choice", "q": "Ana es ___ alta que Luis.", "options": ["más", "muy", "tan"], "answer": 0,
-      "tr": { "en": "Ana is taller than Luis.", "de": "Ana ist größer als Luis." },
-      "explain": { "en": "más … que = more … than", "de": "más … que = mehr … als" } },
+      "tr": { "en": "Ana is taller than Luis." },
+      "explain": { "en": "más … que = more … than" } },
     { "type": "gap", "q": "Mi casa es ___ grande como la tuya.", "answer": ["tan"],
-      "tr": { "en": "…", "de": "…" }, "explain": { "en": "…", "de": "…" } }
+      "tr": { "en": "…" }, "explain": { "en": "…" } }
    ]
   }
  ]

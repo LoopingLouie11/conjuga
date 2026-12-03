@@ -7,11 +7,6 @@
   const A = window.App, Sync = window.Sync, I18N = window.I18N;
   const { esc, $ } = A;
   const STR = {
-    de: {
-      today: 'Heute', done: 'erledigt', allDone: 'Alles geschafft 🎉', goal: 'Tagesziel', forms: 'Fällige Formen', vocab: 'Fällige Vokabeln', lessons: 'Lektionen auffrischen',
-      go: 'Los', weekly: 'Letzte Woche', answers: 'Antworten', days: 'aktive Tage', words: 'neue Wörter', lessonsDone: 'Lektionen', rank: 'Platz {n} von {total}',
-      dismiss: 'Schließen', of: 'von',
-    },
     en: {
       today: 'Today', done: 'done', allDone: 'All done 🎉', goal: 'Daily goal', forms: 'Verb forms due', vocab: 'Vocab due', lessons: 'Lesson refreshers',
       go: 'Go', weekly: 'Last week', answers: 'answers', days: 'active days', words: 'new words', lessonsDone: 'lessons', rank: 'Rank {n} of {total}',
@@ -19,7 +14,7 @@
     },
   };
   const tt = (k, v) => {
-    let s = (STR[I18N.lang] || STR.en)[k] || STR.en[k] || k;
+    let s = STR.en[k] || k;
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };

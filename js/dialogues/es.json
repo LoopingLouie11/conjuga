@@ -5,17 +5,14 @@
    "level": "A1",
    "icon": "☕",
    "title": {
-    "en": "Ordering a coffee",
-    "de": "Einen Kaffee bestellen"
+    "en": "Ordering a coffee"
    },
    "roles": {
     "A": {
-     "en": "Waiter",
-     "de": "Kellner"
+     "en": "Waiter"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -23,8 +20,7 @@
      "who": "A",
      "text": "¡Buenos días! ¿Qué le pongo?",
      "tr": {
-      "en": "Good morning! What can I get you?",
-      "de": "Guten Morgen! Was darf es sein?"
+      "en": "Good morning! What can I get you?"
      }
     },
     {
@@ -34,32 +30,27 @@
        "text": "Me llamo Pedro.",
        "ok": false,
        "tr": {
-        "en": "My name is Pedro.",
-        "de": "Ich heiße Pedro."
+        "en": "My name is Pedro."
        },
        "why": {
-        "en": "He asked what you want, not your name.",
-        "de": "Er fragt, was du möchtest, nicht nach deinem Namen."
+        "en": "He asked what you want, not your name."
        }
       },
       {
        "text": "Estoy cansado.",
        "ok": false,
        "tr": {
-        "en": "I'm tired.",
-        "de": "Ich bin müde."
+        "en": "I'm tired."
        },
        "why": {
-        "en": "Doesn't answer the question.",
-        "de": "Beantwortet die Frage nicht."
+        "en": "Doesn't answer the question."
        }
       },
       {
        "text": "Un café con leche, por favor.",
        "ok": true,
        "tr": {
-        "en": "A white coffee, please.",
-        "de": "Einen Milchkaffee, bitte."
+        "en": "A white coffee, please."
        }
       }
      ]
@@ -68,8 +59,7 @@
      "who": "A",
      "text": "Muy bien. ¿Quiere algo para comer?",
      "tr": {
-      "en": "Very good. Would you like something to eat?",
-      "de": "Sehr gut. Möchten Sie etwas essen?"
+      "en": "Very good. Would you like something to eat?"
      }
     },
     {
@@ -79,32 +69,27 @@
        "text": "No, gracias, adiós.",
        "ok": false,
        "tr": {
-        "en": "No thanks, goodbye.",
-        "de": "Nein danke, tschüss."
+        "en": "No thanks, goodbye."
        },
        "why": {
-        "en": "You are not leaving yet; the coffee is still to come.",
-        "de": "Du gehst noch nicht; der Kaffee kommt erst noch."
+        "en": "You are not leaving yet; the coffee is still to come."
        }
       },
       {
        "text": "Sí, una tostada con tomate.",
        "ok": true,
        "tr": {
-        "en": "Yes, a toast with tomato.",
-        "de": "Ja, einen Toast mit Tomate."
+        "en": "Yes, a toast with tomato."
        }
       },
       {
        "text": "Sí, el café está frío.",
        "ok": false,
        "tr": {
-        "en": "Yes, the coffee is cold.",
-        "de": "Ja, der Kaffee ist kalt."
+        "en": "Yes, the coffee is cold."
        },
        "why": {
-        "en": "The coffee hasn't arrived yet.",
-        "de": "Der Kaffee ist noch gar nicht da."
+        "en": "The coffee hasn't arrived yet."
        }
       }
      ]
@@ -113,8 +98,7 @@
      "who": "A",
      "text": "Aquí tiene. Son tres euros con veinte.",
      "tr": {
-      "en": "Here you are. That's 3.20 euros.",
-      "de": "Bitte sehr. Das macht 3,20 Euro."
+      "en": "Here you are. That's 3.20 euros."
      }
     },
     {
@@ -124,32 +108,27 @@
        "text": "Tome. Gracias, ¡hasta luego!",
        "ok": true,
        "tr": {
-        "en": "Here you go. Thanks, see you later!",
-        "de": "Bitte. Danke, bis später!"
+        "en": "Here you go. Thanks, see you later!"
        }
       },
       {
        "text": "Tengo veinte años.",
        "ok": false,
        "tr": {
-        "en": "I'm twenty years old.",
-        "de": "Ich bin zwanzig Jahre alt."
+        "en": "I'm twenty years old."
        },
        "why": {
-        "en": "Confuses \"veinte\" in the price with your age.",
-        "de": "Verwechselt „veinte“ im Preis mit dem Alter."
+        "en": "Confuses \"veinte\" in the price with your age."
        }
       },
       {
        "text": "¿Dónde está el baño? No tengo dinero.",
        "ok": false,
        "tr": {
-        "en": "Where is the toilet? I have no money.",
-        "de": "Wo ist die Toilette? Ich habe kein Geld."
+        "en": "Where is the toilet? I have no money."
        },
        "why": {
-        "en": "You must pay; saying you have no money is out of place.",
-        "de": "Du musst zahlen; zu sagen, du hättest kein Geld, passt nicht."
+        "en": "You must pay; saying you have no money is out of place."
        }
       }
      ]
@@ -161,17 +140,14 @@
    "level": "A1",
    "icon": "🥖",
    "title": {
-    "en": "At the bakery",
-    "de": "In der Bäckerei"
+    "en": "At the bakery"
    },
    "roles": {
     "A": {
-     "en": "Baker",
-     "de": "Bäcker"
+     "en": "Baker"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -179,8 +155,7 @@
      "who": "A",
      "text": "Hola, buenas tardes. ¿Qué desea?",
      "tr": {
-      "en": "Hello, good afternoon. What would you like?",
-      "de": "Hallo, guten Tag. Was möchten Sie?"
+      "en": "Hello, good afternoon. What would you like?"
      }
     },
     {
@@ -190,32 +165,27 @@
        "text": "Muchas gracias, buenas noches.",
        "ok": false,
        "tr": {
-        "en": "Thank you very much, good night.",
-        "de": "Vielen Dank, gute Nacht."
+        "en": "Thank you very much, good night."
        },
        "why": {
-        "en": "You are only just starting; that is a goodbye.",
-        "de": "Du fängst gerade erst an; das ist eine Verabschiedung."
+        "en": "You are only just starting; that is a goodbye."
        }
       },
       {
        "text": "Yo soy de Alemania.",
        "ok": false,
        "tr": {
-        "en": "I'm from Germany.",
-        "de": "Ich komme aus Deutschland."
+        "en": "I'm from Germany."
        },
        "why": {
-        "en": "Not an answer to what you want to buy.",
-        "de": "Keine Antwort darauf, was du kaufen willst."
+        "en": "Not an answer to what you want to buy."
        }
       },
       {
        "text": "Una barra de pan, por favor.",
        "ok": true,
        "tr": {
-        "en": "A loaf of bread, please.",
-        "de": "Ein Baguette, bitte."
+        "en": "A loaf of bread, please."
        }
       }
      ]
@@ -224,8 +194,7 @@
      "who": "A",
      "text": "¿Algo más? Hoy tenemos croissants recién hechos.",
      "tr": {
-      "en": "Anything else? Today we have freshly baked croissants.",
-      "de": "Sonst noch etwas? Heute haben wir frische Croissants."
+      "en": "Anything else? Today we have freshly baked croissants."
      }
     },
     {
@@ -235,32 +204,27 @@
        "text": "Me gusta el fútbol.",
        "ok": false,
        "tr": {
-        "en": "I like football.",
-        "de": "Ich mag Fußball."
+        "en": "I like football."
        },
        "why": {
-        "en": "Out of context in a bakery.",
-        "de": "Passt nicht in eine Bäckerei."
+        "en": "Out of context in a bakery."
        }
       },
       {
        "text": "Sí, dos croissants, por favor.",
        "ok": true,
        "tr": {
-        "en": "Yes, two croissants, please.",
-        "de": "Ja, zwei Croissants, bitte."
+        "en": "Yes, two croissants, please."
        }
       },
       {
        "text": "Sí, mucho calor.",
        "ok": false,
        "tr": {
-        "en": "Yes, very hot.",
-        "de": "Ja, sehr heiß."
+        "en": "Yes, very hot."
        },
        "why": {
-        "en": "Nothing to do with the offer.",
-        "de": "Hat nichts mit dem Angebot zu tun."
+        "en": "Nothing to do with the offer."
        }
       }
      ]
@@ -269,8 +233,7 @@
      "who": "A",
      "text": "Son dos euros con cincuenta en total.",
      "tr": {
-      "en": "That's 2.50 euros in total.",
-      "de": "Das macht zusammen 2,50 Euro."
+      "en": "That's 2.50 euros in total."
      }
     },
     {
@@ -280,32 +243,27 @@
        "text": "Aquí tiene. ¿Me da una bolsa, por favor?",
        "ok": true,
        "tr": {
-        "en": "Here you are. Could I have a bag, please?",
-        "de": "Bitte sehr. Könnte ich eine Tüte haben?"
+        "en": "Here you are. Could I have a bag, please?"
        }
       },
       {
        "text": "No entiendo, soy de Madrid.",
        "ok": false,
        "tr": {
-        "en": "I don't understand, I'm from Madrid.",
-        "de": "Ich verstehe nicht, ich bin aus Madrid."
+        "en": "I don't understand, I'm from Madrid."
        },
        "why": {
-        "en": "Contradictory and doesn't help.",
-        "de": "Widersprüchlich und hilft nicht weiter."
+        "en": "Contradictory and doesn't help."
        }
       },
       {
        "text": "Quiero una casa grande.",
        "ok": false,
        "tr": {
-        "en": "I want a big house.",
-        "de": "Ich will ein großes Haus."
+        "en": "I want a big house."
        },
        "why": {
-        "en": "Nothing to do with paying.",
-        "de": "Hat nichts mit dem Bezahlen zu tun."
+        "en": "Nothing to do with paying."
        }
       }
      ]
@@ -314,8 +272,7 @@
      "who": "A",
      "text": "Claro. Aquí tiene. ¡Que tenga un buen día!",
      "tr": {
-      "en": "Of course. Here you are. Have a nice day!",
-      "de": "Klar. Bitteschön. Einen schönen Tag noch!"
+      "en": "Of course. Here you are. Have a nice day!"
      }
     },
     {
@@ -325,32 +282,27 @@
        "text": "Buenos días, ¿qué tal?",
        "ok": false,
        "tr": {
-        "en": "Good morning, how are you?",
-        "de": "Guten Morgen, wie geht’s?"
+        "en": "Good morning, how are you?"
        },
        "why": {
-        "en": "That is a greeting, not a farewell.",
-        "de": "Das ist eine Begrüßung, keine Verabschiedung."
+        "en": "That is a greeting, not a farewell."
        }
       },
       {
        "text": "De nada.",
        "ok": false,
        "tr": {
-        "en": "You're welcome.",
-        "de": "Gern geschehen."
+        "en": "You're welcome."
        },
        "why": {
-        "en": "It would fit if he had thanked you.",
-        "de": "Das passt, wenn er sich bedankt hätte."
+        "en": "It would fit if he had thanked you."
        }
       },
       {
        "text": "Igualmente, ¡adiós!",
        "ok": true,
        "tr": {
-        "en": "Likewise, goodbye!",
-        "de": "Ebenso, tschüss!"
+        "en": "Likewise, goodbye!"
        }
       }
      ]
@@ -362,17 +314,14 @@
    "level": "A1",
    "icon": "🧭",
    "title": {
-    "en": "Asking the way",
-    "de": "Nach dem Weg fragen"
+    "en": "Asking the way"
    },
    "roles": {
     "A": {
-     "en": "Passer-by",
-     "de": "Passant"
+     "en": "Passer-by"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -383,32 +332,27 @@
        "text": "Perdone, ¿qué hora es?",
        "ok": false,
        "tr": {
-        "en": "Excuse me, what time is it?",
-        "de": "Entschuldigung, wie spät ist es?"
+        "en": "Excuse me, what time is it?"
        },
        "why": {
-        "en": "Asks for the time, not the way.",
-        "de": "Fragt nach der Uhrzeit, nicht nach dem Weg."
+        "en": "Asks for the time, not the way."
        }
       },
       {
        "text": "Perdone, ¿dónde está la estación de tren?",
        "ok": true,
        "tr": {
-        "en": "Excuse me, where is the train station?",
-        "de": "Entschuldigung, wo ist der Bahnhof?"
+        "en": "Excuse me, where is the train station?"
        }
       },
       {
        "text": "Perdone, ¿cuánto cuesta el tren?",
        "ok": false,
        "tr": {
-        "en": "Excuse me, how much is the train?",
-        "de": "Entschuldigung, wie viel kostet der Zug?"
+        "en": "Excuse me, how much is the train?"
        },
        "why": {
-        "en": "You want to know where it is, not the price.",
-        "de": "Du willst wissen, wo er ist, nicht den Preis."
+        "en": "You want to know where it is, not the price."
        }
       }
      ]
@@ -417,8 +361,7 @@
      "who": "A",
      "text": "Mire, siga todo recto y gire a la derecha en el semáforo.",
      "tr": {
-      "en": "Look, go straight on and turn right at the traffic light.",
-      "de": "Schauen Sie, gehen Sie geradeaus und biegen Sie an der Ampel rechts ab."
+      "en": "Look, go straight on and turn right at the traffic light."
      }
     },
     {
@@ -428,32 +371,27 @@
        "text": "¿Está lejos de aquí?",
        "ok": true,
        "tr": {
-        "en": "Is it far from here?",
-        "de": "Ist es weit von hier?"
+        "en": "Is it far from here?"
        }
       },
       {
        "text": "Sí, me llamo Marta.",
        "ok": false,
        "tr": {
-        "en": "Yes, my name is Marta.",
-        "de": "Ja, ich heiße Marta."
+        "en": "Yes, my name is Marta."
        },
        "why": {
-        "en": "Does not fit; it was not a yes/no question.",
-        "de": "Passt nicht; es war keine Ja/Nein-Frage."
+        "en": "Does not fit; it was not a yes/no question."
        }
       },
       {
        "text": "Tengo hambre.",
        "ok": false,
        "tr": {
-        "en": "I'm hungry.",
-        "de": "Ich habe Hunger."
+        "en": "I'm hungry."
        },
        "why": {
-        "en": "Not related to the directions.",
-        "de": "Hat nichts mit der Wegbeschreibung zu tun."
+        "en": "Not related to the directions."
        }
       }
      ]
@@ -462,8 +400,7 @@
      "who": "A",
      "text": "No, está a unos diez minutos andando.",
      "tr": {
-      "en": "No, it's about ten minutes on foot.",
-      "de": "Nein, es sind etwa zehn Minuten zu Fuß."
+      "en": "No, it's about ten minutes on foot."
      }
     },
     {
@@ -473,32 +410,27 @@
        "text": "Qué mal, no me gusta caminar.",
        "ok": false,
        "tr": {
-        "en": "How bad, I don't like walking.",
-        "de": "Wie schade, ich gehe nicht gern."
+        "en": "How bad, I don't like walking."
        },
        "why": {
-        "en": "Rude and ungrateful after the help.",
-        "de": "Unhöflich und undankbar nach der Hilfe."
+        "en": "Rude and ungrateful after the help."
        }
       },
       {
        "text": "Un café, por favor.",
        "ok": false,
        "tr": {
-        "en": "A coffee, please.",
-        "de": "Einen Kaffee, bitte."
+        "en": "A coffee, please."
        },
        "why": {
-        "en": "We are on the street, not in a café.",
-        "de": "Wir sind auf der Straße, nicht im Café."
+        "en": "We are on the street, not in a café."
        }
       },
       {
        "text": "Muchas gracias, es muy amable.",
        "ok": true,
        "tr": {
-        "en": "Thank you very much, you are very kind.",
-        "de": "Vielen Dank, das ist sehr nett."
+        "en": "Thank you very much, you are very kind."
        }
       }
      ]
@@ -507,8 +439,7 @@
      "who": "A",
      "text": "De nada. ¡Buen viaje!",
      "tr": {
-      "en": "You're welcome. Have a good trip!",
-      "de": "Gern geschehen. Gute Reise!"
+      "en": "You're welcome. Have a good trip!"
      }
     }
    ]
@@ -518,17 +449,14 @@
    "level": "A1",
    "icon": "🏨",
    "title": {
-    "en": "Checking in at a hotel",
-    "de": "Im Hotel einchecken"
+    "en": "Checking in at a hotel"
    },
    "roles": {
     "A": {
-     "en": "Receptionist",
-     "de": "Rezeptionist"
+     "en": "Receptionist"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -536,8 +464,7 @@
      "who": "A",
      "text": "Buenas tardes. Bienvenido al Hotel Sol. ¿Tiene una reserva?",
      "tr": {
-      "en": "Good afternoon. Welcome to Hotel Sol. Do you have a reservation?",
-      "de": "Guten Tag. Willkommen im Hotel Sol. Haben Sie eine Reservierung?"
+      "en": "Good afternoon. Welcome to Hotel Sol. Do you have a reservation?"
      }
     },
     {
@@ -547,32 +474,27 @@
        "text": "No, gracias, ya he comido.",
        "ok": false,
        "tr": {
-        "en": "No, thanks, I have already eaten.",
-        "de": "Nein danke, ich habe schon gegessen."
+        "en": "No, thanks, I have already eaten."
        },
        "why": {
-        "en": "Misunderstands the question.",
-        "de": "Missversteht die Frage."
+        "en": "Misunderstands the question."
        }
       },
       {
        "text": "Sí, a nombre de García, una habitación doble.",
        "ok": true,
        "tr": {
-        "en": "Yes, under García, a double room.",
-        "de": "Ja, auf den Namen García, ein Doppelzimmer."
+        "en": "Yes, under García, a double room."
        }
       },
       {
        "text": "Sí, quiero una pizza.",
        "ok": false,
        "tr": {
-        "en": "Yes, I want a pizza.",
-        "de": "Ja, ich möchte eine Pizza."
+        "en": "Yes, I want a pizza."
        },
        "why": {
-        "en": "This is a hotel, not a restaurant.",
-        "de": "Das ist ein Hotel, kein Restaurant."
+        "en": "This is a hotel, not a restaurant."
        }
       }
      ]
@@ -581,8 +503,7 @@
      "who": "A",
      "text": "Perfecto. Son tres noches, ¿verdad? Su pasaporte, por favor.",
      "tr": {
-      "en": "Perfect. Three nights, right? Your passport, please.",
-      "de": "Perfekt. Drei Nächte, richtig? Ihren Pass, bitte."
+      "en": "Perfect. Three nights, right? Your passport, please."
      }
     },
     {
@@ -592,32 +513,27 @@
        "text": "Sí, tres noches. Aquí tiene mi pasaporte.",
        "ok": true,
        "tr": {
-        "en": "Yes, three nights. Here is my passport.",
-        "de": "Ja, drei Nächte. Hier ist mein Pass."
+        "en": "Yes, three nights. Here is my passport."
        }
       },
       {
        "text": "No, tengo tres hermanos.",
        "ok": false,
        "tr": {
-        "en": "No, I have three brothers.",
-        "de": "Nein, ich habe drei Brüder."
+        "en": "No, I have three brothers."
        },
        "why": {
-        "en": "Confuses \"tres noches\" with family.",
-        "de": "Verwechselt „tres noches“ mit Familie."
+        "en": "Confuses \"tres noches\" with family."
        }
       },
       {
        "text": "Lo siento, no tengo hora.",
        "ok": false,
        "tr": {
-        "en": "Sorry, I don't have the time.",
-        "de": "Tut mir leid, ich habe keine Uhrzeit."
+        "en": "Sorry, I don't have the time."
        },
        "why": {
-        "en": "Misunderstands \"pasaporte\".",
-        "de": "Missversteht „pasaporte“."
+        "en": "Misunderstands \"pasaporte\"."
        }
       }
      ]
@@ -626,8 +542,7 @@
      "who": "A",
      "text": "Gracias. Su habitación es la 305, en el tercer piso. El desayuno es de siete a diez.",
      "tr": {
-      "en": "Thanks. Your room is 305, on the third floor. Breakfast is from seven to ten.",
-      "de": "Danke. Ihr Zimmer ist die 305 im dritten Stock. Frühstück gibt es von sieben bis zehn."
+      "en": "Thanks. Your room is 305, on the third floor. Breakfast is from seven to ten."
      }
     },
     {
@@ -637,32 +552,27 @@
        "text": "¿Cuántos años tiene usted?",
        "ok": false,
        "tr": {
-        "en": "How old are you?",
-        "de": "Wie alt sind Sie?"
+        "en": "How old are you?"
        },
        "why": {
-        "en": "Impolite and unrelated.",
-        "de": "Unhöflich und unpassend."
+        "en": "Impolite and unrelated."
        }
       },
       {
        "text": "¿Qué tiempo hace en el hotel?",
        "ok": false,
        "tr": {
-        "en": "What's the weather like in the hotel?",
-        "de": "Wie ist das Wetter im Hotel?"
+        "en": "What's the weather like in the hotel?"
        },
        "why": {
-        "en": "Doesn't make sense.",
-        "de": "Ergibt keinen Sinn."
+        "en": "Doesn't make sense."
        }
       },
       {
        "text": "¿Hay wifi en la habitación?",
        "ok": true,
        "tr": {
-        "en": "Is there wifi in the room?",
-        "de": "Gibt es WLAN im Zimmer?"
+        "en": "Is there wifi in the room?"
        }
       }
      ]
@@ -671,8 +581,7 @@
      "who": "A",
      "text": "Sí, la contraseña está en la tarjeta. ¡Que disfrute de su estancia!",
      "tr": {
-      "en": "Yes, the password is on the card. Enjoy your stay!",
-      "de": "Ja, das Passwort steht auf der Karte. Genießen Sie Ihren Aufenthalt!"
+      "en": "Yes, the password is on the card. Enjoy your stay!"
      }
     },
     {
@@ -682,32 +591,27 @@
        "text": "Hasta nunca.",
        "ok": false,
        "tr": {
-        "en": "Never again.",
-        "de": "Auf Nimmerwiedersehen."
+        "en": "Never again."
        },
        "why": {
-        "en": "Rude and wrong; you are just arriving.",
-        "de": "Unhöflich und falsch; du kommst gerade erst an."
+        "en": "Rude and wrong; you are just arriving."
        }
       },
       {
        "text": "Gracias, muy amable.",
        "ok": true,
        "tr": {
-        "en": "Thanks, very kind.",
-        "de": "Danke, sehr freundlich."
+        "en": "Thanks, very kind."
        }
       },
       {
        "text": "Buenos días.",
        "ok": false,
        "tr": {
-        "en": "Good morning.",
-        "de": "Guten Morgen."
+        "en": "Good morning."
        },
        "why": {
-        "en": "Wrong time of day: it is afternoon.",
-        "de": "Falsche Tageszeit: es ist Nachmittag."
+        "en": "Wrong time of day: it is afternoon."
        }
       }
      ]
@@ -719,17 +623,14 @@
    "level": "A2",
    "icon": "🚆",
    "title": {
-    "en": "Buying train tickets",
-    "de": "Zugfahrkarten kaufen"
+    "en": "Buying train tickets"
    },
    "roles": {
     "A": {
-     "en": "Ticket clerk",
-     "de": "Schalterbeamter"
+     "en": "Ticket clerk"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -737,8 +638,7 @@
      "who": "A",
      "text": "Buenos días. Dígame.",
      "tr": {
-      "en": "Good morning. How can I help?",
-      "de": "Guten Morgen. Sagen Sie."
+      "en": "Good morning. How can I help?"
      }
     },
     {
@@ -748,32 +648,27 @@
        "text": "Quería dos billetes para Sevilla, para mañana por la mañana.",
        "ok": true,
        "tr": {
-        "en": "I'd like two tickets to Seville for tomorrow morning.",
-        "de": "Ich hätte gern zwei Fahrkarten nach Sevilla für morgen früh."
+        "en": "I'd like two tickets to Seville for tomorrow morning."
        }
       },
       {
        "text": "Quería un billete para ayer.",
        "ok": false,
        "tr": {
-        "en": "I'd like a ticket for yesterday.",
-        "de": "Ich hätte gern eine Fahrkarte für gestern."
+        "en": "I'd like a ticket for yesterday."
        },
        "why": {
-        "en": "You cannot travel in the past.",
-        "de": "Man kann nicht in der Vergangenheit reisen."
+        "en": "You cannot travel in the past."
        }
       },
       {
        "text": "Quiero dos habitaciones en Sevilla.",
        "ok": false,
        "tr": {
-        "en": "I want two rooms in Seville.",
-        "de": "Ich möchte zwei Zimmer in Sevilla."
+        "en": "I want two rooms in Seville."
        },
        "why": {
-        "en": "That is for a hotel, not a train station.",
-        "de": "Das ist für ein Hotel, nicht für einen Bahnhof."
+        "en": "That is for a hotel, not a train station."
        }
       }
      ]
@@ -782,8 +677,7 @@
      "who": "A",
      "text": "Hay un AVE a las 9:15 y otro a las 11:00. ¿Cuál prefiere?",
      "tr": {
-      "en": "There is a high-speed train at 9:15 and another at 11:00. Which do you prefer?",
-      "de": "Es gibt einen AVE um 9:15 und einen um 11:00. Welchen bevorzugen Sie?"
+      "en": "There is a high-speed train at 9:15 and another at 11:00. Which do you prefer?"
      }
     },
     {
@@ -793,32 +687,27 @@
        "text": "Prefiero el coche rojo.",
        "ok": false,
        "tr": {
-        "en": "I prefer the red car.",
-        "de": "Ich bevorzuge das rote Auto."
+        "en": "I prefer the red car."
        },
        "why": {
-        "en": "You choose a train, not a car.",
-        "de": "Du wählst einen Zug, kein Auto."
+        "en": "You choose a train, not a car."
        }
       },
       {
        "text": "A las nueve y media.",
        "ok": false,
        "tr": {
-        "en": "At nine thirty.",
-        "de": "Um halb zehn."
+        "en": "At nine thirty."
        },
        "why": {
-        "en": "Neither of the two times offered.",
-        "de": "Keine der beiden angebotenen Zeiten."
+        "en": "Neither of the two times offered."
        }
       },
       {
        "text": "El de las once, por favor. ¿Cuánto tarda?",
        "ok": true,
        "tr": {
-        "en": "The eleven o'clock one, please. How long does it take?",
-        "de": "Den um elf, bitte. Wie lange dauert es?"
+        "en": "The eleven o'clock one, please. How long does it take?"
        }
       }
      ]
@@ -827,8 +716,7 @@
      "who": "A",
      "text": "Unas dos horas y media. ¿Ida o ida y vuelta?",
      "tr": {
-      "en": "About two and a half hours. One way or return?",
-      "de": "Etwa zweieinhalb Stunden. Einfach oder hin und zurück?"
+      "en": "About two and a half hours. One way or return?"
      }
     },
     {
@@ -838,32 +726,27 @@
        "text": "Vuelvo ayer.",
        "ok": false,
        "tr": {
-        "en": "I come back yesterday.",
-        "de": "Ich komme gestern zurück."
+        "en": "I come back yesterday."
        },
        "why": {
-        "en": "Wrong tense and illogical.",
-        "de": "Falsche Zeit und unlogisch."
+        "en": "Wrong tense and illogical."
        }
       },
       {
        "text": "Ida y vuelta, por favor. Volvemos el domingo.",
        "ok": true,
        "tr": {
-        "en": "Return, please. We come back on Sunday.",
-        "de": "Hin und zurück, bitte. Wir kommen am Sonntag zurück."
+        "en": "Return, please. We come back on Sunday."
        }
       },
       {
        "text": "Sí, gracias.",
        "ok": false,
        "tr": {
-        "en": "Yes, thanks.",
-        "de": "Ja, danke."
+        "en": "Yes, thanks."
        },
        "why": {
-        "en": "He asked \"one way or return?\"; a yes does not answer it.",
-        "de": "Er fragte „einfach oder hin und zurück?“; ein Ja beantwortet das nicht."
+        "en": "He asked \"one way or return?\"; a yes does not answer it."
        }
       }
      ]
@@ -872,8 +755,7 @@
      "who": "A",
      "text": "Son ciento veinte euros. ¿Paga con tarjeta o en efectivo?",
      "tr": {
-      "en": "That's 120 euros. Card or cash?",
-      "de": "Das macht 120 Euro. Karte oder bar?"
+      "en": "That's 120 euros. Card or cash?"
      }
     },
     {
@@ -883,32 +765,27 @@
        "text": "Con tarjeta, por favor.",
        "ok": true,
        "tr": {
-        "en": "By card, please.",
-        "de": "Mit Karte, bitte."
+        "en": "By card, please."
        }
       },
       {
        "text": "En el andén cuatro.",
        "ok": false,
        "tr": {
-        "en": "On platform four.",
-        "de": "Auf Gleis vier."
+        "en": "On platform four."
        },
        "why": {
-        "en": "He asked about payment, not the platform.",
-        "de": "Er fragte nach der Zahlung, nicht nach dem Gleis."
+        "en": "He asked about payment, not the platform."
        }
       },
       {
        "text": "No me gusta pagar.",
        "ok": false,
        "tr": {
-        "en": "I don't like paying.",
-        "de": "Ich bezahle nicht gern."
+        "en": "I don't like paying."
        },
        "why": {
-        "en": "Doesn't answer, and you have to pay.",
-        "de": "Beantwortet nichts, und du musst zahlen."
+        "en": "Doesn't answer, and you have to pay."
        }
       }
      ]
@@ -920,17 +797,14 @@
    "level": "A2",
    "icon": "👕",
    "title": {
-    "en": "Shopping for clothes",
-    "de": "Kleidung kaufen"
+    "en": "Shopping for clothes"
    },
    "roles": {
     "A": {
-     "en": "Shop assistant",
-     "de": "Verkäuferin"
+     "en": "Shop assistant"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -938,8 +812,7 @@
      "who": "A",
      "text": "Hola, ¿puedo ayudarle en algo?",
      "tr": {
-      "en": "Hello, can I help you with anything?",
-      "de": "Hallo, kann ich Ihnen helfen?"
+      "en": "Hello, can I help you with anything?"
      }
     },
     {
@@ -949,32 +822,27 @@
        "text": "No, estoy buscando el supermercado.",
        "ok": false,
        "tr": {
-        "en": "No, I'm looking for the supermarket.",
-        "de": "Nein, ich suche den Supermarkt."
+        "en": "No, I'm looking for the supermarket."
        },
        "why": {
-        "en": "You are in a clothes shop; contradicts your purpose.",
-        "de": "Du bist in einem Bekleidungsgeschäft; das widerspricht deinem Zweck."
+        "en": "You are in a clothes shop; contradicts your purpose."
        }
       },
       {
        "text": "Sí, tengo mucho frío en los pies.",
        "ok": false,
        "tr": {
-        "en": "Yes, my feet are very cold.",
-        "de": "Ja, meine Füße sind sehr kalt."
+        "en": "Yes, my feet are very cold."
        },
        "why": {
-        "en": "Does not say what you want to buy.",
-        "de": "Sagt nicht, was du kaufen willst."
+        "en": "Does not say what you want to buy."
        }
       },
       {
        "text": "Sí, busco una chaqueta de cuero, talla M.",
        "ok": true,
        "tr": {
-        "en": "Yes, I'm looking for a leather jacket, size M.",
-        "de": "Ja, ich suche eine Lederjacke, Größe M."
+        "en": "Yes, I'm looking for a leather jacket, size M."
        }
       }
      ]
@@ -983,8 +851,7 @@
      "who": "A",
      "text": "Tenemos esta en negro y esta en marrón. ¿Quiere probársela?",
      "tr": {
-      "en": "We have this one in black and this one in brown. Would you like to try it on?",
-      "de": "Wir haben diese in Schwarz und diese in Braun. Möchten Sie sie anprobieren?"
+      "en": "We have this one in black and this one in brown. Would you like to try it on?"
      }
     },
     {
@@ -994,32 +861,27 @@
        "text": "Sí, el marrón es mi hermano.",
        "ok": false,
        "tr": {
-        "en": "Yes, the brown is my brother.",
-        "de": "Ja, der Braune ist mein Bruder."
+        "en": "Yes, the brown is my brother."
        },
        "why": {
-        "en": "Makes no sense.",
-        "de": "Ergibt keinen Sinn."
+        "en": "Makes no sense."
        }
       },
       {
        "text": "Sí, la negra, por favor. ¿Dónde están los probadores?",
        "ok": true,
        "tr": {
-        "en": "Yes, the black one, please. Where are the fitting rooms?",
-        "de": "Ja, die schwarze, bitte. Wo sind die Umkleidekabinen?"
+        "en": "Yes, the black one, please. Where are the fitting rooms?"
        }
       },
       {
        "text": "No, la como luego.",
        "ok": false,
        "tr": {
-        "en": "No, I'll eat it later.",
-        "de": "Nein, ich esse sie später."
+        "en": "No, I'll eat it later."
        },
        "why": {
-        "en": "Mixes up \"probar\" (try on) with eating.",
-        "de": "Verwechselt „probar“ (anprobieren) mit Essen."
+        "en": "Mixes up \"probar\" (try on) with eating."
        }
       }
      ]
@@ -1028,8 +890,7 @@
      "who": "A",
      "text": "Al fondo a la izquierda. ¿Qué tal le queda?",
      "tr": {
-      "en": "At the back on the left. How does it fit?",
-      "de": "Hinten links. Wie sitzt sie?"
+      "en": "At the back on the left. How does it fit?"
      }
     },
     {
@@ -1039,32 +900,27 @@
        "text": "Me queda un poco grande. ¿Tiene una talla más pequeña?",
        "ok": true,
        "tr": {
-        "en": "It's a bit big on me. Do you have a smaller size?",
-        "de": "Sie ist etwas zu groß. Haben Sie eine kleinere Größe?"
+        "en": "It's a bit big on me. Do you have a smaller size?"
        }
       },
       {
        "text": "Me queda en casa.",
        "ok": false,
        "tr": {
-        "en": "It stays at home for me.",
-        "de": "Sie bleibt für mich zu Hause."
+        "en": "It stays at home for me."
        },
        "why": {
-        "en": "Misuses \"quedar\".",
-        "de": "Falsche Verwendung von „quedar“."
+        "en": "Misuses \"quedar\"."
        }
       },
       {
        "text": "Es muy caro, adiós.",
        "ok": false,
        "tr": {
-        "en": "It's very expensive, goodbye.",
-        "de": "Es ist sehr teuer, tschüss."
+        "en": "It's very expensive, goodbye."
        },
        "why": {
-        "en": "Price was not mentioned; the question was about fit.",
-        "de": "Der Preis war nicht Thema; gefragt war nach der Passform."
+        "en": "Price was not mentioned; the question was about fit."
        }
       }
      ]
@@ -1073,8 +929,7 @@
      "who": "A",
      "text": "Sí, ahora se la traigo. Es la última que queda en S.",
      "tr": {
-      "en": "Yes, I'll bring it now. It's the last one left in S.",
-      "de": "Ja, ich bringe sie gleich. Es ist die letzte in S."
+      "en": "Yes, I'll bring it now. It's the last one left in S."
      }
     },
     {
@@ -1084,32 +939,27 @@
        "text": "Perfecto, me la como.",
        "ok": false,
        "tr": {
-        "en": "Perfect, I'll eat it.",
-        "de": "Perfekt, ich esse sie."
+        "en": "Perfect, I'll eat it."
        },
        "why": {
-        "en": "\"Llevarse\" means to take, not to eat.",
-        "de": "„Llevarse“ heißt mitnehmen, nicht essen."
+        "en": "\"Llevarse\" means to take, not to eat."
        }
       },
       {
        "text": "No, gracias, me voy a la cama.",
        "ok": false,
        "tr": {
-        "en": "No thanks, I'm going to bed.",
-        "de": "Nein danke, ich gehe ins Bett."
+        "en": "No thanks, I'm going to bed."
        },
        "why": {
-        "en": "Illogical when buying a jacket.",
-        "de": "Unlogisch beim Jackenkauf."
+        "en": "Illogical when buying a jacket."
        }
       },
       {
        "text": "Perfecto, me la llevo. ¿Puedo pagar con tarjeta?",
        "ok": true,
        "tr": {
-        "en": "Perfect, I'll take it. Can I pay by card?",
-        "de": "Perfekt, ich nehme sie. Kann ich mit Karte zahlen?"
+        "en": "Perfect, I'll take it. Can I pay by card?"
        }
       }
      ]
@@ -1121,17 +971,14 @@
    "level": "A2",
    "icon": "💊",
    "title": {
-    "en": "At the pharmacy",
-    "de": "In der Apotheke"
+    "en": "At the pharmacy"
    },
    "roles": {
     "A": {
-     "en": "Pharmacist",
-     "de": "Apotheker"
+     "en": "Pharmacist"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -1139,8 +986,7 @@
      "who": "A",
      "text": "Buenas tardes, ¿qué le pasa?",
      "tr": {
-      "en": "Good afternoon, what's the matter?",
-      "de": "Guten Tag, was fehlt Ihnen?"
+      "en": "Good afternoon, what's the matter?"
      }
     },
     {
@@ -1150,32 +996,27 @@
        "text": "Me duele el coche.",
        "ok": false,
        "tr": {
-        "en": "My car hurts.",
-        "de": "Mir tut das Auto weh."
+        "en": "My car hurts."
        },
        "why": {
-        "en": "Nonsense; \"doler\" is for body parts.",
-        "de": "Unsinn; „doler“ benutzt man für Körperteile."
+        "en": "Nonsense; \"doler\" is for body parts."
        }
       },
       {
        "text": "Tengo dolor de cabeza y un poco de fiebre desde ayer.",
        "ok": true,
        "tr": {
-        "en": "I've had a headache and a slight fever since yesterday.",
-        "de": "Ich habe seit gestern Kopfschmerzen und etwas Fieber."
+        "en": "I've had a headache and a slight fever since yesterday."
        }
       },
       {
        "text": "Tengo mucha hambre y quiero pan.",
        "ok": false,
        "tr": {
-        "en": "I'm very hungry and want bread.",
-        "de": "Ich habe großen Hunger und will Brot."
+        "en": "I'm very hungry and want bread."
        },
        "why": {
-        "en": "A pharmacy does not sell bread.",
-        "de": "In der Apotheke gibt es kein Brot."
+        "en": "A pharmacy does not sell bread."
        }
       }
      ]
@@ -1184,8 +1025,7 @@
      "who": "A",
      "text": "¿Es alérgico a algún medicamento?",
      "tr": {
-      "en": "Are you allergic to any medicine?",
-      "de": "Sind Sie gegen ein Medikament allergisch?"
+      "en": "Are you allergic to any medicine?"
      }
     },
     {
@@ -1195,32 +1035,27 @@
        "text": "No, que yo sepa, no.",
        "ok": true,
        "tr": {
-        "en": "No, as far as I know.",
-        "de": "Nein, soweit ich weiß nicht."
+        "en": "No, as far as I know."
        }
       },
       {
        "text": "Sí, soy de Alemania.",
        "ok": false,
        "tr": {
-        "en": "Yes, I'm from Germany.",
-        "de": "Ja, ich komme aus Deutschland."
+        "en": "Yes, I'm from Germany."
        },
        "why": {
-        "en": "Unrelated to allergies.",
-        "de": "Hat nichts mit Allergien zu tun."
+        "en": "Unrelated to allergies."
        }
       },
       {
        "text": "Sí, me llamo Luis.",
        "ok": false,
        "tr": {
-        "en": "Yes, my name is Luis.",
-        "de": "Ja, ich heiße Luis."
+        "en": "Yes, my name is Luis."
        },
        "why": {
-        "en": "Unrelated; it asks about allergies.",
-        "de": "Unpassend; es geht um Allergien."
+        "en": "Unrelated; it asks about allergies."
        }
       }
      ]
@@ -1229,8 +1064,7 @@
      "who": "A",
      "text": "Entonces le recomiendo estas pastillas. Una cada ocho horas, después de comer.",
      "tr": {
-      "en": "Then I recommend these pills. One every eight hours, after meals.",
-      "de": "Dann empfehle ich diese Tabletten. Eine alle acht Stunden, nach dem Essen."
+      "en": "Then I recommend these pills. One every eight hours, after meals."
      }
     },
     {
@@ -1240,32 +1074,27 @@
        "text": "Vale. ¿Qué hora es en Madrid?",
        "ok": false,
        "tr": {
-        "en": "OK. What time is it in Madrid?",
-        "de": "Okay. Wie spät ist es in Madrid?"
+        "en": "OK. What time is it in Madrid?"
        },
        "why": {
-        "en": "Irrelevant question.",
-        "de": "Irrelevante Frage."
+        "en": "Irrelevant question."
        }
       },
       {
        "text": "Vale. Quiero ocho pastillas cada hora.",
        "ok": false,
        "tr": {
-        "en": "OK. I want eight pills every hour.",
-        "de": "Okay. Ich will jede Stunde acht Tabletten."
+        "en": "OK. I want eight pills every hour."
        },
        "why": {
-        "en": "Dangerous and contradicts the instructions.",
-        "de": "Gefährlich und widerspricht der Anweisung."
+        "en": "Dangerous and contradicts the instructions."
        }
       },
       {
        "text": "Vale. ¿Necesito receta para esto?",
        "ok": true,
        "tr": {
-        "en": "OK. Do I need a prescription for this?",
-        "de": "Okay. Brauche ich dafür ein Rezept?"
+        "en": "OK. Do I need a prescription for this?"
        }
       }
      ]
@@ -1274,8 +1103,7 @@
      "who": "A",
      "text": "No, no hace falta. Son seis euros. Si sigue con fiebre mañana, vaya al médico.",
      "tr": {
-      "en": "No, not necessary. That's six euros. If you still have a fever tomorrow, see a doctor.",
-      "de": "Nein, nicht nötig. Das macht sechs Euro. Wenn Sie morgen noch Fieber haben, gehen Sie zum Arzt."
+      "en": "No, not necessary. That's six euros. If you still have a fever tomorrow, see a doctor."
      }
     },
     {
@@ -1285,32 +1113,27 @@
        "text": "Hasta ayer.",
        "ok": false,
        "tr": {
-        "en": "Until yesterday.",
-        "de": "Bis gestern."
+        "en": "Until yesterday."
        },
        "why": {
-        "en": "A nonsensical farewell.",
-        "de": "Ein unsinniger Abschied."
+        "en": "A nonsensical farewell."
        }
       },
       {
        "text": "Muy bien, gracias. Aquí tiene.",
        "ok": true,
        "tr": {
-        "en": "Very well, thanks. Here you are.",
-        "de": "Sehr gut, danke. Bitte sehr."
+        "en": "Very well, thanks. Here you are."
        }
       },
       {
        "text": "Lo siento, no me gusta el médico.",
        "ok": false,
        "tr": {
-        "en": "Sorry, I don't like the doctor.",
-        "de": "Tut mir leid, ich mag den Arzt nicht."
+        "en": "Sorry, I don't like the doctor."
        },
        "why": {
-        "en": "Doesn't respond to the price and advice.",
-        "de": "Geht nicht auf Preis und Rat ein."
+        "en": "Doesn't respond to the price and advice."
        }
       }
      ]
@@ -1322,17 +1145,14 @@
    "level": "A2",
    "icon": "📞",
    "title": {
-    "en": "A phone call with a friend",
-    "de": "Ein Telefonat mit einer Freundin"
+    "en": "A phone call with a friend"
    },
    "roles": {
     "A": {
-     "en": "Marta (friend)",
-     "de": "Marta (Freundin)"
+     "en": "Marta (friend)"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -1340,8 +1160,7 @@
      "who": "A",
      "text": "¿Dígame? ¡Hola! ¿Qué tal?",
      "tr": {
-      "en": "Hello? Hi! How are you?",
-      "de": "Hallo? Hi! Wie geht’s?"
+      "en": "Hello? Hi! How are you?"
      }
     },
     {
@@ -1351,32 +1170,27 @@
        "text": "¡Hola, Marta! Bien, ¿y tú? ¿Estás libre este sábado?",
        "ok": true,
        "tr": {
-        "en": "Hi, Marta! Fine, and you? Are you free this Saturday?",
-        "de": "Hallo, Marta! Gut, und du? Hast du diesen Samstag Zeit?"
+        "en": "Hi, Marta! Fine, and you? Are you free this Saturday?"
        }
       },
       {
        "text": "Buenos días, señora. Tengo una reserva.",
        "ok": false,
        "tr": {
-        "en": "Good morning, madam. I have a reservation.",
-        "de": "Guten Morgen, gnädige Frau. Ich habe eine Reservierung."
+        "en": "Good morning, madam. I have a reservation."
        },
        "why": {
-        "en": "You are speaking to a friend, not at a hotel.",
-        "de": "Du sprichst mit einer Freundin, nicht im Hotel."
+        "en": "You are speaking to a friend, not at a hotel."
        }
       },
       {
        "text": "No te oigo. Adiós.",
        "ok": false,
        "tr": {
-        "en": "I can't hear you. Bye.",
-        "de": "Ich höre dich nicht. Tschüss."
+        "en": "I can't hear you. Bye."
        },
        "why": {
-        "en": "She can be heard fine and you haven't said why you called.",
-        "de": "Man hört sie gut und du hast den Anruf nicht erklärt."
+        "en": "She can be heard fine and you haven't said why you called."
        }
       }
      ]
@@ -1385,8 +1199,7 @@
      "who": "A",
      "text": "Creo que sí. ¿Qué tienes en mente?",
      "tr": {
-      "en": "I think so. What do you have in mind?",
-      "de": "Ich glaube schon. Was hast du vor?"
+      "en": "I think so. What do you have in mind?"
      }
     },
     {
@@ -1396,32 +1209,27 @@
        "text": "Ayer fui al cine con mi madre.",
        "ok": false,
        "tr": {
-        "en": "Yesterday I went to the cinema with my mother.",
-        "de": "Gestern war ich mit meiner Mutter im Kino."
+        "en": "Yesterday I went to the cinema with my mother."
        },
        "why": {
-        "en": "Talks about the past, not a plan.",
-        "de": "Spricht über die Vergangenheit, nicht über einen Plan."
+        "en": "Talks about the past, not a plan."
        }
       },
       {
        "text": "Tengo un perro grande.",
        "ok": false,
        "tr": {
-        "en": "I have a big dog.",
-        "de": "Ich habe einen großen Hund."
+        "en": "I have a big dog."
        },
        "why": {
-        "en": "Unrelated to the plan.",
-        "de": "Passt nicht zum Plan."
+        "en": "Unrelated to the plan."
        }
       },
       {
        "text": "Podemos ir al cine y luego cenar algo. ¿Te apetece?",
        "ok": true,
        "tr": {
-        "en": "We could go to the cinema and then have dinner. Do you fancy it?",
-        "de": "Wir könnten ins Kino gehen und danach etwas essen. Hast du Lust?"
+        "en": "We could go to the cinema and then have dinner. Do you fancy it?"
        }
       }
      ]
@@ -1430,8 +1238,7 @@
      "who": "A",
      "text": "¡Me parece genial! Pero tengo clase hasta las siete. ¿A qué hora quedamos?",
      "tr": {
-      "en": "Sounds great! But I have class until seven. What time shall we meet?",
-      "de": "Klingt super! Aber ich habe bis sieben Unterricht. Wann treffen wir uns?"
+      "en": "Sounds great! But I have class until seven. What time shall we meet?"
      }
     },
     {
@@ -1441,32 +1248,27 @@
        "text": "Quedamos en ayer.",
        "ok": false,
        "tr": {
-        "en": "We meet yesterday.",
-        "de": "Wir treffen uns gestern."
+        "en": "We meet yesterday."
        },
        "why": {
-        "en": "Illogical.",
-        "de": "Unlogisch."
+        "en": "Illogical."
        }
       },
       {
        "text": "¿Qué te parece a las ocho en la puerta del cine?",
        "ok": true,
        "tr": {
-        "en": "How about eight o'clock at the cinema entrance?",
-        "de": "Wie wäre es um acht am Kinoeingang?"
+        "en": "How about eight o'clock at the cinema entrance?"
        }
       },
       {
        "text": "A las cinco, entonces.",
        "ok": false,
        "tr": {
-        "en": "At five, then.",
-        "de": "Dann um fünf."
+        "en": "At five, then."
        },
        "why": {
-        "en": "She is in class until seven.",
-        "de": "Sie hat bis sieben Unterricht."
+        "en": "She is in class until seven."
        }
       }
      ]
@@ -1475,8 +1277,7 @@
      "who": "A",
      "text": "Perfecto, a las ocho allí. ¡Hasta el sábado!",
      "tr": {
-      "en": "Perfect, eight there. See you Saturday!",
-      "de": "Perfekt, um acht dort. Bis Samstag!"
+      "en": "Perfect, eight there. See you Saturday!"
      }
     },
     {
@@ -1486,32 +1287,27 @@
        "text": "¡Hasta el sábado! Un beso.",
        "ok": true,
        "tr": {
-        "en": "See you Saturday! Hugs.",
-        "de": "Bis Samstag! Kuss."
+        "en": "See you Saturday! Hugs."
        }
       },
       {
        "text": "¿Dígame?",
        "ok": false,
        "tr": {
-        "en": "Hello?",
-        "de": "Hallo?"
+        "en": "Hello?"
        },
        "why": {
-        "en": "That is how one answers the phone, not ends it.",
-        "de": "So meldet man sich am Telefon, nicht beim Auflegen."
+        "en": "That is how one answers the phone, not ends it."
        }
       },
       {
        "text": "Hasta nunca.",
        "ok": false,
        "tr": {
-        "en": "Never again.",
-        "de": "Auf Nimmerwiedersehen."
+        "en": "Never again."
        },
        "why": {
-        "en": "Wrong tone for a friend you are meeting.",
-        "de": "Falscher Ton für eine Freundin, die man trifft."
+        "en": "Wrong tone for a friend you are meeting."
        }
       }
      ]
@@ -1523,17 +1319,14 @@
    "level": "B1",
    "icon": "🩺",
    "title": {
-    "en": "At the doctor's",
-    "de": "Beim Arzt"
+    "en": "At the doctor's"
    },
    "roles": {
     "A": {
-     "en": "Doctor",
-     "de": "Arzt"
+     "en": "Doctor"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -1541,8 +1334,7 @@
      "who": "A",
      "text": "Buenos días, pase y siéntese. ¿Qué le pasa?",
      "tr": {
-      "en": "Good morning, come in and sit down. What's wrong?",
-      "de": "Guten Morgen, kommen Sie herein und setzen Sie sich. Was fehlt Ihnen?"
+      "en": "Good morning, come in and sit down. What's wrong?"
      }
     },
     {
@@ -1552,32 +1344,27 @@
        "text": "Mañana tengo una cita con el dentista.",
        "ok": false,
        "tr": {
-        "en": "Tomorrow I have an appointment with the dentist.",
-        "de": "Morgen habe ich einen Termin beim Zahnarzt."
+        "en": "Tomorrow I have an appointment with the dentist."
        },
        "why": {
-        "en": "Doesn't describe your symptoms.",
-        "de": "Beschreibt nicht deine Beschwerden."
+        "en": "Doesn't describe your symptoms."
        }
       },
       {
        "text": "No me pasa nada, solo quería saludarle.",
        "ok": false,
        "tr": {
-        "en": "Nothing is wrong, I just wanted to greet you.",
-        "de": "Mir fehlt nichts, ich wollte Sie nur begrüßen."
+        "en": "Nothing is wrong, I just wanted to greet you."
        },
        "why": {
-        "en": "You came for a consultation.",
-        "de": "Du bist wegen einer Behandlung gekommen."
+        "en": "You came for a consultation."
        }
       },
       {
        "text": "Desde hace tres días tengo tos y me duele la garganta al tragar.",
        "ok": true,
        "tr": {
-        "en": "For three days I've had a cough and my throat hurts when I swallow.",
-        "de": "Seit drei Tagen habe ich Husten und der Hals tut beim Schlucken weh."
+        "en": "For three days I've had a cough and my throat hurts when I swallow."
        }
       }
      ]
@@ -1586,8 +1373,7 @@
      "who": "A",
      "text": "¿Ha tenido fiebre o dolor de cabeza?",
      "tr": {
-      "en": "Have you had a fever or a headache?",
-      "de": "Hatten Sie Fieber oder Kopfschmerzen?"
+      "en": "Have you had a fever or a headache?"
      }
     },
     {
@@ -1597,32 +1383,27 @@
        "text": "Mi madre tiene fiebre desde 1998.",
        "ok": false,
        "tr": {
-        "en": "My mother has had a fever since 1998.",
-        "de": "Meine Mutter hat seit 1998 Fieber."
+        "en": "My mother has had a fever since 1998."
        },
        "why": {
-        "en": "Implausible and about someone else.",
-        "de": "Unplausibel und bezieht sich auf eine andere Person."
+        "en": "Implausible and about someone else."
        }
       },
       {
        "text": "Un poco de fiebre ayer por la noche, pero hoy no.",
        "ok": true,
        "tr": {
-        "en": "A slight fever last night, but not today.",
-        "de": "Gestern Abend etwas Fieber, aber heute nicht."
+        "en": "A slight fever last night, but not today."
        }
       },
       {
        "text": "Sí, ayer cené pescado.",
        "ok": false,
        "tr": {
-        "en": "Yes, yesterday I had fish for dinner.",
-        "de": "Ja, gestern aß ich Fisch zum Abendessen."
+        "en": "Yes, yesterday I had fish for dinner."
        },
        "why": {
-        "en": "Doesn't answer the question.",
-        "de": "Beantwortet die Frage nicht."
+        "en": "Doesn't answer the question."
        }
       }
      ]
@@ -1631,8 +1412,7 @@
      "who": "A",
      "text": "Voy a explorarle la garganta... Está bastante inflamada. Parece una infección leve. ¿Es alérgico a la penicilina?",
      "tr": {
-      "en": "I'll examine your throat... It's quite inflamed. It looks like a mild infection. Are you allergic to penicillin?",
-      "de": "Ich untersuche Ihren Hals ... Er ist ziemlich entzündet. Es scheint eine leichte Infektion zu sein. Sind Sie gegen Penicillin allergisch?"
+      "en": "I'll examine your throat... It's quite inflamed. It looks like a mild infection. Are you allergic to penicillin?"
      }
     },
     {
@@ -1642,32 +1422,27 @@
        "text": "No, que yo sepa, no. ¿Tengo que guardar cama?",
        "ok": true,
        "tr": {
-        "en": "Not that I know of. Do I have to stay in bed?",
-        "de": "Nicht dass ich wüsste. Muss ich im Bett bleiben?"
+        "en": "Not that I know of. Do I have to stay in bed?"
        }
       },
       {
        "text": "Sí, trabajo en una panadería.",
        "ok": false,
        "tr": {
-        "en": "Yes, I work in a bakery.",
-        "de": "Ja, ich arbeite in einer Bäckerei."
+        "en": "Yes, I work in a bakery."
        },
        "why": {
-        "en": "Mismatch with the question.",
-        "de": "Passt nicht zur Frage."
+        "en": "Mismatch with the question."
        }
       },
       {
        "text": "Sí, mucho, pero tómelo usted.",
        "ok": false,
        "tr": {
-        "en": "Yes, a lot, but you take it.",
-        "de": "Ja, sehr, aber nehmen Sie es doch selbst."
+        "en": "Yes, a lot, but you take it."
        },
        "why": {
-        "en": "Contradictory and impolite.",
-        "de": "Widersprüchlich und unhöflich."
+        "en": "Contradictory and impolite."
        }
       }
      ]
@@ -1676,8 +1451,7 @@
      "who": "A",
      "text": "No hace falta, pero descanse y beba muchos líquidos. Le receto un antibiótico. Tómelo durante siete días.",
      "tr": {
-      "en": "Not necessary, but rest and drink plenty of fluids. I'll prescribe an antibiotic. Take it for seven days.",
-      "de": "Nicht nötig, aber ruhen Sie sich aus und trinken Sie viel. Ich verschreibe Ihnen ein Antibiotikum. Nehmen Sie es sieben Tage lang."
+      "en": "Not necessary, but rest and drink plenty of fluids. I'll prescribe an antibiotic. Take it for seven days."
      }
     },
     {
@@ -1687,32 +1461,27 @@
        "text": "De acuerdo. Lo tomaré un día y lo dejaré.",
        "ok": false,
        "tr": {
-        "en": "All right. I'll take it one day and stop.",
-        "de": "In Ordnung. Ich nehme es einen Tag und höre dann auf."
+        "en": "All right. I'll take it one day and stop."
        },
        "why": {
-        "en": "Ignores the doctor's instructions.",
-        "de": "Missachtet die Anweisung des Arztes."
+        "en": "Ignores the doctor's instructions."
        }
       },
       {
        "text": "De acuerdo. ¿Cuánto cuesta un coche nuevo?",
        "ok": false,
        "tr": {
-        "en": "All right. How much is a new car?",
-        "de": "In Ordnung. Was kostet ein neues Auto?"
+        "en": "All right. How much is a new car?"
        },
        "why": {
-        "en": "Completely off-topic.",
-        "de": "Völlig themenfremd."
+        "en": "Completely off-topic."
        }
       },
       {
        "text": "De acuerdo, doctor. ¿Y si no mejoro en tres días?",
        "ok": true,
        "tr": {
-        "en": "All right, doctor. And if I don't improve in three days?",
-        "de": "In Ordnung, Doktor. Und wenn es in drei Tagen nicht besser wird?"
+        "en": "All right, doctor. And if I don't improve in three days?"
        }
       }
      ]
@@ -1724,17 +1493,14 @@
    "level": "B1",
    "icon": "🔑",
    "title": {
-    "en": "Viewing a flat",
-    "de": "Wohnungsbesichtigung"
+    "en": "Viewing a flat"
    },
    "roles": {
     "A": {
-     "en": "Landlady",
-     "de": "Vermieterin"
+     "en": "Landlady"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -1742,8 +1508,7 @@
      "who": "A",
      "text": "Buenas tardes. Usted es el interesado en el piso, ¿verdad? Pase, por favor.",
      "tr": {
-      "en": "Good afternoon. You're the one interested in the flat, right? Come in, please.",
-      "de": "Guten Tag. Sie sind der Interessent für die Wohnung, nicht wahr? Kommen Sie herein."
+      "en": "Good afternoon. You're the one interested in the flat, right? Come in, please."
      }
     },
     {
@@ -1753,32 +1518,27 @@
        "text": "No, soy el vecino de abajo.",
        "ok": false,
        "tr": {
-        "en": "No, I'm the neighbour downstairs.",
-        "de": "Nein, ich bin der Nachbar von unten."
+        "en": "No, I'm the neighbour downstairs."
        },
        "why": {
-        "en": "Contradicts the purpose of your visit.",
-        "de": "Widerspricht dem Zweck deines Besuchs."
+        "en": "Contradicts the purpose of your visit."
        }
       },
       {
        "text": "Sí, soy yo. Muchas gracias por recibirme.",
        "ok": true,
        "tr": {
-        "en": "Yes, that's me. Thank you for seeing me.",
-        "de": "Ja, das bin ich. Vielen Dank, dass Sie mich empfangen."
+        "en": "Yes, that's me. Thank you for seeing me."
        }
       },
       {
        "text": "No, vengo a reparar la lavadora.",
        "ok": false,
        "tr": {
-        "en": "No, I've come to repair the washing machine.",
-        "de": "Nein, ich komme, um die Waschmaschine zu reparieren."
+        "en": "No, I've come to repair the washing machine."
        },
        "why": {
-        "en": "Contradicts what the landlady said.",
-        "de": "Widerspricht dem, was die Vermieterin sagt."
+        "en": "Contradicts what the landlady said."
        }
       }
      ]
@@ -1787,8 +1547,7 @@
      "who": "A",
      "text": "Son noventa metros cuadrados, con tres habitaciones, dos baños y un balcón. Está recién pintado.",
      "tr": {
-      "en": "It's ninety square metres, with three bedrooms, two bathrooms and a balcony. It's freshly painted.",
-      "de": "Es sind neunzig Quadratmeter, mit drei Zimmern, zwei Bädern und einem Balkon. Frisch gestrichen."
+      "en": "It's ninety square metres, with three bedrooms, two bathrooms and a balcony. It's freshly painted."
      }
     },
     {
@@ -1798,32 +1557,27 @@
        "text": "Me gusta mucho. ¿Cuánto es el alquiler y están incluidos los gastos?",
        "ok": true,
        "tr": {
-        "en": "I like it a lot. How much is the rent and are bills included?",
-        "de": "Es gefällt mir sehr. Wie hoch ist die Miete und sind die Nebenkosten enthalten?"
+        "en": "I like it a lot. How much is the rent and are bills included?"
        }
       },
       {
        "text": "Me gusta. ¿Cuántos metros mide su perro?",
        "ok": false,
        "tr": {
-        "en": "I like it. How many metres is your dog?",
-        "de": "Es gefällt mir. Wie viele Meter misst Ihr Hund?"
+        "en": "I like it. How many metres is your dog?"
        },
        "why": {
-        "en": "Nonsense.",
-        "de": "Unsinn."
+        "en": "Nonsense."
        }
       },
       {
        "text": "Es muy pequeño, solo vivo yo y mis diez gatos.",
        "ok": false,
        "tr": {
-        "en": "It's very small, only me and my ten cats.",
-        "de": "Es ist sehr klein, ich lebe nur mit meinen zehn Katzen."
+        "en": "It's very small, only me and my ten cats."
        },
        "why": {
-        "en": "Contradicts \"ninety square metres\" and is odd.",
-        "de": "Widerspricht den 90 Quadratmetern und wirkt seltsam."
+        "en": "Contradicts \"ninety square metres\" and is odd."
        }
       }
      ]
@@ -1832,8 +1586,7 @@
      "who": "A",
      "text": "Mil cien al mes, y los gastos de comunidad van aparte. Pido dos meses de fianza.",
      "tr": {
-      "en": "1,100 a month, and community fees are extra. I ask for two months' deposit.",
-      "de": "Elfhundert im Monat, die Hausgebühren kommen extra. Ich verlange zwei Monatsmieten Kaution."
+      "en": "1,100 a month, and community fees are extra. I ask for two months' deposit."
      }
     },
     {
@@ -1843,32 +1596,27 @@
        "text": "Entiendo. Pero no pienso pagar nada, ni la fianza.",
        "ok": false,
        "tr": {
-        "en": "I see. But I won't pay anything, not even the deposit.",
-        "de": "Verstehe. Aber ich zahle nichts, auch keine Kaution."
+        "en": "I see. But I won't pay anything, not even the deposit."
        },
        "why": {
-        "en": "Unrealistic when renting.",
-        "de": "Unrealistisch beim Mieten."
+        "en": "Unrealistic when renting."
        }
       },
       {
        "text": "Entiendo. Prefiero un hotel de lujo.",
        "ok": false,
        "tr": {
-        "en": "I see. I prefer a luxury hotel.",
-        "de": "Verstehe. Ich bevorzuge ein Luxushotel."
+        "en": "I see. I prefer a luxury hotel."
        },
        "why": {
-        "en": "Odd for a flat viewing.",
-        "de": "Seltsam bei einer Wohnungsbesichtigung."
+        "en": "Odd for a flat viewing."
        }
       },
       {
        "text": "Entiendo. ¿Se admiten mascotas? Tengo un gato pequeño.",
        "ok": true,
        "tr": {
-        "en": "I see. Are pets allowed? I have a small cat.",
-        "de": "Verstehe. Sind Haustiere erlaubt? Ich habe eine kleine Katze."
+        "en": "I see. Are pets allowed? I have a small cat."
        }
       }
      ]
@@ -1877,8 +1625,7 @@
      "who": "A",
      "text": "Sí, con tal de que no moleste a los vecinos. ¿Cuándo le gustaría mudarse?",
      "tr": {
-      "en": "Yes, as long as it doesn't bother the neighbours. When would you like to move in?",
-      "de": "Ja, solange es die Nachbarn nicht stört. Wann möchten Sie einziehen?"
+      "en": "Yes, as long as it doesn't bother the neighbours. When would you like to move in?"
      }
     },
     {
@@ -1888,32 +1635,27 @@
        "text": "Nunca; solo quería ver el balcón.",
        "ok": false,
        "tr": {
-        "en": "Never; I only wanted to see the balcony.",
-        "de": "Nie; ich wollte nur den Balkon sehen."
+        "en": "Never; I only wanted to see the balcony."
        },
        "why": {
-        "en": "Rude and wastes her time.",
-        "de": "Unhöflich und verschwendet ihre Zeit."
+        "en": "Rude and wastes her time."
        }
       },
       {
        "text": "A principios del mes que viene, si es posible. Se lo confirmo mañana.",
        "ok": true,
        "tr": {
-        "en": "At the start of next month, if possible. I'll confirm tomorrow.",
-        "de": "Anfang nächsten Monats, wenn möglich. Ich bestätige es Ihnen morgen."
+        "en": "At the start of next month, if possible. I'll confirm tomorrow."
        }
       },
       {
        "text": "Ayer, por favor.",
        "ok": false,
        "tr": {
-        "en": "Yesterday, please.",
-        "de": "Gestern, bitte."
+        "en": "Yesterday, please."
        },
        "why": {
-        "en": "Impossible.",
-        "de": "Unmöglich."
+        "en": "Impossible."
        }
       }
      ]
@@ -1925,17 +1667,14 @@
    "level": "B1",
    "icon": "🍽️",
    "title": {
-    "en": "A problem at the restaurant",
-    "de": "Ein Problem im Restaurant"
+    "en": "A problem at the restaurant"
    },
    "roles": {
     "A": {
-     "en": "Waiter",
-     "de": "Kellner"
+     "en": "Waiter"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -1943,8 +1682,7 @@
      "who": "A",
      "text": "¿Todo bien por aquí? ¿Qué tal la comida?",
      "tr": {
-      "en": "Is everything fine here? How is the food?",
-      "de": "Alles in Ordnung hier? Wie ist das Essen?"
+      "en": "Is everything fine here? How is the food?"
      }
     },
     {
@@ -1954,32 +1692,27 @@
        "text": "Perdone, pedí el pescado y me han traído carne.",
        "ok": true,
        "tr": {
-        "en": "Excuse me, I ordered the fish and you've brought me meat.",
-        "de": "Entschuldigung, ich habe den Fisch bestellt und Sie haben mir Fleisch gebracht."
+        "en": "Excuse me, I ordered the fish and you've brought me meat."
        }
       },
       {
        "text": "Delicioso, la carne está perfecta, como pedí.",
        "ok": false,
        "tr": {
-        "en": "Delicious, the meat is perfect, as I ordered.",
-        "de": "Köstlich, das Fleisch ist perfekt, wie bestellt."
+        "en": "Delicious, the meat is perfect, as I ordered."
        },
        "why": {
-        "en": "He did order fish, so it is false.",
-        "de": "Er hat Fisch bestellt, also falsch."
+        "en": "He did order fish, so it is false."
        }
       },
       {
        "text": "Todo bien, solo quiero la cuenta.",
        "ok": false,
        "tr": {
-        "en": "All fine, I just want the bill.",
-        "de": "Alles gut, ich möchte nur die Rechnung."
+        "en": "All fine, I just want the bill."
        },
        "why": {
-        "en": "You haven't said the problem; you haven't eaten.",
-        "de": "Du hast das Problem nicht genannt; du hast nicht gegessen."
+        "en": "You haven't said the problem; you haven't eaten."
        }
       }
      ]
@@ -1988,8 +1721,7 @@
      "who": "A",
      "text": "¡Vaya, lo siento mucho! Ahora mismo lo cambio. ¿Algo más que no esté bien?",
      "tr": {
-      "en": "Oh, I'm so sorry! I'll change it right away. Is anything else wrong?",
-      "de": "Oh, das tut mir sehr leid! Ich tausche es sofort um. Ist noch etwas nicht in Ordnung?"
+      "en": "Oh, I'm so sorry! I'll change it right away. Is anything else wrong?"
      }
     },
     {
@@ -1999,32 +1731,27 @@
        "text": "No, nada. ¡Es un restaurante horrible, me voy!",
        "ok": false,
        "tr": {
-        "en": "No, nothing. It's a horrible restaurant, I'm leaving!",
-        "de": "Nein, nichts. Das ist ein schreckliches Restaurant, ich gehe!"
+        "en": "No, nothing. It's a horrible restaurant, I'm leaving!"
        },
        "why": {
-        "en": "Contradictory and disproportionate.",
-        "de": "Widersprüchlich und übertrieben."
+        "en": "Contradictory and disproportionate."
        }
       },
       {
        "text": "Sí, la mesa es redonda.",
        "ok": false,
        "tr": {
-        "en": "Yes, the table is round.",
-        "de": "Ja, der Tisch ist rund."
+        "en": "Yes, the table is round."
        },
        "why": {
-        "en": "Not a real complaint.",
-        "de": "Keine echte Beschwerde."
+        "en": "Not a real complaint."
        }
       },
       {
        "text": "Sí, la sopa estaba fría. ¿Podría traerla caliente?",
        "ok": true,
        "tr": {
-        "en": "Yes, the soup was cold. Could you bring it hot?",
-        "de": "Ja, die Suppe war kalt. Könnten Sie sie heiß bringen?"
+        "en": "Yes, the soup was cold. Could you bring it hot?"
        }
       }
      ]
@@ -2033,8 +1760,7 @@
      "who": "A",
      "text": "Perfecto. Y como disculpa, le invitamos al postre.",
      "tr": {
-      "en": "Perfect. And as an apology, the dessert is on us.",
-      "de": "Perfekt. Und als Entschuldigung laden wir Sie zum Nachtisch ein."
+      "en": "Perfect. And as an apology, the dessert is on us."
      }
     },
     {
@@ -2044,32 +1770,27 @@
        "text": "¿Postre? Ya he pagado la comida.",
        "ok": false,
        "tr": {
-        "en": "Dessert? I have already paid for the meal.",
-        "de": "Nachtisch? Ich habe das Essen schon bezahlt."
+        "en": "Dessert? I have already paid for the meal."
        },
        "why": {
-        "en": "You haven't paid yet.",
-        "de": "Du hast noch nicht bezahlt."
+        "en": "You haven't paid yet."
        }
       },
       {
        "text": "Se lo agradezco. Es usted muy amable.",
        "ok": true,
        "tr": {
-        "en": "I appreciate it. You are very kind.",
-        "de": "Das weiß ich zu schätzen. Das ist sehr freundlich."
+        "en": "I appreciate it. You are very kind."
        }
       },
       {
        "text": "No quiero postre, quiero que despidan al cocinero.",
        "ok": false,
        "tr": {
-        "en": "I don't want dessert, I want the cook fired.",
-        "de": "Ich will keinen Nachtisch, ich will, dass der Koch entlassen wird."
+        "en": "I don't want dessert, I want the cook fired."
        },
        "why": {
-        "en": "Exaggerated reaction.",
-        "de": "Übertriebene Reaktion."
+        "en": "Exaggerated reaction."
        }
       }
      ]
@@ -2078,8 +1799,7 @@
      "who": "A",
      "text": "Aquí tiene la cuenta. El postre va por la casa.",
      "tr": {
-      "en": "Here is the bill. Dessert is on the house.",
-      "de": "Hier ist die Rechnung. Der Nachtisch geht aufs Haus."
+      "en": "Here is the bill. Dessert is on the house."
      }
     },
     {
@@ -2089,32 +1809,27 @@
        "text": "Gracias. ¿Puedo pagar con tarjeta?",
        "ok": true,
        "tr": {
-        "en": "Thanks. Can I pay by card?",
-        "de": "Danke. Kann ich mit Karte zahlen?"
+        "en": "Thanks. Can I pay by card?"
        }
       },
       {
        "text": "No pienso pagar nada.",
        "ok": false,
        "tr": {
-        "en": "I won't pay anything.",
-        "de": "Ich zahle nichts."
+        "en": "I won't pay anything."
        },
        "why": {
-        "en": "The problem was solved and he compensated you.",
-        "de": "Das Problem wurde gelöst und er hat dich entschädigt."
+        "en": "The problem was solved and he compensated you."
        }
       },
       {
        "text": "¿Me trae otra sopa fría?",
        "ok": false,
        "tr": {
-        "en": "Would you bring me another cold soup?",
-        "de": "Bringen Sie mir noch eine kalte Suppe?"
+        "en": "Would you bring me another cold soup?"
        },
        "why": {
-        "en": "That was your complaint.",
-        "de": "Das war deine Beschwerde."
+        "en": "That was your complaint."
        }
       }
      ]
@@ -2126,17 +1841,14 @@
    "level": "B2",
    "icon": "💼",
    "title": {
-    "en": "Job interview small talk",
-    "de": "Smalltalk beim Vorstellungsgespräch"
+    "en": "Job interview small talk"
    },
    "roles": {
     "A": {
-     "en": "Interviewer",
-     "de": "Personalerin"
+     "en": "Interviewer"
     },
     "B": {
-     "en": "You",
-     "de": "Du"
+     "en": "You"
     }
    },
    "lines": [
@@ -2144,8 +1856,7 @@
      "who": "A",
      "text": "Buenos días, y gracias por venir. ¿Ha tenido algún problema para encontrar la oficina?",
      "tr": {
-      "en": "Good morning, and thank you for coming. Did you have any trouble finding the office?",
-      "de": "Guten Morgen, und danke für Ihr Kommen. Hatten Sie Probleme, das Büro zu finden?"
+      "en": "Good morning, and thank you for coming. Did you have any trouble finding the office?"
      }
     },
     {
@@ -2155,32 +1866,27 @@
        "text": "Sí, me perdí tres horas y llego tarde porque quise.",
        "ok": false,
        "tr": {
-        "en": "Yes, I got lost for three hours and I'm late because I wanted to.",
-        "de": "Ja, ich habe mich drei Stunden verlaufen und komme absichtlich zu spät."
+        "en": "Yes, I got lost for three hours and I'm late because I wanted to."
        },
        "why": {
-        "en": "Unprofessional and illogical.",
-        "de": "Unprofessionell und unlogisch."
+        "en": "Unprofessional and illogical."
        }
       },
       {
        "text": "No sé, no me gusta hablar con desconocidos.",
        "ok": false,
        "tr": {
-        "en": "I don't know, I don't like talking to strangers.",
-        "de": "Ich weiß nicht, ich rede nicht gern mit Fremden."
+        "en": "I don't know, I don't like talking to strangers."
        },
        "why": {
-        "en": "Poor impression in an interview.",
-        "de": "Schlechter Eindruck im Vorstellungsgespräch."
+        "en": "Poor impression in an interview."
        }
       },
       {
        "text": "En absoluto, el trayecto fue muy fácil. Gracias por recibirme.",
        "ok": true,
        "tr": {
-        "en": "Not at all, the journey was very easy. Thank you for seeing me.",
-        "de": "Überhaupt nicht, die Anfahrt war sehr einfach. Danke für den Empfang."
+        "en": "Not at all, the journey was very easy. Thank you for seeing me."
        }
       }
      ]
@@ -2189,8 +1895,7 @@
      "who": "A",
      "text": "Estupendo. Cuénteme brevemente su trayectoria. Veo en su currículum que trabajó cuatro años en una agencia de viajes.",
      "tr": {
-      "en": "Great. Tell me briefly about your career. I see on your CV you worked four years at a travel agency.",
-      "de": "Wunderbar. Erzählen Sie kurz von Ihrem Werdegang. Ich sehe in Ihrem Lebenslauf, dass Sie vier Jahre in einem Reisebüro gearbeitet haben."
+      "en": "Great. Tell me briefly about your career. I see on your CV you worked four years at a travel agency."
      }
     },
     {
@@ -2200,32 +1905,27 @@
        "text": "No me acuerdo, fue hace mucho.",
        "ok": false,
        "tr": {
-        "en": "I don't remember, it was long ago.",
-        "de": "Ich erinnere mich nicht, es ist lange her."
+        "en": "I don't remember, it was long ago."
        },
        "why": {
-        "en": "Evasive; shows no interest.",
-        "de": "Ausweichend; zeigt kein Interesse."
+        "en": "Evasive; shows no interest."
        }
       },
       {
        "text": "Así es. Allí aprendí a tratar con clientes exigentes y a organizar viajes complejos, y ahora busco más responsabilidad.",
        "ok": true,
        "tr": {
-        "en": "That's right. There I learned to deal with demanding customers and organise complex trips, and now I'm looking for more responsibility.",
-        "de": "Genau. Dort lernte ich, mit anspruchsvollen Kunden umzugehen und komplexe Reisen zu organisieren, und jetzt suche ich mehr Verantwortung."
+        "en": "That's right. There I learned to deal with demanding customers and organise complex trips, and now I'm looking for more responsibility."
        }
       },
       {
        "text": "Fue muy aburrido, la verdad. Odiaba a los clientes.",
        "ok": false,
        "tr": {
-        "en": "It was really boring. I hated the customers.",
-        "de": "Es war ehrlich gesagt sehr langweilig. Ich hasste die Kunden."
+        "en": "It was really boring. I hated the customers."
        },
        "why": {
-        "en": "Negative and inappropriate for an interview.",
-        "de": "Negativ und im Vorstellungsgespräch unpassend."
+        "en": "Negative and inappropriate for an interview."
        }
       }
      ]
@@ -2234,8 +1934,7 @@
      "who": "A",
      "text": "¿Y por qué le interesa trabajar en nuestra empresa?",
      "tr": {
-      "en": "And why are you interested in working at our company?",
-      "de": "Und warum interessiert es Sie, bei uns zu arbeiten?"
+      "en": "And why are you interested in working at our company?"
      }
     },
     {
@@ -2245,32 +1944,27 @@
        "text": "Admiro su apuesta por el turismo sostenible, y creo que mi experiencia encajaría bien con su equipo.",
        "ok": true,
        "tr": {
-        "en": "I admire your commitment to sustainable tourism, and I think my experience would fit your team.",
-        "de": "Ich bewundere Ihr Engagement für nachhaltigen Tourismus und glaube, dass meine Erfahrung gut zu Ihrem Team passt."
+        "en": "I admire your commitment to sustainable tourism, and I think my experience would fit your team."
        }
       },
       {
        "text": "Porque pagan más que mi empresa actual y nada más.",
        "ok": false,
        "tr": {
-        "en": "Because you pay more than my current company, nothing else.",
-        "de": "Weil Sie mehr zahlen als meine aktuelle Firma, sonst nichts."
+        "en": "Because you pay more than my current company, nothing else."
        },
        "why": {
-        "en": "Honest but shows no real interest.",
-        "de": "Ehrlich, aber zeigt kein echtes Interesse."
+        "en": "Honest but shows no real interest."
        }
       },
       {
        "text": "No tengo ni idea, me mandaron mis padres.",
        "ok": false,
        "tr": {
-        "en": "I have no idea, my parents sent me.",
-        "de": "Keine Ahnung, meine Eltern haben mich geschickt."
+        "en": "I have no idea, my parents sent me."
        },
        "why": {
-        "en": "Unprofessional.",
-        "de": "Unprofessionell."
+        "en": "Unprofessional."
        }
       }
      ]
@@ -2279,8 +1973,7 @@
      "who": "A",
      "text": "Muy bien. Para terminar, ¿tiene alguna pregunta para nosotros?",
      "tr": {
-      "en": "Very well. To finish, do you have any questions for us?",
-      "de": "Sehr gut. Zum Schluss: Haben Sie Fragen an uns?"
+      "en": "Very well. To finish, do you have any questions for us?"
      }
     },
     {
@@ -2290,32 +1983,27 @@
        "text": "No, ¿cuándo puedo irme de vacaciones?",
        "ok": false,
        "tr": {
-        "en": "No, when can I go on holiday?",
-        "de": "Nein, wann kann ich in Urlaub fahren?"
+        "en": "No, when can I go on holiday?"
        },
        "why": {
-        "en": "Premature and shows little commitment.",
-        "de": "Voreilig und zeigt wenig Engagement."
+        "en": "Premature and shows little commitment."
        }
       },
       {
        "text": "No, ya tengo otro trabajo mejor.",
        "ok": false,
        "tr": {
-        "en": "No, I already have a better job.",
-        "de": "Nein, ich habe schon einen besseren Job."
+        "en": "No, I already have a better job."
        },
        "why": {
-        "en": "Disrespectful.",
-        "de": "Respektlos."
+        "en": "Disrespectful."
        }
       },
       {
        "text": "Sí, ¿cómo es un día típico en el puesto y qué posibilidades de formación hay?",
        "ok": true,
        "tr": {
-        "en": "Yes, what is a typical day in the position and what training opportunities are there?",
-        "de": "Ja, wie sieht ein typischer Tag in der Stelle aus und welche Weiterbildungsmöglichkeiten gibt es?"
+        "en": "Yes, what is a typical day in the position and what training opportunities are there?"
        }
       }
      ]
@@ -2324,8 +2012,7 @@
      "who": "A",
      "text": "Buena pregunta. Le explico: la jornada empieza a las nueve... En unos días le llamaremos. Ha sido un placer.",
      "tr": {
-      "en": "Good question. I'll explain: the day starts at nine... We'll call you in a few days. It was a pleasure.",
-      "de": "Gute Frage. Ich erkläre es: Der Tag beginnt um neun ... In ein paar Tagen rufen wir Sie an. Es war mir ein Vergnügen."
+      "en": "Good question. I'll explain: the day starts at nine... We'll call you in a few days. It was a pleasure."
      }
     }
    ]

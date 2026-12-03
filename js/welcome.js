@@ -9,15 +9,6 @@
   const KEY = 'conjuga:welcome';
   const esc = A.esc;
   const STR = {
-    de: {
-      hi: 'Hi {user}!', hello: 'Willkommen bei Conjuga!', sub: 'Drei kurze Fragen, dann geht’s los.',
-      lang: 'Welche Sprache möchtest du lernen?', langSub: 'Du kannst später jederzeit wechseln.',
-      goal: 'Wie viel möchtest du täglich üben?', goalSub: 'Antworten pro Tag – ein Ziel, das zu dir passt.',
-      goalHint: { 10: 'locker', 20: 'regelmäßig', 30: 'ambitioniert', 50: 'intensiv' },
-      a2hs: 'Als App auf den Home-Bildschirm', a2hsSub: 'So startet Conjuga wie eine echte App – auch offline.',
-      step1: 'Tippe unten in Safari auf Teilen', step2: 'Wähle „Zum Home-Bildschirm“',
-      next: 'Weiter', done: 'Los geht’s', back: 'Zurück',
-    },
     en: {
       hi: 'Hi {user}!', hello: 'Welcome to Conjuga!', sub: 'Three quick questions, then you’re off.',
       lang: 'Which language do you want to learn?', langSub: 'You can switch any time later.',
@@ -29,12 +20,11 @@
     },
   };
   const tt = (k, v) => {
-    let s = (STR[I18N.lang] || STR.en)[k];
-    if (s == null) s = STR.en[k];
+    let s = STR.en[k];
     if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => (x in v ? String(v[x]) : m));
     return s;
   };
-  const goalHints = () => (STR[I18N.lang] || STR.en).goalHint;
+  const goalHints = () => STR.en.goalHint;
   const standalone = () => (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
 
   function seen() { try { return !!localStorage.getItem(KEY); } catch (e) { return true; } }
@@ -70,7 +60,7 @@
         return `<div class="wl-ic">🌍</div><h2>${esc(tt('lang'))}</h2><p>${esc(tt('langSub'))}</p>
           <div class="wl-grid">${COURSE.ORDER.map((id) => {
             const c = COURSE.ALL[id];
-            return `<button type="button" class="wl-opt wl-flag ${id === course ? 'on' : ''}" data-course="${id}"><span>${c.flag}</span><b>${esc(I18N.lang === 'de' ? c.de : c.en)}</b><small>${esc(c.name)}</small></button>`;
+            return `<button type="button" class="wl-opt wl-flag ${id === course ? 'on' : ''}" data-course="${id}"><span>${c.flag}</span><b>${esc(c.en)}</b><small>${esc(c.name)}</small></button>`;
           }).join('')}</div>`;
       }
       if (step === 'goal') {
