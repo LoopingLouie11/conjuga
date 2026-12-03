@@ -105,5 +105,13 @@
     return formatCode(decodeURIComponent(m[1]));
   }
 
-  root.Sync = { load, store, read, write, login, restore, logout, codeFromUrl, formatCode };
+  // Beliebige API-Anfrage mit dem gespeicherten Code (Freunde, Profil, Verwaltung) → JSON
+  async function request(path, opts = {}) {
+    const cfg = load();
+    if (!cfg) throw new Error(t('sync.err.code'));
+    const res = await api(cfg.code, path, opts);
+    return res.json();
+  }
+
+  root.Sync = { load, store, read, write, login, restore, logout, codeFromUrl, formatCode, request };
 })(typeof self !== 'undefined' ? self : this);

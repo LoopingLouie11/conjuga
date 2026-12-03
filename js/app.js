@@ -256,10 +256,13 @@
   function renderPracticeSeg() {
     const seg = $('#practiceSeg');
     seg.innerHTML = '';
-    [['srs', t('practice.srs')], ['free', t('practice.free')]].forEach(([v, l]) => {
+    const modes = [['srs', t('practice.srs')], ['free', t('practice.free')]];
+    if (window.Exercises) modes.push(...window.Exercises.modes()); // Lückensätze, Hören (js/exercises.js)
+    const cur = modes.some(([v]) => v === S().practiceMode) ? S().practiceMode : 'srs';
+    modes.forEach(([v, l]) => {
       const b = document.createElement('button');
       b.textContent = l;
-      b.className = (S().practiceMode === 'free' ? 'free' : 'srs') === v ? 'on' : '';
+      b.className = cur === v ? 'on' : '';
       b.addEventListener('click', () => { S().practiceMode = v; save(); renderPracticeSeg(); nextQuestion(); });
       seg.appendChild(b);
     });
@@ -279,6 +282,11 @@
   }
 
   function nextQuestion() {
+    // Eigene Übungsarten (Lückensätze, Hören) übernehmen die Karte
+    const ex = window.Exercises && window.Exercises.handles(S().practiceMode);
+    $('#quiz').classList.toggle('hidden', !!ex);
+    $('#exercise').classList.toggle('hidden', !ex);
+    if (ex) { current = null; window.Exercises.render($('#exercise')); return; }
     const verbs = verbsForSet(S().verbSet);
     const body = $('#qBody');
     $('#feedback').innerHTML = '';
@@ -960,6 +968,7 @@
       html += '</ul>';
     }
     if (!total) html += `<div class="empty">${esc(t('stats.empty'))}</div>`;
+    if (window.Social) html += window.Social.statsHtml(); // Freunde, Profil, Einladen (js/social.js)
     html += `<div class="section-title">${esc(t('course.title'))}</div><div class="card lang-card"><div class="segmented course-seg" id="courseSeg">${
       COURSE.ORDER.map((id) => { const c = COURSE.ALL[id]; return `<button class="${COURSE.id === id ? 'on' : ''}" data-course="${id}" lang="${id}"><span class="flag">${c.flag}</span>${esc(c.name)}</button>`; }).join('')}</div>
       <p class="hint">${esc(t('course.hint'))}</p></div>`;
@@ -983,6 +992,7 @@
       location.reload();
     }));
     renderSyncCard();
+    if (window.Social) window.Social.bindStats();
     const r = $('#resetStats');
     if (r) r.addEventListener('click', () => {
       const synced = !!Sync.load();
@@ -1064,6 +1074,20 @@
     for (const [id, d] of Object.entries(doc.devices)) {
       if (id !== state.deviceId && (d.updated || 0) < doc.resetAt) delete doc.devices[id];
     }
+    // Kurz-Statistik für die Freundesliste (alle Geräte zusammen)
+    const days = allStats().days || {};
+    const goal = S().dailyGoal || 30;
+    const recent = {};
+    let week = 0;
+    for (let i = 0; i < 14; i++) {
+      const k = dayKey(Date.now() - i * DAY);
+      if (days[k]) recent[k] = days[k];
+      if (i < 7) week += days[k] || 0;
+    }
+    doc.summary = {
+      today: days[dayKey()] || 0, week, goal, streak: dayStreak(days, goal),
+      total: Object.values(days).reduce((a, b) => a + b, 0), days: recent,
+    };
     if (state.favUpdated >= (doc.favUpdated || 0)) {
       doc.favorites = state.favorites.slice();
       doc.favUpdated = state.favUpdated;
@@ -1276,11 +1300,21 @@
   window.App = {
     get state() { return state; },
     S, $, esc, save, addActivity, goalHtml, startOfDay, inTime, t,
+    conj, dayKey, dayStreak, allStats, renderScore, nextQuestion, renderStats, syncNow, renderPracticeSeg,
+    stripAccents,
     strip: stripAccents,
     hasVerb: (inf) => !!DB[inf],
     openVerb: (inf, from) => openDetail(inf, from),
     currentTab: () => currentTab,
   };
+
+  // Flagge des aktiven Kurses in der Kopfzeile; Tippen öffnet die Kurswahl
+  $('#courseFlag').textContent = COURSE.flag;
+  $('#courseFlag').title = COURSE.name;
+  $('#courseFlag').addEventListener('click', () => {
+    setTab('stats');
+    setTimeout(() => { const c = $('#courseSeg'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 50);
+  });
 
   // ——— Start ———
   I18N.apply();

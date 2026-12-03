@@ -13,6 +13,11 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 - 14 Zeitformen: Indicativo (Presente, Indefinido, Imperfecto, Perfecto, Pluscuamperfecto, Futuro I/II,
   Condicional I/II), Subjuntivo (Presente, Imperfecto, Perfecto), Imperativo (bejaht/verneint).
 
+## Gemeinsam lernen & Übungen
+- **Freunde**: Wochen-Rangliste über alle Sprachen, „heute geübt“-Zeile im Tab „Üben“, Profilbild und Anzeigename
+  (Tab „Statistik“; Rangliste lässt sich abschalten).
+- **Lückensätze**: Verbform im Beispielsatz ergänzen · **Hören**: Wort oder Satz anhören und aufschreiben.
+
 ## Vokabeln
 - ~1.770 Wörter (A1–B1) mit Beispielsätzen, Genus, Niveau, 25 Themen und 107 Kategorien, ~530 mit Emoji-Icon.
 - Quelldaten: `data/vocab/*.json` (Deutsch), `data/vocab-en/*.json` (Englisch), `data/vocab-icons/`, `data/vocab-cats/`.
@@ -75,7 +80,9 @@ conjuga adduser anna --url https://meinname.duckdns.org   # zeigt Code + Einladu
 conjuga users                                              # Übersicht
 conjuga newcode anna                                       # Code vergessen → neuer Code
 conjuga deluser anna                                       # Zugang entfernen (Daten bleiben)
+conjuga admin elias                                        # Admin: kann in der App (Tab „Statistik“) Freunde einladen
 ```
+Als Admin geht das Einladen auch direkt in der App: Tab „Statistik“ → „Freunde einladen“ → Link teilen.
 Einladungslink in **Safari** öffnen → angemeldet. Danach Teilen → **Zum Home-Bildschirm**.
 Man bleibt dauerhaft angemeldet: Der Code liegt im Gerät, steckt in der Start-Adresse des
 Home-Bildschirm-Symbols und zusätzlich in einem 10 Jahre gültigen Server-Cookie, über das sich die App

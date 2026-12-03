@@ -128,54 +128,21 @@
       return `<span class="art ${cls}">${art}</span> `;
     });
   }
-  function speakText(es) {
-    return es
-      .replace(/^el\/la\s/i, 'el ')
-      .replace(/(\w+)o\/a\b/g, '$1o')
-      .replace(/\/\w+\b/g, '')
-      .split(/\s+\/\s+|,\s+/)[0];
-  }
-  const SPEECH_LANG = (window.COURSE && window.COURSE.speech) || 'es-ES';
-  let voice = null;
-  function pickVoice() {
-    if (!('speechSynthesis' in window)) return;
-    const vs = speechSynthesis.getVoices();
-    const L = SPEECH_LANG, norm = (l) => l.replace('_', '-');
-    voice = (L === 'es-ES' && vs.find((v) => v.lang === 'es-ES' && /Mónica|Monica|Jorge|Google/.test(v.name))) ||
-      vs.find((v) => norm(v.lang) === L) || vs.find((v) => v.lang.startsWith(L.slice(0, 2))) || null;
-  }
-  if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  // Aussprache über die Sprachausgabe des Geräts.
-  // iOS: nicht im selben Moment abbrechen und neu starten (wird sonst verschluckt);
-  // Knopf zeigt, dass gesprochen wird; ohne Ton nach kurzer Zeit ein Hinweis.
-  let speakBtn = null, speakTimer = null;
+  // Aussprache über js/speech.js (iPhone-Besonderheiten sind dort gelöst).
+  // Knopf zeigt, dass gesprochen wird; ohne Ton nach kurzer Zeit ein Hinweis (nur bei manuellem Tippen).
+  let speakBtn = null;
   function setSpeaking(on) {
     document.querySelectorAll('.vc-speak.speaking').forEach((b) => b.classList.remove('speaking'));
     if (on && speakBtn) speakBtn.classList.add('speaking');
   }
-  function speak(es, btn) {
-    if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
-      toast(t('vocab.speakUnsupported'));
-      return;
-    }
+  function speak(text, btn) {
     speakBtn = btn || null;
-    const synth = window.speechSynthesis;
-    const start = () => {
-      if (!voice) pickVoice();
-      const u = new SpeechSynthesisUtterance(speakText(es));
-      u.lang = SPEECH_LANG;
-      if (voice) u.voice = voice;
-      u.rate = 0.92;
-      let started = false;
-      u.onstart = () => { started = true; clearTimeout(speakTimer); setSpeaking(true); };
-      u.onend = () => setSpeaking(false);
-      u.onerror = (e) => { setSpeaking(false); if (e.error !== 'interrupted' && e.error !== 'canceled') toast(t('vocab.speakFailed')); };
-      synth.speak(u);
-      clearTimeout(speakTimer);
-      // Nur bei manuellem Tippen nachfragen – automatische Ausgabe bleibt still
-      if (btn) speakTimer = setTimeout(() => { if (!started) toast(t('vocab.speakFailed')); }, 2500);
-    };
-    if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(start, 120); } else start();
+    const ok = window.Speech.speak(text, {
+      onstart: () => setSpeaking(true),
+      onend: () => setSpeaking(false),
+      onfail: (why) => { setSpeaking(false); if (btn) toast(t(why === 'unsupported' ? 'vocab.speakUnsupported' : 'vocab.speakFailed')); },
+    });
+    if (!ok && !btn) return;
   }
 
   // ═════════════════ LERNEN ═════════════════

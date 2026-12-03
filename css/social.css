@@ -1,0 +1,47 @@
+/* ——— Kurs-Flagge in der Kopfzeile ——— */
+/* links in der Kopfzeile; weicht dem Zurück-Knopf */
+.course-flag { grid-column: 1; grid-row: 1; width: 44px; height: 44px; border: 0; background: none; font-size: 24px; line-height: 1; cursor: pointer; }
+#backBtn:not(.hidden) ~ .course-flag { display: none; }
+
+/* ——— Freunde heute (Tab Üben) ——— */
+.friends-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); margin: 0 4px 10px; cursor: pointer; }
+.friends-line b { color: var(--text); font-weight: 600; margin-left: 2px; }
+.friends-line .avatar { vertical-align: middle; }
+
+/* ——— Profilbilder ——— */
+.avatar { display: inline-block; border-radius: 50%; object-fit: cover; flex: none; vertical-align: middle; }
+.avatar.initials { display: inline-flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; }
+
+/* ——— Rangliste ——— */
+.friends-card { padding: 8px 10px; }
+.ranking { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ranking th { font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; text-align: right; padding: 4px 6px; }
+.ranking td { padding: 7px 6px; border-top: 1px solid var(--surface-2); }
+.ranking tr.me td { background: var(--surface-2); }
+.ranking .rank { color: var(--muted); width: 1.5em; text-align: center; }
+.ranking .who { display: flex; align-items: center; gap: 10px; }
+.ranking .who span { display: flex; flex-direction: column; line-height: 1.2; }
+.ranking .who i { color: var(--muted); font-style: normal; font-size: 12px; }
+.ranking .who small { font-size: 12px; }
+.ranking .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* ——— Profil ——— */
+.profile-card { padding: 14px; }
+.profile-row { display: flex; gap: 14px; align-items: center; }
+.avatar-btn { position: relative; border: 0; background: none; padding: 0; cursor: pointer; flex: none; }
+.avatar-btn .cam { position: absolute; right: -4px; bottom: -4px; background: var(--surface); border-radius: 50%; padding: 3px; font-size: 13px; box-shadow: 0 1px 3px rgb(0 0 0 / .2); }
+.profile-fields { flex: 1; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
+.profile-fields .search { margin: 4px 0 0; }
+.profile-fields .check { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 14px; }
+.profile-card > .btn { margin-top: 10px; }
+
+/* ——— Verwaltung ——— */
+.admin-card { padding: 12px; }
+.invite-row { display: flex; gap: 8px; }
+.invite-row .search { margin: 0; flex: 1; }
+.invite-link code { word-break: break-all; font-size: 12px; }
+.admin-users { list-style: none; margin: 12px 0 0; padding: 0; }
+.admin-users li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--surface-2); }
+.admin-users li > span { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+.admin-users small { color: var(--muted); font-size: 12px; }
+.danger-text { color: var(--bad, #c8432b); }

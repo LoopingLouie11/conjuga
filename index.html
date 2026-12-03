@@ -16,11 +16,14 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/practice.css">
+  <link rel="stylesheet" href="css/exercises.css">
+  <link rel="stylesheet" href="css/social.css">
 </head>
 <body>
   <header class="topbar">
     <button class="icon-btn hidden" id="backBtn" data-i18n-aria="nav.back" aria-label="Zurück">‹</button>
     <h1 id="title" data-i18n="view.practice">Üben</h1>
+    <button class="course-flag" id="courseFlag" aria-label="Kurs"></button>
     <button class="icon-btn" id="settingsBtn" data-i18n-aria="nav.settings" aria-label="Einstellungen">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
     </button>
@@ -42,6 +45,8 @@
         <span class="streak" id="scoreStreak">🔥 0</span>
       </div>
 
+      <div class="friends-line hidden" id="friendsLine"></div>
+      <div class="card exercise hidden" id="exercise"></div>
       <div class="card quiz" id="quiz">
         <div class="quiz-top"><div class="quiz-tense" id="qTense"></div><span class="qbadge hidden" id="qBadge"></span></div>
         <div class="quiz-verb"><span id="qVerb"></span> <span class="quiz-de" id="qDe"></span></div>
@@ -152,7 +157,10 @@
   <!-- Sprachpaket des gewählten Kurses (Verben, Konjugation, Grammatik, Vokabeln) -->
   <script>COURSE.loadScripts();</script>
   <script src="js/sync.js"></script>
+  <script src="js/speech.js"></script>
   <script src="js/app.js"></script>
   <script src="js/vocab.js"></script>
+  <script src="js/exercises.js"></script>
+  <script src="js/social.js"></script>
 </body>
 </html>

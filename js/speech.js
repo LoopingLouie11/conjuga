@@ -1,0 +1,100 @@
+/*
+ * Sprachausgabe (Web Speech API) für alle Kurse.
+ * iPhone-Besonderheiten:
+ * - Ton nur, wenn speak() direkt in einer Nutzeraktion startet → nie über setTimeout starten.
+ *   Beim ersten Tippen irgendwo wird die Ausgabe einmal „freigeschaltet“ (stummes Utterance),
+ *   danach funktioniert auch automatisches Vorlesen.
+ * - Der Stummschalter schaltet Web-Audio sonst stumm → Audio-Sitzung auf „playback“ stellen.
+ * - Nach cancel() verschluckt iOS manchmal das nächste speak() → kurz prüfen und einmal wiederholen.
+ * - Synthese hängt gelegentlich im Pausenzustand → resume().
+ */
+(function (root) {
+  'use strict';
+  const COURSE = root.COURSE || { speech: 'es-ES' };
+  const LANG = COURSE.speech;
+  const supported = 'speechSynthesis' in root && typeof SpeechSynthesisUtterance !== 'undefined';
+  const synth = supported ? root.speechSynthesis : null;
+
+  // Bevorzugte Stimmen je Sprache (iOS/macOS-Namen, dann Google auf Android/Chrome)
+  const PREFERRED = {
+    'es-ES': /Mónica|Monica|Jorge|Google/,
+    'pt-BR': /Luciana|Felipe|Google/,
+    'fr-FR': /Thomas|Amélie|Amelie|Audrey|Google/,
+    'it-IT': /Alice|Luca|Federica|Google/,
+  };
+  let voice = null;
+  function pickVoice() {
+    if (!supported) return;
+    const vs = synth.getVoices();
+    const norm = (l) => (l || '').replace('_', '-');
+    const same = vs.filter((v) => norm(v.lang) === LANG);
+    const pref = PREFERRED[LANG];
+    voice = (pref && same.find((v) => pref.test(v.name))) || same.find((v) => v.localService) || same[0] ||
+      vs.find((v) => norm(v.lang).startsWith(LANG.slice(0, 2))) || null;
+  }
+  if (supported) {
+    pickVoice();
+    if (synth.addEventListener) synth.addEventListener('voiceschanged', pickVoice);
+    else synth.onvoiceschanged = pickVoice;
+  }
+
+  // Text fürs Vorlesen aufbereiten: nur die erste Variante, ohne Klammer-/Schrägstrich-Endungen
+  // la casa · el/la joven → el joven · casado/a → casado · marié(e) → marié · heureux/-euse → heureux
+  function clean(text) {
+    return String(text)
+      .replace(/^([\p{L}']+)\/[\p{L}']+\s/u, '$1 ')     // Artikelpaar am Anfang: el/la, o/a, le/la
+      .replace(/\([^)]*\)/g, '')                        // marié(e), (rouge)
+      .replace(/\/-?[\p{L}]+/gu, '')                    // casado/a, heureux/-euse, bom/boa
+      .split(/\s+\/\s+|,\s+|;\s+/)[0]
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  let unlocked = false;
+  function unlock() {
+    if (unlocked || !supported) return;
+    unlocked = true;
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { /* ältere Browser */ }
+    try {
+      const u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0;
+      u.lang = LANG;
+      synth.speak(u);
+    } catch (e) { /* egal */ }
+  }
+  if (supported && typeof document !== 'undefined') {
+    const once = () => { unlock(); document.removeEventListener('touchend', once, true); document.removeEventListener('click', once, true); };
+    document.addEventListener('touchend', once, true);
+    document.addEventListener('click', once, true);
+  }
+
+  // speak(text, { onstart, onend, onfail, rate }) → false, wenn nicht unterstützt
+  function speak(text, opts = {}) {
+    if (!supported) { if (opts.onfail) opts.onfail('unsupported'); return false; }
+    unlock();
+    if (!voice) pickVoice();
+    const make = () => {
+      const u = new SpeechSynthesisUtterance(clean(text));
+      u.lang = LANG;
+      if (voice) u.voice = voice;
+      u.rate = opts.rate || 0.92;
+      u.onstart = () => { started = true; if (opts.onstart) opts.onstart(); };
+      u.onend = () => { if (opts.onend) opts.onend(); };
+      u.onerror = (e) => {
+        if (opts.onend) opts.onend();
+        if (e.error !== 'interrupted' && e.error !== 'canceled' && opts.onfail) opts.onfail(e.error);
+      };
+      return u;
+    };
+    let started = false;
+    if (synth.speaking || synth.pending) synth.cancel();
+    if (synth.paused) synth.resume();
+    synth.speak(make()); // synchron – sonst blockiert iOS
+    // iOS verschluckt manchmal das erste speak() nach cancel(): einmal wiederholen
+    setTimeout(() => { if (!started && !synth.speaking) { synth.cancel(); synth.speak(make()); } }, 350);
+    if (opts.onfail) setTimeout(() => { if (!started) opts.onfail('timeout'); }, 2500);
+    return true;
+  }
+
+  root.Speech = { speak, unlock, clean, get supported() { return supported; }, get voice() { return voice; } };
+})(typeof self !== 'undefined' ? self : this);

@@ -8,6 +8,7 @@ Nur Python-Standardbibliothek – läuft auf jedem Raspberry Pi (auch 256 MB RAM
   python3 server/conjuga_server.py adduser NAME [--url https://…]   # legt Benutzer an, zeigt Zugangscode
   python3 server/conjuga_server.py newcode NAME [--url https://…]   # neuer Code (alter wird ungültig)
   python3 server/conjuga_server.py deluser NAME                     # Zugang entfernen (Daten bleiben)
+  python3 server/conjuga_server.py admin NAME                       # Admin: kann in der App Freunde einladen
   python3 server/conjuga_server.py users                            # Benutzer auflisten
 
 Anmeldung: Jeder Benutzer hat einen zufälligen Zugangscode (80 Bit). Der Server speichert nur
@@ -80,6 +81,7 @@ class Store:
         self._users_mtime = None
         self._locks = {}
         self._locks_guard = threading.Lock()
+        self._summaries = {}
 
     def users(self):
         # users.json neu einlesen, wenn per Kommandozeile geändert – kein Neustart nötig
@@ -110,6 +112,42 @@ class Store:
     def lock(self, name):
         with self._locks_guard:
             return self._locks.setdefault(name, threading.Lock())
+
+    # ——— Profil & Profilbild ———
+    def profile_path(self, name):
+        return os.path.join(self.user_dir, name + '.profile.json')
+
+    def avatar_path(self, name):
+        return os.path.join(self.user_dir, name + '.avatar.jpg')
+
+    def profile(self, name):
+        try:
+            with open(self.profile_path(name), encoding='utf-8') as f:
+                p = json.load(f)
+        except (FileNotFoundError, ValueError):
+            p = {}
+        try:
+            avatar = int(os.stat(self.avatar_path(name)).st_mtime)
+        except FileNotFoundError:
+            avatar = None
+        return {'display': p.get('display') or name, 'ranking': p.get('ranking', True), 'avatar': avatar}
+
+    def save_profile(self, name, changes):
+        p = self.profile(name)
+        p.pop('avatar', None)
+        p.update(changes)
+        atomic_write(self.profile_path(name), json.dumps(p, ensure_ascii=False).encode())
+
+    # Kurz-Statistik je Kurs (vom Client im Dokument mitgeschickt) für die Freundesliste
+    def summary(self, name, course):
+        key = (name, course)
+        if key not in self._summaries:
+            data = self.read(name, course)
+            try:
+                self._summaries[key] = (json.loads(data) or {}).get('summary') if data else None
+            except ValueError:
+                self._summaries[key] = None
+        return self._summaries[key]
 
     def data_path(self, name, course='es'):
         return os.path.join(self.user_dir, name + ('' if course == 'es' else '.' + course) + '.json')
@@ -191,6 +229,31 @@ class Handler(BaseHTTPRequestHandler):
         self.error(HTTPStatus.METHOD_NOT_ALLOWED, 'method not allowed')
 
     do_POST = do_PUT
+    do_DELETE = do_PUT
+
+    def read_body(self, limit):
+        try:
+            length = int(self.headers.get('Content-Length', ''))
+        except ValueError:
+            self.error(HTTPStatus.LENGTH_REQUIRED, 'length required')
+            return None
+        if length > limit:
+            self.error(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, 'too large')
+            return None
+        return self.rfile.read(length)
+
+    def read_json(self, limit=64 * 1024):
+        body = self.read_body(limit)
+        if body is None:
+            return None
+        try:
+            obj = json.loads(body or b'{}')
+        except ValueError:
+            obj = None
+        if not isinstance(obj, dict):
+            self.error(HTTPStatus.BAD_REQUEST, 'expected object')
+            return None
+        return obj
 
     # ——— Cookie ———
     def cookie_code(self):
@@ -248,8 +311,65 @@ class Handler(BaseHTTPRequestHandler):
         if normalize_code(self.cookie_code()) != code:
             headers['Set-Cookie'] = self.cookie_header(code)
 
+        is_admin = bool(self.store.users().get(user, {}).get('admin'))
         if path == '/api/me' and self.command in ('GET', 'HEAD'):
-            return self.send(HTTPStatus.OK, {'user': user, 'code': code}, headers=headers)
+            return self.send(HTTPStatus.OK, {'user': user, 'code': code, 'admin': is_admin,
+                                             'profile': self.store.profile(user)}, headers=headers)
+
+        # ——— Profil ———
+        if path == '/api/profile' and self.command == 'PUT':
+            body = self.read_json()
+            if body is None:
+                return
+            changes = {}
+            if 'display' in body:
+                changes['display'] = str(body['display'] or '').strip()[:40]
+            if 'ranking' in body:
+                changes['ranking'] = bool(body['ranking'])
+            self.store.save_profile(user, changes)
+            return self.send(HTTPStatus.OK, self.store.profile(user), headers=headers)
+
+        if path == '/api/avatar':
+            if self.command == 'PUT':
+                img = self.read_body(200 * 1024)
+                if img is None:
+                    return
+                if not img.startswith(b'\xff\xd8\xff'):
+                    return self.error(HTTPStatus.BAD_REQUEST, 'jpeg expected')
+                atomic_write(self.store.avatar_path(user), img)
+            elif self.command == 'DELETE':
+                try:
+                    os.remove(self.store.avatar_path(user))
+                except FileNotFoundError:
+                    pass
+            return self.send(HTTPStatus.OK, self.store.profile(user), headers=headers)
+
+        if path.startswith('/api/avatar/') and self.command in ('GET', 'HEAD'):
+            name = path[len('/api/avatar/'):]
+            if not NAME_RE.match(name) or not os.path.isfile(self.store.avatar_path(name)):
+                return self.error(HTTPStatus.NOT_FOUND, 'not found')
+            with open(self.store.avatar_path(name), 'rb') as f:
+                img = f.read()
+            # Version steckt in der URL (?v=mtime) → lange cachen
+            return self.send(HTTPStatus.OK, img, 'image/jpeg', {'Cache-Control': 'private, max-age=31536000'})
+
+        # ——— Freunde: Rangliste aus den Kurz-Statistiken aller Kurse ———
+        if path == '/api/friends' and self.command in ('GET', 'HEAD'):
+            out = []
+            for name in sorted(self.store.users()):
+                prof = self.store.profile(name)
+                if not prof['ranking'] and name != user:
+                    continue
+                courses = {c: s for c in COURSES if (s := self.store.summary(name, c))}
+                out.append({'user': name, 'display': prof['display'], 'avatar': prof['avatar'],
+                            'me': name == user, 'courses': courses})
+            return self.send(HTTPStatus.OK, out, headers=headers)
+
+        # ——— Verwaltung (nur Admin) ———
+        if path.startswith('/api/admin/'):
+            if not is_admin:
+                return self.error(HTTPStatus.FORBIDDEN, 'admin only')
+            return self.admin(path[len('/api/admin/'):], headers)
 
         if path == '/api/data':
             course = dict(p.partition('=')[::2] for p in query.split('&') if p).get('course', 'es')
@@ -263,6 +383,51 @@ class Handler(BaseHTTPRequestHandler):
                 return self.put_data(user, course, headers)
 
         self.error(HTTPStatus.NOT_FOUND, 'not found')
+
+    def admin(self, sub, headers):
+        users = dict(self.store.users())
+        parts = [p for p in sub.split('/') if p]
+        if parts == ['users'] and self.command == 'GET':
+            out = []
+            for name in sorted(users):
+                last, courses = 0, []
+                for c in COURSES:
+                    try:
+                        m = os.stat(self.store.data_path(name, c)).st_mtime
+                        courses.append(c)
+                        last = max(last, int(m))
+                    except FileNotFoundError:
+                        pass
+                out.append({'user': name, 'admin': bool(users[name].get('admin')), 'created': users[name].get('created'),
+                            'last': last or None, 'courses': courses, 'display': self.store.profile(name)['display']})
+            return self.send(HTTPStatus.OK, out, headers=headers)
+        if parts == ['users'] and self.command == 'POST':
+            body = self.read_json()
+            if body is None:
+                return
+            name = str(body.get('name', '')).strip().lower()
+            if not NAME_RE.match(name):
+                return self.error(HTTPStatus.BAD_REQUEST, 'invalid name')
+            if name in users:
+                return self.error(HTTPStatus.CONFLICT, 'exists')
+            code = new_code()
+            users[name] = {'hash': hash_code(code), 'created': int(time.time())}
+            self.store.save_users(users)
+            return self.send(HTTPStatus.OK, {'user': name, 'code': code}, headers=headers)
+        if len(parts) >= 2 and parts[0] == 'users' and parts[1] in users:
+            name = parts[1]
+            if parts[2:] == ['code'] and self.command == 'POST':
+                code = new_code()
+                users[name] = {**users[name], 'hash': hash_code(code)}
+                self.store.save_users(users)
+                return self.send(HTTPStatus.OK, {'user': name, 'code': code}, headers=headers)
+            if parts[2:] == [] and self.command == 'DELETE':
+                if users[name].get('admin'):
+                    return self.error(HTTPStatus.BAD_REQUEST, 'cannot delete admin')
+                users.pop(name)
+                self.store.save_users(users)
+                return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
+        return self.error(HTTPStatus.NOT_FOUND, 'not found')
 
     def put_data(self, user, course, headers):
         try:
@@ -285,6 +450,7 @@ class Handler(BaseHTTPRequestHandler):
             if want and want != '*' and want != current:
                 return self.error(HTTPStatus.PRECONDITION_FAILED, 'changed meanwhile')
             atomic_write(self.store.data_path(user, course), data)
+            self.store._summaries[(user, course)] = doc.get('summary')
         self.send(HTTPStatus.OK, {'ok': True}, headers={**headers, 'ETag': etag_of(data)})
 
 
@@ -310,6 +476,7 @@ def main():
         a.add_argument('name')
         a.add_argument('--url', default=os.environ.get('CONJUGA_URL'), help='öffentliche Adresse für den Einladungslink')
     sub.add_parser('deluser').add_argument('name')
+    sub.add_parser('admin', help='Benutzer zum Admin machen (Einladen in der App)').add_argument('name')
     sub.add_parser('users')
     args = p.parse_args()
     store = Store(args.data)
@@ -328,7 +495,7 @@ def main():
         return
 
     users = dict(store.users())
-    if cmd in ('adduser', 'newcode', 'deluser'):
+    if cmd in ('adduser', 'newcode', 'deluser', 'admin'):
         name = args.name.lower()
         if not NAME_RE.match(name):
             sys.exit('Name: nur a–z, 0–9, _ und -, max. 32 Zeichen')
@@ -346,6 +513,12 @@ def main():
         users[name]['hash'] = hash_code(code)
         store.save_users(users)
         print_code(name, code, args.url)
+    elif cmd == 'admin':
+        if name not in users:
+            sys.exit(f'"{name}" gibt es nicht')
+        users[name]['admin'] = True
+        store.save_users(users)
+        print(f'"{name}" ist jetzt Admin und kann in der App (Tab „Statistik“) Freunde einladen.')
     elif cmd == 'deluser':
         if users.pop(name, None) is None:
             sys.exit(f'"{name}" gibt es nicht')
