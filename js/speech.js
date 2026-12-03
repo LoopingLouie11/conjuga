@@ -82,6 +82,24 @@
     } catch (e) { /* nie werfen */ }
   }
 
+  // iPhone/iPad: Im Stumm-Modus bleibt die Sprachausgabe still (lässt sich per Web nicht umgehen).
+  // Daher beim ersten Vorlesen einmalig ein Hinweis.
+  const HINT_KEY = 'conjuga:silenthint';
+  const isIOS = typeof navigator !== 'undefined' &&
+    (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+  function silentHint() {
+    try {
+      if (!isIOS || typeof document === 'undefined' || localStorage.getItem(HINT_KEY)) return;
+      localStorage.setItem(HINT_KEY, '1');
+      const el = document.createElement('div');
+      el.className = 'vtoast';
+      el.innerHTML = '<span>🔇 No sound? Turn off silent mode on your iPhone – speech stays muted while it is on.</span>';
+      document.body.appendChild(el);
+      requestAnimationFrame(() => el.classList.add('show'));
+      setTimeout(() => { el.classList.remove('show'); setTimeout(() => el.remove(), 600); }, 6000);
+    } catch (e) { /* egal */ }
+  }
+
   // speak(text, { onstart, onend, onfail, rate }) → false, wenn nicht unterstützt
   function speak(text, opts = {}) {
     if (!supported) { if (opts.onfail) opts.onfail('unsupported'); return false; }
@@ -105,6 +123,7 @@
     if (synth.speaking || synth.pending) synth.cancel();
     if (synth.paused) synth.resume();
     synth.speak(make()); // synchron – sonst blockiert iOS
+    silentHint();
     // iOS verschluckt manchmal das erste speak() nach cancel(): einmal wiederholen
     setTimeout(() => { if (!started && !synth.speaking) { synth.cancel(); synth.speak(make()); } }, 350);
     setTimeout(() => {
