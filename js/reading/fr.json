@@ -1,0 +1,2648 @@
+{
+ "texts": [
+  {
+   "id": "boulangerie-matin",
+   "level": "A1",
+   "icon": "🥐",
+   "title": {
+    "en": "Morning at the bakery"
+   },
+   "text": "Chaque matin, Sophie va à la boulangerie près de chez elle. Elle achète une baguette et deux croissants. La boulangère est très gentille. Elle dit : « Bonjour, Sophie ! Comment ça va ? » Sophie répond : « Très bien, merci ! » Elle paie trois euros et demi. Ensuite, elle rentre à la maison. Son mari prépare le café. Ils mangent ensemble sur la terrasse. Le petit déjeuner est délicieux, et le soleil brille.",
+   "gloss": {
+    "chaque": {
+     "en": "each, every"
+    },
+    "matin": {
+     "en": "morning"
+    },
+    "boulangerie": {
+     "en": "bakery"
+    },
+    "près": {
+     "en": "near"
+    },
+    "chez": {
+     "en": "at the home of"
+    },
+    "achète": {
+     "en": "buys (acheter)"
+    },
+    "baguette": {
+     "en": "baguette (long loaf)"
+    },
+    "deux": {
+     "en": "two"
+    },
+    "croissants": {
+     "en": "croissants"
+    },
+    "boulangère": {
+     "en": "baker (woman)"
+    },
+    "gentille": {
+     "en": "kind, nice"
+    },
+    "dit": {
+     "en": "says (dire)"
+    },
+    "répond": {
+     "en": "answers (répondre)"
+    },
+    "paie": {
+     "en": "pays (payer)"
+    },
+    "trois": {
+     "en": "three"
+    },
+    "euros": {
+     "en": "euros"
+    },
+    "demi": {
+     "en": "half"
+    },
+    "ensuite": {
+     "en": "then, next"
+    },
+    "rentre": {
+     "en": "goes back home (rentrer)"
+    },
+    "maison": {
+     "en": "house, home"
+    },
+    "mari": {
+     "en": "husband"
+    },
+    "prépare": {
+     "en": "prepares (préparer)"
+    },
+    "mangent": {
+     "en": "eat (manger)"
+    },
+    "ensemble": {
+     "en": "together"
+    },
+    "terrasse": {
+     "en": "terrace"
+    },
+    "petit": {
+     "en": "small, little"
+    },
+    "délicieux": {
+     "en": "delicious"
+    },
+    "soleil": {
+     "en": "sun"
+    },
+    "brille": {
+     "en": "shines (briller)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where does Sophie go every morning?"
+     },
+     "options": [
+      {
+       "en": "To the market"
+      },
+      {
+       "en": "To the bakery"
+      },
+      {
+       "en": "To school"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What does she buy?"
+     },
+     "options": [
+      {
+       "en": "Coffee and cheese"
+      },
+      {
+       "en": "Bread and milk"
+      },
+      {
+       "en": "A baguette and two croissants"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What do Sophie and her husband do after?"
+     },
+     "options": [
+      {
+       "en": "They have breakfast on the terrace"
+      },
+      {
+       "en": "They go to work"
+      },
+      {
+       "en": "They go to the market"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ma-famille",
+   "level": "A1",
+   "icon": "👨‍👩‍👧",
+   "title": {
+    "en": "My family"
+   },
+   "text": "Je m'appelle Karim. J'ai vingt-huit ans et j'habite à Lyon. Ma famille est grande : j'ai deux sœurs et un frère. Ma mère est professeur et mon père est médecin. Mes sœurs s'appellent Léa et Inès. Léa a un chien noir qui s'appelle Pablo. Le week-end, nous mangeons tous chez mes parents. Ma mère cuisine un grand repas, et mon père joue de la guitare. J'aime beaucoup ma famille.",
+   "gloss": {
+    "m'appelle": {
+     "en": "am called (s'appeler)"
+    },
+    "j'ai": {
+     "en": "I have (avoir)"
+    },
+    "ans": {
+     "en": "years"
+    },
+    "j'habite": {
+     "en": "I live (habiter)"
+    },
+    "grande": {
+     "en": "big, large"
+    },
+    "sœurs": {
+     "en": "sisters"
+    },
+    "frère": {
+     "en": "brother"
+    },
+    "mère": {
+     "en": "mother"
+    },
+    "professeur": {
+     "en": "teacher"
+    },
+    "père": {
+     "en": "father"
+    },
+    "médecin": {
+     "en": "doctor"
+    },
+    "s'appellent": {
+     "en": "are called (s'appeler)"
+    },
+    "chien": {
+     "en": "dog"
+    },
+    "noir": {
+     "en": "black"
+    },
+    "s'appelle": {
+     "en": "is called (s'appeler)"
+    },
+    "nous": {
+     "en": "we"
+    },
+    "mangeons": {
+     "en": "we eat (manger)"
+    },
+    "tous": {
+     "en": "all"
+    },
+    "parents": {
+     "en": "parents"
+    },
+    "cuisine": {
+     "en": "cooks (cuisiner)"
+    },
+    "repas": {
+     "en": "meal"
+    },
+    "joue": {
+     "en": "plays (jouer)"
+    },
+    "guitare": {
+     "en": "guitar"
+    },
+    "j'aime": {
+     "en": "I like, love (aimer)"
+    },
+    "beaucoup": {
+     "en": "a lot"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How old is Karim?"
+     },
+     "options": [
+      {
+       "en": "18"
+      },
+      {
+       "en": "28"
+      },
+      {
+       "en": "38"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What is his father's job?"
+     },
+     "options": [
+      {
+       "en": "Teacher"
+      },
+      {
+       "en": "Musician"
+      },
+      {
+       "en": "Doctor"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What does the family do at the weekend?"
+     },
+     "options": [
+      {
+       "en": "They eat together at the parents' house"
+      },
+      {
+       "en": "They go to Lyon"
+      },
+      {
+       "en": "They play with the dog in the park"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "a-la-gare",
+   "level": "A1",
+   "icon": "🚆",
+   "title": {
+    "en": "At the train station"
+   },
+   "text": "Lucas est à la gare de Lyon, à Paris. Il veut aller à Marseille. Il va au guichet et demande un billet. « Un aller-retour pour Marseille, s'il vous plaît. » L'employé répond : « Le prochain train part à dix heures quinze, du quai sept. Ça coûte quatre-vingt-quinze euros. » Lucas paie avec sa carte. Il a dix minutes. Il achète un sandwich et une bouteille d'eau. Puis il cherche le quai. Le train est à l'heure, et Lucas monte. Il trouve sa place près de la fenêtre.",
+   "gloss": {
+    "gare": {
+     "en": "train station"
+    },
+    "veut": {
+     "en": "wants (vouloir)"
+    },
+    "aller": {
+     "en": "to go"
+    },
+    "guichet": {
+     "en": "ticket counter"
+    },
+    "demande": {
+     "en": "asks for (demander)"
+    },
+    "billet": {
+     "en": "ticket"
+    },
+    "aller-retour": {
+     "en": "round trip"
+    },
+    "s'il": {
+     "en": "if it (s'il vous plaît = please)"
+    },
+    "l'employé": {
+     "en": "the employee"
+    },
+    "prochain": {
+     "en": "next"
+    },
+    "part": {
+     "en": "leaves (partir)"
+    },
+    "quai": {
+     "en": "platform"
+    },
+    "coûte": {
+     "en": "costs (coûter)"
+    },
+    "quatre-vingt-quinze": {
+     "en": "ninety-five"
+    },
+    "carte": {
+     "en": "card"
+    },
+    "achète": {
+     "en": "buys (acheter)"
+    },
+    "bouteille": {
+     "en": "bottle"
+    },
+    "d'eau": {
+     "en": "of water"
+    },
+    "puis": {
+     "en": "then"
+    },
+    "cherche": {
+     "en": "looks for (chercher)"
+    },
+    "l'heure": {
+     "en": "the hour (à l'heure = on time)"
+    },
+    "monte": {
+     "en": "gets on (monter)"
+    },
+    "trouve": {
+     "en": "finds (trouver)"
+    },
+    "place": {
+     "en": "seat"
+    },
+    "fenêtre": {
+     "en": "window"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where does Lucas want to go?"
+     },
+     "options": [
+      {
+       "en": "Lyon"
+      },
+      {
+       "en": "Marseille"
+      },
+      {
+       "en": "Paris"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "How does he pay?"
+     },
+     "options": [
+      {
+       "en": "In cash"
+      },
+      {
+       "en": "He doesn't pay"
+      },
+      {
+       "en": "By card"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "Where is his seat?"
+     },
+     "options": [
+      {
+       "en": "Next to the window"
+      },
+      {
+       "en": "Next to the door"
+      },
+      {
+       "en": "In the dining car"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "mon-appartement",
+   "level": "A1",
+   "icon": "🏠",
+   "title": {
+    "en": "My apartment"
+   },
+   "text": "J'habite dans un petit appartement au centre-ville. Il y a une chambre, un salon, une cuisine et une salle de bain. La cuisine est petite mais moderne. Le salon est lumineux, avec un grand canapé bleu et une table en bois. Je n'ai pas de balcon, mais il y a un parc à côté. Le loyer est cher : sept cents euros par mois. Mes voisins sont sympas. Au rez-de-chaussée, il y a une pharmacie et un café. J'adore ce quartier.",
+   "gloss": {
+    "j'habite": {
+     "en": "I live (habiter)"
+    },
+    "appartement": {
+     "en": "apartment"
+    },
+    "centre-ville": {
+     "en": "city centre"
+    },
+    "chambre": {
+     "en": "bedroom"
+    },
+    "salon": {
+     "en": "living room"
+    },
+    "cuisine": {
+     "en": "kitchen"
+    },
+    "salle": {
+     "en": "room"
+    },
+    "petite": {
+     "en": "small"
+    },
+    "mais": {
+     "en": "but"
+    },
+    "lumineux": {
+     "en": "bright"
+    },
+    "canapé": {
+     "en": "sofa"
+    },
+    "bleu": {
+     "en": "blue"
+    },
+    "bois": {
+     "en": "wood"
+    },
+    "balcon": {
+     "en": "balcony"
+    },
+    "parc": {
+     "en": "park"
+    },
+    "côté": {
+     "en": "side (à côté = next door)"
+    },
+    "loyer": {
+     "en": "rent"
+    },
+    "cher": {
+     "en": "expensive"
+    },
+    "sept": {
+     "en": "seven"
+    },
+    "cents": {
+     "en": "hundred"
+    },
+    "mois": {
+     "en": "month"
+    },
+    "voisins": {
+     "en": "neighbours"
+    },
+    "sympas": {
+     "en": "nice, friendly"
+    },
+    "rez-de-chaussée": {
+     "en": "ground floor"
+    },
+    "pharmacie": {
+     "en": "pharmacy"
+    },
+    "j'adore": {
+     "en": "I love (adorer)"
+    },
+    "quartier": {
+     "en": "neighbourhood"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where is the apartment?"
+     },
+     "options": [
+      {
+       "en": "In the countryside"
+      },
+      {
+       "en": "In the city centre"
+      },
+      {
+       "en": "By the sea"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What is missing in the apartment?"
+     },
+     "options": [
+      {
+       "en": "A kitchen"
+      },
+      {
+       "en": "A bedroom"
+      },
+      {
+       "en": "A balcony"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What is on the ground floor of the building?"
+     },
+     "options": [
+      {
+       "en": "A pharmacy and a café"
+      },
+      {
+       "en": "A bakery"
+      },
+      {
+       "en": "A park"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "marche-samedi",
+   "level": "A2",
+   "icon": "🍅",
+   "title": {
+    "en": "Saturday at the market"
+   },
+   "text": "Tous les samedis, Camille se lève tôt et va au marché de son quartier. Elle aime l'ambiance : les vendeurs crient, les clients discutent et il y a une bonne odeur de pain et de fromage. Elle connaît bien le marchand de légumes. Aujourd'hui, il propose des tomates très mûres et des fraises de saison. Camille en prend un kilo. Ensuite, elle achète un poulet rôti, du fromage de chèvre et un bouquet de fleurs pour sa grand-mère.\n\nLe marché est un peu plus cher que le supermarché, mais les produits sont frais et meilleurs. Camille préfère aussi parler avec les gens. Quand elle a fini, elle s'assoit dans un café et boit un petit crème avant de rentrer chez elle avec ses sacs lourds.",
+   "gloss": {
+    "tôt": {
+     "en": "early"
+    },
+    "marché": {
+     "en": "market"
+    },
+    "vendeurs": {
+     "en": "sellers"
+    },
+    "crient": {
+     "en": "shout (crier)"
+    },
+    "clients": {
+     "en": "customers"
+    },
+    "discutent": {
+     "en": "chat (discuter)"
+    },
+    "odeur": {
+     "en": "smell"
+    },
+    "pain": {
+     "en": "bread"
+    },
+    "fromage": {
+     "en": "cheese"
+    },
+    "connaît": {
+     "en": "knows (connaître)"
+    },
+    "marchand": {
+     "en": "vendor"
+    },
+    "légumes": {
+     "en": "vegetables"
+    },
+    "propose": {
+     "en": "offers (proposer)"
+    },
+    "mûres": {
+     "en": "ripe"
+    },
+    "fraises": {
+     "en": "strawberries"
+    },
+    "saison": {
+     "en": "season"
+    },
+    "en": {
+     "en": "of them"
+    },
+    "prend": {
+     "en": "takes (prendre)"
+    },
+    "poulet": {
+     "en": "chicken"
+    },
+    "rôti": {
+     "en": "roasted"
+    },
+    "chèvre": {
+     "en": "goat"
+    },
+    "bouquet": {
+     "en": "bunch"
+    },
+    "fleurs": {
+     "en": "flowers"
+    },
+    "grand-mère": {
+     "en": "grandmother"
+    },
+    "cher": {
+     "en": "expensive"
+    },
+    "produits": {
+     "en": "products"
+    },
+    "frais": {
+     "en": "fresh"
+    },
+    "meilleurs": {
+     "en": "better"
+    },
+    "préfère": {
+     "en": "prefers (préférer)"
+    },
+    "gens": {
+     "en": "people"
+    },
+    "fini": {
+     "en": "finished (finir)"
+    },
+    "s'assoit": {
+     "en": "sits down (s'asseoir)"
+    },
+    "boit": {
+     "en": "drinks (boire)"
+    },
+    "rentrer": {
+     "en": "to go home"
+    },
+    "sacs": {
+     "en": "bags"
+    },
+    "lourds": {
+     "en": "heavy"
+    },
+    "l'ambiance": {
+     "en": "atmosphere"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "When does Camille go to the market?"
+     },
+     "options": [
+      {
+       "en": "Every Sunday"
+      },
+      {
+       "en": "Every Saturday"
+      },
+      {
+       "en": "Every morning"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why does she prefer the market to the supermarket?"
+     },
+     "options": [
+      {
+       "en": "It is much cheaper"
+      },
+      {
+       "en": "It is closer to her home"
+      },
+      {
+       "en": "The products are fresh and she likes talking to people"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "Who are the flowers for?"
+     },
+     "options": [
+      {
+       "en": "Her grandmother"
+      },
+      {
+       "en": "Her mother"
+      },
+      {
+       "en": "Herself"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "weekend-bretagne",
+   "level": "A2",
+   "icon": "🌊",
+   "title": {
+    "en": "A weekend in Brittany"
+   },
+   "text": "Le week-end dernier, mon amie Julie et moi, nous sommes parties en Bretagne en voiture. Nous avons quitté Paris vendredi soir et nous sommes arrivées à Saint-Malo vers minuit. L'hôtel était petit, mais très confortable, avec une vue sur la mer.\n\nSamedi, il a fait beau. Nous avons visité les remparts de la vieille ville et nous avons mangé des galettes au sarrasin dans une crêperie. C'était délicieux ! L'après-midi, nous avons marché sur la plage pendant deux heures. Le soir, il a plu, alors nous sommes restées à l'hôtel et nous avons joué aux cartes.\n\nDimanche, nous sommes rentrées à Paris. Nous étions fatiguées, mais très contentes de ce voyage.",
+   "gloss": {
+    "dernier": {
+     "en": "last"
+    },
+    "amie": {
+     "en": "friend (female)"
+    },
+    "sommes": {
+     "en": "are (nous sommes partis = we left)"
+    },
+    "parties": {
+     "en": "left (partir)"
+    },
+    "voiture": {
+     "en": "car"
+    },
+    "avons": {
+     "en": "have (auxiliary)"
+    },
+    "quitté": {
+     "en": "left (quitter)"
+    },
+    "vendredi": {
+     "en": "Friday"
+    },
+    "soir": {
+     "en": "evening"
+    },
+    "arrivées": {
+     "en": "arrived (arriver)"
+    },
+    "vers": {
+     "en": "around"
+    },
+    "minuit": {
+     "en": "midnight"
+    },
+    "confortable": {
+     "en": "comfortable"
+    },
+    "vue": {
+     "en": "view"
+    },
+    "mer": {
+     "en": "sea"
+    },
+    "samedi": {
+     "en": "Saturday"
+    },
+    "beau": {
+     "en": "nice (weather)"
+    },
+    "visité": {
+     "en": "visited (visiter)"
+    },
+    "remparts": {
+     "en": "city walls"
+    },
+    "vieille": {
+     "en": "old"
+    },
+    "galettes": {
+     "en": "savoury pancakes"
+    },
+    "sarrasin": {
+     "en": "buckwheat"
+    },
+    "crêperie": {
+     "en": "pancake restaurant"
+    },
+    "plage": {
+     "en": "beach"
+    },
+    "pendant": {
+     "en": "for, during"
+    },
+    "plu": {
+     "en": "rained (pleuvoir)"
+    },
+    "restées": {
+     "en": "stayed (rester)"
+    },
+    "cartes": {
+     "en": "cards"
+    },
+    "dimanche": {
+     "en": "Sunday"
+    },
+    "rentrées": {
+     "en": "came back (rentrer)"
+    },
+    "fatiguées": {
+     "en": "tired"
+    },
+    "contentes": {
+     "en": "happy"
+    },
+    "voyage": {
+     "en": "trip"
+    },
+    "l'hôtel": {
+     "en": "hotel"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How did the friends travel to Brittany?"
+     },
+     "options": [
+      {
+       "en": "By train"
+      },
+      {
+       "en": "By car"
+      },
+      {
+       "en": "By plane"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What did they do on Saturday evening?"
+     },
+     "options": [
+      {
+       "en": "They went to a restaurant"
+      },
+      {
+       "en": "They walked on the beach"
+      },
+      {
+       "en": "They stayed in and played cards"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "How did they feel at the end?"
+     },
+     "options": [
+      {
+       "en": "Tired but happy"
+      },
+      {
+       "en": "Bored"
+      },
+      {
+       "en": "Sick"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "nouveau-travail",
+   "level": "A2",
+   "icon": "💼",
+   "title": {
+    "en": "A new job"
+   },
+   "text": "Thomas a commencé un nouveau travail lundi dernier. Il est maintenant employé dans une agence de voyages à Bordeaux. Avant, il travaillait dans une banque, mais il n'aimait pas son patron et il finissait toujours très tard.\n\nLe premier jour, il est arrivé au bureau à huit heures et demie. Sa collègue Marie lui a montré son ordinateur et son bureau. Ensuite, il a rencontré toute l'équipe pendant une réunion. Tout le monde était sympathique. À midi, ils ont déjeuné ensemble dans un restaurant près du bureau.\n\nThomas est très content. Il commence à neuf heures et il termine à dix-sept heures. Il a aussi quatre semaines de vacances par an. Le soir, il a du temps pour faire du sport et pour voir ses amis.",
+   "gloss": {
+    "commencé": {
+     "en": "started (commencer)"
+    },
+    "nouveau": {
+     "en": "new"
+    },
+    "travail": {
+     "en": "work, job"
+    },
+    "lundi": {
+     "en": "Monday"
+    },
+    "employé": {
+     "en": "employee"
+    },
+    "agence": {
+     "en": "agency"
+    },
+    "voyages": {
+     "en": "trips, travel"
+    },
+    "avant": {
+     "en": "before"
+    },
+    "travaillait": {
+     "en": "used to work (travailler)"
+    },
+    "banque": {
+     "en": "bank"
+    },
+    "patron": {
+     "en": "boss"
+    },
+    "finissait": {
+     "en": "used to finish (finir)"
+    },
+    "toujours": {
+     "en": "always"
+    },
+    "tard": {
+     "en": "late"
+    },
+    "premier": {
+     "en": "first"
+    },
+    "bureau": {
+     "en": "office, desk"
+    },
+    "collègue": {
+     "en": "colleague"
+    },
+    "montré": {
+     "en": "showed (montrer)"
+    },
+    "ordinateur": {
+     "en": "computer"
+    },
+    "rencontré": {
+     "en": "met (rencontrer)"
+    },
+    "réunion": {
+     "en": "meeting"
+    },
+    "sympathique": {
+     "en": "nice"
+    },
+    "midi": {
+     "en": "noon"
+    },
+    "déjeuné": {
+     "en": "had lunch (déjeuner)"
+    },
+    "termine": {
+     "en": "finishes (terminer)"
+    },
+    "semaines": {
+     "en": "weeks"
+    },
+    "vacances": {
+     "en": "holidays"
+    },
+    "an": {
+     "en": "year"
+    },
+    "sport": {
+     "en": "sport"
+    },
+    "amis": {
+     "en": "friends"
+    },
+    "l'équipe": {
+     "en": "team"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where did Thomas work before?"
+     },
+     "options": [
+      {
+       "en": "In a travel agency"
+      },
+      {
+       "en": "In a bank"
+      },
+      {
+       "en": "In a restaurant"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why did he leave his old job?"
+     },
+     "options": [
+      {
+       "en": "The salary was too low"
+      },
+      {
+       "en": "The office was too far"
+      },
+      {
+       "en": "He disliked his boss and finished late"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "How many weeks of holiday does he have?"
+     },
+     "options": [
+      {
+       "en": "Four"
+      },
+      {
+       "en": "Two"
+      },
+      {
+       "en": "Six"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "chez-le-medecin",
+   "level": "A2",
+   "icon": "🩺",
+   "title": {
+    "en": "At the doctor's"
+   },
+   "text": "Depuis deux jours, Maëlle ne va pas bien. Elle a mal à la gorge, elle tousse et elle a de la fièvre. Ce matin, elle a téléphoné au cabinet de son médecin pour prendre rendez-vous. La secrétaire lui a proposé un créneau à quatorze heures.\n\nL'après-midi, le docteur l'a examinée. Il a regardé sa gorge et il a écouté sa respiration. « Vous avez une grippe », a-t-il dit. « Vous devez rester au lit, boire beaucoup d'eau et vous reposer pendant cinq jours. » Il a écrit une ordonnance et un arrêt de travail.\n\nÀ la pharmacie, Maëlle a acheté du sirop, des médicaments contre la fièvre et des pastilles pour la gorge. Le pharmacien lui a expliqué comment les prendre : trois fois par jour, après les repas. Elle est rentrée chez elle et s'est couchée tout de suite.",
+   "gloss": {
+    "depuis": {
+     "en": "for, since"
+    },
+    "gorge": {
+     "en": "throat"
+    },
+    "tousse": {
+     "en": "coughs (tousser)"
+    },
+    "fièvre": {
+     "en": "fever"
+    },
+    "cabinet": {
+     "en": "doctor's office"
+    },
+    "rendez-vous": {
+     "en": "appointment"
+    },
+    "secrétaire": {
+     "en": "secretary"
+    },
+    "proposé": {
+     "en": "offered (proposer)"
+    },
+    "créneau": {
+     "en": "time slot"
+    },
+    "examinée": {
+     "en": "examined (examiner)"
+    },
+    "regardé": {
+     "en": "looked at (regarder)"
+    },
+    "écouté": {
+     "en": "listened to (écouter)"
+    },
+    "respiration": {
+     "en": "breathing"
+    },
+    "grippe": {
+     "en": "flu"
+    },
+    "devez": {
+     "en": "must (devoir)"
+    },
+    "lit": {
+     "en": "bed"
+    },
+    "boire": {
+     "en": "to drink"
+    },
+    "reposer": {
+     "en": "to rest"
+    },
+    "écrit": {
+     "en": "wrote (écrire)"
+    },
+    "ordonnance": {
+     "en": "prescription"
+    },
+    "arrêt": {
+     "en": "stop (arrêt de travail = sick note)"
+    },
+    "pharmacie": {
+     "en": "pharmacy"
+    },
+    "sirop": {
+     "en": "syrup"
+    },
+    "médicaments": {
+     "en": "medicines"
+    },
+    "pastilles": {
+     "en": "lozenges"
+    },
+    "pharmacien": {
+     "en": "pharmacist"
+    },
+    "expliqué": {
+     "en": "explained (expliquer)"
+    },
+    "repas": {
+     "en": "meals"
+    },
+    "couchée": {
+     "en": "went to bed (se coucher)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is wrong with Maëlle?"
+     },
+     "options": [
+      {
+       "en": "She has a broken leg"
+      },
+      {
+       "en": "She has the flu"
+      },
+      {
+       "en": "She has a stomach ache"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What does the doctor tell her to do?"
+     },
+     "options": [
+      {
+       "en": "Go back to work"
+      },
+      {
+       "en": "Do some sport"
+      },
+      {
+       "en": "Stay in bed and rest"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "How should she take the medicine?"
+     },
+     "options": [
+      {
+       "en": "Three times a day, after meals"
+      },
+      {
+       "en": "Once a day, in the morning"
+      },
+      {
+       "en": "Only when she has pain"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "quatorze-juillet",
+   "level": "A2",
+   "icon": "🎆",
+   "title": {
+    "en": "Bastille Day"
+   },
+   "text": "Le 14 juillet est la fête nationale française. Ce jour-là, on célèbre la prise de la Bastille en 1789, un moment important de la Révolution. C'est un jour férié, donc la plupart des Français ne travaillent pas.\n\nLe matin, il y a un grand défilé militaire sur les Champs-Élysées, à Paris. Le président de la République y assiste et des avions colorent le ciel en bleu, blanc et rouge. Beaucoup de gens regardent le défilé à la télévision.\n\nLe soir, chaque ville organise un bal populaire. Les habitants dansent dans la rue, parfois dans une caserne de pompiers. À la tombée de la nuit, on tire un feu d'artifice. À Paris, le feu d'artifice se trouve près de la tour Eiffel, et des milliers de personnes viennent le voir. Pour beaucoup de familles, c'est aussi l'occasion de faire un pique-nique.",
+   "gloss": {
+    "fête": {
+     "en": "celebration, party"
+    },
+    "nationale": {
+     "en": "national"
+    },
+    "célèbre": {
+     "en": "celebrates (célébrer)"
+    },
+    "prise": {
+     "en": "capture"
+    },
+    "moment": {
+     "en": "moment"
+    },
+    "important": {
+     "en": "important"
+    },
+    "férié": {
+     "en": "public (jour férié = public holiday)"
+    },
+    "plupart": {
+     "en": "most"
+    },
+    "travaillent": {
+     "en": "work (travailler)"
+    },
+    "défilé": {
+     "en": "parade"
+    },
+    "militaire": {
+     "en": "military"
+    },
+    "président": {
+     "en": "president"
+    },
+    "assiste": {
+     "en": "attends (assister)"
+    },
+    "avions": {
+     "en": "planes"
+    },
+    "colorent": {
+     "en": "colour (colorer)"
+    },
+    "ciel": {
+     "en": "sky"
+    },
+    "blanc": {
+     "en": "white"
+    },
+    "rouge": {
+     "en": "red"
+    },
+    "regardent": {
+     "en": "watch (regarder)"
+    },
+    "télévision": {
+     "en": "television"
+    },
+    "chaque": {
+     "en": "each"
+    },
+    "organise": {
+     "en": "organises (organiser)"
+    },
+    "bal": {
+     "en": "dance"
+    },
+    "populaire": {
+     "en": "popular"
+    },
+    "habitants": {
+     "en": "inhabitants"
+    },
+    "dansent": {
+     "en": "dance (danser)"
+    },
+    "rue": {
+     "en": "street"
+    },
+    "caserne": {
+     "en": "barracks"
+    },
+    "pompiers": {
+     "en": "firefighters"
+    },
+    "tombée": {
+     "en": "fall (à la tombée de la nuit = at nightfall)"
+    },
+    "tire": {
+     "en": "fires (tirer)"
+    },
+    "tour": {
+     "en": "tower"
+    },
+    "milliers": {
+     "en": "thousands"
+    },
+    "pique-nique": {
+     "en": "picnic"
+    },
+    "l'occasion": {
+     "en": "occasion"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What does 14 July celebrate?"
+     },
+     "options": [
+      {
+       "en": "The end of a war"
+      },
+      {
+       "en": "The storming of the Bastille"
+      },
+      {
+       "en": "The start of summer"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What happens in the morning in Paris?"
+     },
+     "options": [
+      {
+       "en": "A big concert"
+      },
+      {
+       "en": "A football match"
+      },
+      {
+       "en": "A military parade on the Champs-Élysées"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What is a typical evening activity?"
+     },
+     "options": [
+      {
+       "en": "Dancing in the street and fireworks"
+      },
+      {
+       "en": "Eating at home in silence"
+      },
+      {
+       "en": "Going to the cinema"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "metro-paris",
+   "level": "B1",
+   "icon": "🚇",
+   "title": {
+    "en": "Commuting in Paris"
+   },
+   "text": "Prendre le métro à Paris aux heures de pointe est une expérience qu'on n'oublie pas. À huit heures du matin, les quais sont bondés et il faut parfois laisser passer deux ou trois rames avant de pouvoir monter. Dans la voiture, tout le monde est serré comme des sardines, mais curieusement, personne ne se parle. Chacun regarde son téléphone ou fait semblant de dormir.\n\nPourtant, les Parisiens ont développé leurs propres règles. Il faut descendre avant de monter, ne pas bloquer les portes et, si possible, ne pas téléphoner trop fort. Quand un musicien monte dans la rame avec son accordéon, certains sourient, d'autres soupirent.\n\nEn cas de grève, la situation devient plus compliquée. Les lignes sont perturbées, les gens marchent ou prennent le vélo, et les conversations dans les bureaux tournent toutes autour du même sujet : « Comment es-tu venu aujourd'hui ? » Malgré tout, la plupart des Parisiens avouent qu'ils ne pourraient pas vivre sans leur métro.",
+   "gloss": {
+    "pointe": {
+     "en": "peak (heures de pointe = rush hour)"
+    },
+    "expérience": {
+     "en": "experience"
+    },
+    "bondés": {
+     "en": "packed"
+    },
+    "faut": {
+     "en": "is necessary (falloir)"
+    },
+    "parfois": {
+     "en": "sometimes"
+    },
+    "laisser": {
+     "en": "to let"
+    },
+    "rames": {
+     "en": "trains (metro sets)"
+    },
+    "voiture": {
+     "en": "carriage"
+    },
+    "serré": {
+     "en": "squeezed"
+    },
+    "sardines": {
+     "en": "sardines"
+    },
+    "curieusement": {
+     "en": "curiously"
+    },
+    "chacun": {
+     "en": "each person"
+    },
+    "fait": {
+     "en": "makes (faire"
+    },
+    "semblant": {
+     "en": "appearance"
+    },
+    "dormir": {
+     "en": "to sleep"
+    },
+    "pourtant": {
+     "en": "however"
+    },
+    "développé": {
+     "en": "developed (développer)"
+    },
+    "règles": {
+     "en": "rules"
+    },
+    "descendre": {
+     "en": "get off"
+    },
+    "bloquer": {
+     "en": "to block"
+    },
+    "portes": {
+     "en": "doors"
+    },
+    "musicien": {
+     "en": "musician"
+    },
+    "accordéon": {
+     "en": "accordion"
+    },
+    "sourient": {
+     "en": "smile (sourire)"
+    },
+    "soupirent": {
+     "en": "sigh (soupirer)"
+    },
+    "grève": {
+     "en": "strike"
+    },
+    "devient": {
+     "en": "becomes (devenir)"
+    },
+    "compliquée": {
+     "en": "complicated"
+    },
+    "lignes": {
+     "en": "lines"
+    },
+    "perturbées": {
+     "en": "disrupted"
+    },
+    "vélo": {
+     "en": "bicycle"
+    },
+    "tournent": {
+     "en": "revolve (tourner)"
+    },
+    "sujet": {
+     "en": "topic"
+    },
+    "malgré": {
+     "en": "despite"
+    },
+    "avouent": {
+     "en": "admit (avouer)"
+    },
+    "pourraient": {
+     "en": "could (pouvoir)"
+    },
+    "vivre": {
+     "en": "to live"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is surprising about the Paris metro at rush hour?"
+     },
+     "options": [
+      {
+       "en": "Everyone chats loudly"
+      },
+      {
+       "en": "It is crowded but everyone stays silent"
+      },
+      {
+       "en": "There are almost no passengers"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What is one unwritten rule?"
+     },
+     "options": [
+      {
+       "en": "Always give up your seat"
+      },
+      {
+       "en": "Never use headphones"
+      },
+      {
+       "en": "Let people get off before you get on"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What happens during a strike?"
+     },
+     "options": [
+      {
+       "en": "Lines are disrupted and people walk or cycle"
+      },
+      {
+       "en": "The metro runs for free"
+      },
+      {
+       "en": "Everyone works from home"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "fromage-repas",
+   "level": "B1",
+   "icon": "🧀",
+   "title": {
+    "en": "Cheese and the French meal"
+   },
+   "text": "On dit souvent qu'il existe en France autant de fromages que de jours dans l'année, et même davantage. Camembert, brie, roquefort, comté, chèvre : chaque région a ses spécialités, protégées par des appellations d'origine contrôlée. Pour les Français, le fromage n'est pas un simple ingrédient, c'est une véritable institution.\n\nDans un repas traditionnel, il arrive avant le dessert. Il est servi sur un plateau, avec du pain, et chacun se coupe une part. Il y a des règles : on ne coupe pas le bout pointu d'un fromage triangulaire, car cela priverait les autres de la meilleure partie. Et on évite de goûter à tout en même temps.\n\nLe repas lui-même est inscrit depuis 2010 au patrimoine culturel immatériel de l'UNESCO. Ce n'est pas seulement la nourriture qui compte, mais aussi le fait de se mettre à table ensemble, de prendre son temps et de discuter. Même si la vie moderne change les habitudes, beaucoup de familles gardent ce rituel au moins le dimanche.",
+   "gloss": {
+    "existe": {
+     "en": "exists (exister)"
+    },
+    "autant": {
+     "en": "as many"
+    },
+    "davantage": {
+     "en": "even more"
+    },
+    "région": {
+     "en": "region"
+    },
+    "protégées": {
+     "en": "protected (protéger)"
+    },
+    "appellations": {
+     "en": "designations"
+    },
+    "contrôlée": {
+     "en": "controlled"
+    },
+    "simple": {
+     "en": "mere, simple"
+    },
+    "véritable": {
+     "en": "genuine"
+    },
+    "institution": {
+     "en": "institution"
+    },
+    "traditionnel": {
+     "en": "traditional"
+    },
+    "arrive": {
+     "en": "comes (arriver)"
+    },
+    "dessert": {
+     "en": "dessert"
+    },
+    "servi": {
+     "en": "served (servir)"
+    },
+    "plateau": {
+     "en": "platter"
+    },
+    "coupe": {
+     "en": "cuts (couper)"
+    },
+    "part": {
+     "en": "portion"
+    },
+    "règles": {
+     "en": "rules"
+    },
+    "bout": {
+     "en": "tip, end"
+    },
+    "pointu": {
+     "en": "pointed"
+    },
+    "triangulaire": {
+     "en": "triangular"
+    },
+    "priverait": {
+     "en": "would deprive (priver)"
+    },
+    "meilleure": {
+     "en": "best"
+    },
+    "évite": {
+     "en": "avoids (éviter)"
+    },
+    "goûter": {
+     "en": "to taste"
+    },
+    "inscrit": {
+     "en": "registered (inscrire)"
+    },
+    "patrimoine": {
+     "en": "heritage"
+    },
+    "immatériel": {
+     "en": "intangible"
+    },
+    "nourriture": {
+     "en": "food"
+    },
+    "compte": {
+     "en": "matters (compter)"
+    },
+    "table": {
+     "en": "table"
+    },
+    "discuter": {
+     "en": "to chat"
+    },
+    "habitudes": {
+     "en": "habits"
+    },
+    "gardent": {
+     "en": "keep (garder)"
+    },
+    "rituel": {
+     "en": "ritual"
+    },
+    "dimanche": {
+     "en": "Sunday"
+    },
+    "l'année": {
+     "en": "year"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What does the text say about French cheese?"
+     },
+     "options": [
+      {
+       "en": "There are only a few types"
+      },
+      {
+       "en": "Every region has its specialities"
+      },
+      {
+       "en": "It is mostly imported"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "When is cheese usually served in a traditional meal?"
+     },
+     "options": [
+      {
+       "en": "At the very start"
+      },
+      {
+       "en": "After coffee"
+      },
+      {
+       "en": "Before dessert"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "Why is the French meal on the UNESCO list?"
+     },
+     "options": [
+      {
+       "en": "Because sharing time at the table matters, not just the food"
+      },
+      {
+       "en": "Because it is very cheap"
+      },
+      {
+       "en": "Because it only has three courses"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "vacances-aout",
+   "level": "B1",
+   "icon": "🏖️",
+   "title": {
+    "en": "August holidays"
+   },
+   "text": "En août, beaucoup de villes françaises se vident. Les Parisiens quittent la capitale, les magasins ferment avec un petit panneau sur la porte : « Fermeture annuelle, rendez-vous en septembre ». Les rues sont calmes, les boulangeries ouvrent à tour de rôle et les touristes se retrouvent presque seuls dans certains quartiers.\n\nCette habitude vient des congés payés, instaurés en 1936 : pour la première fois, les ouvriers ont obtenu deux semaines de vacances. Beaucoup d'entre eux ont alors découvert la mer, et aujourd'hui encore, les Français ont droit à cinq semaines de congés par an, ce qui est parmi les plus longs d'Europe.\n\nLes destinations préférées restent la côte atlantique, la Méditerranée et les montagnes. Certains louent un gîte à la campagne, d'autres partent en camping. Le début et la fin du mois sont des périodes difficiles sur les routes : on parle de « chassé-croisé » entre ceux qui partent et ceux qui rentrent. Mais personne ne se plaint vraiment : après tout, on a bien mérité ce repos.",
+   "gloss": {
+    "août": {
+     "en": "August"
+    },
+    "vident": {
+     "en": "empty out (se vider)"
+    },
+    "quittent": {
+     "en": "leave (quitter)"
+    },
+    "capitale": {
+     "en": "capital"
+    },
+    "magasins": {
+     "en": "shops"
+    },
+    "ferment": {
+     "en": "close (fermer)"
+    },
+    "panneau": {
+     "en": "sign"
+    },
+    "fermeture": {
+     "en": "closure"
+    },
+    "annuelle": {
+     "en": "annual"
+    },
+    "calmes": {
+     "en": "quiet"
+    },
+    "ouvrent": {
+     "en": "open (ouvrir)"
+    },
+    "tour": {
+     "en": "turn (à tour de rôle = in turns)"
+    },
+    "rôle": {
+     "en": "role"
+    },
+    "retrouvent": {
+     "en": "find themselves (se retrouver)"
+    },
+    "seuls": {
+     "en": "alone"
+    },
+    "habitude": {
+     "en": "habit"
+    },
+    "vient": {
+     "en": "comes (venir)"
+    },
+    "congés": {
+     "en": "leave, holidays"
+    },
+    "payés": {
+     "en": "paid"
+    },
+    "instaurés": {
+     "en": "introduced (instaurer)"
+    },
+    "ouvriers": {
+     "en": "workers"
+    },
+    "obtenu": {
+     "en": "obtained (obtenir)"
+    },
+    "découvert": {
+     "en": "discovered (découvrir)"
+    },
+    "droit": {
+     "en": "right"
+    },
+    "parmi": {
+     "en": "among"
+    },
+    "destinations": {
+     "en": "destinations"
+    },
+    "côte": {
+     "en": "coast"
+    },
+    "montagnes": {
+     "en": "mountains"
+    },
+    "louent": {
+     "en": "rent (louer)"
+    },
+    "gîte": {
+     "en": "holiday cottage"
+    },
+    "campagne": {
+     "en": "countryside"
+    },
+    "camping": {
+     "en": "camping"
+    },
+    "routes": {
+     "en": "roads"
+    },
+    "chassé-croisé": {
+     "en": "heavy crossover traffic"
+    },
+    "plaint": {
+     "en": "complains (se plaindre)"
+    },
+    "mérité": {
+     "en": "deserved (mériter)"
+    },
+    "repos": {
+     "en": "rest"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why are many shops closed in August?"
+     },
+     "options": [
+      {
+       "en": "There are no customers at all"
+      },
+      {
+       "en": "Owners go on holiday"
+      },
+      {
+       "en": "It is a national rule"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "When did paid holidays start in France?"
+     },
+     "options": [
+      {
+       "en": "1789"
+      },
+      {
+       "en": "1968"
+      },
+      {
+       "en": "1936"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What problem occurs at the start and end of the month?"
+     },
+     "options": [
+      {
+       "en": "Heavy traffic on the roads"
+      },
+      {
+       "en": "Lack of hotels"
+      },
+      {
+       "en": "Bad weather"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "teletravail",
+   "level": "B1",
+   "icon": "🏡",
+   "title": {
+    "en": "Working from home"
+   },
+   "text": "Depuis quelques années, le télétravail est devenu une réalité pour de nombreux salariés français. Au début de la pandémie, beaucoup d'entreprises ont dû s'adapter en quelques jours. Aujourd'hui, un grand nombre d'employés travaillent de chez eux un ou deux jours par semaine.\n\nLes avantages sont évidents : on gagne du temps, on évite les transports bondés et on peut mieux organiser sa journée. Antoine, développeur à Nantes, raconte : « Avant, je passais presque deux heures par jour dans le train. Maintenant, je prends mon petit déjeuner tranquillement et je commence à travailler avec plus d'énergie. »\n\nMais tout n'est pas parfait. Certains se sentent isolés, d'autres ont du mal à séparer leur vie professionnelle de leur vie privée. Sans les pauses café avec les collègues, les liens sociaux se fragilisent. C'est pourquoi beaucoup d'entreprises cherchent un équilibre : si les équipes se retrouvent au bureau deux jours par semaine, elles gardent le contact tout en conservant la flexibilité du travail à distance.",
+   "gloss": {
+    "depuis": {
+     "en": "for, since"
+    },
+    "télétravail": {
+     "en": "remote work"
+    },
+    "devenu": {
+     "en": "became (devenir)"
+    },
+    "réalité": {
+     "en": "reality"
+    },
+    "nombreux": {
+     "en": "numerous"
+    },
+    "salariés": {
+     "en": "employees"
+    },
+    "début": {
+     "en": "beginning"
+    },
+    "pandémie": {
+     "en": "pandemic"
+    },
+    "dû": {
+     "en": "had to (devoir)"
+    },
+    "nombre": {
+     "en": "number"
+    },
+    "avantages": {
+     "en": "advantages"
+    },
+    "évidents": {
+     "en": "obvious"
+    },
+    "gagne": {
+     "en": "gains, saves (gagner)"
+    },
+    "évite": {
+     "en": "avoids (éviter)"
+    },
+    "transports": {
+     "en": "public transport"
+    },
+    "organiser": {
+     "en": "to organise"
+    },
+    "journée": {
+     "en": "day"
+    },
+    "développeur": {
+     "en": "developer"
+    },
+    "raconte": {
+     "en": "tells (raconter)"
+    },
+    "passais": {
+     "en": "used to spend (passer)"
+    },
+    "tranquillement": {
+     "en": "calmly"
+    },
+    "parfait": {
+     "en": "perfect"
+    },
+    "sentent": {
+     "en": "feel (se sentir)"
+    },
+    "isolés": {
+     "en": "isolated"
+    },
+    "mal": {
+     "en": "difficulty (avoir du mal à = to struggle to)"
+    },
+    "séparer": {
+     "en": "to separate"
+    },
+    "professionnelle": {
+     "en": "work-related"
+    },
+    "privée": {
+     "en": "private"
+    },
+    "pauses": {
+     "en": "breaks"
+    },
+    "liens": {
+     "en": "ties"
+    },
+    "fragilisent": {
+     "en": "weaken (se fragiliser)"
+    },
+    "équilibre": {
+     "en": "balance"
+    },
+    "conservant": {
+     "en": "keeping (conserver)"
+    },
+    "distance": {
+     "en": "distance"
+    },
+    "d'énergie": {
+     "en": "energy"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How many days a week do many employees work from home?"
+     },
+     "options": [
+      {
+       "en": "Every day"
+      },
+      {
+       "en": "One or two"
+      },
+      {
+       "en": "Never"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What is an advantage Antoine mentions?"
+     },
+     "options": [
+      {
+       "en": "He earns more money"
+      },
+      {
+       "en": "He sees his colleagues more"
+      },
+      {
+       "en": "He no longer wastes two hours in the train"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What is a disadvantage?"
+     },
+     "options": [
+      {
+       "en": "Weaker social ties with colleagues"
+      },
+      {
+       "en": "Higher rent"
+      },
+      {
+       "en": "Longer working hours by law"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ami-demenage",
+   "level": "B1",
+   "icon": "📦",
+   "title": {
+    "en": "A friend moves to Toulouse"
+   },
+   "text": "Quand Élodie m'a annoncé qu'elle déménageait à Toulouse pour un nouveau poste, j'étais à la fois content pour elle et un peu triste. Nous nous connaissons depuis le lycée et nous avons presque toujours habité dans la même ville. Je me demandais si notre amitié survivrait à la distance.\n\nLe jour du départ, nous avons loué une camionnette et passé la journée à porter des cartons. Son nouvel appartement se trouve dans le quartier des Carmes, près du marché. Il est plus petit que l'ancien, mais il a un joli balcon qui donne sur une place ombragée. Le soir, assis par terre au milieu des cartons, nous avons commandé des pizzas et ri en parlant de nos souvenirs.\n\nDepuis, nous nous appelons chaque dimanche et nous nous envoyons des messages presque tous les jours. Le mois dernier, j'ai pris le train pour lui rendre visite. Elle m'a fait découvrir son quartier, ses cafés préférés et même une petite librairie cachée. Finalement, la distance ne change pas grand-chose : une vraie amitié, ça résiste.",
+   "gloss": {
+    "annoncé": {
+     "en": "announced (annoncer)"
+    },
+    "déménageait": {
+     "en": "was moving (déménager)"
+    },
+    "poste": {
+     "en": "position, job"
+    },
+    "fois": {
+     "en": "time (à la fois = at the same time)"
+    },
+    "triste": {
+     "en": "sad"
+    },
+    "connaissons": {
+     "en": "know each other (se connaître)"
+    },
+    "lycée": {
+     "en": "high school"
+    },
+    "habité": {
+     "en": "lived (habiter)"
+    },
+    "amitié": {
+     "en": "friendship"
+    },
+    "survivrait": {
+     "en": "would survive (survivre)"
+    },
+    "distance": {
+     "en": "distance"
+    },
+    "départ": {
+     "en": "departure"
+    },
+    "loué": {
+     "en": "rented (louer)"
+    },
+    "camionnette": {
+     "en": "van"
+    },
+    "porter": {
+     "en": "to carry"
+    },
+    "cartons": {
+     "en": "boxes"
+    },
+    "nouvel": {
+     "en": "new"
+    },
+    "joli": {
+     "en": "pretty"
+    },
+    "donne": {
+     "en": "faces (donner sur = overlook)"
+    },
+    "place": {
+     "en": "square"
+    },
+    "ombragée": {
+     "en": "shaded"
+    },
+    "assis": {
+     "en": "seated"
+    },
+    "commandé": {
+     "en": "ordered (commander)"
+    },
+    "ri": {
+     "en": "laughed (rire)"
+    },
+    "souvenirs": {
+     "en": "memories"
+    },
+    "appelons": {
+     "en": "call (appeler)"
+    },
+    "envoyons": {
+     "en": "send (envoyer)"
+    },
+    "messages": {
+     "en": "messages"
+    },
+    "rendre": {
+     "en": "to pay (rendre visite = to visit)"
+    },
+    "découvrir": {
+     "en": "to discover"
+    },
+    "préférés": {
+     "en": "favourite"
+    },
+    "librairie": {
+     "en": "bookshop"
+    },
+    "cachée": {
+     "en": "hidden"
+    },
+    "résiste": {
+     "en": "resists (résister)"
+    },
+    "l'ancien": {
+     "en": "former, old"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why did Élodie move?"
+     },
+     "options": [
+      {
+       "en": "To study"
+      },
+      {
+       "en": "For a new job"
+      },
+      {
+       "en": "To be closer to her family"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What did they do on the evening of the move?"
+     },
+     "options": [
+      {
+       "en": "Went out to a restaurant"
+      },
+      {
+       "en": "Went to bed early"
+      },
+      {
+       "en": "Ate pizza among the boxes and recalled memories"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What does the narrator conclude?"
+     },
+     "options": [
+      {
+       "en": "Distance doesn't change a real friendship much"
+      },
+      {
+       "en": "The friendship will end"
+      },
+      {
+       "en": "He wants to move too"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "librairies-quartier",
+   "level": "B2",
+   "icon": "📚",
+   "title": {
+    "en": "The independent bookshop"
+   },
+   "text": "En France, la librairie indépendante occupe une place à part dans le paysage culturel. Alors que, dans de nombreux pays, les grandes chaînes et les plateformes en ligne ont eu raison des petits commerces, l'Hexagone a choisi de protéger ses libraires. Depuis la loi Lang de 1981, le prix d'un livre neuf est fixé par l'éditeur : personne ne peut le vendre moins cher que le prix affiché, à une remise de cinq pour cent près. Ainsi, une petite librairie de quartier peut rivaliser avec les géants du commerce.\n\nMais le prix n'explique pas tout. Ce qui fait le charme de ces boutiques, c'est le conseil. Un libraire qui connaît ses clients sait vous orienter vers un roman que vous n'auriez jamais choisi seul. Certains organisent des rencontres avec des auteurs, des clubs de lecture ou des ateliers d'écriture, transformant le magasin en lieu de vie.\n\nCela n'empêche pas les difficultés : les loyers augmentent, les marges restent faibles et la lecture concurrence désormais d'innombrables écrans. Pourtant, ces dernières années, on a observé un regain d'intérêt, surtout chez les jeunes lecteurs, attirés par l'objet-livre et par l'envie de soutenir les commerces de proximité. Une librairie qui ferme laisse un vide, et beaucoup de Français en ont conscience.",
+   "gloss": {
+    "indépendante": {
+     "en": "independent"
+    },
+    "occupe": {
+     "en": "occupies (occuper)"
+    },
+    "place": {
+     "en": "place"
+    },
+    "paysage": {
+     "en": "landscape"
+    },
+    "chaînes": {
+     "en": "chains"
+    },
+    "plateformes": {
+     "en": "platforms"
+    },
+    "ligne": {
+     "en": "line (en ligne = online)"
+    },
+    "raison": {
+     "en": "reason (avoir raison de = to get the better of)"
+    },
+    "commerces": {
+     "en": "shops, businesses"
+    },
+    "l'hexagone": {
+     "en": "metropolitan France (the Hexagon)"
+    },
+    "protéger": {
+     "en": "to protect"
+    },
+    "libraires": {
+     "en": "booksellers"
+    },
+    "loi": {
+     "en": "law"
+    },
+    "neuf": {
+     "en": "new"
+    },
+    "fixé": {
+     "en": "set (fixer)"
+    },
+    "affiché": {
+     "en": "displayed"
+    },
+    "remise": {
+     "en": "discount"
+    },
+    "rivaliser": {
+     "en": "to compete"
+    },
+    "géants": {
+     "en": "giants"
+    },
+    "charme": {
+     "en": "charm"
+    },
+    "conseil": {
+     "en": "advice"
+    },
+    "orienter": {
+     "en": "to guide"
+    },
+    "roman": {
+     "en": "novel"
+    },
+    "organisent": {
+     "en": "organise (organiser)"
+    },
+    "rencontres": {
+     "en": "meetings, events"
+    },
+    "auteurs": {
+     "en": "authors"
+    },
+    "ateliers": {
+     "en": "workshops"
+    },
+    "loyers": {
+     "en": "rents"
+    },
+    "augmentent": {
+     "en": "rise (augmenter)"
+    },
+    "marges": {
+     "en": "margins"
+    },
+    "faibles": {
+     "en": "low"
+    },
+    "concurrence": {
+     "en": "competes with (concurrencer)"
+    },
+    "désormais": {
+     "en": "from now on"
+    },
+    "écrans": {
+     "en": "screens"
+    },
+    "regain": {
+     "en": "revival"
+    },
+    "lecteurs": {
+     "en": "readers"
+    },
+    "attirés": {
+     "en": "attracted"
+    },
+    "soutenir": {
+     "en": "to support"
+    },
+    "proximité": {
+     "en": "proximity (commerces de proximité = local shops)"
+    },
+    "vide": {
+     "en": "void, gap"
+    },
+    "conscience": {
+     "en": "awareness"
+    },
+    "l'éditeur": {
+     "en": "publisher"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What does the Lang law of 1981 do?"
+     },
+     "options": [
+      {
+       "en": "It bans online sales"
+      },
+      {
+       "en": "It fixes the price of new books"
+      },
+      {
+       "en": "It gives bookshops free rent"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What makes independent bookshops special, according to the text?"
+     },
+     "options": [
+      {
+       "en": "Lower prices than online"
+      },
+      {
+       "en": "A larger selection than chains"
+      },
+      {
+       "en": "Personal advice and events"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "Who has recently shown renewed interest?"
+     },
+     "options": [
+      {
+       "en": "Young readers"
+      },
+      {
+       "en": "Retired people"
+      },
+      {
+       "en": "Tourists"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ville-ou-campagne",
+   "level": "B2",
+   "icon": "🌳",
+   "title": {
+    "en": "City or countryside?"
+   },
+   "text": "Faut-il vivre en ville ou à la campagne ? Cette question, que se posent régulièrement les Français, est revenue sur le devant de la scène depuis que le télétravail permet à certains de s'éloigner des centres urbains. Les prix de l'immobilier à Paris, Lyon ou Bordeaux ont atteint des niveaux tels qu'une famille de classe moyenne peut difficilement s'y offrir plus de cinquante mètres carrés.\n\nLes partisans de la campagne vantent le calme, l'espace et la proximité de la nature. Ils soulignent aussi que la qualité de vie s'améliore quand on peut cultiver un potager ou laisser les enfants jouer dehors sans surveillance constante. Cependant, ils reconnaissent les inconvénients : la voiture est indispensable, les services publics sont parfois éloignés et il faut parfois faire des kilomètres pour trouver un médecin.\n\nLes citadins, quant à eux, défendent la vie culturelle, la diversité des rencontres et la facilité des déplacements. Pour beaucoup, renoncer aux cinémas, aux restaurants et aux transports en commun serait un sacrifice trop lourd. Entre ces deux visions, de plus en plus de Français choisissent un compromis : les villes moyennes, comme Angers, Poitiers ou Annecy, qui offrent un cadre agréable sans l'agitation des métropoles.",
+   "gloss": {
+    "faut-il": {
+     "en": "must one"
+    },
+    "régulièrement": {
+     "en": "regularly"
+    },
+    "revenue": {
+     "en": "come back (revenir)"
+    },
+    "devant": {
+     "en": "front (sur le devant de la scène = in the spotlight)"
+    },
+    "scène": {
+     "en": "stage"
+    },
+    "permet": {
+     "en": "allows (permettre)"
+    },
+    "urbains": {
+     "en": "urban"
+    },
+    "atteint": {
+     "en": "reached (atteindre)"
+    },
+    "niveaux": {
+     "en": "levels"
+    },
+    "moyenne": {
+     "en": "middle, average"
+    },
+    "difficilement": {
+     "en": "with difficulty"
+    },
+    "offrir": {
+     "en": "to afford, to offer"
+    },
+    "carrés": {
+     "en": "square (mètres carrés)"
+    },
+    "partisans": {
+     "en": "supporters"
+    },
+    "vantent": {
+     "en": "praise (vanter)"
+    },
+    "calme": {
+     "en": "calm"
+    },
+    "nature": {
+     "en": "nature"
+    },
+    "soulignent": {
+     "en": "stress (souligner)"
+    },
+    "qualité": {
+     "en": "quality"
+    },
+    "cultiver": {
+     "en": "to grow"
+    },
+    "potager": {
+     "en": "vegetable garden"
+    },
+    "dehors": {
+     "en": "outside"
+    },
+    "surveillance": {
+     "en": "supervision"
+    },
+    "constante": {
+     "en": "constant"
+    },
+    "cependant": {
+     "en": "however"
+    },
+    "reconnaissent": {
+     "en": "admit (reconnaître)"
+    },
+    "inconvénients": {
+     "en": "drawbacks"
+    },
+    "indispensable": {
+     "en": "essential"
+    },
+    "publics": {
+     "en": "public"
+    },
+    "éloignés": {
+     "en": "far away"
+    },
+    "citadins": {
+     "en": "city dwellers"
+    },
+    "défendent": {
+     "en": "defend (défendre)"
+    },
+    "diversité": {
+     "en": "diversity"
+    },
+    "déplacements": {
+     "en": "getting around"
+    },
+    "renoncer": {
+     "en": "to give up"
+    },
+    "commun": {
+     "en": "common (transports en commun = public transport)"
+    },
+    "sacrifice": {
+     "en": "sacrifice"
+    },
+    "lourd": {
+     "en": "heavy"
+    },
+    "visions": {
+     "en": "views"
+    },
+    "compromis": {
+     "en": "compromise"
+    },
+    "moyennes": {
+     "en": "medium-sized"
+    },
+    "cadre": {
+     "en": "setting"
+    },
+    "agréable": {
+     "en": "pleasant"
+    },
+    "métropoles": {
+     "en": "big cities"
+    },
+    "l'immobilier": {
+     "en": "real estate"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why is the topic back in debate?"
+     },
+     "options": [
+      {
+       "en": "Cities have become cheaper"
+      },
+      {
+       "en": "Remote work lets people leave city centres"
+      },
+      {
+       "en": "New highways were built"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What is a downside of the countryside mentioned?"
+     },
+     "options": [
+      {
+       "en": "It is always too cold"
+      },
+      {
+       "en": "There is no internet"
+      },
+      {
+       "en": "You need a car and services can be far away"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What compromise are many people choosing?"
+     },
+     "options": [
+      {
+       "en": "Medium-sized cities"
+      },
+      {
+       "en": "Villages without services"
+      },
+      {
+       "en": "Suburbs of Paris"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

@@ -42,7 +42,7 @@
 .invite-link code { word-break: break-all; font-size: 12px; }
 .admin-users { list-style: none; margin: 12px 0 0; padding: 0; }
 .admin-users li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--surface-2); }
-.admin-users li > span { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+.admin-users li > span:not(.avatar) { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
 .admin-users small { color: var(--muted); font-size: 12px; }
 .danger-text { color: var(--bad, #c8432b); }
 

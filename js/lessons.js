@@ -10,7 +10,7 @@
   const { esc } = A;
   const I = window.I18N;
   const t = (k, v) => I.t(k, v);
-  const el = () => document.getElementById('view-lessons');
+  const el = () => document.getElementById('learnLessons') || document.getElementById('view-lessons');
   const PASS = 80;
 
   let data = null;       // Array der Lektionen

@@ -79,7 +79,7 @@
     if (mergedCache) return mergedCache;
     const others = Object.values(state.others).filter((d) => d && d.stats && d.updated >= state.resetAt);
     if (!others.length) return (mergedCache = state.stats);
-    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {}, lessons: {} };
+    const m = { total: { r: 0, w: 0 }, best: 0, byTense: {}, items: {}, days: {}, lessons: {}, reading: {}, dialogues: {}, speaking: { tries: 0, good: 0 } };
     for (const s of [state.stats, ...others.map((d) => d.stats)]) {
       m.total.r += s.total?.r || 0;
       m.total.w += s.total?.w || 0;
@@ -96,6 +96,18 @@
         if ((l.t || 0) > (x.t || 0)) { x.rv = l.rv; x.ri = l.ri; } // Auffrischungsplan: neuester Stand gewinnt
         x.t = Math.max(x.t || 0, l.t || 0);
       }
+      for (const [id, l] of Object.entries(s.reading || {})) {
+        const x = m.reading[id];
+        if (!x) { m.reading[id] = { ...l }; continue; }
+        x.score = Math.max(x.score || 0, l.score || 0); x.done = !!(x.done || l.done); x.t = Math.max(x.t || 0, l.t || 0);
+      }
+      for (const [id, l] of Object.entries(s.dialogues || {})) {
+        const x = m.dialogues[id];
+        if (!x) { m.dialogues[id] = { ...l }; continue; }
+        x.best = Math.max(x.best || 0, l.best || 0); x.done = !!(x.done || l.done); x.t = Math.max(x.t || 0, l.t || 0);
+      }
+      m.speaking.tries += s.speaking?.tries || 0;
+      m.speaking.good += s.speaking?.good || 0;
       for (const [d, n] of Object.entries(s.days || {})) m.days[d] = (m.days[d] || 0) + n;
       for (const [k, it] of Object.entries(s.items || {})) {
         const x = m.items[k];
@@ -159,14 +171,14 @@
     show(tab);
     if (tab === 'stats') renderStats();
     if (tab === 'grammar') renderGrammar();
-    if (tab === 'lessons' && window.Lessons) window.Lessons.render();
+    if (tab === 'lessons' && (window.Learn || window.Lessons)) (window.Learn || window.Lessons).render();
     if (tab === 'vocab' && window.Vocab) window.Vocab.show();
     if (tab === 'practice') { renderFocusBanner(); if (!current) nextQuestion(); }
   }
   document.querySelectorAll('.tabbar button').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
   const scrollPos = {};
   $('#backBtn').addEventListener('click', () => {
-    if (currentTab === 'lessons' && window.Lessons && window.Lessons.back()) return;
+    if (currentTab === 'lessons' && (window.Learn || window.Lessons) && (window.Learn || window.Lessons).back()) return;
     setTab(detailFrom);
     window.scrollTo(0, scrollPos[detailFrom] || 0);
   });
@@ -1168,6 +1180,7 @@
     doc.summary = {
       today: days[dayKey()] || 0, week, goal, streak: dayStreak(days, goal),
       total: Object.values(days).reduce((a, b) => a + b, 0), days: recent,
+      badges: window.Badges ? window.Badges.earnedIds() : undefined,
     };
     if (state.favUpdated >= (doc.favUpdated || 0)) {
       doc.favorites = state.favorites.slice();
@@ -1386,6 +1399,7 @@
     setTitle: (txt) => { $('#title').textContent = txt; },
     setBack: (on) => $('#backBtn').classList.toggle('hidden', !on),
     strip: stripAccents,
+    dueCount: () => srsState(verbsForSet(S().verbSet)).due.length, // fällige Formen (Karte „Heute“)
     hasVerb: (inf) => !!DB[inf],
     openVerb: (inf, from) => openDetail(inf, from),
     currentTab: () => currentTab,

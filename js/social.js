@@ -100,8 +100,16 @@
   function statsHtml() {
     if (!Sync.load()) { me = null; friends = null; return ''; }
     return `<div class="section-title">${esc(tt('friends'))}</div><div class="card friends-card" id="friendsCard"><p class="hint">…</p></div>
+      ${window.Duels ? window.Duels.statsHtml() : ''}
       <div class="section-title">${esc(tt('profile'))}</div><div class="card profile-card" id="profileCard"></div>
       <div id="adminWrap"></div>`;
+  }
+
+  // Abzeichen der Freunde (Vereinigung über alle Kurse): Anzahl + die wichtigsten
+  function badgeLine(f) {
+    if (!window.Badges) return '';
+    const ids = Array.from(new Set(Object.values(f.courses || {}).flatMap((s) => s.badges || [])));
+    return ids.length ? ` · 🏅${ids.length} ${window.Badges.topEmojis(ids, 3)}` : '';
   }
 
   function renderFriends() {
@@ -111,10 +119,11 @@
     const rows = friends.map((f) => ({ f, ...figures(f.courses) }))
       .sort((a, b) => b.week - a.week || b.streak - a.streak || a.f.display.localeCompare(b.f.display));
     if (rows.length <= 1) { el.innerHTML = `<p class="hint">${esc(tt('noFriends'))}</p>`; return; }
-    el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th></tr>` +
+    el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th>${window.Duels ? '<th></th>' : ''}</tr>` +
       rows.map((r, i) => `<tr class="${r.f.me ? 'me' : ''}"><td class="rank">${i + 1}</td>
-        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}</small></span></td>
-        <td class="num">${r.week}</td><td class="num">${r.today}</td><td class="num">${r.streak}</td></tr>`).join('') + '</table>';
+        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}</small></span></td>
+        <td class="num">${r.week}</td><td class="num">${r.today}</td><td class="num">${r.streak}</td>${window.Duels ? `<td class="duel-cell">${r.f.me ? '' : `<button class="duel-btn" data-duel="${esc(r.f.user)}" title="${esc(window.Duels.label())}" aria-label="${esc(window.Duels.label())}">⚔️</button>`}</td>` : ''}</tr>`).join('') + '</table>';
+    el.querySelectorAll('[data-duel]').forEach((b) => b.addEventListener('click', () => window.Duels.challenge(b.dataset.duel)));
   }
 
   function renderProfile() {
@@ -127,7 +136,7 @@
           <label>${esc(tt('displayName'))}<input class="search" id="displayName" maxlength="40" value="${esc(p.display)}"></label>
         </div></div>
       ${p.avatar ? `<button class="btn ghost small" id="avatarRemove">${esc(tt('removePhoto'))}</button>` : ''}
-      <input type="file" id="avatarFile" accept="image/*" hidden>`;
+      <input type="file" id="avatarFile" accept="image/*" hidden>${window.Badges ? window.Badges.html() : ''}`;
     const saveProfile = async (changes) => {
       me.profile = await Sync.request('profile', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(changes) });
       friends = null;
@@ -220,6 +229,7 @@
     try {
       await Promise.all([me ? null : loadMe(), loadFriends(true)]);
       renderFriends();
+      if (window.Duels) window.Duels.bindStats();
       renderProfile();
       renderAdmin().catch(() => {});
     } catch (e) {
@@ -232,6 +242,7 @@
     statsHtml,
     bindStats() { if (Sync.load()) refresh(); },
     refreshLine: renderFriendsLine,
+    loadFriends, avatarHtml,
   };
 
   // Beim Start und beim Zurückkehren die Zeile im Tab „Üben“ aktualisieren

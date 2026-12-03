@@ -760,6 +760,30 @@
     });
   }
 
+  // ——— Schnittstelle für Lesetexte: Wort nachschlagen / als eigenes Wort speichern ———
+  const bareKey = (s) => A.strip(String(s || '').toLowerCase()).replace(/^(el\/la|los\/las|o\/a|le\/la|il\/lo|el|la|los|las|o|a|os|as|le|les|l'|il|lo|i|gli|un|una|une|um|uma)\s+/, '').replace(/[’]/g, "'").trim();
+  function lookupWord(form) {
+    const k = bareKey(form);
+    if (!k) return null;
+    const w = words().find((x) => bareKey(x.es.split(/[,/(]/)[0]) === k);
+    return w ? { es: w.es, tr: tr(w) } : null;
+  }
+  // Eigenes Wort anlegen ({ es, de|en, ex }); false, wenn es schon vorhanden ist
+  function addCustom(o) {
+    const es = String((o && o.es) || '').trim(), trn = String((o && (o.de || o.en)) || '').trim();
+    if (!es || !trn) return false;
+    if (hasWord(es)) return false;
+    const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    const entry = { es, de: trn, pos: 'other', t: Date.now() };
+    if (o.ex) entry.ex = String(o.ex);
+    vs().custom[id] = entry;
+    A.state.statsUpdated = entry.t;
+    invalidate(); built = false;
+    A.save();
+    return true;
+  }
+  const hasWord = (es) => { const k = bareKey(es); return words().some((x) => x.custom && bareKey(x.es) === k); };
+
   // ═════════════════ KATEGORIEN ═════════════════
   function renderCats() {
     const root = $('#vocabBody');
@@ -858,9 +882,23 @@
   window.Vocab = {
     show() { render(); },
     openSettings,
+    addCustom, lookup: lookupWord, hasWord,
     invalidate() { invalidate(); },
     onSync() { loadPacks().then((changed) => { if (changed && A.currentTab() === 'vocab') { built = false; render(); } }); invalidate(); if (A.currentTab() === 'vocab' && mode === 'list') renderList(); },
     statsHtml,
+    // Für Duelle, Abzeichen und „Heute“-Karte (js/duels.js, js/badges.js, js/today.js)
+    stats() {
+      const items = allItems(), now = Date.now();
+      let known = 0, due = 0;
+      for (const w of words()) {
+        const it = items[w.id], s = statusOf(it);
+        if (s === 'known' || s === 'mastered') known++;
+        if (it && !it.del && it.due <= now) due++;
+      }
+      return { known, due, items };
+    },
+    wordById: byId,
+    showLearn() { mode = 'learn'; },
   };
   // Hinzugefügte Zusatzpakete beim Start laden
   loadPacks().then((changed) => { if (changed && A.currentTab() === 'vocab') { built = false; render(); } });

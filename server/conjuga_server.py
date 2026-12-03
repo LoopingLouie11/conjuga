@@ -22,6 +22,9 @@ API:
   POST /api/logout → Cookie löschen
   GET  /api/data[?course=pt|fr|it] → Sync-Dokument des Benutzers je Kurs ({} wenn leer), Header ETag
   PUT  /api/data  → Dokument speichern; mit If-Match gegen gleichzeitige Änderungen geschützt (412)
+  POST /api/duels {opponent, course, questions} → {id}    Duell herausfordern (≤ 10 Fragen, gleiche für beide)
+  GET  /api/duels → eigene Duelle (neueste zuerst, max. 30) mit Fragen, Ergebnissen und Status
+  POST /api/duels/<id>/result {score, ms} → jede Seite einmal
 """
 import argparse
 import hashlib
@@ -82,6 +85,7 @@ class Store:
         self._locks = {}
         self._locks_guard = threading.Lock()
         self._summaries = {}
+        self.duels = Duels(data_dir)
 
     def users(self):
         # users.json neu einlesen, wenn per Kommandozeile geändert – kein Neustart nötig
@@ -158,6 +162,85 @@ class Store:
                 return f.read()
         except FileNotFoundError:
             return None
+
+
+# ——— Duelle: eine JSON-Datei <data>/duels.json, im Speicher gehalten (klein: max. 400 Duelle) ———
+MAX_DUELS = 400
+DUEL_MAX_AGE = 60 * 24 * 3600
+
+
+class Duels:
+    def __init__(self, data_dir):
+        self.path = os.path.join(data_dir, 'duels.json')
+        self.lock = threading.Lock()
+        try:
+            with open(self.path, encoding='utf-8') as f:
+                self.items = json.load(f).get('duels', {})
+        except (FileNotFoundError, ValueError):
+            self.items = {}
+
+    def _save(self):
+        now = time.time()
+        for k in [k for k, d in self.items.items() if now - d.get('t', 0) > DUEL_MAX_AGE]:
+            del self.items[k]
+        if len(self.items) > MAX_DUELS:
+            for k in sorted(self.items, key=lambda k: self.items[k].get('t', 0))[:len(self.items) - MAX_DUELS]:
+                del self.items[k]
+        atomic_write(self.path, json.dumps({'duels': self.items}, ensure_ascii=False, separators=(',', ':')).encode())
+
+    @staticmethod
+    def view(d):
+        return {'id': d['id'], 'challenger': d['c'], 'opponent': d['o'], 'course': d['course'], 'created': d['t'],
+                'questions': d['q'], 'results': d.get('r', {}), 'done': len(d.get('r', {})) >= 2}
+
+    def create(self, challenger, opponent, course, questions):
+        with self.lock:
+            did = secrets.token_hex(6)
+            self.items[did] = {'id': did, 'c': challenger, 'o': opponent, 'course': course, 'q': questions,
+                               't': int(time.time()), 'r': {}}
+            self._save()
+            return did
+
+    def mine(self, user):
+        with self.lock:
+            mine = [d for d in self.items.values() if user in (d['c'], d['o'])]
+            mine.sort(key=lambda d: d['t'], reverse=True)
+            return [self.view(d) for d in mine[:30]]
+
+    def result(self, user, did, score, ms):
+        """→ (status, payload)"""
+        with self.lock:
+            d = self.items.get(did)
+            if not d or user not in (d['c'], d['o']):
+                return 404, 'not found'
+            if user in d.setdefault('r', {}):
+                return 409, 'already played'
+            d['r'][user] = {'score': score, 'ms': ms, 't': int(time.time())}
+            self._save()
+            return 200, self.view(d)
+
+
+def valid_questions(qs):
+    """Kleine, einfache Fragenliste: ≤ 10 Einträge, nur kurze Strings/Zahlen."""
+    if not isinstance(qs, list) or not 1 <= len(qs) <= 10:
+        return False
+
+    def ok(v, depth=0):
+        if isinstance(v, bool) or v is None:
+            return True
+        if isinstance(v, (int, float)):
+            return abs(v) < 1e6
+        if isinstance(v, str):
+            return len(v) <= 80
+        if isinstance(v, list) and depth < 2:
+            return len(v) <= 6 and all(ok(x, depth + 1) for x in v)
+        return False
+    for q in qs:
+        if not isinstance(q, dict) or not 1 <= len(q) <= 8:
+            return False
+        if not all(isinstance(k, str) and len(k) <= 12 and ok(v) for k, v in q.items()):
+            return False
+    return True
 
 
 def atomic_write(path, data):
@@ -362,6 +445,35 @@ class Handler(BaseHTTPRequestHandler):
                 out.append({'user': name, 'display': prof['display'], 'avatar': prof['avatar'],
                             'me': name == user, 'courses': courses})
             return self.send(HTTPStatus.OK, out, headers=headers)
+
+        # ——— Duelle ———
+        if path == '/api/duels' and self.command in ('GET', 'HEAD'):
+            return self.send(HTTPStatus.OK, self.store.duels.mine(user), headers=headers)
+        if path == '/api/duels' and self.command == 'POST':
+            body = self.read_json(16 * 1024)
+            if body is None:
+                return
+            opp, course, qs = str(body.get('opponent', '')), body.get('course'), body.get('questions')
+            if opp == user or opp not in self.store.users():
+                return self.error(HTTPStatus.BAD_REQUEST, 'unknown opponent')
+            if course not in COURSES:
+                return self.error(HTTPStatus.BAD_REQUEST, 'unknown course')
+            if not valid_questions(qs):
+                return self.error(HTTPStatus.BAD_REQUEST, 'invalid questions')
+            return self.send(HTTPStatus.OK, {'id': self.store.duels.create(user, opp, course, qs)}, headers=headers)
+        m = re.match(r'^/api/duels/([0-9a-f]{12})/result$', path)
+        if m and self.command == 'POST':
+            body = self.read_json()
+            if body is None:
+                return
+            score, ms = body.get('score'), body.get('ms')
+            if not (isinstance(score, int) and not isinstance(score, bool) and 0 <= score <= 10
+                    and isinstance(ms, int) and not isinstance(ms, bool) and 0 <= ms <= 3600 * 1000):
+                return self.error(HTTPStatus.BAD_REQUEST, 'invalid result')
+            status, res = self.store.duels.result(user, m.group(1), score, ms)
+            if status != 200:
+                return self.error(status, res)
+            return self.send(HTTPStatus.OK, res, headers=headers)
 
         # ——— Verwaltung (nur Admin) ———
         if path.startswith('/api/admin/'):

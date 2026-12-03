@@ -25,6 +25,15 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
   Inhalte in `js/lessons/<kurs>.json` (Format: [docs/lessons.md](docs/lessons.md), Prüfen: `node tools/check-lessons.mjs`).
   Quellen in `data/packs/<kurs>/`, Paketliste `data/packs/packs.json` → `node tools/build-packs.mjs`.
 
+## Lernen, Duelle & Motivation
+- Tab **„Lernen“**: Lektionen · **Lesen** (16 Texte je Sprache, Wörter antippen → Übersetzung, „+ zu meinen Wörtern“,
+  Verständnisfragen) · **Dialoge** (12 Alltagsszenen im Chat-Stil) · **Sprechen** (Aussprache per Spracherkennung).
+  Inhalte: `js/reading/<kurs>.json`, `js/dialogues/<kurs>.json` (Format: [docs/reading-dialogues.md](docs/reading-dialogues.md),
+  Prüfen: `node tools/check-content.mjs`).
+- **Duelle** ⚔️: Freund in der Rangliste herausfordern – beide bekommen dieselben 10 Fragen (Server: `<data>/duels.json`).
+- **Abzeichen** im Profil (Serie, Antworten, Wörter, Lektionen, Duelle …), sichtbar für Freunde.
+- **Wochenrückblick** und **„Heute“**-Karte (fällige Verbformen, Vokabeln, Auffrischungen) im Tab „Üben“.
+
 ## Vokabeln
 - ~1.770 Wörter (A1–B1) mit Beispielsätzen, Genus, Niveau, 25 Themen und 107 Kategorien, ~530 mit Emoji-Icon.
 - Quelldaten: `data/vocab/*.json` (Deutsch), `data/vocab-en/*.json` (Englisch), `data/vocab-icons/`, `data/vocab-cats/`.

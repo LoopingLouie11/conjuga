@@ -1,0 +1,2276 @@
+{
+ "texts": [
+  {
+   "id": "pt-padaria-manha",
+   "level": "A1",
+   "icon": "🥖",
+   "title": {
+    "en": "Morning at the bakery"
+   },
+   "text": "Todas as manhãs, a Marina vai à padaria do bairro. Ela mora perto, então vai a pé. Na padaria, sempre tem pão quentinho e café fresco.\n\nHoje ela pede um pãozinho com manteiga e um café com leite. O moço do balcão é simpático e sempre pergunta: \"Mais alguma coisa?\" Marina também compra um pão de queijo para o marido.\n\nEla paga no caixa e diz: \"Obrigada, até amanhã!\" Depois volta para casa e toma o café da manhã com a família.",
+   "gloss": {
+    "manhãs": {
+     "en": "mornings"
+    },
+    "padaria": {
+     "en": "bakery"
+    },
+    "bairro": {
+     "en": "neighborhood"
+    },
+    "mora": {
+     "en": "lives (morar)"
+    },
+    "perto": {
+     "en": "nearby"
+    },
+    "pão": {
+     "en": "bread"
+    },
+    "quentinho": {
+     "en": "nice and warm"
+    },
+    "fresco": {
+     "en": "fresh"
+    },
+    "pede": {
+     "en": "asks for, orders (pedir)"
+    },
+    "pãozinho": {
+     "en": "bread roll"
+    },
+    "manteiga": {
+     "en": "butter"
+    },
+    "moço": {
+     "en": "young man"
+    },
+    "balcão": {
+     "en": "counter"
+    },
+    "simpático": {
+     "en": "friendly"
+    },
+    "pergunta": {
+     "en": "asks (perguntar)"
+    },
+    "compra": {
+     "en": "buys (comprar)"
+    },
+    "marido": {
+     "en": "husband"
+    },
+    "caixa": {
+     "en": "cashier"
+    },
+    "paga": {
+     "en": "pays (pagar)"
+    },
+    "volta": {
+     "en": "goes back (voltar)"
+    },
+    "toma": {
+     "en": "has, drinks (tomar)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why does Marina walk to the bakery?"
+     },
+     "options": [
+      {
+       "en": "It lives near her home"
+      },
+      {
+       "en": "Her car is broken"
+      },
+      {
+       "en": "The bakery is far away"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does she buy for her husband?"
+     },
+     "options": [
+      {
+       "en": "A coffee"
+      },
+      {
+       "en": "A pão de queijo"
+      },
+      {
+       "en": "A cake"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Where does she have breakfast?"
+     },
+     "options": [
+      {
+       "en": "At the bakery"
+      },
+      {
+       "en": "At work"
+      },
+      {
+       "en": "At home with her family"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "pt-minha-familia",
+   "level": "A1",
+   "icon": "👨‍👩‍👧",
+   "title": {
+    "en": "My family"
+   },
+   "text": "Meu nome é Pedro e eu tenho vinte e cinco anos. Moro em Belo Horizonte com meus pais e minha irmã. Meu pai é professor e minha mãe é médica. Minha irmã, a Júlia, tem dezoito anos e é estudante.\n\nNós temos um cachorro grande, o Bob. Ele é muito brincalhão e gosta de correr no parque. Aos domingos, a família toda almoça na casa da minha avó. Ela faz uma feijoada deliciosa!\n\nEu gosto muito da minha família. Nós conversamos, rimos e jantamos juntos todos os dias.",
+   "gloss": {
+    "nome": {
+     "en": "name"
+    },
+    "anos": {
+     "en": "years"
+    },
+    "moro": {
+     "en": "I live (morar)"
+    },
+    "pais": {
+     "en": "parents"
+    },
+    "irmã": {
+     "en": "sister"
+    },
+    "pai": {
+     "en": "father"
+    },
+    "professor": {
+     "en": "teacher"
+    },
+    "mãe": {
+     "en": "mother"
+    },
+    "médica": {
+     "en": "doctor"
+    },
+    "estudante": {
+     "en": "student"
+    },
+    "cachorro": {
+     "en": "dog"
+    },
+    "grande": {
+     "en": "big"
+    },
+    "brincalhão": {
+     "en": "playful"
+    },
+    "correr": {
+     "en": "to run"
+    },
+    "parque": {
+     "en": "park"
+    },
+    "domingos": {
+     "en": "Sundays"
+    },
+    "almoça": {
+     "en": "has lunch (almoçar)"
+    },
+    "avó": {
+     "en": "grandmother"
+    },
+    "faz": {
+     "en": "makes (fazer)"
+    },
+    "deliciosa": {
+     "en": "delicious"
+    },
+    "rimos": {
+     "en": "we laugh (rir)"
+    },
+    "jantamos": {
+     "en": "we have dinner (jantar)"
+    },
+    "juntos": {
+     "en": "together"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Who is Júlia?"
+     },
+     "options": [
+      {
+       "en": "Pedro's sister"
+      },
+      {
+       "en": "Pedro's mother"
+      },
+      {
+       "en": "Pedro's grandmother"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is Bob?"
+     },
+     "options": [
+      {
+       "en": "A cat"
+      },
+      {
+       "en": "A dog"
+      },
+      {
+       "en": "A brother"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What does the grandmother cook?"
+     },
+     "options": [
+      {
+       "en": "Pizza"
+      },
+      {
+       "en": "Pão de queijo"
+      },
+      {
+       "en": "Feijoada"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "pt-o-tempo-hoje",
+   "level": "A1",
+   "icon": "☀️",
+   "title": {
+    "en": "The weather today"
+   },
+   "text": "Hoje está muito calor no Rio de Janeiro. O sol está forte e não tem nenhuma nuvem no céu. A temperatura é de trinta e cinco graus.\n\nAna e Lucas vão à praia de Ipanema. Eles levam toalhas, protetor solar e água gelada. Na praia, tem muita gente: crianças brincam na areia e os adultos tomam sol.\n\nDepois de duas horas, eles ficam com fome. Eles comem um sanduíche e tomam um suco de laranja. À noite, o tempo muda e começa a chover, mas eles já estão em casa.",
+   "gloss": {
+    "calor": {
+     "en": "heat, hot weather"
+    },
+    "sol": {
+     "en": "sun"
+    },
+    "forte": {
+     "en": "strong"
+    },
+    "nuvem": {
+     "en": "cloud"
+    },
+    "céu": {
+     "en": "sky"
+    },
+    "graus": {
+     "en": "degrees"
+    },
+    "praia": {
+     "en": "beach"
+    },
+    "levam": {
+     "en": "take, carry (levar)"
+    },
+    "toalhas": {
+     "en": "towels"
+    },
+    "protetor": {
+     "en": "protector"
+    },
+    "solar": {
+     "en": "solar, sun"
+    },
+    "gelada": {
+     "en": "ice-cold"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "crianças": {
+     "en": "children"
+    },
+    "brincam": {
+     "en": "play (brincar)"
+    },
+    "areia": {
+     "en": "sand"
+    },
+    "tomam": {
+     "en": "take, have (tomar)"
+    },
+    "fome": {
+     "en": "hunger"
+    },
+    "sanduíche": {
+     "en": "sandwich"
+    },
+    "suco": {
+     "en": "juice"
+    },
+    "laranja": {
+     "en": "orange"
+    },
+    "noite": {
+     "en": "night"
+    },
+    "muda": {
+     "en": "changes (mudar)"
+    },
+    "chover": {
+     "en": "to rain"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is the weather like in the morning?"
+     },
+     "options": [
+      {
+       "en": "Rainy"
+      },
+      {
+       "en": "Cold"
+      },
+      {
+       "en": "Hot and sunny"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What do Ana and Lucas take to the beach?"
+     },
+     "options": [
+      {
+       "en": "Towels, sunscreen and water"
+      },
+      {
+       "en": "A tent and a ball"
+      },
+      {
+       "en": "Only money"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What happens at night?"
+     },
+     "options": [
+      {
+       "en": "It starts to rain"
+      },
+      {
+       "en": "It gets hotter"
+      },
+      {
+       "en": "They go back to the beach"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-minha-rotina",
+   "level": "A1",
+   "icon": "⏰",
+   "title": {
+    "en": "My daily routine"
+   },
+   "text": "Eu acordo às seis e meia da manhã. Primeiro, tomo um banho e escovo os dentes. Depois, tomo café da manhã: pão, queijo e um copo de leite.\n\nEu trabalho num escritório no centro de São Paulo. Pego o ônibus às sete e meia e chego ao trabalho às oito e meia. Sempre tem muito trânsito!\n\nNo almoço, como arroz, feijão e carne no restaurante perto do escritório. Saio do trabalho às cinco da tarde. À noite, assisto televisão, janto com minha esposa e durmo cedo, às dez horas.",
+   "gloss": {
+    "acordo": {
+     "en": "I wake up (acordar)"
+    },
+    "banho": {
+     "en": "shower, bath"
+    },
+    "escovo": {
+     "en": "I brush (escovar)"
+    },
+    "dentes": {
+     "en": "teeth"
+    },
+    "queijo": {
+     "en": "cheese"
+    },
+    "copo": {
+     "en": "glass"
+    },
+    "leite": {
+     "en": "milk"
+    },
+    "trabalho": {
+     "en": "work"
+    },
+    "escritório": {
+     "en": "office"
+    },
+    "centro": {
+     "en": "downtown"
+    },
+    "pego": {
+     "en": "I take, catch (pegar)"
+    },
+    "ônibus": {
+     "en": "bus"
+    },
+    "chego": {
+     "en": "I arrive (chegar)"
+    },
+    "trânsito": {
+     "en": "traffic"
+    },
+    "almoço": {
+     "en": "lunch"
+    },
+    "arroz": {
+     "en": "rice"
+    },
+    "feijão": {
+     "en": "beans"
+    },
+    "carne": {
+     "en": "meat"
+    },
+    "saio": {
+     "en": "I leave (sair)"
+    },
+    "assisto": {
+     "en": "I watch (assistir)"
+    },
+    "esposa": {
+     "en": "wife"
+    },
+    "durmo": {
+     "en": "I sleep (dormir)"
+    },
+    "cedo": {
+     "en": "early"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How does the narrator get to work?"
+     },
+     "options": [
+      {
+       "en": "By bus"
+      },
+      {
+       "en": "By car"
+      },
+      {
+       "en": "On foot"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does the narrator eat for lunch?"
+     },
+     "options": [
+      {
+       "en": "Pizza and salad"
+      },
+      {
+       "en": "Rice, beans and meat"
+      },
+      {
+       "en": "Only a sandwich"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "When does the narrator go to sleep?"
+     },
+     "options": [
+      {
+       "en": "At six"
+      },
+      {
+       "en": "At midnight"
+      },
+      {
+       "en": "At ten"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "pt-feira-livre",
+   "level": "A2",
+   "icon": "🍍",
+   "title": {
+    "en": "The street market"
+   },
+   "text": "Todo sábado de manhã, a dona Célia vai à feira livre perto da sua casa. Ela gosta de ir cedo, porque as frutas e as verduras estão mais frescas. Os feirantes gritam os preços: \"Olha o abacaxi doce! Três reais!\"\n\nHoje ela precisa de tomate, alface, mamão e um pouco de coentro. Ela sempre conversa com o seu Zé, que vende banana há trinta anos. Ele costuma dar um desconto para os clientes antigos.\n\nDepois de comprar tudo, ela toma um pastel de queijo com caldo de cana, que é o seu lanche preferido. Quando chega em casa, a sacola está pesada, mas ela está muito contente. Neste fim de semana, ela vai fazer uma salada de frutas para os netos.",
+   "gloss": {
+    "feira": {
+     "en": "street market"
+    },
+    "frutas": {
+     "en": "fruits"
+    },
+    "verduras": {
+     "en": "vegetables"
+    },
+    "frescas": {
+     "en": "fresh (fem. pl.)"
+    },
+    "feirantes": {
+     "en": "market vendors"
+    },
+    "gritam": {
+     "en": "shout (gritar)"
+    },
+    "preços": {
+     "en": "prices"
+    },
+    "abacaxi": {
+     "en": "pineapple"
+    },
+    "doce": {
+     "en": "sweet"
+    },
+    "precisa": {
+     "en": "needs (precisar)"
+    },
+    "tomate": {
+     "en": "tomato"
+    },
+    "alface": {
+     "en": "lettuce"
+    },
+    "mamão": {
+     "en": "papaya"
+    },
+    "coentro": {
+     "en": "cilantro"
+    },
+    "vende": {
+     "en": "sells (vender)"
+    },
+    "desconto": {
+     "en": "discount"
+    },
+    "clientes": {
+     "en": "customers"
+    },
+    "antigos": {
+     "en": "long-standing, old"
+    },
+    "pastel": {
+     "en": "fried pastry"
+    },
+    "caldo": {
+     "en": "juice, broth"
+    },
+    "cana": {
+     "en": "sugar cane"
+    },
+    "lanche": {
+     "en": "snack"
+    },
+    "preferido": {
+     "en": "favorite"
+    },
+    "sacola": {
+     "en": "bag"
+    },
+    "pesada": {
+     "en": "heavy"
+    },
+    "contente": {
+     "en": "happy"
+    },
+    "netos": {
+     "en": "grandchildren"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why does dona Célia go early?"
+     },
+     "options": [
+      {
+       "en": "The fruit is fresher"
+      },
+      {
+       "en": "The market closes at noon"
+      },
+      {
+       "en": "It is cheaper in the evening"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does seu Zé sell?"
+     },
+     "options": [
+      {
+       "en": "Tomatoes"
+      },
+      {
+       "en": "Bananas"
+      },
+      {
+       "en": "Pineapples"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What will she make for her grandchildren?"
+     },
+     "options": [
+      {
+       "en": "A fruit salad"
+      },
+      {
+       "en": "A cake"
+      },
+      {
+       "en": "Pastéis"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-mudanca-cidade",
+   "level": "A2",
+   "icon": "🏙️",
+   "title": {
+    "en": "Moving to a new city"
+   },
+   "text": "No ano passado, o Rafael mudou de Recife para Curitiba porque conseguiu um emprego novo numa empresa de tecnologia. No começo, foi difícil. Ele não conhecia ninguém e sentia muita saudade da família.\n\nEm Curitiba, faz bastante frio no inverno, e Rafael não estava acostumado. Ele teve que comprar casacos, luvas e cachecóis. Mas a cidade é bonita, tem muitos parques e o transporte público funciona bem.\n\nAos poucos, ele fez amigos no trabalho. Agora, eles jogam futebol toda quinta-feira e às vezes viajam juntos para o litoral. Rafael ainda gosta de Recife, mas diz que Curitiba já é a sua segunda casa. No Natal, ele sempre volta para visitar os pais.",
+   "gloss": {
+    "mudou": {
+     "en": "moved (mudar)"
+    },
+    "conseguiu": {
+     "en": "managed to get (conseguir)"
+    },
+    "emprego": {
+     "en": "job"
+    },
+    "empresa": {
+     "en": "company"
+    },
+    "começo": {
+     "en": "beginning"
+    },
+    "difícil": {
+     "en": "difficult"
+    },
+    "conhecia": {
+     "en": "knew (conhecer)"
+    },
+    "ninguém": {
+     "en": "nobody"
+    },
+    "saudade": {
+     "en": "longing, missing"
+    },
+    "inverno": {
+     "en": "winter"
+    },
+    "acostumado": {
+     "en": "used to"
+    },
+    "casacos": {
+     "en": "coats"
+    },
+    "luvas": {
+     "en": "gloves"
+    },
+    "cachecóis": {
+     "en": "scarves"
+    },
+    "transporte": {
+     "en": "transport"
+    },
+    "funciona": {
+     "en": "works (funcionar)"
+    },
+    "amigos": {
+     "en": "friends"
+    },
+    "jogam": {
+     "en": "play (jogar)"
+    },
+    "litoral": {
+     "en": "coast"
+    },
+    "viajam": {
+     "en": "travel (viajar)"
+    },
+    "visitar": {
+     "en": "to visit"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why did Rafael move to Curitiba?"
+     },
+     "options": [
+      {
+       "en": "To study"
+      },
+      {
+       "en": "He got a new job"
+      },
+      {
+       "en": "To live with friends"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What was hard for him at the beginning?"
+     },
+     "options": [
+      {
+       "en": "The language"
+      },
+      {
+       "en": "The food"
+      },
+      {
+       "en": "Not knowing anyone and the cold"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What do he and his friends do on Thursdays?"
+     },
+     "options": [
+      {
+       "en": "Play football"
+      },
+      {
+       "en": "Go to the beach"
+      },
+      {
+       "en": "Work late"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-consulta-medico",
+   "level": "A2",
+   "icon": "🩺",
+   "title": {
+    "en": "A visit to the doctor"
+   },
+   "text": "Na segunda-feira, a Beatriz acordou com dor de garganta e febre. Ela tossia muito e estava com o corpo todo doendo. Então, ligou para a clínica e marcou uma consulta para a tarde.\n\nO médico perguntou quais eram os sintomas e há quantos dias ela estava assim. Depois, examinou a garganta e mediu a temperatura. \"Você está com uma gripe forte\", disse ele. \"Precisa descansar, beber muita água e tomar este remédio de oito em oito horas.\"\n\nBeatriz passou na farmácia e comprou o remédio. O farmacêutico explicou que ela não devia tomar o remédio de estômago vazio. Ela ficou três dias em casa e, na quinta-feira, já se sentia bem melhor.",
+   "gloss": {
+    "acordou": {
+     "en": "woke up (acordar)"
+    },
+    "dor": {
+     "en": "pain"
+    },
+    "garganta": {
+     "en": "throat"
+    },
+    "febre": {
+     "en": "fever"
+    },
+    "tossia": {
+     "en": "was coughing (tossir)"
+    },
+    "corpo": {
+     "en": "body"
+    },
+    "doendo": {
+     "en": "aching (doer)"
+    },
+    "ligou": {
+     "en": "called (ligar)"
+    },
+    "clínica": {
+     "en": "clinic"
+    },
+    "marcou": {
+     "en": "booked (marcar)"
+    },
+    "consulta": {
+     "en": "appointment"
+    },
+    "sintomas": {
+     "en": "symptoms"
+    },
+    "examinou": {
+     "en": "examined (examinar)"
+    },
+    "mediu": {
+     "en": "measured (medir)"
+    },
+    "gripe": {
+     "en": "flu"
+    },
+    "descansar": {
+     "en": "to rest"
+    },
+    "beber": {
+     "en": "to drink"
+    },
+    "remédio": {
+     "en": "medicine"
+    },
+    "farmácia": {
+     "en": "pharmacy"
+    },
+    "farmacêutico": {
+     "en": "pharmacist"
+    },
+    "explicou": {
+     "en": "explained (explicar)"
+    },
+    "estômago": {
+     "en": "stomach"
+    },
+    "vazio": {
+     "en": "empty"
+    },
+    "melhor": {
+     "en": "better"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What were Beatriz's symptoms?"
+     },
+     "options": [
+      {
+       "en": "Sore throat and fever"
+      },
+      {
+       "en": "A broken arm"
+      },
+      {
+       "en": "A headache only"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What did the doctor tell her to do?"
+     },
+     "options": [
+      {
+       "en": "Go to work"
+      },
+      {
+       "en": "Rest, drink water and take medicine"
+      },
+      {
+       "en": "Take no medicine"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What did the pharmacist warn about?"
+     },
+     "options": [
+      {
+       "en": "Taking it on an empty stomach"
+      },
+      {
+       "en": "Drinking water"
+      },
+      {
+       "en": "Staying home"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-viagem-salvador",
+   "level": "A2",
+   "icon": "🧳",
+   "title": {
+    "en": "A trip to Salvador"
+   },
+   "text": "Nas férias de julho, a Camila e o namorado dela viajaram para Salvador, na Bahia. Eles compraram as passagens de avião com três meses de antecedência e reservaram um hotel pequeno no Pelourinho, o centro histórico da cidade.\n\nNo primeiro dia, eles passearam pelas ruas de pedra e visitaram as igrejas antigas. Ouviram música ao vivo numa praça e provaram acarajé, um bolinho de feijão frito com camarão e pimenta. Camila achou delicioso, mas o namorado achou muito apimentado.\n\nNo dia seguinte, foram à praia de Itapuã e passaram a tarde nadando. À noite, jantaram moqueca de peixe num restaurante perto do mar. Na volta, eles disseram que querem repetir a viagem no ano que vem.",
+   "gloss": {
+    "férias": {
+     "en": "vacation"
+    },
+    "namorado": {
+     "en": "boyfriend"
+    },
+    "viajaram": {
+     "en": "traveled (viajar)"
+    },
+    "passagens": {
+     "en": "tickets"
+    },
+    "avião": {
+     "en": "airplane"
+    },
+    "antecedência": {
+     "en": "advance"
+    },
+    "reservaram": {
+     "en": "booked (reservar)"
+    },
+    "passearam": {
+     "en": "strolled (passear)"
+    },
+    "ruas": {
+     "en": "streets"
+    },
+    "pedra": {
+     "en": "stone"
+    },
+    "igrejas": {
+     "en": "churches"
+    },
+    "ouviram": {
+     "en": "heard (ouvir)"
+    },
+    "praça": {
+     "en": "square"
+    },
+    "provaram": {
+     "en": "tried, tasted (provar)"
+    },
+    "acarajé": {
+     "en": "Bahian bean fritter"
+    },
+    "bolinho": {
+     "en": "fritter"
+    },
+    "camarão": {
+     "en": "shrimp"
+    },
+    "pimenta": {
+     "en": "pepper, chili"
+    },
+    "apimentado": {
+     "en": "spicy"
+    },
+    "nadando": {
+     "en": "swimming (nadar)"
+    },
+    "moqueca": {
+     "en": "Brazilian fish stew"
+    },
+    "peixe": {
+     "en": "fish"
+    },
+    "mar": {
+     "en": "sea"
+    },
+    "repetir": {
+     "en": "to repeat"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where did they stay in Salvador?"
+     },
+     "options": [
+      {
+       "en": "In a big resort"
+      },
+      {
+       "en": "In a small hotel in Pelourinho"
+      },
+      {
+       "en": "With family"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What did the boyfriend think of the acarajé?"
+     },
+     "options": [
+      {
+       "en": "Too spicy"
+      },
+      {
+       "en": "Too sweet"
+      },
+      {
+       "en": "Delicious"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What did they eat for dinner?"
+     },
+     "options": [
+      {
+       "en": "Feijoada"
+      },
+      {
+       "en": "Fish moqueca"
+      },
+      {
+       "en": "Acarajé"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "pt-festa-junina",
+   "level": "A2",
+   "icon": "🎉",
+   "title": {
+    "en": "The Festa Junina"
+   },
+   "text": "Em junho, o Brasil inteiro comemora as festas juninas. Elas começaram como festas religiosas, mas hoje são uma grande celebração da cultura do interior. Nas escolas, nas igrejas e nos bairros, as pessoas se reúnem para dançar quadrilha.\n\nTodo mundo se veste de caipira: as meninas usam vestidos coloridos e tranças, e os meninos usam chapéu de palha e camisa xadrez. Nas barraquinhas, vendem pipoca, pamonha, canjica e paçoca. A bebida típica é o quentão, uma bebida quente feita com cachaça, gengibre e açúcar.\n\nÀ noite, as famílias acendem uma fogueira e soltam balões. Para as crianças, a melhor parte são as brincadeiras, como a pescaria e o correio elegante.",
+   "gloss": {
+    "inteiro": {
+     "en": "whole"
+    },
+    "comemora": {
+     "en": "celebrates (comemorar)"
+    },
+    "religiosas": {
+     "en": "religious"
+    },
+    "interior": {
+     "en": "countryside"
+    },
+    "escolas": {
+     "en": "schools"
+    },
+    "reúnem": {
+     "en": "gather (reunir)"
+    },
+    "dançar": {
+     "en": "to dance"
+    },
+    "quadrilha": {
+     "en": "square dance"
+    },
+    "veste": {
+     "en": "dresses (vestir-se)"
+    },
+    "caipira": {
+     "en": "country bumpkin, rural style"
+    },
+    "vestidos": {
+     "en": "dresses"
+    },
+    "coloridos": {
+     "en": "colorful"
+    },
+    "tranças": {
+     "en": "braids"
+    },
+    "chapéu": {
+     "en": "hat"
+    },
+    "palha": {
+     "en": "straw"
+    },
+    "xadrez": {
+     "en": "checkered"
+    },
+    "barraquinhas": {
+     "en": "little stalls"
+    },
+    "pipoca": {
+     "en": "popcorn"
+    },
+    "pamonha": {
+     "en": "corn pudding"
+    },
+    "canjica": {
+     "en": "sweet corn dish"
+    },
+    "paçoca": {
+     "en": "peanut candy"
+    },
+    "bebida": {
+     "en": "drink"
+    },
+    "gengibre": {
+     "en": "ginger"
+    },
+    "açúcar": {
+     "en": "sugar"
+    },
+    "fogueira": {
+     "en": "bonfire"
+    },
+    "soltam": {
+     "en": "release (soltar)"
+    },
+    "balões": {
+     "en": "balloons"
+    },
+    "brincadeiras": {
+     "en": "games"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "When is the Festa Junina celebrated?"
+     },
+     "options": [
+      {
+       "en": "In December"
+      },
+      {
+       "en": "In June"
+      },
+      {
+       "en": "In February"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What do people wear?"
+     },
+     "options": [
+      {
+       "en": "Rural-style clothes"
+      },
+      {
+       "en": "Costumes with masks"
+      },
+      {
+       "en": "Formal suits"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is quentão?"
+     },
+     "options": [
+      {
+       "en": "A cold dessert"
+      },
+      {
+       "en": "A kind of corn"
+      },
+      {
+       "en": "A hot drink"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "pt-trabalho-remoto",
+   "level": "B1",
+   "icon": "💻",
+   "title": {
+    "en": "Working from home"
+   },
+   "text": "Desde que a empresa onde trabalho adotou o regime híbrido, minha rotina mudou bastante. Duas vezes por semana vou ao escritório, e nos outros dias trabalho de casa, no meu apartamento em Porto Alegre.\n\nNo início, achei que seria perfeito: sem trânsito, sem pressa e com mais tempo para a família. Mas logo percebi que era difícil separar a vida pessoal do trabalho. Eu respondia e-mails à noite e, às vezes, almoçava na frente do computador.\n\nPor isso, resolvi criar alguns hábitos. Agora, começo a trabalhar sempre no mesmo horário, faço uma pausa para caminhar depois do almoço e desligo o computador às seis em ponto. Também montei um cantinho só para o trabalho, com uma boa cadeira e uma janela.\n\nReconheço que sinto falta dos colegas e das conversas no cafezinho. Por isso, acho que o modelo híbrido é a melhor solução: ele une a liberdade do home office com o contato humano do escritório.",
+   "gloss": {
+    "adotou": {
+     "en": "adopted (adotar)"
+    },
+    "regime": {
+     "en": "system, arrangement"
+    },
+    "rotina": {
+     "en": "routine"
+    },
+    "pressa": {
+     "en": "hurry"
+    },
+    "percebi": {
+     "en": "I realized (perceber)"
+    },
+    "separar": {
+     "en": "to separate"
+    },
+    "pessoal": {
+     "en": "personal"
+    },
+    "respondia": {
+     "en": "I used to answer (responder)"
+    },
+    "resolvi": {
+     "en": "I decided (resolver)"
+    },
+    "hábitos": {
+     "en": "habits"
+    },
+    "horário": {
+     "en": "schedule"
+    },
+    "pausa": {
+     "en": "break"
+    },
+    "caminhar": {
+     "en": "to walk"
+    },
+    "desligo": {
+     "en": "I turn off (desligar)"
+    },
+    "montei": {
+     "en": "I set up (montar)"
+    },
+    "cantinho": {
+     "en": "little corner"
+    },
+    "cadeira": {
+     "en": "chair"
+    },
+    "reconheço": {
+     "en": "I admit (reconhecer)"
+    },
+    "colegas": {
+     "en": "colleagues"
+    },
+    "cafezinho": {
+     "en": "little coffee, coffee break"
+    },
+    "solução": {
+     "en": "solution"
+    },
+    "une": {
+     "en": "combines (unir)"
+    },
+    "liberdade": {
+     "en": "freedom"
+    },
+    "contato": {
+     "en": "contact"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What was the narrator's first impression of remote work?"
+     },
+     "options": [
+      {
+       "en": "It would be perfect"
+      },
+      {
+       "en": "It would be stressful"
+      },
+      {
+       "en": "It would be boring"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What problem did the narrator notice?"
+     },
+     "options": [
+      {
+       "en": "Too much traffic"
+      },
+      {
+       "en": "Work and personal life got mixed"
+      },
+      {
+       "en": "Poor internet"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why is the hybrid model best, according to the narrator?"
+     },
+     "options": [
+      {
+       "en": "It pays more"
+      },
+      {
+       "en": "It avoids all meetings"
+      },
+      {
+       "en": "It mixes freedom with human contact"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "pt-carnaval-rio",
+   "level": "B1",
+   "icon": "🎭",
+   "title": {
+    "en": "Carnival in Rio"
+   },
+   "text": "O Carnaval é a maior festa popular do Brasil e atrai milhões de pessoas todos os anos. Em Rio de Janeiro, o ponto alto é o desfile das escolas de samba no Sambódromo. Durante meses, os integrantes de cada escola ensaiam e preparam fantasias e carros alegóricos que contam uma história.\n\nMas o Carnaval não acontece só na passarela. Pelas ruas da cidade, os blocos desfilam ao som de marchinhas e de samba, e milhares de foliões, fantasiados, dançam atrás dos trios elétricos. A entrada é gratuita e o clima é de alegria geral.\n\nMuitos cariocas aproveitam o feriado para viajar, mas outros adoram ficar na cidade e participar da folia. Para os turistas, é recomendável reservar hotel com bastante antecedência, pois os preços sobem muito. Também é importante cuidar dos pertences e beber bastante água, já que o calor é intenso.\n\nPara muitos brasileiros, o Carnaval representa uma oportunidade de esquecer os problemas e celebrar a vida.",
+   "gloss": {
+    "atrai": {
+     "en": "attracts (atrair)"
+    },
+    "desfile": {
+     "en": "parade"
+    },
+    "escolas": {
+     "en": "schools"
+    },
+    "integrantes": {
+     "en": "members"
+    },
+    "ensaiam": {
+     "en": "rehearse (ensaiar)"
+    },
+    "fantasias": {
+     "en": "costumes"
+    },
+    "carros": {
+     "en": "floats, cars"
+    },
+    "alegóricos": {
+     "en": "allegorical"
+    },
+    "passarela": {
+     "en": "runway, parade strip"
+    },
+    "blocos": {
+     "en": "street bands"
+    },
+    "desfilam": {
+     "en": "parade (desfilar)"
+    },
+    "marchinhas": {
+     "en": "carnival songs"
+    },
+    "foliões": {
+     "en": "revelers"
+    },
+    "fantasiados": {
+     "en": "in costume"
+    },
+    "trios": {
+     "en": "trucks with live music"
+    },
+    "gratuita": {
+     "en": "free of charge"
+    },
+    "alegria": {
+     "en": "joy"
+    },
+    "cariocas": {
+     "en": "people from Rio"
+    },
+    "feriado": {
+     "en": "holiday"
+    },
+    "folia": {
+     "en": "revelry"
+    },
+    "turistas": {
+     "en": "tourists"
+    },
+    "recomendável": {
+     "en": "advisable"
+    },
+    "pertences": {
+     "en": "belongings"
+    },
+    "intenso": {
+     "en": "intense"
+    },
+    "esquecer": {
+     "en": "to forget"
+    },
+    "celebrar": {
+     "en": "to celebrate"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where does the main parade of samba schools take place?"
+     },
+     "options": [
+      {
+       "en": "On the beach"
+      },
+      {
+       "en": "In the Sambódromo"
+      },
+      {
+       "en": "In a stadium"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What happens in the streets?"
+     },
+     "options": [
+      {
+       "en": "Nothing, only the parade"
+      },
+      {
+       "en": "Only private parties"
+      },
+      {
+       "en": "Blocos parade with music and costumed people"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What advice is given to tourists?"
+     },
+     "options": [
+      {
+       "en": "Book a hotel early"
+      },
+      {
+       "en": "Avoid water"
+      },
+      {
+       "en": "Come without a reservation"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-comida-regional",
+   "level": "B1",
+   "icon": "🍲",
+   "title": {
+    "en": "Regional food of Brazil"
+   },
+   "text": "A culinária brasileira é tão variada quanto o próprio país. Cada região tem os seus pratos típicos, que refletem a história e os ingredientes locais.\n\nNo Norte, a influência indígena é forte: o tacacá, uma sopa de tucupi com camarão, e o peixe tambaqui são muito apreciados. No Nordeste, a comida combina sabores africanos e portugueses, como no baião de dois, na carne de sol e no acarajé. No Sudeste, destacam-se o pão de queijo, o feijão tropeiro e a feijoada, que muita gente come aos sábados.\n\nNo Sul, o churrasco gaúcho é famoso: pedaços de carne assados na brasa, servidos no espeto. Já no Centro-Oeste, é comum encontrar pratos com pequi, um fruto de sabor bem marcante, e o arroz com guariroba.\n\nApesar da variedade, algumas coisas unem todos os brasileiros: o arroz com feijão, que aparece no almoço de quase todo mundo, e o cafezinho depois da refeição. Quem viaja pelo país descobre que comer bem é uma boa forma de conhecer sua cultura.",
+   "gloss": {
+    "culinária": {
+     "en": "cuisine"
+    },
+    "variada": {
+     "en": "varied"
+    },
+    "região": {
+     "en": "region"
+    },
+    "pratos": {
+     "en": "dishes"
+    },
+    "refletem": {
+     "en": "reflect (refletir)"
+    },
+    "ingredientes": {
+     "en": "ingredients"
+    },
+    "indígena": {
+     "en": "indigenous"
+    },
+    "sopa": {
+     "en": "soup"
+    },
+    "apreciados": {
+     "en": "appreciated"
+    },
+    "combina": {
+     "en": "combines (combinar)"
+    },
+    "sabores": {
+     "en": "flavors"
+    },
+    "africanos": {
+     "en": "African"
+    },
+    "portugueses": {
+     "en": "Portuguese"
+    },
+    "destacam-se": {
+     "en": "stand out (destacar-se)"
+    },
+    "churrasco": {
+     "en": "barbecue"
+    },
+    "pedaços": {
+     "en": "pieces"
+    },
+    "assados": {
+     "en": "roasted"
+    },
+    "brasa": {
+     "en": "embers"
+    },
+    "espeto": {
+     "en": "skewer"
+    },
+    "fruto": {
+     "en": "fruit"
+    },
+    "marcante": {
+     "en": "striking, strong"
+    },
+    "unem": {
+     "en": "unite (unir)"
+    },
+    "aparece": {
+     "en": "appears (aparecer)"
+    },
+    "refeição": {
+     "en": "meal"
+    },
+    "descobre": {
+     "en": "discovers (descobrir)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What does the text say about Brazilian cuisine?"
+     },
+     "options": [
+      {
+       "en": "It is the same everywhere"
+      },
+      {
+       "en": "It varies by region"
+      },
+      {
+       "en": "It is mostly imported"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What is typical of the South?"
+     },
+     "options": [
+      {
+       "en": "Tacacá"
+      },
+      {
+       "en": "Acarajé"
+      },
+      {
+       "en": "Churrasco gaúcho"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What do almost all Brazilians eat at lunch?"
+     },
+     "options": [
+      {
+       "en": "Rice and beans"
+      },
+      {
+       "en": "Pasta"
+      },
+      {
+       "en": "Pequi"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-transporte-publico",
+   "level": "B1",
+   "icon": "🚇",
+   "title": {
+    "en": "Public transport in São Paulo"
+   },
+   "text": "Quem mora em São Paulo sabe que se locomover pela cidade pode ser um desafio. Com mais de doze milhões de habitantes, o trânsito costuma ficar parado nos horários de pico, e muitas pessoas gastam duas ou três horas por dia só para ir e voltar do trabalho.\n\nPor isso, o metrô e os trens são a opção preferida de muita gente. Eles são rápidos e passam com frequência, mas, no horário de pico, ficam tão lotados que às vezes é impossível entrar. Para facilitar, a prefeitura criou o Bilhete Único, um cartão que permite pagar uma só vez e fazer várias baldeações entre ônibus, metrô e trem.\n\nOutra alternativa são os aplicativos de transporte e as bicicletas. Nos últimos anos, a cidade construiu ciclovias, e muita gente adotou a bicicleta, apesar do medo dos carros. Mesmo assim, ainda há muito a melhorar.\n\nSe você pretende visitar a cidade, uma dica é evitar viajar entre as sete e as nove da manhã e entre as cinco e as sete da noite. Assim, você chega ao seu destino mais tranquilo.",
+   "gloss": {
+    "locomover": {
+     "en": "to get around"
+    },
+    "desafio": {
+     "en": "challenge"
+    },
+    "habitantes": {
+     "en": "inhabitants"
+    },
+    "parado": {
+     "en": "at a standstill"
+    },
+    "pico": {
+     "en": "peak"
+    },
+    "gastam": {
+     "en": "spend (gastar)"
+    },
+    "metrô": {
+     "en": "subway"
+    },
+    "trens": {
+     "en": "trains"
+    },
+    "opção": {
+     "en": "option"
+    },
+    "frequência": {
+     "en": "frequency"
+    },
+    "lotados": {
+     "en": "packed"
+    },
+    "impossível": {
+     "en": "impossible"
+    },
+    "facilitar": {
+     "en": "to make easier"
+    },
+    "prefeitura": {
+     "en": "city hall"
+    },
+    "bilhete": {
+     "en": "ticket"
+    },
+    "cartão": {
+     "en": "card"
+    },
+    "baldeações": {
+     "en": "transfers"
+    },
+    "aplicativos": {
+     "en": "apps"
+    },
+    "bicicletas": {
+     "en": "bicycles"
+    },
+    "ciclovias": {
+     "en": "bike lanes"
+    },
+    "adotou": {
+     "en": "adopted (adotar)"
+    },
+    "medo": {
+     "en": "fear"
+    },
+    "melhorar": {
+     "en": "to improve"
+    },
+    "pretende": {
+     "en": "intends (pretender)"
+    },
+    "evitar": {
+     "en": "to avoid"
+    },
+    "destino": {
+     "en": "destination"
+    },
+    "tranquilo": {
+     "en": "calm"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is the Bilhete Único for?"
+     },
+     "options": [
+      {
+       "en": "Renting bikes"
+      },
+      {
+       "en": "Paying once and transferring between modes"
+      },
+      {
+       "en": "Parking the car"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why is the subway sometimes hard to use?"
+     },
+     "options": [
+      {
+       "en": "It is too slow"
+      },
+      {
+       "en": "It is too expensive"
+      },
+      {
+       "en": "It is overcrowded at peak times"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What tip is given to visitors?"
+     },
+     "options": [
+      {
+       "en": "Avoid peak hours"
+      },
+      {
+       "en": "Always take a car"
+      },
+      {
+       "en": "Travel only at night"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-amazonia",
+   "level": "B1",
+   "icon": "🌳",
+   "title": {
+    "en": "The Amazon rainforest"
+   },
+   "text": "A Floresta Amazônica é a maior floresta tropical do mundo e ocupa grande parte do território brasileiro. Ela abriga uma biodiversidade impressionante: milhares de espécies de plantas, aves, peixes e mamíferos que não existem em nenhum outro lugar.\n\nO Rio Amazonas, que atravessa a região, é tão largo que, em alguns trechos, não se enxerga a outra margem. Muitas comunidades ribeirinhas vivem nas margens dos rios e dependem deles para pescar, plantar e se locomover de barco.\n\nInfelizmente, o desmatamento ameaça esse ecossistema. A derrubada de árvores para criar pastos e plantações reduz o habitat dos animais e contribui para as mudanças climáticas. Por isso, cientistas e ativistas afirmam que proteger a Amazônia é uma responsabilidade global.\n\nHoje, existem projetos de turismo sustentável que levam visitantes a conhecer a floresta com respeito. Quem faz esse passeio costuma voltar com uma nova consciência sobre a importância da natureza.",
+   "gloss": {
+    "floresta": {
+     "en": "forest"
+    },
+    "tropical": {
+     "en": "tropical"
+    },
+    "ocupa": {
+     "en": "occupies (ocupar)"
+    },
+    "território": {
+     "en": "territory"
+    },
+    "abriga": {
+     "en": "shelters (abrigar)"
+    },
+    "impressionante": {
+     "en": "impressive"
+    },
+    "espécies": {
+     "en": "species"
+    },
+    "aves": {
+     "en": "birds"
+    },
+    "mamíferos": {
+     "en": "mammals"
+    },
+    "atravessa": {
+     "en": "crosses (atravessar)"
+    },
+    "largo": {
+     "en": "wide"
+    },
+    "trechos": {
+     "en": "stretches"
+    },
+    "margem": {
+     "en": "bank"
+    },
+    "comunidades": {
+     "en": "communities"
+    },
+    "ribeirinhas": {
+     "en": "riverside"
+    },
+    "dependem": {
+     "en": "depend (depender)"
+    },
+    "pescar": {
+     "en": "to fish"
+    },
+    "barco": {
+     "en": "boat"
+    },
+    "desmatamento": {
+     "en": "deforestation"
+    },
+    "ameaça": {
+     "en": "threatens (ameaçar)"
+    },
+    "derrubada": {
+     "en": "felling"
+    },
+    "árvores": {
+     "en": "trees"
+    },
+    "pastos": {
+     "en": "pastures"
+    },
+    "climáticas": {
+     "en": "climate-related"
+    },
+    "cientistas": {
+     "en": "scientists"
+    },
+    "proteger": {
+     "en": "to protect"
+    },
+    "responsabilidade": {
+     "en": "responsibility"
+    },
+    "sustentável": {
+     "en": "sustainable"
+    },
+    "consciência": {
+     "en": "awareness"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What makes the Amazon special?"
+     },
+     "options": [
+      {
+       "en": "Its high mountains"
+      },
+      {
+       "en": "Its biodiversity"
+      },
+      {
+       "en": "Its desert areas"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "How do riverside communities get around?"
+     },
+     "options": [
+      {
+       "en": "By train"
+      },
+      {
+       "en": "By plane"
+      },
+      {
+       "en": "By boat"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What threatens the ecosystem?"
+     },
+     "options": [
+      {
+       "en": "Deforestation"
+      },
+      {
+       "en": "Tourism only"
+      },
+      {
+       "en": "Too much rain"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-futebol-cultura",
+   "level": "B2",
+   "icon": "⚽",
+   "title": {
+    "en": "Football and Brazilian identity"
+   },
+   "text": "Não é exagero dizer que o futebol ocupa um lugar central na identidade do brasileiro. Desde crianças, muitos aprendem a jogar nas ruas, nas praias e nos campinhos de terra, com bolas improvisadas e traves feitas de chinelos. Dessa informalidade surgiram craques como Pelé, Garrincha, Ronaldo e Marta, que encantaram o mundo com sua criatividade.\n\nAos domingos, os estádios ficam lotados, e as rivalidades entre os clubes, como Flamengo e Fluminense ou Corinthians e Palmeiras, movem paixões que atravessam gerações. Pais transmitem aos filhos não apenas o time do coração, mas também as histórias, os cânticos e até as superstições.\n\nEntretanto, o futebol também reflete as contradições do país. Enquanto alguns atletas enriquecem e se tornam ídolos, milhares de jovens tentam a sorte nas categorias de base sem nenhuma garantia de futuro. Além disso, o esporte já foi palco de debates sobre racismo, violência nas arquibancadas e gestão dos clubes.\n\nApesar disso, a seleção brasileira, pentacampeã mundial, continua a despertar um sentimento de orgulho coletivo. Durante a Copa do Mundo, as ruas se enchem de bandeiras, os escritórios fecham mais cedo e, por noventa minutos, o país parece parar para torcer em uníssono.",
+   "gloss": {
+    "exagero": {
+     "en": "exaggeration"
+    },
+    "identidade": {
+     "en": "identity"
+    },
+    "campinhos": {
+     "en": "little fields"
+    },
+    "improvisadas": {
+     "en": "improvised"
+    },
+    "traves": {
+     "en": "goalposts"
+    },
+    "chinelos": {
+     "en": "flip-flops"
+    },
+    "informalidade": {
+     "en": "informality"
+    },
+    "craques": {
+     "en": "star players"
+    },
+    "encantaram": {
+     "en": "enchanted (encantar)"
+    },
+    "criatividade": {
+     "en": "creativity"
+    },
+    "estádios": {
+     "en": "stadiums"
+    },
+    "rivalidades": {
+     "en": "rivalries"
+    },
+    "clubes": {
+     "en": "clubs"
+    },
+    "paixões": {
+     "en": "passions"
+    },
+    "gerações": {
+     "en": "generations"
+    },
+    "transmitem": {
+     "en": "pass on (transmitir)"
+    },
+    "cânticos": {
+     "en": "chants"
+    },
+    "superstições": {
+     "en": "superstitions"
+    },
+    "contradições": {
+     "en": "contradictions"
+    },
+    "atletas": {
+     "en": "athletes"
+    },
+    "enriquecem": {
+     "en": "get rich (enriquecer)"
+    },
+    "ídolos": {
+     "en": "idols"
+    },
+    "garantia": {
+     "en": "guarantee"
+    },
+    "palco": {
+     "en": "stage"
+    },
+    "racismo": {
+     "en": "racism"
+    },
+    "arquibancadas": {
+     "en": "stands"
+    },
+    "gestão": {
+     "en": "management"
+    },
+    "seleção": {
+     "en": "national team"
+    },
+    "pentacampeã": {
+     "en": "five-time champion"
+    },
+    "despertar": {
+     "en": "to awaken"
+    },
+    "orgulho": {
+     "en": "pride"
+    },
+    "coletivo": {
+     "en": "collective"
+    },
+    "bandeiras": {
+     "en": "flags"
+    },
+    "torcer": {
+     "en": "to cheer"
+    },
+    "uníssono": {
+     "en": "unison"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How do many Brazilians first learn to play?"
+     },
+     "options": [
+      {
+       "en": "In professional academies"
+      },
+      {
+       "en": "In the streets and on beaches"
+      },
+      {
+       "en": "At school only"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What contradiction does the text mention?"
+     },
+     "options": [
+      {
+       "en": "Stars get rich while many young players have no guarantee"
+      },
+      {
+       "en": "Stadiums are always empty"
+      },
+      {
+       "en": "Football is not popular"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What happens during the World Cup?"
+     },
+     "options": [
+      {
+       "en": "Nobody watches"
+      },
+      {
+       "en": "Offices close early and streets fill with flags"
+      },
+      {
+       "en": "Stadiums close"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "pt-jeitinho-brasileiro",
+   "level": "B2",
+   "icon": "🤝",
+   "title": {
+    "en": "The jeitinho brasileiro"
+   },
+   "text": "Quem convive com brasileiros ouve cedo ou tarde a expressão \"jeitinho brasileiro\". Trata-se de uma maneira criativa, e por vezes questionável, de contornar regras ou resolver problemas sem seguir os caminhos formais. Pode ser algo inocente, como pedir um desconto ao dono da loja, ou algo mais grave, como furar uma fila graças a um conhecido.\n\nOs sociólogos têm opiniões divergentes sobre o assunto. Alguns o veem como um sinal de flexibilidade e de calor humano: afinal, num país com tanta burocracia e desigualdade, improvisar é muitas vezes uma questão de sobrevivência. Outros argumentam que o jeitinho perpetua privilégios e enfraquece a confiança nas instituições, pois recompensa quem tem contatos em vez de quem segue as regras.\n\nNa prática, a fronteira entre a criatividade e a malandragem é tênue. Um motorista que ajuda um estranho a empurrar o carro sem cobrar nada e um funcionário que aceita uma propina estão, de certa forma, fazendo uso do mesmo mecanismo: a informalidade das relações pessoais.\n\nPara o estrangeiro, entender o jeitinho é fundamental para compreender o país. Ele revela tanto a generosidade quanto os desafios de uma sociedade que, mesmo com suas contradições, valoriza acima de tudo a convivência e a capacidade de se adaptar.",
+   "gloss": {
+    "convive": {
+     "en": "lives with, interacts (conviver)"
+    },
+    "expressão": {
+     "en": "expression"
+    },
+    "criativa": {
+     "en": "creative"
+    },
+    "questionável": {
+     "en": "questionable"
+    },
+    "contornar": {
+     "en": "to get around"
+    },
+    "regras": {
+     "en": "rules"
+    },
+    "inocente": {
+     "en": "innocent"
+    },
+    "grave": {
+     "en": "serious"
+    },
+    "furar": {
+     "en": "to jump (a queue)"
+    },
+    "fila": {
+     "en": "queue"
+    },
+    "conhecido": {
+     "en": "acquaintance"
+    },
+    "sociólogos": {
+     "en": "sociologists"
+    },
+    "divergentes": {
+     "en": "differing"
+    },
+    "flexibilidade": {
+     "en": "flexibility"
+    },
+    "burocracia": {
+     "en": "bureaucracy"
+    },
+    "desigualdade": {
+     "en": "inequality"
+    },
+    "improvisar": {
+     "en": "to improvise"
+    },
+    "sobrevivência": {
+     "en": "survival"
+    },
+    "argumentam": {
+     "en": "argue (argumentar)"
+    },
+    "perpetua": {
+     "en": "perpetuates (perpetuar)"
+    },
+    "privilégios": {
+     "en": "privileges"
+    },
+    "enfraquece": {
+     "en": "weakens (enfraquecer)"
+    },
+    "confiança": {
+     "en": "trust"
+    },
+    "instituições": {
+     "en": "institutions"
+    },
+    "recompensa": {
+     "en": "rewards (recompensar)"
+    },
+    "malandragem": {
+     "en": "roguishness"
+    },
+    "tênue": {
+     "en": "thin, subtle"
+    },
+    "empurrar": {
+     "en": "to push"
+    },
+    "cobrar": {
+     "en": "to charge"
+    },
+    "propina": {
+     "en": "bribe"
+    },
+    "mecanismo": {
+     "en": "mechanism"
+    },
+    "generosidade": {
+     "en": "generosity"
+    },
+    "valoriza": {
+     "en": "values (valorizar)"
+    },
+    "convivência": {
+     "en": "coexistence"
+    },
+    "adaptar": {
+     "en": "to adapt"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is the jeitinho brasileiro?"
+     },
+     "options": [
+      {
+       "en": "A creative way of getting around rules"
+      },
+      {
+       "en": "A traditional dance"
+      },
+      {
+       "en": "A formal legal procedure"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do critics say about it?"
+     },
+     "options": [
+      {
+       "en": "It improves institutions"
+      },
+      {
+       "en": "It keeps privileges and weakens trust"
+      },
+      {
+       "en": "It is always harmless"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why does the author say foreigners should understand it?"
+     },
+     "options": [
+      {
+       "en": "To avoid Brazil"
+      },
+      {
+       "en": "To pass an exam"
+      },
+      {
+       "en": "It helps understand the country"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

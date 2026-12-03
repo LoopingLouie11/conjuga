@@ -1,0 +1,2126 @@
+{
+ "texts": [
+  {
+   "id": "bar-mattina",
+   "level": "A1",
+   "icon": "☕",
+   "title": {
+    "en": "Marco's morning at the bar"
+   },
+   "text": "Ogni mattina Marco va al bar vicino a casa sua. Il bar si chiama Bar Centrale ed è molto piccolo. Marco ordina un cappuccino e un cornetto alla crema. Paga alla cassa e poi beve il caffè al banco, in piedi, come fanno tutti gli italiani.\n\nAl bar incontra spesso la sua amica Giulia. Anche lei lavora in centro. Parlano un po' del lavoro e del tempo. «Oggi fa freddo!» dice Giulia. Alle otto e mezza Marco saluta Giulia ed esce. Prende l'autobus e va in ufficio.",
+   "gloss": {
+    "ogni": {
+     "en": "every"
+    },
+    "mattina": {
+     "en": "morning"
+    },
+    "vicino": {
+     "en": "near"
+    },
+    "casa": {
+     "en": "home"
+    },
+    "piccolo": {
+     "en": "small"
+    },
+    "ordina": {
+     "en": "orders (ordinare)"
+    },
+    "cornetto": {
+     "en": "croissant"
+    },
+    "crema": {
+     "en": "custard"
+    },
+    "paga": {
+     "en": "pays (pagare)"
+    },
+    "cassa": {
+     "en": "cash register"
+    },
+    "beve": {
+     "en": "drinks (bere)"
+    },
+    "banco": {
+     "en": "counter"
+    },
+    "piedi": {
+     "en": "feet"
+    },
+    "incontra": {
+     "en": "meets (incontrare)"
+    },
+    "amica": {
+     "en": "friend (female)"
+    },
+    "lavora": {
+     "en": "works (lavorare)"
+    },
+    "centro": {
+     "en": "city centre"
+    },
+    "tempo": {
+     "en": "weather"
+    },
+    "freddo": {
+     "en": "cold"
+    },
+    "saluta": {
+     "en": "says goodbye to (salutare)"
+    },
+    "esce": {
+     "en": "goes out (uscire)"
+    },
+    "prende": {
+     "en": "takes (prendere)"
+    },
+    "l'autobus": {
+     "en": "bus"
+    },
+    "ufficio": {
+     "en": "office"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where does Marco go every morning?"
+     },
+     "options": [
+      {
+       "en": "To a small bar near his home"
+      },
+      {
+       "en": "To the office"
+      },
+      {
+       "en": "To the market"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does he order?"
+     },
+     "options": [
+      {
+       "en": "Tea and a sandwich"
+      },
+      {
+       "en": "A cappuccino and a croissant"
+      },
+      {
+       "en": "An espresso and a pizza"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "How does he get to the office?"
+     },
+     "options": [
+      {
+       "en": "On foot"
+      },
+      {
+       "en": "By train"
+      },
+      {
+       "en": "By bus"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "famiglia-rossi",
+   "level": "A1",
+   "icon": "👨‍👩‍👧‍👦",
+   "title": {
+    "en": "The Rossi family"
+   },
+   "text": "Questa è la famiglia Rossi. Il padre si chiama Paolo e la madre si chiama Anna. Hanno due figli: un ragazzo, Luca, e una ragazza, Sara. Luca ha dodici anni e Sara ha otto anni. Abitano a Bologna, in un appartamento al terzo piano.\n\nLa domenica la famiglia pranza dai nonni. La nonna cucina le tagliatelle al ragù e il nonno prepara il vino. Dopo pranzo i bambini giocano in giardino con il cane, che si chiama Briciola. Tutti sono contenti.",
+   "gloss": {
+    "padre": {
+     "en": "father"
+    },
+    "madre": {
+     "en": "mother"
+    },
+    "figli": {
+     "en": "children (sons/daughters)"
+    },
+    "ragazzo": {
+     "en": "boy"
+    },
+    "ragazza": {
+     "en": "girl"
+    },
+    "anni": {
+     "en": "years"
+    },
+    "abitano": {
+     "en": "live (abitare)"
+    },
+    "appartamento": {
+     "en": "flat"
+    },
+    "piano": {
+     "en": "floor"
+    },
+    "domenica": {
+     "en": "Sunday"
+    },
+    "pranza": {
+     "en": "has lunch (pranzare)"
+    },
+    "nonni": {
+     "en": "grandparents"
+    },
+    "nonna": {
+     "en": "grandmother"
+    },
+    "cucina": {
+     "en": "cooks (cucinare)"
+    },
+    "tagliatelle": {
+     "en": "ribbon-shaped pasta"
+    },
+    "prepara": {
+     "en": "prepares (preparare)"
+    },
+    "bambini": {
+     "en": "children"
+    },
+    "giocano": {
+     "en": "play (giocare)"
+    },
+    "giardino": {
+     "en": "garden"
+    },
+    "cane": {
+     "en": "dog"
+    },
+    "contenti": {
+     "en": "happy"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How many children do the Rossis have?"
+     },
+     "options": [
+      {
+       "en": "Three"
+      },
+      {
+       "en": "Two"
+      },
+      {
+       "en": "One"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Where does the family eat on Sundays?"
+     },
+     "options": [
+      {
+       "en": "In a restaurant"
+      },
+      {
+       "en": "At home, alone"
+      },
+      {
+       "en": "At the grandparents' home"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What is the dog called?"
+     },
+     "options": [
+      {
+       "en": "Briciola"
+      },
+      {
+       "en": "Luca"
+      },
+      {
+       "en": "Paolo"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "al-mercato",
+   "level": "A1",
+   "icon": "🍅",
+   "title": {
+    "en": "At the market"
+   },
+   "text": "Oggi è sabato e Elena va al mercato. Il mercato è in piazza e ci sono tante bancarelle. Elena compra un chilo di pomodori, due zucchine e un po' di basilico. Poi compra le arance: «Quanto costano?» chiede. «Due euro al chilo» risponde il venditore.\n\nElena prende anche un pezzo di formaggio e del pane fresco. Mette tutto nella borsa. Sono le undici e fa caldo. Elena si siede in un bar e beve un'aranciata fredda prima di tornare a casa.",
+   "gloss": {
+    "sabato": {
+     "en": "Saturday"
+    },
+    "mercato": {
+     "en": "market"
+    },
+    "piazza": {
+     "en": "square"
+    },
+    "bancarelle": {
+     "en": "market stalls"
+    },
+    "compra": {
+     "en": "buys (comprare)"
+    },
+    "chilo": {
+     "en": "kilo"
+    },
+    "pomodori": {
+     "en": "tomatoes"
+    },
+    "zucchine": {
+     "en": "courgettes"
+    },
+    "basilico": {
+     "en": "basil"
+    },
+    "arance": {
+     "en": "oranges"
+    },
+    "costano": {
+     "en": "cost (costare)"
+    },
+    "chiede": {
+     "en": "asks (chiedere)"
+    },
+    "risponde": {
+     "en": "answers (rispondere)"
+    },
+    "venditore": {
+     "en": "seller"
+    },
+    "formaggio": {
+     "en": "cheese"
+    },
+    "pane": {
+     "en": "bread"
+    },
+    "fresco": {
+     "en": "fresh"
+    },
+    "borsa": {
+     "en": "bag"
+    },
+    "caldo": {
+     "en": "hot"
+    },
+    "un'aranciata": {
+     "en": "an orange soda"
+    },
+    "tornare": {
+     "en": "to go back"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What day is it?"
+     },
+     "options": [
+      {
+       "en": "Sunday"
+      },
+      {
+       "en": "Monday"
+      },
+      {
+       "en": "Saturday"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "How much are the oranges?"
+     },
+     "options": [
+      {
+       "en": "Two euros a kilo"
+      },
+      {
+       "en": "Five euros a kilo"
+      },
+      {
+       "en": "One euro a kilo"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does Elena drink at the bar?"
+     },
+     "options": [
+      {
+       "en": "A coffee"
+      },
+      {
+       "en": "An orange soda"
+      },
+      {
+       "en": "A glass of wine"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "vacanza-roma",
+   "level": "A1",
+   "icon": "🏛️",
+   "title": {
+    "en": "A holiday in Rome"
+   },
+   "text": "Giulia e Tom sono in vacanza a Roma. Il loro albergo è vicino alla stazione. La camera è piccola ma pulita, e c'è un bel balcone. La mattina fanno colazione in albergo e poi visitano la città.\n\nOggi vedono il Colosseo e il Foro Romano. C'è molta gente e fa molto caldo, ma è una giornata bellissima. A pranzo mangiano una pizza in una piccola trattoria. La sera tornano in albergo stanchi ma felici. Domani vanno in Vaticano.",
+   "gloss": {
+    "vacanza": {
+     "en": "holiday"
+    },
+    "albergo": {
+     "en": "hotel"
+    },
+    "vicino": {
+     "en": "near"
+    },
+    "stazione": {
+     "en": "station"
+    },
+    "camera": {
+     "en": "room"
+    },
+    "pulita": {
+     "en": "clean"
+    },
+    "balcone": {
+     "en": "balcony"
+    },
+    "colazione": {
+     "en": "breakfast"
+    },
+    "visitano": {
+     "en": "visit (visitare)"
+    },
+    "città": {
+     "en": "city"
+    },
+    "vedono": {
+     "en": "see (vedere)"
+    },
+    "gente": {
+     "en": "people"
+    },
+    "giornata": {
+     "en": "day"
+    },
+    "bellissima": {
+     "en": "very beautiful"
+    },
+    "trattoria": {
+     "en": "informal restaurant"
+    },
+    "tornano": {
+     "en": "return (tornare)"
+    },
+    "stanchi": {
+     "en": "tired"
+    },
+    "felici": {
+     "en": "happy"
+    },
+    "domani": {
+     "en": "tomorrow"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where is their hotel?"
+     },
+     "options": [
+      {
+       "en": "Near the station"
+      },
+      {
+       "en": "Next to the Colosseum"
+      },
+      {
+       "en": "Outside the city"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do they eat for lunch?"
+     },
+     "options": [
+      {
+       "en": "Pasta"
+      },
+      {
+       "en": "Pizza"
+      },
+      {
+       "en": "A sandwich"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Where are they going tomorrow?"
+     },
+     "options": [
+      {
+       "en": "To the Colosseum"
+      },
+      {
+       "en": "Back home"
+      },
+      {
+       "en": "To the Vatican"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "giornata-lavoro",
+   "level": "A2",
+   "icon": "💼",
+   "title": {
+    "en": "Chiara's working day"
+   },
+   "text": "Chiara lavora in un'agenzia di viaggi a Milano. Si sveglia alle sette, si prepara in fretta e prende la metropolitana per andare in ufficio. Il viaggio dura venticinque minuti, ma spesso i treni sono pieni di gente.\n\nIn ufficio Chiara risponde alle email e parla con i clienti al telefono. Molti vogliono organizzare le vacanze estive e chiedono consigli. A mezzogiorno mangia un'insalata con i colleghi nella pausa pranzo. Il pomeriggio ha una riunione lunga con il capo, che vuole aumentare le vendite.\n\nDi solito esce alle sei, ma questa settimana deve restare più tardi. Stasera, però, è libera: ha deciso di andare a cena con un'amica e poi di vedere un film al cinema.",
+   "gloss": {
+    "un'agenzia": {
+     "en": "an agency"
+    },
+    "viaggi": {
+     "en": "trips, travel"
+    },
+    "sveglia": {
+     "en": "wakes up (svegliarsi)"
+    },
+    "fretta": {
+     "en": "hurry"
+    },
+    "metropolitana": {
+     "en": "underground"
+    },
+    "dura": {
+     "en": "lasts (durare)"
+    },
+    "pieni": {
+     "en": "full"
+    },
+    "risponde": {
+     "en": "answers (rispondere)"
+    },
+    "clienti": {
+     "en": "customers"
+    },
+    "vogliono": {
+     "en": "want (volere)"
+    },
+    "estive": {
+     "en": "summer (adj.)"
+    },
+    "consigli": {
+     "en": "advice"
+    },
+    "colleghi": {
+     "en": "colleagues"
+    },
+    "pausa": {
+     "en": "break"
+    },
+    "riunione": {
+     "en": "meeting"
+    },
+    "capo": {
+     "en": "boss"
+    },
+    "aumentare": {
+     "en": "to increase"
+    },
+    "vendite": {
+     "en": "sales"
+    },
+    "restare": {
+     "en": "to stay"
+    },
+    "tardi": {
+     "en": "late"
+    },
+    "libera": {
+     "en": "free"
+    },
+    "deciso": {
+     "en": "decided (decidere)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where does Chiara work?"
+     },
+     "options": [
+      {
+       "en": "In a school"
+      },
+      {
+       "en": "At a travel agency"
+      },
+      {
+       "en": "In a bank"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "How does she get to the office?"
+     },
+     "options": [
+      {
+       "en": "By car"
+      },
+      {
+       "en": "By bike"
+      },
+      {
+       "en": "By underground"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What will she do this evening?"
+     },
+     "options": [
+      {
+       "en": "Have dinner with a friend and see a film"
+      },
+      {
+       "en": "Work late"
+      },
+      {
+       "en": "Stay home"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "gita-firenze",
+   "level": "A2",
+   "icon": "🚆",
+   "title": {
+    "en": "A day trip to Florence"
+   },
+   "text": "Sabato scorso io e mia sorella siamo andate a Firenze in treno. Siamo partite da Bologna alle nove e dopo meno di un'ora siamo arrivate alla stazione di Santa Maria Novella. Il tempo era splendido, perciò abbiamo deciso di camminare fino al centro.\n\nAbbiamo visitato il Duomo e siamo salite sulla cupola: i gradini erano tanti, ma il panorama era meraviglioso. Poi abbiamo attraversato Ponte Vecchio, dove ci sono moltissimi negozi di gioielli. Per pranzo abbiamo mangiato un panino con la finocchiona e abbiamo bevuto un bicchiere di Chianti.\n\nNel pomeriggio abbiamo fatto un giro agli Uffizi, ma c'era una fila lunghissima e non siamo entrate. Peccato! Alla fine abbiamo preso un gelato in piazza e siamo tornate a casa con l'ultimo treno, stanche e contente.",
+   "gloss": {
+    "scorso": {
+     "en": "last"
+    },
+    "sorella": {
+     "en": "sister"
+    },
+    "partite": {
+     "en": "left (partire)"
+    },
+    "arrivate": {
+     "en": "arrived (arrivare)"
+    },
+    "splendido": {
+     "en": "splendid"
+    },
+    "perciò": {
+     "en": "so, therefore"
+    },
+    "camminare": {
+     "en": "to walk"
+    },
+    "cupola": {
+     "en": "dome"
+    },
+    "gradini": {
+     "en": "steps"
+    },
+    "panorama": {
+     "en": "view"
+    },
+    "meraviglioso": {
+     "en": "wonderful"
+    },
+    "attraversato": {
+     "en": "crossed (attraversare)"
+    },
+    "negozi": {
+     "en": "shops"
+    },
+    "gioielli": {
+     "en": "jewellery"
+    },
+    "panino": {
+     "en": "sandwich"
+    },
+    "bicchiere": {
+     "en": "glass"
+    },
+    "giro": {
+     "en": "tour"
+    },
+    "fila": {
+     "en": "queue"
+    },
+    "lunghissima": {
+     "en": "very long"
+    },
+    "peccato": {
+     "en": "what a pity"
+    },
+    "l'ultimo": {
+     "en": "last"
+    },
+    "stanche": {
+     "en": "tired"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How did the sisters travel to Florence?"
+     },
+     "options": [
+      {
+       "en": "By car"
+      },
+      {
+       "en": "By bus"
+      },
+      {
+       "en": "By train"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What did they do at the Duomo?"
+     },
+     "options": [
+      {
+       "en": "They climbed the dome"
+      },
+      {
+       "en": "They had lunch"
+      },
+      {
+       "en": "They bought jewellery"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Why didn't they visit the Uffizi?"
+     },
+     "options": [
+      {
+       "en": "It was closed"
+      },
+      {
+       "en": "The queue was too long"
+      },
+      {
+       "en": "They were too tired"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "dal-medico",
+   "level": "A2",
+   "icon": "🩺",
+   "title": {
+    "en": "At the doctor"
+   },
+   "text": "Ieri mattina Davide non si sentiva bene. Aveva mal di gola, un po' di febbre e una tosse fastidiosa. Ha chiamato il medico di famiglia e ha preso un appuntamento per le undici.\n\nIl dottore lo ha visitato e gli ha chiesto da quanti giorni stava male. «Da due giorni» ha risposto Davide. Il medico ha detto che non è niente di grave: è solo un'influenza stagionale. Gli ha prescritto uno sciroppo e delle pastiglie per la gola e gli ha consigliato di riposare, di bere molta acqua e di restare a casa per qualche giorno.\n\nDopo la visita Davide è andato in farmacia con la ricetta. Il farmacista gli ha spiegato come prendere le medicine. Adesso Davide è sul divano con una tazza di tè caldo e spera di guarire presto.",
+   "gloss": {
+    "gola": {
+     "en": "throat"
+    },
+    "febbre": {
+     "en": "fever"
+    },
+    "tosse": {
+     "en": "cough"
+    },
+    "fastidiosa": {
+     "en": "annoying"
+    },
+    "medico": {
+     "en": "doctor"
+    },
+    "appuntamento": {
+     "en": "appointment"
+    },
+    "visitato": {
+     "en": "examined (visitare)"
+    },
+    "grave": {
+     "en": "serious"
+    },
+    "un'influenza": {
+     "en": "flu"
+    },
+    "prescritto": {
+     "en": "prescribed (prescrivere)"
+    },
+    "sciroppo": {
+     "en": "syrup"
+    },
+    "pastiglie": {
+     "en": "lozenges"
+    },
+    "consigliato": {
+     "en": "advised (consigliare)"
+    },
+    "riposare": {
+     "en": "to rest"
+    },
+    "ricetta": {
+     "en": "prescription"
+    },
+    "farmacista": {
+     "en": "pharmacist"
+    },
+    "spiegato": {
+     "en": "explained (spiegare)"
+    },
+    "divano": {
+     "en": "sofa"
+    },
+    "tazza": {
+     "en": "cup"
+    },
+    "guarire": {
+     "en": "to get better"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What symptoms does Davide have?"
+     },
+     "options": [
+      {
+       "en": "A sore throat, fever and a cough"
+      },
+      {
+       "en": "A headache and a stomach ache"
+      },
+      {
+       "en": "A broken leg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does the doctor say it is?"
+     },
+     "options": [
+      {
+       "en": "Something serious"
+      },
+      {
+       "en": "Seasonal flu"
+      },
+      {
+       "en": "An allergy"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What does Davide do after the visit?"
+     },
+     "options": [
+      {
+       "en": "He goes to work"
+      },
+      {
+       "en": "He goes to the market"
+      },
+      {
+       "en": "He goes to the pharmacy"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "cerco-appartamento",
+   "level": "A2",
+   "icon": "🏠",
+   "title": {
+    "en": "Looking for a flat"
+   },
+   "text": "Laura si è trasferita a Torino per un nuovo lavoro e cerca un appartamento in affitto. Ha guardato molti annunci su internet e ne ha trovati tre interessanti. Il primo è in centro, ma costa seicentocinquanta euro al mese, troppo per lei. Il secondo è piccolo e rumoroso perché si trova vicino a una strada molto trafficata.\n\nIl terzo, invece, le piace molto. È un bilocale luminoso al quarto piano, con l'ascensore e un piccolo balcone. La cucina è arredata e il bagno è stato appena rinnovato. L'affitto è di cinquecento euro, spese escluse, e la fermata del tram è a due minuti a piedi.\n\nDomani Laura incontra la proprietaria per firmare il contratto. È un po' nervosa, ma anche molto felice: finalmente avrà una casa tutta sua.",
+   "gloss": {
+    "trasferita": {
+     "en": "moved (trasferirsi)"
+    },
+    "cerca": {
+     "en": "looks for (cercare)"
+    },
+    "affitto": {
+     "en": "rent"
+    },
+    "annunci": {
+     "en": "adverts"
+    },
+    "trovati": {
+     "en": "found (trovare)"
+    },
+    "interessanti": {
+     "en": "interesting"
+    },
+    "costa": {
+     "en": "costs (costare)"
+    },
+    "rumoroso": {
+     "en": "noisy"
+    },
+    "trafficata": {
+     "en": "busy with traffic"
+    },
+    "bilocale": {
+     "en": "two-room flat"
+    },
+    "luminoso": {
+     "en": "bright"
+    },
+    "l'ascensore": {
+     "en": "lift"
+    },
+    "arredata": {
+     "en": "furnished"
+    },
+    "bagno": {
+     "en": "bathroom"
+    },
+    "rinnovato": {
+     "en": "renovated"
+    },
+    "spese": {
+     "en": "extra costs"
+    },
+    "escluse": {
+     "en": "excluded"
+    },
+    "fermata": {
+     "en": "stop"
+    },
+    "proprietaria": {
+     "en": "owner (female)"
+    },
+    "firmare": {
+     "en": "to sign"
+    },
+    "contratto": {
+     "en": "contract"
+    },
+    "nervosa": {
+     "en": "nervous"
+    },
+    "finalmente": {
+     "en": "finally"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why did Laura move to Turin?"
+     },
+     "options": [
+      {
+       "en": "To study"
+      },
+      {
+       "en": "For a new job"
+      },
+      {
+       "en": "To be near her family"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why doesn't she want the first flat?"
+     },
+     "options": [
+      {
+       "en": "It is too small"
+      },
+      {
+       "en": "It is too far"
+      },
+      {
+       "en": "It is too expensive"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What will she do tomorrow?"
+     },
+     "options": [
+      {
+       "en": "Meet the owner and sign the contract"
+      },
+      {
+       "en": "Move house"
+      },
+      {
+       "en": "Visit another flat"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "natale-italia",
+   "level": "A2",
+   "icon": "🎄",
+   "title": {
+    "en": "Christmas in Italy"
+   },
+   "text": "In Italia il Natale è una festa molto importante, soprattutto per la famiglia. Già all'inizio di dicembre le strade si riempiono di luci, e nelle piazze si montano i mercatini. Molte famiglie preparano il presepe in casa, oltre all'albero di Natale.\n\nLa sera del ventiquattro, la vigilia, di solito non si mangia carne ma pesce: spaghetti alle vongole, baccalà e verdure. Poi alcune persone vanno alla messa di mezzanotte. Il giorno di Natale, invece, tutta la famiglia si riunisce per un pranzo lunghissimo, con lasagne o tortellini in brodo, arrosto e tanti dolci.\n\nI dolci tipici sono il panettone e il pandoro, che si trovano in ogni casa. I bambini ricevono i regali la mattina del venticinque o, in alcune regioni, il sei gennaio, quando arriva la Befana, una vecchia signora buona che porta dolci e carbone di zucchero.",
+   "gloss": {
+    "festa": {
+     "en": "holiday, party"
+    },
+    "soprattutto": {
+     "en": "above all"
+    },
+    "strade": {
+     "en": "streets"
+    },
+    "riempiono": {
+     "en": "fill up (riempirsi)"
+    },
+    "luci": {
+     "en": "lights"
+    },
+    "mercatini": {
+     "en": "small markets"
+    },
+    "presepe": {
+     "en": "nativity scene"
+    },
+    "all'albero": {
+     "en": "tree"
+    },
+    "vigilia": {
+     "en": "eve"
+    },
+    "carne": {
+     "en": "meat"
+    },
+    "pesce": {
+     "en": "fish"
+    },
+    "vongole": {
+     "en": "clams"
+    },
+    "baccalà": {
+     "en": "salt cod"
+    },
+    "messa": {
+     "en": "mass"
+    },
+    "mezzanotte": {
+     "en": "midnight"
+    },
+    "riunisce": {
+     "en": "gets together (riunirsi)"
+    },
+    "brodo": {
+     "en": "broth"
+    },
+    "arrosto": {
+     "en": "roast"
+    },
+    "dolci": {
+     "en": "sweets, desserts"
+    },
+    "regali": {
+     "en": "presents"
+    },
+    "vecchia": {
+     "en": "old"
+    },
+    "carbone": {
+     "en": "coal"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What do many Italians eat on Christmas Eve?"
+     },
+     "options": [
+      {
+       "en": "Roast beef"
+      },
+      {
+       "en": "Only sweets"
+      },
+      {
+       "en": "Fish, not meat"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What are panettone and pandoro?"
+     },
+     "options": [
+      {
+       "en": "Typical Christmas cakes"
+      },
+      {
+       "en": "Kinds of pasta"
+      },
+      {
+       "en": "Christmas decorations"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Who brings sweets on 6 January?"
+     },
+     "options": [
+      {
+       "en": "Father Christmas"
+      },
+      {
+       "en": "The Befana"
+      },
+      {
+       "en": "A priest"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "smart-working",
+   "level": "B1",
+   "icon": "💻",
+   "title": {
+    "en": "Working from home"
+   },
+   "text": "Negli ultimi anni il lavoro da casa è diventato molto più comune anche in Italia. Prima della pandemia, solo poche aziende permettevano ai dipendenti di lavorare a distanza; oggi molte offrono almeno due o tre giorni di smart working a settimana.\n\nPer Marta, che lavora come grafica per un'azienda di Napoli, il cambiamento è stato positivo. Non perde più un'ora al giorno nel traffico e può organizzare meglio la sua giornata. Tuttavia, all'inizio ha avuto qualche difficoltà: stando sempre a casa, faceva fatica a separare la vita privata dal lavoro e finiva per rispondere alle email anche la sera.\n\nOra ha stabilito alcune regole. Si alza presto, si veste come se dovesse uscire e spegne il computer alle sei in punto. Una volta alla settimana va in ufficio per incontrare i colleghi, perché, come dice lei, «le idee migliori nascono davanti a un caffè, non davanti a uno schermo». Secondo Marta, il segreto è trovare il giusto equilibrio.",
+   "gloss": {
+    "pandemia": {
+     "en": "pandemic"
+    },
+    "aziende": {
+     "en": "companies"
+    },
+    "permettevano": {
+     "en": "allowed (permettere)"
+    },
+    "dipendenti": {
+     "en": "employees"
+    },
+    "distanza": {
+     "en": "distance"
+    },
+    "grafica": {
+     "en": "graphic designer"
+    },
+    "un'azienda": {
+     "en": "a company"
+    },
+    "cambiamento": {
+     "en": "change"
+    },
+    "traffico": {
+     "en": "traffic"
+    },
+    "tuttavia": {
+     "en": "however"
+    },
+    "difficoltà": {
+     "en": "difficulty"
+    },
+    "separare": {
+     "en": "to separate"
+    },
+    "privata": {
+     "en": "private"
+    },
+    "stabilito": {
+     "en": "set (stabilire)"
+    },
+    "regole": {
+     "en": "rules"
+    },
+    "spegne": {
+     "en": "switches off (spegnere)"
+    },
+    "nascono": {
+     "en": "are born (nascere)"
+    },
+    "schermo": {
+     "en": "screen"
+    },
+    "segreto": {
+     "en": "secret"
+    },
+    "equilibrio": {
+     "en": "balance"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What was hard for Marta at first?"
+     },
+     "options": [
+      {
+       "en": "Separating private life from work"
+      },
+      {
+       "en": "Finding a job"
+      },
+      {
+       "en": "Using the computer"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What rule does she follow now?"
+     },
+     "options": [
+      {
+       "en": "She works all evening"
+      },
+      {
+       "en": "She switches off the computer at six"
+      },
+      {
+       "en": "She never goes out"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Why does she go to the office once a week?"
+     },
+     "options": [
+      {
+       "en": "Because her boss insists"
+      },
+      {
+       "en": "To use the printer"
+      },
+      {
+       "en": "To see her colleagues and share ideas"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "cucina-regionale",
+   "level": "B1",
+   "icon": "🍝",
+   "title": {
+    "en": "Regional Italian cuisine"
+   },
+   "text": "Quando si parla di cucina italiana, molti stranieri pensano soltanto a pizza e spaghetti. In realtà l'Italia ha una tradizione gastronomica molto varia, e ogni regione ha i suoi piatti tipici. Al Nord si usano più spesso burro e riso: il risotto alla milanese, per esempio, è giallo grazie allo zafferano. In Emilia-Romagna si prepara la pasta fresca, come le tagliatelle e i tortellini, mentre in Toscana la cucina è più semplice e si basa su pane, fagioli e carne alla griglia.\n\nPiù si scende verso il Sud, più i sapori diventano intensi. A Napoli è nata la vera pizza, cotta in un forno a legna, e in Sicilia si trovano dolci e piatti influenzati dagli arabi, come la caponata e la cassata. Dappertutto l'olio d'oliva è l'ingrediente fondamentale.\n\nGli italiani sono molto legati alle loro tradizioni a tavola: per esempio, nessuno ordinerebbe il cappuccino dopo pranzo, e la pasta non si serve mai come contorno. Mangiare è un momento per stare insieme, non soltanto per nutrirsi.",
+   "gloss": {
+    "stranieri": {
+     "en": "foreigners"
+    },
+    "soltanto": {
+     "en": "only"
+    },
+    "tradizione": {
+     "en": "tradition"
+    },
+    "varia": {
+     "en": "varied"
+    },
+    "regione": {
+     "en": "region"
+    },
+    "burro": {
+     "en": "butter"
+    },
+    "riso": {
+     "en": "rice"
+    },
+    "giallo": {
+     "en": "yellow"
+    },
+    "zafferano": {
+     "en": "saffron"
+    },
+    "fagioli": {
+     "en": "beans"
+    },
+    "griglia": {
+     "en": "grill"
+    },
+    "sapori": {
+     "en": "flavours"
+    },
+    "intensi": {
+     "en": "intense"
+    },
+    "forno": {
+     "en": "oven"
+    },
+    "legna": {
+     "en": "wood"
+    },
+    "influenzati": {
+     "en": "influenced"
+    },
+    "arabi": {
+     "en": "Arabs"
+    },
+    "dappertutto": {
+     "en": "everywhere"
+    },
+    "fondamentale": {
+     "en": "essential"
+    },
+    "legati": {
+     "en": "attached"
+    },
+    "contorno": {
+     "en": "side dish"
+    },
+    "nutrirsi": {
+     "en": "to feed oneself"
+    },
+    "ordinerebbe": {
+     "en": "would order (ordinare)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why is risotto alla milanese yellow?"
+     },
+     "options": [
+      {
+       "en": "Because of cheese"
+      },
+      {
+       "en": "Because of saffron"
+      },
+      {
+       "en": "Because of tomatoes"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Where was real pizza born?"
+     },
+     "options": [
+      {
+       "en": "In Milan"
+      },
+      {
+       "en": "In Florence"
+      },
+      {
+       "en": "In Naples"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What would hardly any Italian do?"
+     },
+     "options": [
+      {
+       "en": "Order a cappuccino after lunch"
+      },
+      {
+       "en": "Eat pasta with bread"
+      },
+      {
+       "en": "Drink water with meals"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "treno-in-ritardo",
+   "level": "B1",
+   "icon": "🚄",
+   "title": {
+    "en": "A delayed train"
+   },
+   "text": "Era venerdì sera e Giorgio doveva tornare a Roma da Venezia per festeggiare il compleanno di sua madre. Aveva prenotato un biglietto per il Frecciarossa delle diciotto, ma quando è arrivato in stazione ha scoperto che il treno aveva quaranta minuti di ritardo a causa di un guasto sulla linea.\n\nSi è messo in coda allo sportello per chiedere informazioni, ma l'impiegata gli ha spiegato che, se il ritardo fosse stato superiore a un'ora, avrebbe avuto diritto a un rimborso parziale. Giorgio non sapeva se aspettare o cercare un'alternativa. Alla fine ha deciso di restare: ha comprato un panino, si è seduto in sala d'attesa e ha avvisato sua madre.\n\nIl treno è partito con un'ora e un quarto di ritardo e, durante il viaggio, il capotreno si è scusato con i passeggeri e ha offerto un caffè gratuito. Giorgio è arrivato a Roma quasi a mezzanotte, ma sua madre lo aspettava con una fetta di torta e una candelina accesa. «Meglio tardi che mai», ha scherzato.",
+   "gloss": {
+    "festeggiare": {
+     "en": "to celebrate"
+    },
+    "compleanno": {
+     "en": "birthday"
+    },
+    "prenotato": {
+     "en": "booked (prenotare)"
+    },
+    "biglietto": {
+     "en": "ticket"
+    },
+    "scoperto": {
+     "en": "discovered (scoprire)"
+    },
+    "ritardo": {
+     "en": "delay"
+    },
+    "guasto": {
+     "en": "breakdown"
+    },
+    "linea": {
+     "en": "line"
+    },
+    "coda": {
+     "en": "queue"
+    },
+    "sportello": {
+     "en": "ticket window"
+    },
+    "l'impiegata": {
+     "en": "clerk (female)"
+    },
+    "superiore": {
+     "en": "longer than"
+    },
+    "rimborso": {
+     "en": "refund"
+    },
+    "parziale": {
+     "en": "partial"
+    },
+    "aspettare": {
+     "en": "to wait"
+    },
+    "avvisato": {
+     "en": "informed (avvisare)"
+    },
+    "capotreno": {
+     "en": "train manager"
+    },
+    "scusato": {
+     "en": "apologised (scusarsi)"
+    },
+    "passeggeri": {
+     "en": "passengers"
+    },
+    "gratuito": {
+     "en": "free"
+    },
+    "fetta": {
+     "en": "slice"
+    },
+    "torta": {
+     "en": "cake"
+    },
+    "candelina": {
+     "en": "small candle"
+    },
+    "scherzato": {
+     "en": "joked (scherzare)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why was the train late?"
+     },
+     "options": [
+      {
+       "en": "There was a strike"
+      },
+      {
+       "en": "Bad weather"
+      },
+      {
+       "en": "There was a fault on the line"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What did Giorgio decide to do?"
+     },
+     "options": [
+      {
+       "en": "Wait for the train"
+      },
+      {
+       "en": "Take a bus"
+      },
+      {
+       "en": "Cancel the trip"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What was waiting for him in Rome?"
+     },
+     "options": [
+      {
+       "en": "A taxi"
+      },
+      {
+       "en": "A slice of cake with a candle"
+      },
+      {
+       "en": "A hotel room"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "palio-siena",
+   "level": "B1",
+   "icon": "🐎",
+   "title": {
+    "en": "The Palio of Siena"
+   },
+   "text": "Due volte all'anno, il 2 luglio e il 16 agosto, il centro di Siena si trasforma in una grande arena. Piazza del Campo, una delle piazze più belle d'Italia, si riempie di terra e di migliaia di persone che aspettano il Palio, una corsa di cavalli che dura appena novanta secondi ma che i senesi aspettano tutto l'anno.\n\nLa città è divisa in diciassette quartieri, chiamati contrade, e dieci di loro partecipano a ogni corsa. Ogni contrada ha i propri colori, il proprio animale simbolo e una propria chiesa dove il cavallo viene benedetto prima della gara. I fantini, che corrono senza sella, possono anche ostacolare gli avversari, e vince il cavallo che arriva per primo, anche se ha perso il fantino durante la corsa.\n\nPer i senesi appartenere a una contrada è un'identità che si eredita alla nascita e si conserva per tutta la vita. Chi visita Siena in quei giorni capisce che il Palio non è soltanto uno spettacolo per turisti, ma un rito antichissimo, vissuto con passione, rivalità e un forte senso di comunità.",
+   "gloss": {
+    "arena": {
+     "en": "arena"
+    },
+    "terra": {
+     "en": "earth"
+    },
+    "migliaia": {
+     "en": "thousands"
+    },
+    "corsa": {
+     "en": "race"
+    },
+    "cavalli": {
+     "en": "horses"
+    },
+    "dura": {
+     "en": "lasts (durare)"
+    },
+    "senesi": {
+     "en": "people of Siena"
+    },
+    "divisa": {
+     "en": "divided"
+    },
+    "quartieri": {
+     "en": "districts"
+    },
+    "contrade": {
+     "en": "districts of Siena"
+    },
+    "partecipano": {
+     "en": "take part (partecipare)"
+    },
+    "simbolo": {
+     "en": "symbol"
+    },
+    "chiesa": {
+     "en": "church"
+    },
+    "benedetto": {
+     "en": "blessed (benedire)"
+    },
+    "gara": {
+     "en": "competition"
+    },
+    "fantini": {
+     "en": "jockeys"
+    },
+    "sella": {
+     "en": "saddle"
+    },
+    "ostacolare": {
+     "en": "to hinder"
+    },
+    "avversari": {
+     "en": "opponents"
+    },
+    "appartenere": {
+     "en": "to belong"
+    },
+    "un'identità": {
+     "en": "an identity"
+    },
+    "eredita": {
+     "en": "inherits (ereditare)"
+    },
+    "nascita": {
+     "en": "birth"
+    },
+    "rito": {
+     "en": "ritual"
+    },
+    "antichissimo": {
+     "en": "very ancient"
+    },
+    "rivalità": {
+     "en": "rivalry"
+    },
+    "comunità": {
+     "en": "community"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How long does the Palio race last?"
+     },
+     "options": [
+      {
+       "en": "About ninety seconds"
+      },
+      {
+       "en": "About ninety minutes"
+      },
+      {
+       "en": "About nine minutes"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is a contrada?"
+     },
+     "options": [
+      {
+       "en": "A kind of horse"
+      },
+      {
+       "en": "A district of the city with its own identity"
+      },
+      {
+       "en": "A type of saddle"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "Who can win the race?"
+     },
+     "options": [
+      {
+       "en": "Only the best jockey"
+      },
+      {
+       "en": "The horse of the oldest district"
+      },
+      {
+       "en": "A horse that arrives first, even without its jockey"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "nuovo-stile-di-vita",
+   "level": "B1",
+   "icon": "🏊",
+   "title": {
+    "en": "A healthier lifestyle"
+   },
+   "text": "Dopo l'ultima visita di controllo, il dottor Bianchi ha detto a Paolo una cosa che non voleva sentire: «Se continua così, tra qualche anno avrà dei problemi seri». Paolo ha quarantacinque anni, lavora tutto il giorno seduto alla scrivania e la sera, stanco, ordina spesso una pizza o cena davanti alla televisione.\n\nQuella frase lo ha fatto riflettere. Il giorno dopo si è iscritto a una piscina vicino a casa e ha deciso di nuotare due volte alla settimana. Ha anche cominciato a fare le scale invece di prendere l'ascensore e a portare in ufficio un pranzo preparato da lui: insalata, legumi e frutta fresca.\n\nDopo tre mesi, i risultati si vedono. Ha perso sei chili, dorme meglio e ha più energia. Naturalmente non è stato facile: all'inizio gli mancavano i dolci e, quando pioveva, non aveva voglia di uscire. Però ha capito che bastano piccoli cambiamenti costanti. Adesso Paolo consiglia ai colleghi di non aspettare un avvertimento del medico per prendersi cura della propria salute.",
+   "gloss": {
+    "controllo": {
+     "en": "check-up"
+    },
+    "seri": {
+     "en": "serious"
+    },
+    "scrivania": {
+     "en": "desk"
+    },
+    "seduto": {
+     "en": "sitting"
+    },
+    "riflettere": {
+     "en": "to think"
+    },
+    "iscritto": {
+     "en": "signed up (iscriversi)"
+    },
+    "piscina": {
+     "en": "swimming pool"
+    },
+    "nuotare": {
+     "en": "to swim"
+    },
+    "scale": {
+     "en": "stairs"
+    },
+    "legumi": {
+     "en": "pulses"
+    },
+    "risultati": {
+     "en": "results"
+    },
+    "chili": {
+     "en": "kilos"
+    },
+    "energia": {
+     "en": "energy"
+    },
+    "mancavano": {
+     "en": "were missing (mancare)"
+    },
+    "pioveva": {
+     "en": "it was raining (piovere)"
+    },
+    "voglia": {
+     "en": "desire"
+    },
+    "bastano": {
+     "en": "are enough (bastare)"
+    },
+    "costanti": {
+     "en": "constant"
+    },
+    "avvertimento": {
+     "en": "warning"
+    },
+    "salute": {
+     "en": "health"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Why did Paolo change his habits?"
+     },
+     "options": [
+      {
+       "en": "His wife asked him to"
+      },
+      {
+       "en": "His doctor warned him"
+      },
+      {
+       "en": "He lost his job"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What exercise does he do?"
+     },
+     "options": [
+      {
+       "en": "Running every day"
+      },
+      {
+       "en": "Playing football"
+      },
+      {
+       "en": "Swimming twice a week"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "What has happened after three months?"
+     },
+     "options": [
+      {
+       "en": "He has lost six kilos and sleeps better"
+      },
+      {
+       "en": "He has given up"
+      },
+      {
+       "en": "He has gained energy but lost sleep"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "centri-storici",
+   "level": "B2",
+   "icon": "🏘️",
+   "title": {
+    "en": "Living in the historic centre"
+   },
+   "text": "Chi passeggia per le vie di Bologna, Lecce o Bergamo non può che restare affascinato dalla bellezza dei loro centri storici. Eppure, dietro le facciate restaurate e le vetrine eleganti, si nasconde un problema che preoccupa sempre di più gli abitanti: lo spopolamento. Con l'aumento degli affitti turistici di breve durata, molte famiglie sono state costrette a trasferirsi in periferia, dove gli appartamenti costano meno ma i servizi scarseggiano.\n\nI negozi di quartiere, dal panettiere al calzolaio, chiudono uno dopo l'altro e vengono sostituiti da locali per turisti, che aprono la mattina presto e restano aperti fino a notte fonda. Il risultato è un paesaggio urbano splendido ma sempre più simile a una scenografia, dove si fa fatica a trovare una semplice farmacia o una scuola.\n\nAlcuni comuni hanno già cominciato a reagire: limitano il numero di licenze per gli affitti brevi, offrono agevolazioni fiscali ai commercianti che mantengono le botteghe storiche e incentivano il restauro di edifici abbandonati da destinare a residenze. Resta da vedere se queste misure basteranno. Come sostiene un urbanista intervistato di recente, «una città senza abitanti non è una città, ma soltanto un museo a cielo aperto».",
+   "gloss": {
+    "passeggia": {
+     "en": "strolls (passeggiare)"
+    },
+    "affascinato": {
+     "en": "fascinated"
+    },
+    "bellezza": {
+     "en": "beauty"
+    },
+    "facciate": {
+     "en": "facades"
+    },
+    "restaurate": {
+     "en": "restored"
+    },
+    "vetrine": {
+     "en": "shop windows"
+    },
+    "nasconde": {
+     "en": "hides (nascondere)"
+    },
+    "preoccupa": {
+     "en": "worries (preoccupare)"
+    },
+    "spopolamento": {
+     "en": "depopulation"
+    },
+    "affitti": {
+     "en": "rentals"
+    },
+    "costrette": {
+     "en": "forced"
+    },
+    "periferia": {
+     "en": "outskirts"
+    },
+    "servizi": {
+     "en": "services"
+    },
+    "scarseggiano": {
+     "en": "are scarce (scarseggiare)"
+    },
+    "calzolaio": {
+     "en": "cobbler"
+    },
+    "sostituiti": {
+     "en": "replaced"
+    },
+    "paesaggio": {
+     "en": "landscape"
+    },
+    "scenografia": {
+     "en": "stage set"
+    },
+    "comuni": {
+     "en": "municipalities"
+    },
+    "reagire": {
+     "en": "to react"
+    },
+    "licenze": {
+     "en": "licences"
+    },
+    "agevolazioni": {
+     "en": "incentives"
+    },
+    "fiscali": {
+     "en": "tax (adj.)"
+    },
+    "commercianti": {
+     "en": "shopkeepers"
+    },
+    "botteghe": {
+     "en": "small shops"
+    },
+    "edifici": {
+     "en": "buildings"
+    },
+    "abbandonati": {
+     "en": "abandoned"
+    },
+    "misure": {
+     "en": "measures"
+    },
+    "urbanista": {
+     "en": "urban planner"
+    },
+    "intervistato": {
+     "en": "interviewed"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is the main problem described?"
+     },
+     "options": [
+      {
+       "en": "Too few tourists come"
+      },
+      {
+       "en": "Buildings are too old to restore"
+      },
+      {
+       "en": "Residents are leaving the historic centres"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "q": {
+      "en": "Why are families moving out?"
+     },
+     "options": [
+      {
+       "en": "Short-term tourist rentals have driven up rents"
+      },
+      {
+       "en": "They dislike the architecture"
+      },
+      {
+       "en": "There are no schools at all"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What measures are some towns taking?"
+     },
+     "options": [
+      {
+       "en": "Banning tourists"
+      },
+      {
+       "en": "Limiting short-term rental licences and helping local shops"
+      },
+      {
+       "en": "Building new city centres"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "lingua-e-dialetti",
+   "level": "B2",
+   "icon": "🗣️",
+   "title": {
+    "en": "Italian and its dialects"
+   },
+   "text": "L'italiano che oggi studiamo a scuola è relativamente giovane. Quando l'Italia si unificò nel 1861, solo una piccola percentuale della popolazione, secondo gli storici circa il due o tre per cento, parlava la lingua di Dante nella vita quotidiana. Tutti gli altri si esprimevano nei dialetti, che non sono varianti rozze dell'italiano, ma lingue romanze con una propria storia, derivate direttamente dal latino.\n\nA diffondere un italiano comune hanno contribuito molti fattori: la scuola obbligatoria, il servizio militare, le migrazioni interne e, soprattutto, la televisione. Negli anni Cinquanta e Sessanta, programmi come «Non è mai troppo tardi» insegnavano a leggere e scrivere a milioni di adulti analfabeti.\n\nOggi la maggior parte degli italiani parla correntemente la lingua nazionale, ma i dialetti non sono scomparsi. Molti giovani li usano con gli amici o in famiglia, per scherzare o per sentirsi più vicini alle proprie radici. Alcuni linguisti temono tuttavia che, con la globalizzazione, le varietà locali più piccole rischino di estinguersi nel giro di due generazioni. Altri, più ottimisti, osservano che i dialetti si trasformano, ma continuano a vivere nella musica, nel teatro e persino nei social network.",
+   "gloss": {
+    "relativamente": {
+     "en": "relatively"
+    },
+    "giovane": {
+     "en": "young"
+    },
+    "unificò": {
+     "en": "unified (unificare)"
+    },
+    "percentuale": {
+     "en": "percentage"
+    },
+    "popolazione": {
+     "en": "population"
+    },
+    "storici": {
+     "en": "historians"
+    },
+    "quotidiana": {
+     "en": "daily"
+    },
+    "esprimevano": {
+     "en": "expressed themselves (esprimersi)"
+    },
+    "varianti": {
+     "en": "variants"
+    },
+    "rozze": {
+     "en": "crude"
+    },
+    "romanze": {
+     "en": "Romance (languages)"
+    },
+    "derivate": {
+     "en": "derived"
+    },
+    "latino": {
+     "en": "Latin"
+    },
+    "diffondere": {
+     "en": "to spread"
+    },
+    "fattori": {
+     "en": "factors"
+    },
+    "obbligatoria": {
+     "en": "compulsory"
+    },
+    "militare": {
+     "en": "military"
+    },
+    "migrazioni": {
+     "en": "migrations"
+    },
+    "analfabeti": {
+     "en": "illiterate"
+    },
+    "correntemente": {
+     "en": "fluently"
+    },
+    "scomparsi": {
+     "en": "disappeared (scomparire)"
+    },
+    "radici": {
+     "en": "roots"
+    },
+    "linguisti": {
+     "en": "linguists"
+    },
+    "temono": {
+     "en": "fear (temere)"
+    },
+    "estinguersi": {
+     "en": "to die out"
+    },
+    "generazioni": {
+     "en": "generations"
+    },
+    "ottimisti": {
+     "en": "optimists"
+    },
+    "trasformano": {
+     "en": "change (trasformarsi)"
+    }
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How many Italians spoke standard Italian in 1861?"
+     },
+     "options": [
+      {
+       "en": "Only a small percentage"
+      },
+      {
+       "en": "Most of them"
+      },
+      {
+       "en": "About half"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What helped spread a common Italian?"
+     },
+     "options": [
+      {
+       "en": "Newspapers only"
+      },
+      {
+       "en": "School, military service and television"
+      },
+      {
+       "en": "Foreign tourists"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "q": {
+      "en": "What do optimists say about dialects?"
+     },
+     "options": [
+      {
+       "en": "They will disappear soon"
+      },
+      {
+       "en": "They are no longer spoken"
+      },
+      {
+       "en": "They are changing but still alive in music and theatre"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2177 @@
+{
+ "dialogues": [
+  {
+   "id": "bar-caffe",
+   "level": "A1",
+   "icon": "☕",
+   "title": {
+    "en": "Ordering at a café"
+   },
+   "roles": {
+    "A": {
+     "en": "Barista"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Buongiorno! Cosa prende?",
+     "tr": {
+      "en": "Good morning! What will you have?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Un cappuccino e un cornetto, per favore.",
+       "ok": true,
+       "tr": {
+        "en": "A cappuccino and a croissant, please."
+       }
+      },
+      {
+       "text": "Sono di Londra.",
+       "ok": false,
+       "tr": {
+        "en": "I'm from London."
+       },
+       "why": {
+        "en": "It does not answer what you want to order."
+       }
+      },
+      {
+       "text": "Il conto, grazie.",
+       "ok": false,
+       "tr": {
+        "en": "The bill, thanks."
+       },
+       "why": {
+        "en": "You have not had anything yet."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Va bene. Il cornetto alla crema o alla marmellata?",
+     "tr": {
+      "en": "Fine. The croissant with custard or with jam?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, mi piace la musica.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, I like music."
+       },
+       "why": {
+        "en": "Unrelated to the question."
+       }
+      },
+      {
+       "text": "Alla marmellata, grazie.",
+       "ok": true,
+       "tr": {
+        "en": "With jam, thanks."
+       }
+      },
+      {
+       "text": "Domani alle otto.",
+       "ok": false,
+       "tr": {
+        "en": "Tomorrow at eight."
+       },
+       "why": {
+        "en": "Does not answer the question."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco a lei. Sono tre euro e cinquanta.",
+     "tr": {
+      "en": "Here you are. That's 3.50."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Non ho fame.",
+       "ok": false,
+       "tr": {
+        "en": "I'm not hungry."
+       },
+       "why": {
+        "en": "You have just ordered food."
+       }
+      },
+      {
+       "text": "Il bagno è a destra.",
+       "ok": false,
+       "tr": {
+        "en": "The toilet is on the right."
+       },
+       "why": {
+        "en": "Unrelated; the barista asked for payment."
+       }
+      },
+      {
+       "text": "Ecco a lei. Grazie!",
+       "ok": true,
+       "tr": {
+        "en": "Here you are. Thanks!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Grazie a lei, buona giornata!",
+     "tr": {
+      "en": "Thank you, have a nice day!"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Grazie, arrivederci!",
+       "ok": true,
+       "tr": {
+        "en": "Thanks, goodbye!"
+       }
+      },
+      {
+       "text": "Buonanotte!",
+       "ok": false,
+       "tr": {
+        "en": "Good night!"
+       },
+       "why": {
+        "en": "Wrong time of day: it is morning."
+       }
+      },
+      {
+       "text": "Mi dispiace, no.",
+       "ok": false,
+       "tr": {
+        "en": "I'm sorry, no."
+       },
+       "why": {
+        "en": "Nothing here to apologise or refuse."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "panificio",
+   "level": "A1",
+   "icon": "🥖",
+   "title": {
+    "en": "At the bakery"
+   },
+   "roles": {
+    "A": {
+     "en": "Baker"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Buongiorno, desidera?",
+     "tr": {
+      "en": "Good morning, what would you like?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Vorrei una camera singola.",
+       "ok": false,
+       "tr": {
+        "en": "I'd like a single room."
+       },
+       "why": {
+        "en": "You are in a bakery, not a hotel."
+       }
+      },
+      {
+       "text": "Vorrei due panini e una pizza bianca.",
+       "ok": true,
+       "tr": {
+        "en": "I'd like two rolls and a plain focaccia-style pizza."
+       }
+      },
+      {
+       "text": "Dov'è la stazione?",
+       "ok": false,
+       "tr": {
+        "en": "Where is the station?"
+       },
+       "why": {
+        "en": "The baker asked what you want to buy."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco. Altro?",
+     "tr": {
+      "en": "Here you are. Anything else?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sono le tre.",
+       "ok": false,
+       "tr": {
+        "en": "It's three o'clock."
+       },
+       "why": {
+        "en": "Does not answer or continue the order."
+       }
+      },
+      {
+       "text": "Mi chiamo Anna.",
+       "ok": false,
+       "tr": {
+        "en": "My name is Anna."
+       },
+       "why": {
+        "en": "Unrelated to the shop."
+       }
+      },
+      {
+       "text": "Quanto costa il pane integrale?",
+       "ok": true,
+       "tr": {
+        "en": "How much is the wholemeal bread?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Costa due euro e mezzo al chilo.",
+     "tr": {
+      "en": "It costs 2.50 a kilo."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Va bene, ne prendo mezzo chilo.",
+       "ok": true,
+       "tr": {
+        "en": "OK, I'll take half a kilo."
+       }
+      },
+      {
+       "text": "Ho mal di testa.",
+       "ok": false,
+       "tr": {
+        "en": "I have a headache."
+       },
+       "why": {
+        "en": "Unrelated to the price."
+       }
+      },
+      {
+       "text": "Prendo un biglietto.",
+       "ok": false,
+       "tr": {
+        "en": "I'll take a ticket."
+       },
+       "why": {
+        "en": "Bakeries do not sell tickets."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Perfetto. In tutto sono sei euro.",
+     "tr": {
+      "en": "Perfect. Six euros in all."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sono sei euro, grazie.",
+       "ok": false,
+       "tr": {
+        "en": "That's six euros, thanks."
+       },
+       "why": {
+        "en": "That is what the baker says, not the customer."
+       }
+      },
+      {
+       "text": "Ecco dieci euro.",
+       "ok": true,
+       "tr": {
+        "en": "Here's ten euros."
+       }
+      },
+      {
+       "text": "Mi piace il mare.",
+       "ok": false,
+       "tr": {
+        "en": "I like the sea."
+       },
+       "why": {
+        "en": "Unrelated to paying."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco il resto: quattro euro. Arrivederci!",
+     "tr": {
+      "en": "Here's your change: four euros. Goodbye!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indicazioni-stazione",
+   "level": "A1",
+   "icon": "🧭",
+   "title": {
+    "en": "Asking for directions"
+   },
+   "roles": {
+    "A": {
+     "en": "Passer-by"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Scusi, quanto costa?",
+       "ok": false,
+       "tr": {
+        "en": "Excuse me, how much is it?"
+       },
+       "why": {
+        "en": "You want directions, not a price."
+       }
+      },
+      {
+       "text": "Scusi, che ore sono?",
+       "ok": false,
+       "tr": {
+        "en": "Excuse me, what time is it?"
+       },
+       "why": {
+        "en": "This asks the time, not the way."
+       }
+      },
+      {
+       "text": "Scusi, dov'è la stazione?",
+       "ok": true,
+       "tr": {
+        "en": "Excuse me, where is the station?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "La stazione? Vada sempre dritto per duecento metri.",
+     "tr": {
+      "en": "The station? Go straight on for two hundred metres."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "E poi devo girare?",
+       "ok": true,
+       "tr": {
+        "en": "And then do I have to turn?"
+       }
+      },
+      {
+       "text": "Poi mangio la pizza.",
+       "ok": false,
+       "tr": {
+        "en": "Then I'll eat pizza."
+       },
+       "why": {
+        "en": "Does not continue the conversation about directions."
+       }
+      },
+      {
+       "text": "Io sono turista.",
+       "ok": false,
+       "tr": {
+        "en": "I'm a tourist."
+       },
+       "why": {
+        "en": "Does not ask anything about the route."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sì, al semaforo giri a destra. La stazione è davanti alla chiesa.",
+     "tr": {
+      "en": "Yes, at the traffic light turn right. The station is in front of the church."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "È buono?",
+       "ok": false,
+       "tr": {
+        "en": "Is it tasty?"
+       },
+       "why": {
+        "en": "You do not describe a station as tasty."
+       }
+      },
+      {
+       "text": "È lontano?",
+       "ok": true,
+       "tr": {
+        "en": "Is it far?"
+       }
+      },
+      {
+       "text": "È caldo?",
+       "ok": false,
+       "tr": {
+        "en": "Is it hot?"
+       },
+       "why": {
+        "en": "Not a useful question about a route."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "No, a piedi sono cinque minuti.",
+     "tr": {
+      "en": "No, it is five minutes on foot."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Prego, arrivederci!",
+       "ok": false,
+       "tr": {
+        "en": "You're welcome, goodbye!"
+       },
+       "why": {
+        "en": "You were helped, so you thank them."
+       }
+      },
+      {
+       "text": "Mi dispiace.",
+       "ok": false,
+       "tr": {
+        "en": "I'm sorry."
+       },
+       "why": {
+        "en": "Nothing to apologise for here."
+       }
+      },
+      {
+       "text": "Grazie mille, buona giornata!",
+       "ok": true,
+       "tr": {
+        "en": "Thanks a lot, have a nice day!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albergo-arrivo",
+   "level": "A1",
+   "icon": "🏨",
+   "title": {
+    "en": "Checking in at the hotel"
+   },
+   "roles": {
+    "A": {
+     "en": "Receptionist"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Buonasera, benvenuto! Ha una prenotazione?",
+     "tr": {
+      "en": "Good evening, welcome! Do you have a reservation?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, a nome Smith, per due notti.",
+       "ok": true,
+       "tr": {
+        "en": "Yes, under the name Smith, for two nights."
+       }
+      },
+      {
+       "text": "No, grazie, ho già mangiato.",
+       "ok": false,
+       "tr": {
+        "en": "No thanks, I've already eaten."
+       },
+       "why": {
+        "en": "Unrelated to the question."
+       }
+      },
+      {
+       "text": "Voglio un caffè.",
+       "ok": false,
+       "tr": {
+        "en": "I want a coffee."
+       },
+       "why": {
+        "en": "It does not answer about the reservation."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco la chiave: camera dodici, al primo piano. La colazione è dalle sette alle dieci.",
+     "tr": {
+      "en": "Here is the key: room twelve, on the first floor. Breakfast is from seven to ten."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, sono stanco.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, I'm tired."
+       },
+       "why": {
+        "en": "It was not a yes/no question to you."
+       }
+      },
+      {
+       "text": "Grazie. C'è l'ascensore?",
+       "ok": true,
+       "tr": {
+        "en": "Thanks. Is there a lift?"
+       }
+      },
+      {
+       "text": "Ho una sorella.",
+       "ok": false,
+       "tr": {
+        "en": "I have a sister."
+       },
+       "why": {
+        "en": "Unrelated."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sì, è in fondo al corridoio, a sinistra.",
+     "tr": {
+      "en": "Yes, it is at the end of the corridor, on the left."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Buongiorno, signora.",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, madam."
+       },
+       "why": {
+        "en": "It is evening, and you are already talking."
+       }
+      },
+      {
+       "text": "Che bella spiaggia!",
+       "ok": false,
+       "tr": {
+        "en": "What a beautiful beach!"
+       },
+       "why": {
+        "en": "There is no beach in this conversation."
+       }
+      },
+      {
+       "text": "C'è il wifi in camera?",
+       "ok": true,
+       "tr": {
+        "en": "Is there wifi in the room?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sì, la password è scritta sulla chiave. Buon soggiorno!",
+     "tr": {
+      "en": "Yes, the password is written on the key. Enjoy your stay!"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Grazie, buonanotte!",
+       "ok": true,
+       "tr": {
+        "en": "Thanks, good night!"
+       }
+      },
+      {
+       "text": "Prego!",
+       "ok": false,
+       "tr": {
+        "en": "You're welcome!"
+       },
+       "why": {
+        "en": "The guest is the one being thanked."
+       }
+      },
+      {
+       "text": "Il conto, per favore.",
+       "ok": false,
+       "tr": {
+        "en": "The bill, please."
+       },
+       "why": {
+        "en": "You have just arrived."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biglietti-treno",
+   "level": "A2",
+   "icon": "🎫",
+   "title": {
+    "en": "Buying train tickets"
+   },
+   "roles": {
+    "A": {
+     "en": "Ticket clerk"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Buongiorno, vorrei due caffè per Firenze.",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, I'd like two coffees for Florence."
+       },
+       "why": {
+        "en": "The ticket office does not sell coffee."
+       }
+      },
+      {
+       "text": "Buongiorno, vorrei due biglietti per Firenze, per favore.",
+       "ok": true,
+       "tr": {
+        "en": "Good morning, I'd like two tickets to Florence, please."
+       }
+      },
+      {
+       "text": "Buongiorno, a che ora chiude il museo?",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, what time does the museum close?"
+       },
+       "why": {
+        "en": "Wrong place for this question."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Per quando? Andata e ritorno?",
+     "tr": {
+      "en": "For when? Return?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Per ieri sera, andata e ritorno.",
+       "ok": false,
+       "tr": {
+        "en": "For last night, return."
+       },
+       "why": {
+        "en": "You cannot buy tickets for the past."
+       }
+      },
+      {
+       "text": "Per favore, un gelato.",
+       "ok": false,
+       "tr": {
+        "en": "An ice cream, please."
+       },
+       "why": {
+        "en": "Does not answer the question."
+       }
+      },
+      {
+       "text": "Per domani mattina, solo andata.",
+       "ok": true,
+       "tr": {
+        "en": "For tomorrow morning, one way."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ci sono treni alle otto e alle nove e dieci. Il Frecciarossa è più veloce ma costa di più.",
+     "tr": {
+      "en": "There are trains at eight and at ten past nine. The Frecciarossa is faster but costs more."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Prendo quello delle otto, quello veloce.",
+       "ok": true,
+       "tr": {
+        "en": "I'll take the eight o'clock one, the fast one."
+       }
+      },
+      {
+       "text": "Vado a Firenze a piedi, grazie.",
+       "ok": false,
+       "tr": {
+        "en": "I'll walk to Florence, thanks."
+       },
+       "why": {
+        "en": "You are buying a train ticket."
+       }
+      },
+      {
+       "text": "Non mi piacciono i treni.",
+       "ok": false,
+       "tr": {
+        "en": "I don't like trains."
+       },
+       "why": {
+        "en": "Contradicts buying a ticket."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sono quarantadue euro in tutto. Paga con carta?",
+     "tr": {
+      "en": "That's forty-two euros in all. Will you pay by card?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "No, domani è sabato.",
+       "ok": false,
+       "tr": {
+        "en": "No, tomorrow is Saturday."
+       },
+       "why": {
+        "en": "Does not answer the question."
+       }
+      },
+      {
+       "text": "Sì, pago con la carta.",
+       "ok": true,
+       "tr": {
+        "en": "Yes, I will pay by card."
+       }
+      },
+      {
+       "text": "Sì, il treno è in ritardo.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, the train is late."
+       },
+       "why": {
+        "en": "You have not travelled yet."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco i biglietti. Il treno parte dal binario sette.",
+     "tr": {
+      "en": "Here are the tickets. The train leaves from platform seven."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Allora prendo un taxi.",
+       "ok": false,
+       "tr": {
+        "en": "Then I'll take a taxi."
+       },
+       "why": {
+        "en": "You have just bought train tickets."
+       }
+      },
+      {
+       "text": "Mi dispiace, non ho fame.",
+       "ok": false,
+       "tr": {
+        "en": "I'm sorry, I'm not hungry."
+       },
+       "why": {
+        "en": "Unrelated."
+       }
+      },
+      {
+       "text": "Grazie, buona giornata!",
+       "ok": true,
+       "tr": {
+        "en": "Thanks, have a nice day!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "al-ristorante",
+   "level": "A2",
+   "icon": "🍽️",
+   "title": {
+    "en": "Dinner at a restaurant"
+   },
+   "roles": {
+    "A": {
+     "en": "Waiter"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Buonasera! Avete prenotato?",
+     "tr": {
+      "en": "Good evening! Do you have a reservation?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, abbiamo già mangiato.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, we've already eaten."
+       },
+       "why": {
+        "en": "You have just arrived to eat."
+       }
+      },
+      {
+       "text": "Sì, il conto, per favore.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, the bill, please."
+       },
+       "why": {
+        "en": "You have not eaten yet."
+       }
+      },
+      {
+       "text": "Sì, un tavolo per due a nome Rossi.",
+       "ok": true,
+       "tr": {
+        "en": "Yes, a table for two under Rossi."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Prego, da questa parte. Ecco il menù. Cosa vi porto da bere?",
+     "tr": {
+      "en": "Please, this way. Here is the menu. What can I bring you to drink?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Una bottiglia d'acqua naturale e un bicchiere di vino rosso.",
+       "ok": true,
+       "tr": {
+        "en": "A bottle of still water and a glass of red wine."
+       }
+      },
+      {
+       "text": "Una pizza margherita, per favore.",
+       "ok": false,
+       "tr": {
+        "en": "A margherita pizza, please."
+       },
+       "why": {
+        "en": "He asked about drinks."
+       }
+      },
+      {
+       "text": "Un tavolo vicino alla finestra.",
+       "ok": false,
+       "tr": {
+        "en": "A table by the window."
+       },
+       "why": {
+        "en": "You already have a table."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco. Siete pronti per ordinare?",
+     "tr": {
+      "en": "Here you are. Are you ready to order?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, prendo la camera numero tre.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, I'll take room number three."
+       },
+       "why": {
+        "en": "This is a restaurant, not a hotel."
+       }
+      },
+      {
+       "text": "Sì, come primo prendo le lasagne e come secondo il pesce.",
+       "ok": true,
+       "tr": {
+        "en": "Yes, for the first course I'll have lasagne and for the second the fish."
+       }
+      },
+      {
+       "text": "Sono allergico alle lasagne.",
+       "ok": false,
+       "tr": {
+        "en": "I'm allergic to lasagne."
+       },
+       "why": {
+        "en": "Then you would not order them."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ottima scelta! Desiderate un dolce o un caffè?",
+     "tr": {
+      "en": "Excellent choice! Would you like dessert or a coffee?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, il treno parte alle nove.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, the train leaves at nine."
+       },
+       "why": {
+        "en": "Irrelevant."
+       }
+      },
+      {
+       "text": "Mi dispiace, non conosco la strada.",
+       "ok": false,
+       "tr": {
+        "en": "I'm sorry, I don't know the way."
+       },
+       "why": {
+        "en": "Does not answer."
+       }
+      },
+      {
+       "text": "No, grazie. Il conto, per favore.",
+       "ok": true,
+       "tr": {
+        "en": "No, thanks. The bill, please."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Subito! Pagate con carta o in contanti?",
+     "tr": {
+      "en": "Right away! Will you pay by card or in cash?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-farmacia",
+   "level": "A2",
+   "icon": "💊",
+   "title": {
+    "en": "At the pharmacy"
+   },
+   "roles": {
+    "A": {
+     "en": "Pharmacist"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Buongiorno, mi dica.",
+     "tr": {
+      "en": "Good morning, how can I help?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Buongiorno, ho mal di testa e un po' di raffreddore.",
+       "ok": true,
+       "tr": {
+        "en": "Good morning, I have a headache and a bit of a cold."
+       }
+      },
+      {
+       "text": "Buongiorno, ho una prenotazione per due notti.",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, I have a reservation for two nights."
+       },
+       "why": {
+        "en": "This is a pharmacy, not a hotel."
+       }
+      },
+      {
+       "text": "Buongiorno, vorrei un chilo di pane.",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, I'd like a kilo of bread."
+       },
+       "why": {
+        "en": "Pharmacies do not sell bread."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ha anche la febbre?",
+     "tr": {
+      "en": "Do you have a fever too?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, ho una macchina nuova.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, I have a new car."
+       },
+       "why": {
+        "en": "Unrelated to the question."
+       }
+      },
+      {
+       "text": "No, solo un po' di tosse.",
+       "ok": true,
+       "tr": {
+        "en": "No, just a bit of a cough."
+       }
+      },
+      {
+       "text": "Sì, il medico è a Milano.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, the doctor is in Milan."
+       },
+       "why": {
+        "en": "Does not answer the question."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Le consiglio queste compresse: una ogni otto ore, dopo i pasti.",
+     "tr": {
+      "en": "I recommend these tablets: one every eight hours, after meals."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Quanto tempo dura il film?",
+       "ok": false,
+       "tr": {
+        "en": "How long is the film?"
+       },
+       "why": {
+        "en": "Unrelated."
+       }
+      },
+      {
+       "text": "Dov'è la fermata?",
+       "ok": false,
+       "tr": {
+        "en": "Where is the stop?"
+       },
+       "why": {
+        "en": "Not relevant to the medicine."
+       }
+      },
+      {
+       "text": "Ci vuole la ricetta del medico?",
+       "ok": true,
+       "tr": {
+        "en": "Do I need a doctor’s prescription?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "No, sono da banco. Sono nove euro.",
+     "tr": {
+      "en": "No, they are over the counter. That's nine euros."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Ecco a lei. Grazie, arrivederci!",
+       "ok": true,
+       "tr": {
+        "en": "Here you are. Thanks, goodbye!"
+       }
+      },
+      {
+       "text": "Sono nove euro, prego.",
+       "ok": false,
+       "tr": {
+        "en": "That's nine euros, please."
+       },
+       "why": {
+        "en": "That is the pharmacist’s line."
+       }
+      },
+      {
+       "text": "Voglio un altro caffè.",
+       "ok": false,
+       "tr": {
+        "en": "I want another coffee."
+       },
+       "why": {
+        "en": "Unrelated."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taxi-aeroporto",
+   "level": "A2",
+   "icon": "🚕",
+   "title": {
+    "en": "Taking a taxi to the airport"
+   },
+   "roles": {
+    "A": {
+     "en": "Taxi driver"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Buonasera, vorrei un biglietto del treno.",
+       "ok": false,
+       "tr": {
+        "en": "Good evening, I'd like a train ticket."
+       },
+       "why": {
+        "en": "You are in a taxi."
+       }
+      },
+      {
+       "text": "Buonasera, all'aeroporto, per favore.",
+       "ok": true,
+       "tr": {
+        "en": "Good evening, to the airport, please."
+       }
+      },
+      {
+       "text": "Buonasera, vorrei un cappuccino.",
+       "ok": false,
+       "tr": {
+        "en": "Good evening, I'd like a cappuccino."
+       },
+       "why": {
+        "en": "A taxi driver does not serve coffee."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certo. Ha molti bagagli?",
+     "tr": {
+      "en": "Of course. Do you have a lot of luggage?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, ho molta fame.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, I'm very hungry."
+       },
+       "why": {
+        "en": "Does not answer about luggage."
+       }
+      },
+      {
+       "text": "Sono nato a Napoli.",
+       "ok": false,
+       "tr": {
+        "en": "I was born in Naples."
+       },
+       "why": {
+        "en": "Unrelated."
+       }
+      },
+      {
+       "text": "Solo una valigia e uno zaino.",
+       "ok": true,
+       "tr": {
+        "en": "Only a suitcase and a backpack."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ha fretta? Il traffico oggi è terribile.",
+     "tr": {
+      "en": "Are you in a hurry? The traffic is terrible today."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Il mio volo è alle otto. Quanto tempo ci vuole?",
+       "ok": true,
+       "tr": {
+        "en": "My flight is at eight. How long does it take?"
+       }
+      },
+      {
+       "text": "No, preferisco il mare.",
+       "ok": false,
+       "tr": {
+        "en": "No, I prefer the sea."
+       },
+       "why": {
+        "en": "Unrelated."
+       }
+      },
+      {
+       "text": "Il mio volo è partito ieri.",
+       "ok": false,
+       "tr": {
+        "en": "My flight left yesterday."
+       },
+       "why": {
+        "en": "Then you would not be going to the airport."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Circa quaranta minuti. ... Eccoci arrivati! Sono trentaquattro euro.",
+     "tr": {
+      "en": "About forty minutes. ... Here we are! That's thirty-four euros."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Non ho fame, grazie.",
+       "ok": false,
+       "tr": {
+        "en": "I'm not hungry, thanks."
+       },
+       "why": {
+        "en": "Unrelated to the fare."
+       }
+      },
+      {
+       "text": "Tenga pure il resto. Buon lavoro!",
+       "ok": true,
+       "tr": {
+        "en": "Keep the change. Have a good shift!"
+       }
+      },
+      {
+       "text": "Fermi qui, sono arrivato!",
+       "ok": false,
+       "tr": {
+        "en": "Stop here, I've arrived!"
+       },
+       "why": {
+        "en": "You have already arrived."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "visita-appartamento",
+   "level": "B1",
+   "icon": "🔑",
+   "title": {
+    "en": "Viewing an apartment"
+   },
+   "roles": {
+    "A": {
+     "en": "Landlady"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Benvenuto! Questo è il soggiorno: come vede è molto luminoso.",
+     "tr": {
+      "en": "Welcome! This is the living room: as you can see it is very bright."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sì, ho molta sete.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, I'm very thirsty."
+       },
+       "why": {
+        "en": "Unrelated to the flat."
+       }
+      },
+      {
+       "text": "Ho già visto abbastanza, arrivederci.",
+       "ok": false,
+       "tr": {
+        "en": "I've seen enough, goodbye."
+       },
+       "why": {
+        "en": "Abrupt and unreasonable: you have just arrived."
+       }
+      },
+      {
+       "text": "Sì, è molto bello. L'appartamento è ammobiliato?",
+       "ok": true,
+       "tr": {
+        "en": "Yes, it is lovely. Is the flat furnished?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Sì, è completamente arredato, ma se preferisce può portare i suoi mobili.",
+     "tr": {
+      "en": "Yes, it is fully furnished, but if you prefer you can bring your own furniture."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Le spese condominiali sono incluse nell'affitto?",
+       "ok": true,
+       "tr": {
+        "en": "Are the service charges included in the rent?"
+       }
+      },
+      {
+       "text": "Quando ha mangiato l'ultima volta?",
+       "ok": false,
+       "tr": {
+        "en": "When did you last eat?"
+       },
+       "why": {
+        "en": "Unrelated and odd."
+       }
+      },
+      {
+       "text": "Il contratto è scaduto ieri.",
+       "ok": false,
+       "tr": {
+        "en": "The contract expired yesterday."
+       },
+       "why": {
+        "en": "There is no contract yet."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "No, sono centoventi euro in più al mese, comprensive di riscaldamento e acqua. La luce e il gas sono a carico dell'inquilino.",
+     "tr": {
+      "en": "No, they are 120 euros extra a month, including heating and water. Electricity and gas are paid by the tenant."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Allora compro la casa domani.",
+       "ok": false,
+       "tr": {
+        "en": "Then I'll buy the house tomorrow."
+       },
+       "why": {
+        "en": "You are renting, not buying."
+       }
+      },
+      {
+       "text": "Capisco. Posso tenere un gatto?",
+       "ok": true,
+       "tr": {
+        "en": "I see. Can I keep a cat?"
+       }
+      },
+      {
+       "text": "Non capisco, io sono il proprietario.",
+       "ok": false,
+       "tr": {
+        "en": "I don't understand, I'm the owner."
+       },
+       "why": {
+        "en": "You are the prospective tenant."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Per i gatti non c'è problema, ma chiediamo un deposito di due mensilità.",
+     "tr": {
+      "en": "Cats are no problem, but we ask for a deposit of two months' rent."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Voglio firmare subito senza leggere il contratto.",
+       "ok": false,
+       "tr": {
+        "en": "I want to sign right away without reading the contract."
+       },
+       "why": {
+        "en": "Unwise; you should read it first."
+       }
+      },
+      {
+       "text": "Preferisco pagare con un gelato.",
+       "ok": false,
+       "tr": {
+        "en": "I'd rather pay with an ice cream."
+       },
+       "why": {
+        "en": "Not a serious answer."
+       }
+      },
+      {
+       "text": "Va bene. Posso pensarci e risponderle entro domani?",
+       "ok": true,
+       "tr": {
+        "en": "All right. Can I think about it and answer you by tomorrow?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certo, nessun problema. Mi chiami pure domani.",
+     "tr": {
+      "en": "Of course, no problem. Just call me tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "telefonata-medico",
+   "level": "B1",
+   "icon": "📞",
+   "title": {
+    "en": "Booking a doctor’s appointment"
+   },
+   "roles": {
+    "A": {
+     "en": "Receptionist"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Studio medico Bianchi, buongiorno.",
+     "tr": {
+      "en": "Dr Bianchi’s surgery, good morning."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Buongiorno, vorrei prendere un appuntamento con il dottore.",
+       "ok": true,
+       "tr": {
+        "en": "Good morning, I'd like to make an appointment with the doctor."
+       }
+      },
+      {
+       "text": "Buongiorno, vorrei prenotare un tavolo per stasera.",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, I'd like to book a table for tonight."
+       },
+       "why": {
+        "en": "You called a doctor’s surgery, not a restaurant."
+       }
+      },
+      {
+       "text": "Buongiorno, sono il dottor Bianchi.",
+       "ok": false,
+       "tr": {
+        "en": "Good morning, I am Dr Bianchi."
+       },
+       "why": {
+        "en": "You are the patient, not the doctor."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certo. Ha dei sintomi particolari?",
+     "tr": {
+      "en": "Of course. Do you have any particular symptoms?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sono molto felice, grazie.",
+       "ok": false,
+       "tr": {
+        "en": "I'm very happy, thank you."
+       },
+       "why": {
+        "en": "Not a symptom, no reason for an appointment."
+       }
+      },
+      {
+       "text": "Ho un forte dolore alla schiena da tre giorni.",
+       "ok": true,
+       "tr": {
+        "en": "I've had a strong back pain for three days."
+       }
+      },
+      {
+       "text": "Il mio cane abbaia molto.",
+       "ok": false,
+       "tr": {
+        "en": "My dog barks a lot."
+       },
+       "why": {
+        "en": "Not a medical problem."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Capisco. Il dottore ha un posto giovedì alle quindici o venerdì alle nove.",
+     "tr": {
+      "en": "I see. The doctor has a slot on Thursday at three or Friday at nine."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Ieri alle nove sarebbe perfetto.",
+       "ok": false,
+       "tr": {
+        "en": "Yesterday at nine would be perfect."
+       },
+       "why": {
+        "en": "You cannot book a time in the past."
+       }
+      },
+      {
+       "text": "Preferisco domenica notte.",
+       "ok": false,
+       "tr": {
+        "en": "I prefer Sunday night."
+       },
+       "why": {
+        "en": "Not one of the offered slots."
+       }
+      },
+      {
+       "text": "Giovedì alle quindici va benissimo.",
+       "ok": true,
+       "tr": {
+        "en": "Thursday at three is perfect."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Perfetto. Mi dice il suo nome e il numero di telefono?",
+     "tr": {
+      "en": "Perfect. Can you give me your name and phone number?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Mi chiamo Anna Smith, il numero è 333 123 4567.",
+       "ok": true,
+       "tr": {
+        "en": "My name is Anna Smith, the number is 333 123 4567."
+       }
+      },
+      {
+       "text": "Il dottore si chiama come me.",
+       "ok": false,
+       "tr": {
+        "en": "The doctor has the same name as me."
+       },
+       "why": {
+        "en": "It does not answer the request."
+       }
+      },
+      {
+       "text": "Non ho nome e non ho telefono.",
+       "ok": false,
+       "tr": {
+        "en": "I have no name and no phone."
+       },
+       "why": {
+        "en": "You could not make a booking then."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Grazie. Si ricordi di portare la tessera sanitaria.",
+     "tr": {
+      "en": "Thank you. Remember to bring your health card."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Non ho nessuna tessera e non la voglio.",
+       "ok": false,
+       "tr": {
+        "en": "I have no card and I don't want one."
+       },
+       "why": {
+        "en": "Uncooperative and unhelpful."
+       }
+      },
+      {
+       "text": "Grazie mille, arrivederci! Sarò puntuale.",
+       "ok": true,
+       "tr": {
+        "en": "Thank you very much, goodbye! I'll be on time."
+       }
+      },
+      {
+       "text": "Buon appetito!",
+       "ok": false,
+       "tr": {
+        "en": "Enjoy your meal!"
+       },
+       "why": {
+        "en": "Wrong phrase for this situation."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negozio-giacca",
+   "level": "B1",
+   "icon": "🧥",
+   "title": {
+    "en": "Buying a jacket"
+   },
+   "roles": {
+    "A": {
+     "en": "Shop assistant"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Buongiorno, posso aiutarla?",
+     "tr": {
+      "en": "Good morning, can I help you?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Sto cercando la fermata dell'autobus.",
+       "ok": false,
+       "tr": {
+        "en": "I'm looking for the bus stop."
+       },
+       "why": {
+        "en": "Wrong shop for that question."
+       }
+      },
+      {
+       "text": "Sto cercando una giacca leggera per la primavera.",
+       "ok": true,
+       "tr": {
+        "en": "I'm looking for a light jacket for spring."
+       }
+      },
+      {
+       "text": "Vorrei una pizza margherita.",
+       "ok": false,
+       "tr": {
+        "en": "I'd like a margherita pizza."
+       },
+       "why": {
+        "en": "This is a clothes shop."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Che taglia porta?",
+     "tr": {
+      "en": "What size do you wear?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Porto sempre gli occhiali.",
+       "ok": false,
+       "tr": {
+        "en": "I always wear glasses."
+       },
+       "why": {
+        "en": "Not a size."
+       }
+      },
+      {
+       "text": "Ho trent’anni.",
+       "ok": false,
+       "tr": {
+        "en": "I'm thirty years old."
+       },
+       "why": {
+        "en": "Age is not a size."
+       }
+      },
+      {
+       "text": "Porto la quarantasei, ma non sono sicuro. Posso provarla?",
+       "ok": true,
+       "tr": {
+        "en": "I wear a 46, but I'm not sure. May I try it on?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certo, il camerino è lì in fondo. Allora, com'è la giacca?",
+     "tr": {
+      "en": "Of course, the fitting room is at the back. So, how is the jacket?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Mi sta bene, ma le maniche sono un po' corte. Ha una taglia più grande?",
+       "ok": true,
+       "tr": {
+        "en": "It fits, but the sleeves are a bit short. Do you have a bigger size?"
+       }
+      },
+      {
+       "text": "È buonissima, ha un sapore delizioso.",
+       "ok": false,
+       "tr": {
+        "en": "It is very good, it tastes delicious."
+       },
+       "why": {
+        "en": "Clothes have no taste."
+       }
+      },
+      {
+       "text": "Non mi sta bene, perciò la compro.",
+       "ok": false,
+       "tr": {
+        "en": "It doesn't fit, so I'll buy it."
+       },
+       "why": {
+        "en": "Illogical."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Ecco la quarantotto. È in saldo: costa ottanta euro invece di cento.",
+     "tr": {
+      "en": "Here is the 48. It is in the sale: it costs 80 euros instead of 100."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "È troppo cara, quindi ne prendo cinque.",
+       "ok": false,
+       "tr": {
+        "en": "It's too expensive, so I'll take five."
+       },
+       "why": {
+        "en": "Illogical."
+       }
+      },
+      {
+       "text": "Perfetto, la prendo. Posso pagare con la carta?",
+       "ok": true,
+       "tr": {
+        "en": "Perfect, I'll take it. Can I pay by card?"
+       }
+      },
+      {
+       "text": "Ottanta euro? Che bella camera!",
+       "ok": false,
+       "tr": {
+        "en": "Eighty euros? What a lovely room!"
+       },
+       "why": {
+        "en": "This is a shop, not a hotel."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certo. Ecco lo scontrino. Buona giornata!",
+     "tr": {
+      "en": "Of course. Here is your receipt. Have a nice day!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reclamo-albergo",
+   "level": "B2",
+   "icon": "🛎️",
+   "title": {
+    "en": "Complaining at a hotel"
+   },
+   "roles": {
+    "A": {
+     "en": "Receptionist"
+    },
+    "B": {
+     "en": "You"
+    }
+   },
+   "lines": [
+    {
+     "who": "A",
+     "text": "Reception, buonasera. Come posso aiutarla?",
+     "tr": {
+      "en": "Reception, good evening. How can I help you?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Buonasera, l'aria condizionata funziona benissimo, grazie.",
+       "ok": false,
+       "tr": {
+        "en": "Good evening, the air conditioning works very well, thank you."
+       },
+       "why": {
+        "en": "There would be no reason to call."
+       }
+      },
+      {
+       "text": "Buonasera, voglio il mio denaro subito, altrimenti chiamo la polizia!",
+       "ok": false,
+       "tr": {
+        "en": "Good evening, I want my money right now, or I'll call the police!"
+       },
+       "why": {
+        "en": "Far too aggressive for a first, fixable problem."
+       }
+      },
+      {
+       "text": "Buonasera, sono nella camera 214 e purtroppo l'aria condizionata non funziona.",
+       "ok": true,
+       "tr": {
+        "en": "Good evening, I am in room 214 and unfortunately the air conditioning is not working."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Mi dispiace molto. Mando subito un tecnico. Intanto, vuole che le cambiamo camera?",
+     "tr": {
+      "en": "I am very sorry. I will send a technician right away. In the meantime, would you like us to change your room?"
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Se possibile sì, grazie, ma preferirei una camera più silenziosa, sul cortile.",
+       "ok": true,
+       "tr": {
+        "en": "If possible yes, thank you, but I'd prefer a quieter room, facing the courtyard."
+       }
+      },
+      {
+       "text": "No, preferisco dormire sul tavolo della hall.",
+       "ok": false,
+       "tr": {
+        "en": "No, I'd rather sleep on the table in the lobby."
+       },
+       "why": {
+        "en": "Absurd."
+       }
+      },
+      {
+       "text": "Sì, ma vorrei una camera più piccola e senza bagno.",
+       "ok": false,
+       "tr": {
+        "en": "Yes, but I'd like a smaller room without a bathroom."
+       },
+       "why": {
+        "en": "Illogical for someone complaining about comfort."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certo, abbiamo una camera libera al terzo piano. Purtroppo è un po' più piccola, ma ha un balcone.",
+     "tr": {
+      "en": "Certainly, we have a free room on the third floor. Unfortunately it is a bit smaller, but it has a balcony."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Mi dispiace, ma non ho mai chiesto un cambio di camera.",
+       "ok": false,
+       "tr": {
+        "en": "I'm sorry, but I never asked for a room change."
+       },
+       "why": {
+        "en": "You have just agreed to it."
+       }
+      },
+      {
+       "text": "Va benissimo, purché possa trasferirmi entro mezz'ora: sono stanco dal viaggio.",
+       "ok": true,
+       "tr": {
+        "en": "That's fine, as long as I can move within half an hour: I'm tired from the journey."
+       }
+      },
+      {
+       "text": "Allora preferisco il vostro ristorante.",
+       "ok": false,
+       "tr": {
+        "en": "Then I prefer your restaurant."
+       },
+       "why": {
+        "en": "Does not respond to the offer."
+       }
+      }
+     ]
+    },
+    {
+     "who": "A",
+     "text": "Certamente. Il facchino porterà i bagagli. Inoltre, per il disagio, le offriamo la colazione gratuita domani mattina.",
+     "tr": {
+      "en": "Certainly. The porter will bring your luggage. Also, for the inconvenience, we offer you free breakfast tomorrow morning."
+     }
+    },
+    {
+     "who": "B",
+     "choices": [
+      {
+       "text": "Non voglio la colazione, voglio un rimborso totale per tutto il soggiorno.",
+       "ok": false,
+       "tr": {
+        "en": "I don't want breakfast, I want a full refund for the whole stay."
+       },
+       "why": {
+        "en": "Out of proportion to the problem and the generous offer."
+       }
+      },
+      {
+       "text": "Quindi la colazione non era inclusa fin dall'inizio?",
+       "ok": false,
+       "tr": {
+        "en": "So breakfast was not included from the start?"
+       },
+       "why": {
+        "en": "Misreads the offer: it is a gesture of apology."
+       }
+      },
+      {
+       "text": "La ringrazio, è molto gentile. Spero che per il resto del soggiorno vada tutto bene.",
+       "ok": true,
+       "tr": {
+        "en": "Thank you, that is very kind. I hope the rest of my stay goes well."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

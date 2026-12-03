@@ -74,7 +74,7 @@
     unlock();
     if (!voice) pickVoice();
     const make = () => {
-      const u = new SpeechSynthesisUtterance(clean(text));
+      const u = new SpeechSynthesisUtterance(opts.raw ? String(text).replace(/\s+/g, ' ').trim() : clean(text));
       u.lang = LANG;
       if (voice) u.voice = voice;
       u.rate = opts.rate || 0.92;

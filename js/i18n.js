@@ -18,8 +18,8 @@
       'course.hint': 'Jede Sprache hat ihren eigenen Lernstand. Portugiesisch (Brasilien), Französisch und Italienisch gibt es nur mit englischer Oberfläche.',
 
       // Navigation
-      'tab.practice': 'Üben', 'tab.vocab': 'Vokabeln', 'tab.verbs': 'Verben', 'tab.grammar': 'Grammatik', 'tab.stats': 'Statistik', 'tab.lessons': 'Lektionen',
-      'view.practice': 'Üben', 'view.vocab': 'Vokabeln', 'view.verbs': 'Verben', 'view.detail': 'Konjugation', 'view.grammar': 'Grammatik', 'view.stats': 'Statistik', 'view.lessons': 'Lektionen',
+      'tab.practice': 'Üben', 'tab.vocab': 'Vokabeln', 'tab.verbs': 'Verben', 'tab.grammar': 'Grammatik', 'tab.stats': 'Statistik', 'tab.lessons': 'Lernen',
+      'view.practice': 'Üben', 'view.vocab': 'Vokabeln', 'view.verbs': 'Verben', 'view.detail': 'Konjugation', 'view.grammar': 'Grammatik', 'view.stats': 'Statistik', 'view.lessons': 'Lernen',
       'les.progress': '{done} von {total} Lektionen abgeschlossen', 'les.exercises': '{n} Übungen', 'les.new': 'Neu', 'les.refresh': 'Auffrischen', 'les.due': 'Fällig',
       'les.refreshOk': 'Stark! Nächste Auffrischung in {d} Tagen.', 'les.refreshBad': 'Noch nicht ganz sicher – wir fragen in {d} Tagen nochmal.',
       'les.start': 'Los geht’s', 'les.loading': 'Lektionen werden geladen …', 'les.error': 'Lektionen konnten nicht geladen werden.', 'les.retryLoad': 'Nochmal versuchen',
@@ -271,8 +271,8 @@
       'course.title': 'I\'m learning',
       'course.hint': 'Each language keeps its own progress. Portuguese (Brazil), French and Italian are available with an English interface.',
 
-      'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.verbs': 'Verbs', 'tab.grammar': 'Grammar', 'tab.stats': 'Stats', 'tab.lessons': 'Lessons',
-      'view.practice': 'Practice', 'view.vocab': 'Vocabulary', 'view.verbs': 'Verbs', 'view.detail': 'Conjugation', 'view.grammar': 'Grammar', 'view.stats': 'Statistics', 'view.lessons': 'Lessons',
+      'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.verbs': 'Verbs', 'tab.grammar': 'Grammar', 'tab.stats': 'Stats', 'tab.lessons': 'Learn',
+      'view.practice': 'Practice', 'view.vocab': 'Vocabulary', 'view.verbs': 'Verbs', 'view.detail': 'Conjugation', 'view.grammar': 'Grammar', 'view.stats': 'Statistics', 'view.lessons': 'Learn',
       'les.progress': '{done} of {total} lessons completed', 'les.exercises': '{n} exercises', 'les.new': 'New', 'les.refresh': 'Refresh', 'les.due': 'Due',
       'les.refreshOk': 'Nice! Next refresh in {d} days.', 'les.refreshBad': 'Not quite there yet – we will ask again in {d} days.',
       'les.start': 'Start', 'les.loading': 'Loading lessons …', 'les.error': 'Could not load the lessons.', 'les.retryLoad': 'Try again',
