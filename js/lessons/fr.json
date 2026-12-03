@@ -62,7 +62,7 @@
      "options": [
       "Le",
       "Les",
-      "Des"
+      "Un"
      ],
      "answer": 1,
      "tr": {
@@ -76,7 +76,8 @@
      "type": "gap",
      "q": "Voici ___ ami de Paul. (m.)",
      "answer": [
-      "l'"
+      "l'",
+      "un"
      ],
      "tr": {
       "en": "Here is Paul's friend."
@@ -328,7 +329,7 @@
      "options": [
       "une",
       "de",
-      "la"
+      "du"
      ],
      "answer": 1,
      "tr": {
@@ -580,7 +581,7 @@
     "en": "Adjective agreement and position"
    },
    "intro": {
-    "en": "<p>Adjectives agree in gender and number: <b>un grand garçon, une grande fille, des grands garçons</b>. Usually they go after the noun: <b>une voiture rouge</b>.</p><p>BANGS adjectives (Beauty, Age, Number, Goodness, Size) go before: <b>beau, joli, jeune, vieux, nouveau, petit, grand, gros, bon, mauvais, long</b>.</p><table><tr><th>masc.</th><th>before vowel</th><th>fem.</th></tr><tr><td>beau</td><td>bel</td><td>belle</td></tr><tr><td>nouveau</td><td>nouvel</td><td>nouvelle</td></tr><tr><td>vieux</td><td>vieil</td><td>vieille</td></tr></table><p><b>Un bel homme, une belle maison.</b></p>"
+    "en": "<p>Adjectives agree in gender and number: <b>un grand garçon, une grande fille, de grands garçons</b>. Usually they go after the noun: <b>une voiture rouge</b>.</p><p>BANGS adjectives (Beauty, Age, Number, Goodness, Size) go before: <b>beau, joli, jeune, vieux, nouveau, petit, grand, gros, bon, mauvais, long</b>.</p><table><tr><th>masc.</th><th>before vowel</th><th>fem.</th></tr><tr><td>beau</td><td>bel</td><td>belle</td></tr><tr><td>nouveau</td><td>nouvel</td><td>nouvelle</td></tr><tr><td>vieux</td><td>vieil</td><td>vieille</td></tr></table><p><b>Un bel homme, une belle maison.</b></p>"
    },
    "exercises": [
     {
@@ -1746,7 +1747,7 @@
    "exercises": [
     {
      "type": "choice",
-     "q": "70 se dit ___.",
+     "q": "En France, 70 se dit ___.",
      "options": [
       "septante",
       "soixante-dix",
@@ -1762,7 +1763,7 @@
     },
     {
      "type": "choice",
-     "q": "80 se dit ___.",
+     "q": "En France, 80 se dit ___.",
      "options": [
       "huitante",
       "quatre-vingts",
@@ -1791,7 +1792,7 @@
     },
     {
      "type": "choice",
-     "q": "90 se dit ___.",
+     "q": "En France, 90 se dit ___.",
      "options": [
       "nonante",
       "quatre-vingt-dix",
@@ -2480,7 +2481,8 @@
      "type": "gap",
      "q": "C'est la ___ note de la classe. (the worst)",
      "answer": [
-      "pire"
+      "pire",
+      "plus mauvaise"
      ],
      "tr": {
       "en": "It is the worst grade."
@@ -2789,16 +2791,16 @@
      "type": "choice",
      "q": "Il ___ aime. (he loves her)",
      "options": [
-      "la",
+      "l'",
       "lui",
-      "le"
+      "leur"
      ],
      "answer": 0,
      "tr": {
       "en": "He loves her."
      },
      "explain": {
-      "en": "aimer takes a direct object: la."
+      "en": "aimer takes a direct object: la becomes l' before a vowel (il l'aime)."
      }
     },
     {
@@ -3326,7 +3328,8 @@
      "type": "gap",
      "q": "Elle ___ (être) là demain.",
      "answer": [
-      "sera"
+      "sera",
+      "est"
      ],
      "tr": {
       "en": "She will be here tomorrow."
@@ -3341,7 +3344,7 @@
      "options": [
       "irai",
       "allerai",
-      "vais"
+      "irais"
      ],
      "answer": 0,
      "tr": {
@@ -3355,7 +3358,8 @@
      "type": "gap",
      "q": "Tu ___ (faire) tes devoirs ce soir ?",
      "answer": [
-      "feras"
+      "feras",
+      "fais"
      ],
      "tr": {
       "en": "Will you do your homework tonight?"
@@ -3400,7 +3404,8 @@
      "type": "gap",
      "q": "Vous ___ (venir) à la fête ?",
      "answer": [
-      "viendrez"
+      "viendrez",
+      "venez"
      ],
      "tr": {
       "en": "Will you come to the party?"
@@ -3445,7 +3450,8 @@
      "type": "gap",
      "q": "Quand tu ___ (pouvoir), appelle-moi.",
      "answer": [
-      "pourras"
+      "pourras",
+      "peux"
      ],
      "tr": {
       "en": "When you can, call me."
@@ -3459,8 +3465,8 @@
      "q": "Elle ___ très heureuse.",
      "options": [
       "sera",
-      "serait",
-      "est"
+      "serais",
+      "sois"
      ],
      "answer": 0,
      "tr": {
@@ -4292,7 +4298,8 @@
      "type": "gap",
      "q": "S'il pleut, nous ___ (rester) à la maison.",
      "answer": [
-      "resterons"
+      "resterons",
+      "restons"
      ],
      "tr": {
       "en": "If it rains, we will stay at home."
@@ -4411,7 +4418,8 @@
      "type": "gap",
      "q": "Si tu étudies, tu ___ (réussir) l'examen.",
      "answer": [
-      "réussiras"
+      "réussiras",
+      "réussis"
      ],
      "tr": {
       "en": "If you study, you will pass the exam."

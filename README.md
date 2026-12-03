@@ -21,6 +21,7 @@ und speichert den Lernstand auf einem eigenen kleinen Server (z. B. Raspberry Pi
 - **Zusatzpakete** (Vokabeln → Kategorien): 16 Pakete à 40 Wörter/Sätze je Sprache (Themen, Redewendungen,
   Reisesätze, Restaurant, Einkaufen, Smalltalk, Notfälle, Alltag, Umgangssprache), nach Belieben hinzufügbar.
 - **Lektionen** (eigener Tab): 25 Grammatik-Lektionen je Sprache (A1–B2) mit Erklärung und Übungen; abgeschlossen ab 80 %.
+  Abgeschlossene Lektionen kommen als kurze Auffrischung (5 Übungen) nach 7 → 21 → 60 → 150 → 365 Tagen wieder.
   Inhalte in `js/lessons/<kurs>.json` (Format: [docs/lessons.md](docs/lessons.md), Prüfen: `node tools/check-lessons.mjs`).
   Quellen in `data/packs/<kurs>/`, Paketliste `data/packs/packs.json` → `node tools/build-packs.mjs`.
 
@@ -88,7 +89,8 @@ conjuga newcode anna                                       # Code vergessen → 
 conjuga deluser anna                                       # Zugang entfernen (Daten bleiben)
 conjuga admin elias                                        # Admin: kann in der App (Tab „Statistik“) Freunde einladen
 ```
-Als Admin geht das Einladen auch direkt in der App: Tab „Statistik“ → „Freunde einladen“ → Link teilen.
+Als Admin geht das Einladen auch direkt in der App: Tab „Statistik“ → „Freunde einladen“ → Sprache wählen → Link teilen.
+Beim ersten Öffnen führt ein kurzer Willkommensbildschirm durch Sprache, Tagesziel und „Zum Home-Bildschirm“.
 Einladungslink in **Safari** öffnen → angemeldet. Danach Teilen → **Zum Home-Bildschirm**.
 Man bleibt dauerhaft angemeldet: Der Code liegt im Gerät, steckt in der Start-Adresse des
 Home-Bildschirm-Symbols und zusätzlich in einem 10 Jahre gültigen Server-Cookie, über das sich die App

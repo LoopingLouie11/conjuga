@@ -1039,7 +1039,7 @@
  {
   "id": "tocar.verb",
   "w": "toucher",
-  "en": "to touch, to play (an instrument)",
+  "en": "to touch",
   "pos": "verb",
   "lvl": "A1",
   "topic": "Verben",
@@ -1677,7 +1677,7 @@
  {
   "id": "dejar.verb",
   "w": "laisser",
-  "en": "to leave, to let, to lend",
+  "en": "to leave, to let",
   "pos": "verb",
   "lvl": "A2",
   "topic": "Verben",
@@ -1936,7 +1936,7 @@
   "topic": "Verben",
   "ex": "Le médecin m'a ordonné du repos.",
   "exEn": "The doctor ordered me to rest.",
-  "note": "'To send' = envoyer."
+  "note": "'Commander' = to order (food, goods)."
  },
  {
   "id": "gastar.verb",
@@ -1997,7 +1997,7 @@
   "pos": "verb",
   "lvl": "A2",
   "topic": "Verben",
-  "ex": "Le cours termine à midi.",
+  "ex": "Le cours se termine à midi.",
   "exEn": "The lesson ends at noon.",
   "note": "'Venir de' + infinitive = to have just done."
  },
@@ -2020,8 +2020,7 @@
   "lvl": "A2",
   "topic": "Verben",
   "ex": "Il a installé la tente en dix minutes.",
-  "exEn": "He set up the tent in ten minutes.",
-  "note": "To ride a horse = monter à cheval; a bike = faire du vélo."
+  "exEn": "He set up the tent in ten minutes."
  },
  {
   "id": "pintar.verb",
@@ -2351,7 +2350,7 @@
   "topic": "Verben",
   "ex": "Montez dans le bus par l'avant.",
   "exEn": "Get on the bus at the front.",
-  "note": "Passé composé with être (with an object: avoir). Upload = télécharger / mettre en ligne."
+  "note": "Passé composé with être (with an object: avoir). Upload = téléverser / mettre en ligne."
  },
  {
   "id": "compartir.verb",
@@ -2393,7 +2392,7 @@
   "topic": "Verben",
   "ex": "Il a accompli sa mission.",
   "exEn": "He has accomplished his mission.",
-  "note": "To turn (age): avoir … ans (Demain, j'ai 30 ans). To keep a promise: tenir sa promesse."
+  "note": "Also: réaliser. To keep a promise: tenir sa promesse."
  },
  {
   "id": "discutir.verb",

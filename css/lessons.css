@@ -57,3 +57,7 @@
 .les-end-sc { font-size: 17px; font-weight: 600; }
 .les-end-msg { margin-top: 8px; font-size: 16px; }
 .les-end-best { margin-top: 6px; font-size: 14px; color: var(--muted); }
+
+/* Auffrischen */
+.les-due { flex: none; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--warn); background: var(--warn-bg); border-radius: 999px; padding: 3px 8px; margin-right: 8px; }
+.les-row .les-due:last-child { margin-right: 0; }

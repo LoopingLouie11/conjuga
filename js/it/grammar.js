@@ -10,7 +10,7 @@
       form: 'Stem (infinitive minus -are/-ere/-ire) + ending: <span class="nw">-o, -i, -a, -iamo, -ate, -ano</span> (-are), <span class="nw">-o, -i, -e, -iamo, -ete, -ono</span> (-ere), <span class="nw">-o, -i, -e, -iamo, -ite, -ono</span> (-ire). Many -ire verbs insert <i>-isc-</i> (capisco).',
       use: 'The present, habits, general truths, and fixed plans in the near future. Also used for “have been doing” with <i>da</i> (<i>Abito qui da due anni</i>).',
       signal: 'oggi, adesso, ora, sempre, di solito, ogni giorno, il lunedì, domani (plans)',
-      examples: ['Di solito <b>mangio</b> alle una.', 'Domani <b>parto</b> presto.'],
+      examples: ['Di solito <b>mangio</b> all\'una.', 'Domani <b>parto</b> presto.'],
       notes: ['The subject pronoun is usually dropped: <i>Parlo italiano</i>, not <i>Io parlo italiano</i> (use it only for emphasis or contrast).'],
       groups: ['isc', 'presente-irr', 'io-stem', 'boot', 'contracted', 'care-gare', 'ciare-giare', 'iare', 'ii-stress'],
     },
@@ -249,7 +249,7 @@
     },
     {
       id: 'reg-ire', cat: 'Regular', name: 'Regular -ire verbs (without -isc-)', short: 'dormire',
-      desc: 'Follow the pattern of <i>dormire</i> without exception. The only difference from -ere verbs is in noi/voi (dormiamo, dormite), the imperfetto and the passato remoto. Compare the -isc- verbs (capire), which have the same endings but insert <i>-isc-</i>.',
+      desc: 'Follow the pattern of <i>dormire</i> without exception. The differences from -ere verbs are in voi (dormite), the imperfetto and the passato remoto. Compare the -isc- verbs (capire), which have the same endings but insert <i>-isc-</i>.',
       test: (g, b, r, irr, cls) => !irr && cls === 'ire' && !g.isc, examples: [['dormire', 'presente']],
     },
   ];

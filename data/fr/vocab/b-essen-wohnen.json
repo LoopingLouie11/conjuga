@@ -481,8 +481,8 @@
   "g": "m",
   "lvl": "A1",
   "topic": "Essen & Trinken",
-  "ex": "Un café crème et une tartine, s'il vous plaît.",
-  "exEn": "A coffee with milk and a slice of bread and butter, please.",
+  "ex": "Un café au lait et une tartine, s'il vous plaît.",
+  "exEn": "A café au lait and a slice of bread and butter, please.",
   "note": "in a café, order: un café crème (or un crème)"
  },
  {
@@ -529,8 +529,8 @@
   "g": "m",
   "lvl": "A2",
   "topic": "Essen & Trinken",
-  "ex": "On prend un verre de vin.",
-  "exEn": "We're having a glass of wine.",
+  "ex": "Ce verre à vin est très joli.",
+  "exEn": "This wine glass is very pretty.",
   "note": "prendre un verre = to have a drink"
  },
  {
@@ -835,8 +835,8 @@
   "g": "f",
   "lvl": "A2",
   "topic": "Essen & Trinken",
-  "ex": "Les fraises à la chantilly, c'est délicieux.",
-  "exEn": "Strawberries with whipped cream are delicious.",
+  "ex": "Les fraises à la crème, c'est délicieux.",
+  "exEn": "Strawberries with cream are delicious.",
   "note": "whipped cream = la crème chantilly"
  },
  {
@@ -1084,7 +1084,7 @@
  {
   "id": "cerdo.noun2",
   "w": "le porc",
-  "en": "the pig, the pork",
+  "en": "the pork",
   "pos": "noun",
   "g": "m",
   "lvl": "A2",
@@ -1563,8 +1563,8 @@
   "pos": "adj",
   "lvl": "A1",
   "topic": "Einkaufen & Geld",
-  "ex": "Les fruits du marché sont moins chers.",
-  "exEn": "The fruit at the market is cheaper.",
+  "ex": "Ces chaussures sont bon marché.",
+  "exEn": "These shoes are cheap.",
   "note": "invariable; everyday: pas cher / pas chère"
  },
  {
@@ -2047,7 +2047,7 @@
   "g": "f",
   "lvl": "A2",
   "topic": "Einkaufen & Geld",
-  "ex": "Il y a beaucoup de queue à la caisse.",
+  "ex": "Il y a une longue queue à la caisse.",
   "exEn": "There's a long line at the checkout.",
   "note": "faire la queue = to stand in line; also: the tail"
  },
@@ -2605,7 +2605,7 @@
   "topic": "Haus & Wohnen",
   "ex": "J'habite au troisième étage.",
   "exEn": "I live on the third floor.",
-  "note": "masculine; the plant = la plante"
+  "note": "masculine; ground floor = le rez-de-chaussée"
  },
  {
   "id": "planta-baja.noun",
@@ -3297,8 +3297,8 @@
   "g": "f",
   "lvl": "B1",
   "topic": "Haus & Wohnen",
-  "ex": "Quelqu'un sonne à la porte.",
-  "exEn": "Someone is ringing the doorbell.",
+  "ex": "J'ai appuyé sur la sonnette, mais personne n'a répondu.",
+  "exEn": "I pressed the doorbell, but nobody answered.",
   "note": "false friend: le timbre = the stamp"
  },
  {

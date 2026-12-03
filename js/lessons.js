@@ -1,7 +1,7 @@
 /*
  * Tab „Lektionen“: Grammatik-Lektionen mit Übungen (Format: docs/lessons.md).
  * Daten: js/lessons/<kurs>.json, wird erst beim ersten Öffnen geladen.
- * Fortschritt: state.stats.lessons[id] = { best, done, t } (über Geräte abgeglichen, siehe App.allStats).
+ * Fortschritt: state.stats.lessons[id] = { best, done, t, rv, ri } (rv = nächste Auffrischung, ri = Abstand in Tagen) (über Geräte abgeglichen, siehe App.allStats).
  * Schnittstelle zu app.js: Lessons.render(), Lessons.back().
  */
 (function () {
@@ -18,6 +18,9 @@
   let failed = false;
   let screen = 'list';   // list | intro | ex | end
   let lesson = null, idx = 0, results = [], answered = false;
+  let exs = [];          // Übungen der laufenden Runde (Lektion oder Auffrischung)
+  let refreshing = false, refreshInfo = null;
+  const DAY = 864e5, STEPS = [7, 21, 60, 150, 365], MAX_DUE = 3, REFRESH_N = 5;
 
   const norm = (s) => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim();
   const L = (o) => (o == null ? '' : typeof o === 'string' ? o : (I.lang === 'de' && o.de) || o.en || o.de || '');
@@ -63,9 +66,11 @@
     window.scrollTo(0, 0);
   }
 
+  const isDue = (x) => !!(x && x.done && x.rv && x.rv <= Date.now());
+
   function status(l, p) {
     const x = p[l.id];
-    if (x && x.done) return `<span class="les-st done">✓</span>`;
+    if (x && x.done) return (isDue(x) ? `<span class="les-due">${esc(t('les.due'))}</span>` : '') + `<span class="les-st done">✓</span>`;
     if (x && x.best) return `<span class="les-st">${x.best}%</span>`;
     return `<span class="les-st new">${esc(t('les.new'))}</span>`;
   }
@@ -79,6 +84,17 @@
     const levels = [];
     data.forEach((l) => { const lv = l.level || ''; if (!levels.includes(lv)) levels.push(lv); });
     levels.sort();
+    const due = data.filter((l) => isDue(p[l.id])).sort((a, b) => p[a.id].rv - p[b.id].rv).slice(0, MAX_DUE);
+    if (due.length) {
+      h += `<div class="section-title">${esc(t('les.refresh'))}</div><ul class="les-list les-refresh">`;
+      for (const l of due) {
+        h += `<li><button type="button" class="les-row" data-refresh="${esc(l.id)}">
+          <span class="les-ic">${esc(l.icon || '📘')}</span>
+          <span class="les-tt"><b>${esc(L(l.title))}</b><small>${esc(t('les.exercises', { n: Math.min(REFRESH_N, (l.exercises || []).length) }))}</small></span>
+          <span class="les-due">${esc(t('les.due'))}</span></button></li>`;
+      }
+      h += '</ul>';
+    }
     for (const lv of levels) {
       const items = data.filter((l) => (l.level || '') === lv);
       if (lv) h += `<div class="section-title">${esc(lv)}</div>`;
@@ -92,12 +108,25 @@
       h += '</ul>';
     }
     el().innerHTML = h;
-    el().querySelectorAll('.les-row').forEach((b) => b.addEventListener('click', () => open(b.dataset.id)));
+    el().querySelectorAll('.les-row[data-id]').forEach((b) => b.addEventListener('click', () => open(b.dataset.id)));
+    el().querySelectorAll('.les-row[data-refresh]').forEach((b) => b.addEventListener('click', () => startRefresh(b.dataset.refresh)));
+  }
+
+  function startRefresh(id) {
+    lesson = data.find((l) => l.id === id);
+    if (!lesson) return;
+    const all = (lesson.exercises || []).slice();
+    for (let i = all.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [all[i], all[j]] = [all[j], all[i]]; }
+    exs = all.slice(0, REFRESH_N);
+    refreshing = true; refreshInfo = null;
+    idx = 0; results = []; answered = false; screen = 'ex';
+    render();
   }
 
   function open(id) {
     lesson = data.find((l) => l.id === id);
     if (!lesson) return;
+    refreshing = false;
     screen = 'intro';
     render();
   }
@@ -110,12 +139,13 @@
   }
 
   function start() {
+    exs = lesson.exercises; refreshing = false;
     idx = 0; results = []; answered = false; screen = 'ex';
     render();
   }
 
   function dotsHtml() {
-    const n = lesson.exercises.length;
+    const n = exs.length;
     let h = '<div class="les-dots" aria-label="' + esc(t('les.step', { i: idx + 1, n })) + '">';
     for (let i = 0; i < n; i++) {
       const c = i < results.length ? (results[i] ? 'ok' : 'bad') : i === idx ? 'cur' : '';
@@ -135,7 +165,7 @@
   }
 
   function renderEx() {
-    const ex = lesson.exercises[idx];
+    const ex = exs[idx];
     const q = String(ex.q || '');
     const parts = q.split('___');
     const sentence = parts.length > 1
@@ -219,29 +249,43 @@
     const dots = el().querySelectorAll('.les-dots i');
     if (dots[idx]) dots[idx].className = ok ? 'ok' : 'bad';
     const n = el().querySelector('#lesNext');
-    n.textContent = t(idx + 1 >= lesson.exercises.length ? 'les.finish' : 'les.next');
+    n.textContent = t(idx + 1 >= exs.length ? 'les.finish' : 'les.next');
     n.classList.remove('hidden');
     n.focus({ preventScroll: true });
   }
 
   function advance() {
     if (!answered) return;
-    if (idx + 1 >= lesson.exercises.length) { finishLesson(); return; }
+    if (idx + 1 >= exs.length) { finishLesson(); return; }
     idx++;
     renderEx();
   }
 
   let lastPct = 0, prevBest = 0;
   function finishLesson() {
-    const n = lesson.exercises.length;
+    const n = exs.length;
     const okN = results.filter(Boolean).length;
     lastPct = Math.round((okN / n) * 100);
     const st = A.state.stats;
     st.lessons = st.lessons || {};
     const old = progress()[lesson.id] || {};
+    const now = Date.now();
     prevBest = old.best || 0;
-    const best = Math.max(prevBest, lastPct);
-    st.lessons[lesson.id] = { best, done: !!old.done || best >= PASS, t: Date.now() };
+    if (refreshing) {
+      // Auffrischung: Bestwert bleibt, nur der Wiederholungsplan ändert sich
+      let ri, rv, ok = lastPct >= PASS;
+      if (ok) { ri = STEPS.find((d) => d > (old.ri || 0)) || STEPS[STEPS.length - 1]; rv = now + ri * DAY; }
+      else { ri = STEPS[0]; rv = now + 2 * DAY; }
+      st.lessons[lesson.id] = { best: old.best || 0, done: true, t: now, rv, ri };
+      refreshInfo = { ok, days: ok ? ri : 2 };
+    } else {
+      const best = Math.max(prevBest, lastPct);
+      const done = !!old.done || best >= PASS;
+      const e = { best, done, t: now };
+      if (old.rv) { e.rv = old.rv; e.ri = old.ri; }
+      else if (done) { e.rv = now + STEPS[0] * DAY; e.ri = STEPS[0]; } // erstmals abgeschlossen
+      st.lessons[lesson.id] = e;
+    }
     A.state.statsUpdated = Date.now();
     A.save();
     screen = 'end';
@@ -249,7 +293,8 @@
   }
 
   function renderEnd() {
-    const n = lesson.exercises.length, okN = results.filter(Boolean).length;
+    if (refreshing) { renderRefreshEnd(); return; }
+    const n = exs.length, okN = results.filter(Boolean).length;
     const passed = lastPct >= PASS;
     const best = (progress()[lesson.id] || {}).best || lastPct;
     const i = data.indexOf(lesson);
@@ -268,7 +313,19 @@
     if (nextL) el().querySelector('#lesNextL').addEventListener('click', () => open(nextL.id));
   }
 
-  function toList() { screen = 'list'; lesson = null; render(); }
+  function renderRefreshEnd() {
+    const n = exs.length, okN = results.filter(Boolean).length;
+    const ok = refreshInfo ? refreshInfo.ok : lastPct >= PASS;
+    el().innerHTML = `<div class="card les-end">
+      <div class="les-end-ic">${ok ? '🎉' : '💪'}</div>
+      <div class="les-end-pct ${ok ? 'ok' : 'bad'}">${lastPct}%</div>
+      <div class="les-end-sc">${esc(t('les.score', { ok: okN, total: n }))}</div>
+      <div class="les-end-msg">${esc(t(ok ? 'les.refreshOk' : 'les.refreshBad', { d: refreshInfo ? refreshInfo.days : 2 }))}</div></div>
+      <button class="btn primary block" id="lesList">${esc(t('les.list'))}</button>`;
+    el().querySelector('#lesList').addEventListener('click', toList);
+  }
+
+  function toList() { screen = 'list'; lesson = null; refreshing = false; render(); }
 
   // Zurück-Taste der Kopfzeile: true = behandelt
   function back() {

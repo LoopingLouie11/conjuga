@@ -92,7 +92,8 @@
      "type": "gap",
      "q": "Mangio ___ mela ogni giorno.",
      "answer": [
-      "una"
+      "una",
+      "la"
      ],
      "tr": {
       "en": "I eat an apple every day."
@@ -103,7 +104,7 @@
     },
     {
      "type": "choice",
-     "q": "Vorrei ___ spagnolo, per favore.",
+     "q": "C'è ___ spagnolo in classe.",
      "options": [
       "un",
       "uno",
@@ -111,7 +112,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "I would like a Spaniard, please."
+      "en": "There is a Spaniard in class."
      },
      "explain": {
       "en": "spagnolo starts with s + consonant: uno."
@@ -215,7 +216,7 @@
       "en": "friends"
      },
      "explain": {
-      "en": "Most masculine nouns in -co form the plural in -ci (amico → amici)."
+      "en": "Amico is an exception: its plural is amici (many other masculine nouns in -co take -chi, e.g. fuoco → fuochi)."
      }
     },
     {
@@ -1331,7 +1332,7 @@
       "en": "We are talking about the students."
      },
      "explain": {
-      "en": "parlare di + gli = degli (before a vowel)."
+      "en": "di + gli = degli (gli is used before masculine plurals starting with a vowel or s + consonant: gli studenti)."
      }
     },
     {
@@ -1357,7 +1358,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "The gift is from my friend."
+      "en": "The gift is my friend's."
      },
      "explain": {
       "en": "Possession: di + la = della."
@@ -1986,8 +1987,8 @@
      "q": "Questo vino è ___ di quello.",
      "options": [
       "migliore",
-      "più buono",
-      "più bene"
+      "più bene",
+      "più meglio"
      ],
      "answer": 0,
      "tr": {
@@ -2015,7 +2016,7 @@
      "q": "È la ragazza ___ simpatica della classe.",
      "options": [
       "più",
-      "la più",
+      "il più",
       "molto"
      ],
      "answer": 0,
@@ -2863,7 +2864,7 @@
      "options": [
       "sono andato",
       "andavo",
-      "andai"
+      "andrei"
      ],
      "answer": 0,
      "tr": {
@@ -2920,7 +2921,7 @@
      "q": "L'anno scorso ___ in Francia.",
      "options": [
       "siamo stati",
-      "eravamo",
+      "saremo",
       "siamo"
      ],
      "answer": 0,
@@ -3796,7 +3797,7 @@
     },
     {
      "type": "gap",
-     "q": "Il cinema, ___ cui sono andato ieri, è chiuso. (in)",
+     "q": "Il cinema, ___ cui sono stato ieri, è chiuso. (in)",
      "answer": [
       "in"
      ],
@@ -3945,7 +3946,7 @@
      "options": [
       "male",
       "cattivamente",
-      "malamente"
+      "cattivo"
      ],
      "answer": 0,
      "tr": {

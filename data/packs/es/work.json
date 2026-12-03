@@ -128,7 +128,7 @@
 "g": "f",
 "lvl": "B1",
 "ex": "Adjunta una carta de presentación.",
-"exDe": "Hängen Sie ein Anschreiben an.",
+"exDe": "Füge ein Anschreiben bei.",
 "exEn": "Attach a cover letter."
 },
 {
@@ -358,13 +358,13 @@
 "exEn": "Please call my office."
 },
 {
-"w": "el aviso",
+"w": "el preaviso",
 "de": "die Kündigungsfrist",
 "en": "notice (period)",
 "pos": "noun",
 "g": "m",
 "lvl": "B2",
-"ex": "Tienes que dar un aviso de un mes.",
+"ex": "Tienes que dar un preaviso de un mes.",
 "exDe": "Du musst mit einer Frist von einem Monat kündigen.",
 "exEn": "You have to give one month's notice."
 },

@@ -182,7 +182,7 @@
  {
   "id": "bajo-a.adj",
   "w": "bas/basse",
-  "en": "short (person), low",
+  "en": "low",
   "pos": "adj",
   "lvl": "A1",
   "topic": "Eigenschaften",
@@ -403,7 +403,7 @@
  {
   "id": "cierto-a.adj",
   "w": "certain(e)",
-  "en": "true; certain",
+  "en": "certain, sure",
   "pos": "adj",
   "lvl": "A2",
   "topic": "Eigenschaften",
@@ -478,7 +478,7 @@
  {
   "id": "raro-a.adj",
   "w": "bizarre",
-  "en": "strange, weird; rare",
+  "en": "strange, weird",
   "pos": "adj",
   "lvl": "A2",
   "topic": "Eigenschaften",
@@ -1496,7 +1496,7 @@
  {
   "id": "su.pron",
   "w": "son/sa/ses",
-  "en": "his, her, its, their, your (formal)",
+  "en": "his, her, its, one's",
   "pos": "pron",
   "lvl": "A1",
   "topic": "Kleine Wörter",
@@ -1517,7 +1517,7 @@
  {
   "id": "vuestro-a.pron",
   "w": "votre/vos",
-  "en": "your (informal plural)",
+  "en": "your (formal or plural)",
   "pos": "pron",
   "lvl": "A1",
   "topic": "Kleine Wörter",
@@ -1846,7 +1846,7 @@
  {
   "id": "aunque.conj",
   "w": "bien que",
-  "en": "although, even though, even if",
+  "en": "although, even though",
   "pos": "conj",
   "lvl": "A2",
   "topic": "Kleine Wörter",
@@ -1900,7 +1900,7 @@
  {
   "id": "le.pron",
   "w": "lui",
-  "en": "(to) him, (to) her, (to) you (formal)",
+  "en": "(to) him, (to) her",
   "pos": "pron",
   "lvl": "A2",
   "topic": "Kleine Wörter",
@@ -2144,7 +2144,7 @@
  {
   "id": "suyo-a.pron",
   "w": "le sien/la sienne",
-  "en": "his, hers, theirs, yours (formal)",
+  "en": "his, hers, its",
   "pos": "pron",
   "lvl": "B1",
   "topic": "Kleine Wörter",
@@ -2177,7 +2177,7 @@
  {
   "id": "cualquiera.pron",
   "w": "n'importe qui",
-  "en": "any, anyone, whichever",
+  "en": "anyone, whoever",
   "pos": "pron",
   "lvl": "B1",
   "topic": "Kleine Wörter",

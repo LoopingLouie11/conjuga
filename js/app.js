@@ -63,6 +63,11 @@
   state.resetAt = state.resetAt || 0;
   state.favUpdated = state.favUpdated || 0;
   state.statsUpdated = state.statsUpdated || 0;
+  // Tagesziel aus dem Willkommensbildschirm, der danach den Kurs gewechselt hat
+  try {
+    const pg = +localStorage.getItem('conjuga:welcomeGoal');
+    if (pg) { state.settings.dailyGoal = pg; localStorage.removeItem('conjuga:welcomeGoal'); }
+  } catch (e) { /* kein Speicher */ }
 
   let mergedCache = null;
   const saveLocal = () => { mergedCache = null; localStorage.setItem(STORE_KEY, JSON.stringify(state)); };
@@ -88,6 +93,7 @@
         if (!x) { m.lessons[id] = { ...l }; continue; }
         x.best = Math.max(x.best || 0, l.best || 0);
         x.done = !!(x.done || l.done);
+        if ((l.t || 0) > (x.t || 0)) { x.rv = l.rv; x.ri = l.ri; } // Auffrischungsplan: neuester Stand gewinnt
         x.t = Math.max(x.t || 0, l.t || 0);
       }
       for (const [d, n] of Object.entries(s.days || {})) m.days[d] = (m.days[d] || 0) + n;
@@ -147,10 +153,10 @@
     window.scrollTo(0, 0);
   }
   function setTab(tab) {
+    if (tab === 'verbs') { grammarMode = 'verbs'; tab = 'grammar'; } // Verben liegen im Tab „Grammatik“
     currentTab = tab;
     document.querySelectorAll('.tabbar button').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
     show(tab);
-    if (tab === 'verbs') renderVerbList();
     if (tab === 'stats') renderStats();
     if (tab === 'grammar') renderGrammar();
     if (tab === 'lessons' && window.Lessons) window.Lessons.render();
@@ -903,14 +909,17 @@
   function renderGrammar() {
     const seg = $('#grammarSeg');
     seg.innerHTML = '';
-    [['tenses', t('grammar.tenses')], ['groups', t('grammar.groups')]].forEach(([v, l]) => {
+    [['tenses', t('grammar.tenses')], ['groups', t('grammar.groups')], ['verbs', t('grammar.verbs')]].forEach(([v, l]) => {
       const b = document.createElement('button');
       b.textContent = l;
       b.className = v === grammarMode ? 'on' : '';
       b.addEventListener('click', () => { grammarMode = v; renderGrammar(); window.scrollTo(0, 0); });
       seg.appendChild(b);
     });
-    $('#grammarBody').innerHTML = grammarMode === 'tenses' ? tensesHtml() : groupsHtml();
+    $('#verbsPane').classList.toggle('hidden', grammarMode !== 'verbs');
+    $('#grammarBody').classList.toggle('hidden', grammarMode === 'verbs');
+    if (grammarMode === 'verbs') { $('#grammarBody').innerHTML = ''; renderVerbList(); }
+    else $('#grammarBody').innerHTML = grammarMode === 'tenses' ? tensesHtml() : groupsHtml();
   }
 
   function openGroup(id) {
@@ -1234,7 +1243,7 @@
     if (!$('#view-practice').classList.contains('hidden') && current && !current.answered && S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
     if (!$('#view-practice').classList.contains('hidden') && !current) nextQuestion();
     if (!$('#view-stats').classList.contains('hidden')) renderStats();
-    else if (!$('#view-verbs').classList.contains('hidden')) renderVerbList();
+    else if (!$('#view-grammar').classList.contains('hidden') && grammarMode === 'verbs') renderVerbList();
   }
 
   function ago(ts) {
@@ -1398,16 +1407,24 @@
   renderScore();
   setTab('practice');
   const invite = Sync.codeFromUrl();
+  // welcome.js wird erst nach app.js geladen → erst nach dem Parsen aufrufen
+  const welcome = (user) => {
+    const go = () => { if (window.Welcome) window.Welcome.maybeShow({ user }); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  };
   if (invite) {
     const before = Sync.load();
-    if (before && before.code === invite) syncNow();
+    if (before && before.code === invite) { syncNow(); welcome(before.user); }
     else loginWith(invite)
-      .then((ok) => { if (ok && !$('#view-stats').classList.contains('hidden')) renderStats(); if (ok) alert(t('sync.welcome', { user: Sync.load()?.user || '' })); })
-      .catch((e) => alert(t('sync.loginFail', { msg: e.message })));
-  } else if (Sync.load()) syncNow();
-  else {
-    // Lokaler Speicher leer (neues Home-Bildschirm-Icon, Safari hat aufgeräumt) → still per Cookie wieder anmelden
-    Sync.restore().then((cfg) => { if (cfg && !Sync.load()) return loginWith(null, cfg); }).catch(() => {});
+      .then((ok) => { if (ok && !$('#view-stats').classList.contains('hidden')) renderStats(); if (ok) welcome(Sync.load()?.user || ''); })
+      .catch((e) => { alert(t('sync.loginFail', { msg: e.message })); welcome(''); });
+  } else {
+    welcome('');
+    if (Sync.load()) syncNow();
+    else {
+      // Lokaler Speicher leer (neues Home-Bildschirm-Icon, Safari hat aufgeräumt) → still per Cookie wieder anmelden
+      Sync.restore().then((cfg) => { if (cfg && !Sync.load()) return loginWith(null, cfg); }).catch(() => {});
+    }
   }
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {

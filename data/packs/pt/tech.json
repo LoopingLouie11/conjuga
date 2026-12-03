@@ -323,12 +323,12 @@
   "exEn": "The update takes a few minutes."
  },
  {
-  "w": "o código QR",
+  "w": "o QR code",
   "en": "QR code",
   "pos": "noun",
   "g": "m",
   "lvl": "B1",
-  "ex": "Escaneie o código QR para entrar.",
+  "ex": "Escaneie o QR code para entrar.",
   "exEn": "Scan the QR code to sign in.",
   "icon": "📱"
  },

@@ -212,8 +212,8 @@
   "en": "A bag, please.",
   "pos": "phrase",
   "lvl": "A1",
-  "ex": "Vuole un sacchetto? Costa dieci centesimi.",
-  "exEn": "Do you want a bag? It costs ten cents."
+  "ex": "Scusi, vorrei un sacchetto, per favore.",
+  "exEn": "Excuse me, I'd like a bag, please."
  },
  {
   "w": "Il prezzo è sull'etichetta.",
@@ -314,11 +314,11 @@
   "exEn": "I'd like to buy a present for Anna's birthday."
  },
  {
-  "w": "Ha un'altra qualità?",
-  "en": "Do you have another quality?",
+  "w": "Ha qualcosa di meno caro?",
+  "en": "Do you have something cheaper?",
   "pos": "phrase",
   "lvl": "B2",
-  "ex": "È un po' caro: ha un'altra qualità?",
+  "ex": "È un po' caro: ha qualcosa di meno caro?",
   "exEn": "It's a bit expensive: do you have another quality?"
  }
 ]

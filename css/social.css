@@ -45,3 +45,8 @@
 .admin-users li > span { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
 .admin-users small { color: var(--muted); font-size: 12px; }
 .danger-text { color: var(--bad, #c8432b); }
+
+/* Einladung: Sprachwahl */
+.invite-lang { display: flex; gap: 6px; margin-bottom: 8px; }
+.invite-lang button { flex: 1; height: 44px; font-size: 24px; line-height: 1; border: 2px solid transparent; border-radius: 12px; background: var(--surface-2); touch-action: manipulation; }
+.invite-lang button.on { border-color: var(--accent); background: var(--surface); }

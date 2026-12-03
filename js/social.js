@@ -165,11 +165,14 @@
     } finally { URL.revokeObjectURL(url); }
   }
 
+  let inviteCourse = COURSE.id; // Sprache, in der der Einladungslink startet
+
   async function renderAdmin() {
     const wrap = $('#adminWrap');
     if (!wrap || !me || !me.admin) return;
     const users = await Sync.request('admin/users');
     wrap.innerHTML = `<div class="section-title">${esc(tt('admin'))}</div><div class="card admin-card">
+      <div class="invite-lang" id="inviteLang" role="group">${COURSE.ORDER.map((id) => `<button type="button" class="${id === inviteCourse ? 'on' : ''}" data-course="${id}" title="${esc(COURSE.ALL[id].name)}" aria-label="${esc(COURSE.ALL[id].name)}">${COURSE.ALL[id].flag}</button>`).join('')}</div>
       <div class="invite-row"><input class="search" id="inviteName" placeholder="${esc(tt('namePh'))}" autocapitalize="off" autocorrect="off" spellcheck="false">
         <button class="btn primary" id="inviteBtn">${esc(tt('invite'))}</button></div>
       <div id="inviteOut"></div>
@@ -177,12 +180,19 @@
         <span><b>${esc(u.user)}</b>${u.admin ? ' ★' : ''}<small>${esc(tt('lastActive', { when: ago(u.last) }))} ${u.courses.map((c) => COURSE.ALL[c]?.flag || '').join('')}</small></span>
         ${u.admin ? '' : `<button class="btn ghost small" data-act="code">${esc(tt('newCode'))}</button><button class="btn ghost small danger-text" data-act="del">${esc(tt('remove'))}</button>`}</li>`).join('')}</ul></div>`;
     const showLink = (name, code) => {
-      const link = `${location.origin}${location.pathname}#code=${code}`;
+      const cid = inviteCourse;
+      const link = `${location.origin}${location.pathname}?course=${cid}#code=${code}`;
       $('#inviteOut').innerHTML = `<p class="hint">${esc(tt('inviteFor', { name }))}</p><p class="invite-link"><code>${esc(link)}</code></p>
         <div class="sync-actions">${navigator.share ? `<button class="btn" id="shareLink">${esc(tt('share'))}</button>` : ''}<button class="btn" id="copyLink">${esc(tt('copy'))}</button></div>`;
       $('#shareLink')?.addEventListener('click', () => navigator.share({ title: 'Conjuga', text: tt('inviteText'), url: link }).catch(() => {}));
       $('#copyLink').addEventListener('click', async (e) => { try { await navigator.clipboard.writeText(link); e.target.textContent = tt('copied'); } catch (err) { /* manuell kopieren */ } });
     };
+    wrap.querySelector('#inviteLang').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-course]');
+      if (!b) return;
+      inviteCourse = b.dataset.course;
+      wrap.querySelectorAll('#inviteLang button').forEach((x) => x.classList.toggle('on', x === b));
+    });
     $('#inviteBtn').addEventListener('click', async () => {
       const name = $('#inviteName').value.trim().toLowerCase();
       if (!name) return;

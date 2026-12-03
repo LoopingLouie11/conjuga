@@ -32,7 +32,7 @@
       use: 'Ongoing or repeated actions in the past, descriptions, states, and background scenes. No clear beginning or end is stressed.',
       signal: 'd’habitude, souvent, toujours, autrefois, chaque jour, quand j’étais petit, pendant que, à cette époque',
       examples: ['Quand j’étais petit, nous <b>habitions</b> à Lyon.', 'Il <b>pleuvait</b> et je <b>lisais</b> un livre.'],
-      notes: ['Spelling is kept soft before -a-: <i>je mangeais, nous commencions → il commençait</i>.',
+      notes: ['Spelling is kept soft before -a-: <i>je mangeais, il commençait</i>.',
         'The nous and vous forms of -yer verbs keep both letters: <i>nous payions, vous nettoyiez</i>.',
         'Typical contrast: <i>Je lisais</i> (background) when <i>le téléphone a sonné</i> (event, passé composé).'],
       groups: ['cer', 'ger', 'yer', 'iss', 'irr-top'],
@@ -182,7 +182,7 @@
     },
     {
       id: 'enir', cat: '3rd group families', name: '-enir (venir, tenir)', short: 'venir → je viens',
-      desc: 'Stem <b>vien-</b> (je viens, il vient, ils viennent), <b>ven-</b> (nous venons), passé simple <i>vins</i>, future <b>viendr-</b>, participle <i>venu</i>. Same for tenir, devenir, revenir, obtenir, retenir, se souvenir. venir and its compounds take <b>être</b> (<i>je suis venu</i>), tenir and obtenir take avoir.',
+      desc: 'Stem <b>vien-</b> (je viens, il vient, ils viennent), <b>ven-</b> (nous venons), passé simple <i>vins</i>, future <b>viendr-</b>, participle <i>venu</i>. Same for tenir, devenir, revenir, obtenir, retenir, se souvenir. venir, devenir and revenir take <b>être</b> (<i>je suis venu</i>); tenir, obtenir, retenir and most other compounds take <b>avoir</b>.',
       test: (g, b) => /enir$/.test(b), examples: [['venir', 'present'], ['tenir', 'futur']], show: pres0,
     },
     {

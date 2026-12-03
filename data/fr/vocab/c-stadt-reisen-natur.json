@@ -949,8 +949,8 @@
   "pos": "phrase",
   "lvl": "A2",
   "topic": "Reisen",
-  "ex": "Le prix de la chambre est petit-déjeuner compris ?",
-  "exEn": "Is breakfast included in the room price?"
+  "ex": "La chambre coûte soixante euros, petit-déjeuner compris.",
+  "exEn": "The room costs sixty euros, breakfast included."
  },
  {
   "id": "de-ida-y-vuelta.phrase",

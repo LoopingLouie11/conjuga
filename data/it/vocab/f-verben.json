@@ -94,7 +94,7 @@
   "pos": "verb",
   "lvl": "A1",
   "topic": "Verben",
-  "ex": "Metti i piatti sulla tavola, per favore.",
+  "ex": "Metti i piatti sul tavolo, per favore.",
   "exEn": "Put the plates on the table, please.",
   "note": "past participle messo"
  },
@@ -192,7 +192,7 @@
   "pos": "verb",
   "lvl": "A2",
   "topic": "Verben",
-  "ex": "I bambini ridono molto con quel pagliaccio.",
+  "ex": "I bambini ridono molto di quel pagliaccio.",
   "exEn": "The children laugh a lot at that clown.",
   "note": "past participle riso; to laugh at = ridere di"
  },
@@ -2007,7 +2007,7 @@
   "topic": "Verben",
   "ex": "Lo spettacolo termina a mezzanotte.",
   "exEn": "The show ends at midnight.",
-  "note": "'I've just…' = sono appena…, ho appena…"
+  "note": "more formal than finire"
  },
  {
   "id": "tirar.verb",
@@ -2687,8 +2687,8 @@
   "pos": "verb",
   "lvl": "B1",
   "topic": "Verben",
-  "ex": "Scusi, ho sbagliato numero.",
-  "exEn": "Sorry, I've got the wrong number.",
+  "ex": "Mi sono sbagliato: il treno parte alle nove.",
+  "exEn": "I was wrong: the train leaves at nine.",
   "note": "sbagliare (non-reflexive) + noun: sbagliare strada = to take the wrong road"
  },
  {

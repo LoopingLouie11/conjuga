@@ -20,7 +20,8 @@
       // Navigation
       'tab.practice': 'Üben', 'tab.vocab': 'Vokabeln', 'tab.verbs': 'Verben', 'tab.grammar': 'Grammatik', 'tab.stats': 'Statistik', 'tab.lessons': 'Lektionen',
       'view.practice': 'Üben', 'view.vocab': 'Vokabeln', 'view.verbs': 'Verben', 'view.detail': 'Konjugation', 'view.grammar': 'Grammatik', 'view.stats': 'Statistik', 'view.lessons': 'Lektionen',
-      'les.progress': '{done} von {total} Lektionen abgeschlossen', 'les.exercises': '{n} Übungen', 'les.new': 'Neu',
+      'les.progress': '{done} von {total} Lektionen abgeschlossen', 'les.exercises': '{n} Übungen', 'les.new': 'Neu', 'les.refresh': 'Auffrischen', 'les.due': 'Fällig',
+      'les.refreshOk': 'Stark! Nächste Auffrischung in {d} Tagen.', 'les.refreshBad': 'Noch nicht ganz sicher – wir fragen in {d} Tagen nochmal.',
       'les.start': 'Los geht’s', 'les.loading': 'Lektionen werden geladen …', 'les.error': 'Lektionen konnten nicht geladen werden.', 'les.retryLoad': 'Nochmal versuchen',
       'les.empty': 'Für diesen Kurs gibt es noch keine Lektionen.', 'les.check': 'Prüfen', 'les.next': 'Weiter', 'les.finish': 'Ergebnis',
       'les.ok': 'Richtig!', 'les.accent': 'Richtig – achte auf die Akzente.', 'les.wrong': 'Leider falsch.', 'les.solution': 'Lösung:',
@@ -52,7 +53,7 @@
       'practice.check': 'Prüfen',
       'practice.next': 'Weiter',
       'practice.srs': 'Wiederholen',
-      'practice.free': 'Frei üben',
+      'practice.free': 'Frei',
       'practice.srsInfo': '{due} fällig · {n} neue übrig heute',
       'practice.allDone': 'Alles erledigt 🎉',
       'practice.nothingDue': 'Für heute ist nichts mehr fällig.',
@@ -112,6 +113,7 @@
       // Grammatik
       'grammar.tenses': 'Zeitformen',
       'grammar.groups': 'Sonderfälle',
+      'grammar.verbs': 'Verben',
       'grammar.form': 'Bildung:',
       'grammar.use': 'Verwendung:',
       'grammar.signal': 'Signalwörter:',
@@ -271,7 +273,8 @@
 
       'tab.practice': 'Practice', 'tab.vocab': 'Vocab', 'tab.verbs': 'Verbs', 'tab.grammar': 'Grammar', 'tab.stats': 'Stats', 'tab.lessons': 'Lessons',
       'view.practice': 'Practice', 'view.vocab': 'Vocabulary', 'view.verbs': 'Verbs', 'view.detail': 'Conjugation', 'view.grammar': 'Grammar', 'view.stats': 'Statistics', 'view.lessons': 'Lessons',
-      'les.progress': '{done} of {total} lessons completed', 'les.exercises': '{n} exercises', 'les.new': 'New',
+      'les.progress': '{done} of {total} lessons completed', 'les.exercises': '{n} exercises', 'les.new': 'New', 'les.refresh': 'Refresh', 'les.due': 'Due',
+      'les.refreshOk': 'Nice! Next refresh in {d} days.', 'les.refreshBad': 'Not quite there yet – we will ask again in {d} days.',
       'les.start': 'Start', 'les.loading': 'Loading lessons …', 'les.error': 'Could not load the lessons.', 'les.retryLoad': 'Try again',
       'les.empty': 'There are no lessons for this course yet.', 'les.check': 'Check', 'les.next': 'Next', 'les.finish': 'Results',
       'les.ok': 'Correct!', 'les.accent': 'Correct – watch the accents.', 'les.wrong': 'Not quite.', 'les.solution': 'Solution:',
@@ -301,7 +304,7 @@
       'practice.check': 'Check',
       'practice.next': 'Next',
       'practice.srs': 'Review',
-      'practice.free': 'Free practice',
+      'practice.free': 'Free',
       'practice.srsInfo': '{due} due · {n} new left today',
       'practice.allDone': 'All done 🎉',
       'practice.nothingDue': 'Nothing else is due today.',
@@ -358,6 +361,7 @@
 
       'grammar.tenses': 'Tenses',
       'grammar.groups': 'Special cases',
+      'grammar.verbs': 'Verbs',
       'grammar.form': 'Formation:',
       'grammar.use': 'Use:',
       'grammar.signal': 'Signal words:',

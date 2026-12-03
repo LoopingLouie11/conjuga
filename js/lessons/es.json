@@ -138,7 +138,7 @@
       "La",
       "Las"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
       "en": "The water is very cold.",
       "de": "Das Wasser ist sehr kalt."
@@ -1999,7 +1999,8 @@
      "type": "gap",
      "q": "Mi hermano ___ estudia ni trabaja. (neither … nor)",
      "answer": [
-      "no"
+      "no",
+      "ni"
      ],
      "tr": {
       "en": "My brother neither studies nor works.",
@@ -2084,14 +2085,14 @@
       "del",
       "de"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": {
       "en": "I come from work by bus.",
       "de": "Ich komme mit dem Bus von der Arbeit."
      },
      "explain": {
-      "en": "de = from; no article here.",
-      "de": "de = von; hier ohne Artikel."
+      "en": "de + el = del: from work.",
+      "de": "de + el = del: von der Arbeit."
      }
     },
     {
@@ -2210,7 +2211,7 @@
     },
     {
      "type": "choice",
-     "q": "Busco ___ mi gato.",
+     "q": "Busco ___ mi hermano.",
      "options": [
       "—",
       "a",
@@ -2218,12 +2219,12 @@
      ],
      "answer": 1,
      "tr": {
-      "en": "I am looking for my cat.",
-      "de": "Ich suche meine Katze."
+      "en": "I am looking for my brother.",
+      "de": "Ich suche meinen Bruder."
      },
      "explain": {
-      "en": "Personal a also for pets we care about.",
-      "de": "Persönliches a auch bei geliebten Haustieren."
+      "en": "Personal a before a specific person.",
+      "de": "Persönliches a vor bestimmter Person."
      }
     }
    ]
@@ -2986,7 +2987,8 @@
      "type": "gap",
      "q": "Te ___ mañana. (ver, yo)",
      "answer": [
-      "veo"
+      "veo",
+      "veré"
      ],
      "tr": {
       "en": "I will see you tomorrow.",
@@ -3032,7 +3034,7 @@
     },
     {
      "type": "choice",
-     "q": "Ya ___ he dicho mil veces. (la verdad)",
+     "q": "Ya te ___ he dicho mil veces. (la verdad)",
      "options": [
       "la",
       "lo",
@@ -3296,7 +3298,7 @@
     },
     {
      "type": "choice",
-     "q": "Tengo que ___ la verdad (a él).",
+     "q": "Tengo que ___. (la verdad, a él)",
      "options": [
       "decírselo",
       "decírsela",
@@ -3335,14 +3337,14 @@
       "nos las",
       "os las"
      ],
-     "answer": 1,
+     "answer": 2,
      "tr": {
       "en": "Can you send us the photos? – Of course, I will send them to you today.",
       "de": "Kannst du uns die Fotos schicken? – Klar, ich schicke sie euch heute."
      },
      "explain": {
-      "en": "nos las: indirect before direct.",
-      "de": "nos las: indirekt vor direkt."
+      "en": "os las: you (plural), indirect before direct.",
+      "de": "os las: euch (Plural), indirekt vor direkt."
      }
     },
     {
@@ -3513,13 +3515,14 @@
     },
     {
      "type": "gap",
-     "q": "Vivimos aquí ___ tres años.",
+     "q": "Viví en Cádiz ___ tres años.",
      "answer": [
-      "por"
+      "por",
+      "durante"
      ],
      "tr": {
-      "en": "We lived here for three years.",
-      "de": "Wir wohnen hier seit drei Jahren."
+      "en": "I lived in Cádiz for three years.",
+      "de": "Ich habe drei Jahre in Cádiz gewohnt."
      },
      "explain": {
       "en": "Duration → por (often omitted).",
@@ -4154,7 +4157,8 @@
      "type": "gap",
      "q": "Mañana ___ calor. (hacer)",
      "answer": [
-      "hará"
+      "hará",
+      "hace"
      ],
      "tr": {
       "en": "It will be hot tomorrow.",
@@ -4220,7 +4224,8 @@
      "type": "gap",
      "q": "Si llueve, nos ___ en casa. (quedar)",
      "answer": [
-      "quedaremos"
+      "quedaremos",
+      "quedamos"
      ],
      "tr": {
       "en": "If it rains, we will stay at home.",
@@ -4253,7 +4258,8 @@
      "type": "gap",
      "q": "Te ___ mañana por teléfono. (llamar, yo)",
      "answer": [
-      "llamaré"
+      "llamaré",
+      "llamo"
      ],
      "tr": {
       "en": "I will call you by phone tomorrow.",
@@ -4266,7 +4272,7 @@
     },
     {
      "type": "choice",
-     "q": "Dentro de una hora ___ a casa.",
+     "q": "Dentro de una hora ___ de casa.",
      "options": [
       "saldré",
       "saliré",
@@ -4564,7 +4570,7 @@
     },
     {
      "type": "choice",
-     "q": "Espero que ___ bien el examen.",
+     "q": "Espero que tú ___ bien en el examen.",
      "options": [
       "sales",
       "salga",
@@ -4917,7 +4923,8 @@
      "type": "gap",
      "q": "Si vienes a Sevilla, te ___ la ciudad. (enseñar, yo)",
      "answer": [
-      "enseñaré"
+      "enseñaré",
+      "enseño"
      ],
      "tr": {
       "en": "If you come to Seville, I will show you the city.",
@@ -5000,7 +5007,8 @@
      "q": "La ciudad ___ nací es muy pequeña.",
      "answer": [
       "donde",
-      "en la que"
+      "en la que",
+      "en que"
      ],
      "tr": {
       "en": "The city where I was born is very small.",
@@ -5117,7 +5125,7 @@
      "options": [
       "qué",
       "que",
-      "lo que"
+      "cuál"
      ],
      "answer": 0,
      "tr": {

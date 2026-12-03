@@ -11,7 +11,7 @@
 
   const TXT = {
     de: {
-      cloze: 'Lückensätze', listen: 'Hören',
+      cloze: 'Lücken', listen: 'Hören',
       clozeTitle: 'Setze die richtige Form ein', listenWord: 'Wort', listenSentence: 'Satz',
       listenTitle: 'Tippe, was du hörst ({lang})',
       check: 'Prüfen', next: 'Weiter', skip: 'Überspringen',
@@ -21,7 +21,7 @@
       placeholder: 'Antwort', yourAnswer: 'Deine Antwort:',
     },
     en: {
-      cloze: 'Fill the gap', listen: 'Listen & type',
+      cloze: 'Gaps', listen: 'Listen',
       clozeTitle: 'Fill in the correct form', listenWord: 'Word', listenSentence: 'Sentence',
       listenTitle: 'Type what you hear ({lang})',
       check: 'Check', next: 'Next', skip: 'Skip',

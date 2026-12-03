@@ -1,10 +1,10 @@
 [
 {"w": "l'embarquement", "en": "boarding", "pos": "noun", "g": "m", "lvl": "B1", "ex": "L'embarquement commence à dix heures.", "exEn": "Boarding starts at ten.", "icon": "🛫"},
 {"w": "la correspondance", "en": "connection (transfer flight or train)", "pos": "noun", "g": "f", "lvl": "B1", "ex": "Mon vol a une correspondance à Lyon.", "exEn": "My flight has a connection in Lyon."},
-{"w": "le report", "en": "postponement", "pos": "noun", "g": "m", "lvl": "B1", "ex": "Le report du départ est annoncé à quinze heures.", "exEn": "The departure has been postponed to 3 p.m."},
+{"w": "le report", "en": "postponement", "pos": "noun", "g": "m", "lvl": "B1", "ex": "Le report du départ à quinze heures a été annoncé.", "exEn": "The departure has been postponed to 3 p.m."},
 {"w": "l'annulation", "en": "cancellation", "pos": "noun", "g": "f", "lvl": "B1", "ex": "L'annulation du vol est due à la grève.", "exEn": "The flight cancellation is due to the strike."},
 {"w": "la traversée", "en": "crossing (by sea)", "pos": "noun", "g": "f", "lvl": "B1", "ex": "La traversée en ferry dure six heures.", "exEn": "The ferry crossing takes six hours."},
-{"w": "le hublot", "en": "window seat (aircraft window)", "pos": "noun", "g": "m", "lvl": "B1", "ex": "Je voudrais une place côté hublot.", "exEn": "I'd like a window seat."},
+{"w": "le hublot", "en": "aircraft window, porthole", "pos": "noun", "g": "m", "lvl": "B1", "ex": "Je voudrais une place côté hublot.", "exEn": "I'd like a window seat."},
 {"w": "l'escale", "en": "stopover", "pos": "noun", "g": "f", "lvl": "B1", "ex": "Le vol fait une escale à Dubaï.", "exEn": "The flight makes a stopover in Dubai."},
 {"w": "le tapis roulant", "en": "baggage carousel", "pos": "noun", "g": "m", "lvl": "B1", "ex": "Les valises arrivent sur le tapis roulant.", "exEn": "The suitcases arrive on the carousel."},
 {"w": "le contrôle douanier", "en": "customs check", "pos": "noun", "g": "m", "lvl": "B1", "ex": "Le contrôle douanier a pris une heure.", "exEn": "The customs check took an hour."},

@@ -91,7 +91,7 @@
       groups: ['eu-ço', 'eu-g', 'eu-irr', 'car-gar-çar', 'cer', 'ger-gir', 'guir', 'st-i', 'st-u', 'st-ei', 'accent', 'full'],
     },
     subjuntivoImperfeito: {
-      form: '3rd person plural preterite minus -ram + <span class="nw">-sse, -sses, -sse, -ssemos, -ssem</span> (falaram → falasse). nós takes an accent in -ar and strong verbs (falássemos, tivéssemos).',
+      form: '3rd person plural preterite minus -ram + <span class="nw">-sse, -sses, -sse, -ssemos, -ssem</span> (falaram → falasse). nós always takes an accent (falássemos, comêssemos, partíssemos, tivéssemos).',
       use: 'Unreal conditions (<i>se</i> + …, “if I …ed”), subjunctive triggers in the past, polite wishes.',
       signal: 'se, como se, queria que, era importante que, ah, se eu pudesse',
       examples: ['Se eu <b>tivesse</b> tempo, eu viajaria mais.', 'Eu queria que você me <b>ajudasse</b>.'],
@@ -250,7 +250,7 @@
     },
     {
       id: 'part-double', cat: 'Participles', name: 'Double participle', short: 'pagar → pago / pagado',
-      desc: 'A few verbs have <b>two</b> participles: a regular long form (-ado/-ido, e.g. <i>pagado</i>) and a short irregular one (<i>pago</i>). In Brazil the short form is used with <i>ter</i> and <i>ser/estar</i> – <i>Eu tinha pago a conta</i> – while the long form is often only used in the passive with <i>ser</i>. Both are accepted when practising.',
+      desc: 'A few verbs have <b>two</b> participles: a regular long form (-ado/-ido, e.g. <i>pagado</i>) and a short irregular one (<i>pago</i>). In modern Brazilian Portuguese the short form is used with <i>ter</i> and <i>ser/estar</i> alike – <i>Eu tinha pago a conta; A conta foi paga</i> – while the long form (<i>pagado</i>) is rare and belongs to the traditional norm (with <i>ter/haver</i>). Both are accepted when practising.',
       test: (g) => !!g.part2, examples: [['pagar', 'perfeitoComposto'], ['ganhar', 'maisQuePerfeito']], show: (c) => c.participio,
     },
     {

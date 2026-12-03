@@ -1227,7 +1227,7 @@
   "topic": "Essen & Trinken",
   "ex": "Você está com sede? Tem água na geladeira.",
   "exEn": "Are you thirsty? There's water in the fridge.",
-  "note": "estar com sede = to be thirsty; careful: a sede (closed e) = the headquarters"
+  "note": "estar com sede = to be thirsty; careful: a sede (open e) = the headquarters"
  },
  {
   "id": "trozo.noun",
@@ -2204,7 +2204,7 @@
   "lvl": "A1",
   "topic": "Einkaufen & Geld",
   "ex": "Me vê meio quilo de morango.",
-  "exEn": "Can I have half a kilo of strawberries."
+  "exEn": "Can I have half a kilo of strawberries?"
  },
  {
   "id": "gramo.noun",
@@ -2405,7 +2405,7 @@
  {
   "id": "cocina.noun",
   "w": "a cozinha",
-  "en": "the kitchen, the stove",
+  "en": "the kitchen",
   "pos": "noun",
   "g": "f",
   "lvl": "A1",

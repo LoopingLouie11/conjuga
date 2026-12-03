@@ -426,7 +426,7 @@
  {
   "id": "pronto.adv",
   "w": "tra poco",
-  "en": "soon; early",
+  "en": "soon, in a little while",
   "pos": "adv",
   "lvl": "A1",
   "topic": "Zeit & Kalender",
@@ -479,7 +479,7 @@
  {
   "id": "luego.adv",
   "w": "più tardi",
-  "en": "later, then",
+  "en": "later",
   "pos": "adv",
   "lvl": "A1",
   "topic": "Zeit & Kalender",
@@ -722,9 +722,9 @@
   "g": "m",
   "lvl": "B1",
   "topic": "Zeit & Kalender",
-  "ex": "Questo palazzo è del Quattrocento.",
+  "ex": "Questo palazzo è del quindicesimo secolo.",
   "exEn": "This building is from the fifteenth century.",
-  "note": "Il Quattrocento = the 1400s"
+  "note": "Il Quattrocento = the 1400s (the fifteenth century)"
  },
  {
   "id": "futuro.noun",
@@ -1151,8 +1151,8 @@
   "pos": "adj",
   "lvl": "A2",
   "topic": "Zahlen & Farben",
-  "ex": "Mia figlia è in sesta elementare.",
-  "exEn": "My daughter is in sixth grade."
+  "ex": "Oggi è il sesto giorno di scuola.",
+  "exEn": "Today is the sixth day of school."
  },
  {
   "id": "septimo-a.adj",
