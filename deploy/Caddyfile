@@ -1,6 +1,41 @@
-# /etc/caddy/Caddyfile – HTTPS mit automatischem Let's-Encrypt-Zertifikat
-# "conjuga.example.duckdns.org" durch deine eigene Adresse ersetzen.
-conjuga.example.duckdns.org {
+# /etc/caddy/Caddyfile – HTTPS mit automatischem Let's-Encrypt-Zertifikat (Caddy 2.6)
+# Caddy liefert die App-Dateien direkt aus /opt/conjuga aus (spart dem Pi Python-Arbeit);
+# nur die API und das persönliche Manifest gehen an den Python-Server.
+# "conjuga.example.duckdns.org" durch deine eigene Adresse ersetzen
+# (oder Umgebungsvariablen CONJUGA_HOST / CONJUGA_ROOT setzen, z. B. zum Testen).
+{$CONJUGA_HOST:conjuga.example.duckdns.org} {
+	root * {$CONJUGA_ROOT:/opt/conjuga}
+
+	# Fallback-Kompression für Dateien ohne .br/.gz-Datei (siehe server/precompress.py)
 	encode gzip
-	reverse_proxy 127.0.0.1:8080
+
+	# Nur diese Pfade gehören zur App – alles andere (data/, server/, tools/, .git, storage …) → 404
+	@api path /api/*
+	@pmanifest {
+		path /manifest.webmanifest
+		expression {http.request.uri.query} != ''
+	}
+	@static path / /index.html /sw.js /manifest.webmanifest /css/* /js/* /icons/*
+
+	handle @api {
+		reverse_proxy 127.0.0.1:8080
+	}
+
+	# Manifest mit ?c=<Code> wird vom Server personalisiert
+	handle @pmanifest {
+		reverse_proxy 127.0.0.1:8080
+	}
+
+	handle @static {
+		# no-cache = immer nachfragen, Caddy antwortet über ETag/Last-Modified billig mit 304.
+		# Das Caching übernimmt der Service Worker; sw.js selbst darf nie veraltet sein.
+		header Cache-Control "no-cache"
+		file_server {
+			precompressed br gzip
+		}
+	}
+
+	handle {
+		respond "not found" 404
+	}
 }

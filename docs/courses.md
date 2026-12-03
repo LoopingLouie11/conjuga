@@ -86,6 +86,11 @@ Hauptform, die anderen in `alternatives`.
 Test: `test/conjugate-<kurs>.test.js` (node, ohne Framework, wie `test/conjugate.test.js`), deckt
 regelmäßige Klassen, alle Rechtschreibregeln und die wichtigen unregelmäßigen Verben in allen Zeiten ab.
 
+## Auslieferung
+Neue Sprachpaket-Dateien unter `js/` werden automatisch ausgeliefert (Caddy: `/js/*`, Python-Server: Whitelist `STATIC_DIRS`);
+Dateien außerhalb von `css/`, `js/`, `icons/` (z. B. `data/`) nicht. Nach dem Deployen `python3 server/precompress.py` ausführen
+(legt `.gz` an) und bei App-Änderungen `VERSION` in `sw.js` erhöhen. Kursbezogene Fehlerberichte (`js/errlog.js`) tragen die Kurs-ID.
+
 ## 3. `js/<kurs>/grammar.js` → `window.Grammar`
 Wie `js/grammar.js`, Texte direkt auf **Englisch** (HTML erlaubt):
 ```js

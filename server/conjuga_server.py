@@ -25,6 +25,8 @@ API:
   POST /api/duels {opponent, course, questions} → {id}    Duell herausfordern (≤ 10 Fragen, gleiche für beide)
   GET  /api/duels → eigene Duelle (neueste zuerst, max. 30) mit Fragen, Ergebnissen und Status
   POST /api/duels/<id>/result {score, ms} → jede Seite einmal
+  POST /api/errors {message, source, line, col, stack, …} → Fehlerbericht der App (≤ 8 KB) → <data>/errors.jsonl (letzte 500)
+  GET/DELETE /api/admin/errors → (nur Admin) Fehlerliste, neueste zuerst (max. 200) / leeren
 """
 import argparse
 import hashlib
@@ -86,6 +88,7 @@ class Store:
         self._locks_guard = threading.Lock()
         self._summaries = {}
         self.duels = Duels(data_dir)
+        self.errors = ErrorLog(data_dir)
 
     def users(self):
         # users.json neu einlesen, wenn per Kommandozeile geändert – kein Neustart nötig
@@ -218,6 +221,56 @@ class Duels:
             d['r'][user] = {'score': score, 'ms': ms, 't': int(time.time())}
             self._save()
             return 200, self.view(d)
+
+
+# ——— Fehlerberichte der App: <data>/errors.jsonl, nur die letzten 500 Zeilen ———
+MAX_ERRORS = 500
+
+
+class ErrorLog:
+    FIELDS = {'message': 400, 'source': 300, 'stack': 1500, 'ua': 200, 'path': 200, 'course': 8, 'version': 40}
+
+    def __init__(self, data_dir):
+        self.path = os.path.join(data_dir, 'errors.jsonl')
+        self.lock = threading.Lock()
+
+    def _lines(self):
+        try:
+            with open(self.path, 'rb') as f:
+                return [ln for ln in f.read().split(b'\n') if ln.strip()]
+        except FileNotFoundError:
+            return []
+
+    def add(self, user, body):
+        entry = {'t': int(time.time()), 'user': user}
+        for k, n in self.FIELDS.items():
+            entry[k] = str(body.get(k) or '')[:n]
+        for k in ('line', 'col'):
+            v = body.get(k)
+            entry[k] = v if isinstance(v, int) and not isinstance(v, bool) and 0 <= v < 10**7 else None
+        line = json.dumps(entry, ensure_ascii=False, separators=(',', ':')).encode()
+        with self.lock:
+            lines = self._lines()
+            lines.append(line)
+            atomic_write(self.path, b'\n'.join(lines[-MAX_ERRORS:]) + b'\n')
+
+    def recent(self, limit=200):
+        with self.lock:
+            lines = self._lines()
+        out = []
+        for ln in reversed(lines[-limit:]):
+            try:
+                out.append(json.loads(ln))
+            except ValueError:
+                pass
+        return out
+
+    def clear(self):
+        with self.lock:
+            try:
+                os.remove(self.path)
+            except FileNotFoundError:
+                pass
 
 
 def valid_questions(qs):
@@ -356,7 +409,10 @@ class Handler(BaseHTTPRequestHandler):
         if path not in STATIC_FILES and not path.startswith(STATIC_DIRS):
             return self.error(HTTPStatus.NOT_FOUND, 'not found')
         full = os.path.realpath(os.path.join(APP_ROOT, path.lstrip('/')))
-        if not full.startswith(APP_ROOT + os.sep) or not os.path.isfile(full):
+        # Nach dem Auflösen von ".." muss die Datei weiterhin in der Whitelist liegen
+        rel = '/' + os.path.relpath(full, APP_ROOT).replace(os.sep, '/')
+        if not full.startswith(APP_ROOT + os.sep) or not (rel in STATIC_FILES or rel.startswith(STATIC_DIRS)) \
+                or not os.path.isfile(full):
             return self.error(HTTPStatus.NOT_FOUND, 'not found')
         st = os.stat(full)
         headers = {'Last-Modified': formatdate(st.st_mtime, usegmt=True), 'Cache-Control': 'no-cache'}
@@ -475,6 +531,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.error(status, res)
             return self.send(HTTPStatus.OK, res, headers=headers)
 
+        if path == '/api/errors' and self.command == 'POST':
+            body = self.read_json(8 * 1024)
+            if body is None:
+                return
+            self.store.errors.add(user, body)
+            return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
+
         # ——— Verwaltung (nur Admin) ———
         if path.startswith('/api/admin/'):
             if not is_admin:
@@ -511,6 +574,11 @@ class Handler(BaseHTTPRequestHandler):
                 out.append({'user': name, 'admin': bool(users[name].get('admin')), 'created': users[name].get('created'),
                             'last': last or None, 'courses': courses, 'display': self.store.profile(name)['display']})
             return self.send(HTTPStatus.OK, out, headers=headers)
+        if parts == ['errors'] and self.command == 'GET':
+            return self.send(HTTPStatus.OK, self.store.errors.recent(200), headers=headers)
+        if parts == ['errors'] and self.command == 'DELETE':
+            self.store.errors.clear()
+            return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
         if parts == ['users'] and self.command == 'POST':
             body = self.read_json()
             if body is None:

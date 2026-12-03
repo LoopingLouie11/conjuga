@@ -64,3 +64,12 @@
 .theme-swatch.on .sw-check { display: grid; }
 .sw-name { font-size: 14px; color: var(--text); }
 .theme-swatch.on .sw-name { font-weight: 600; }
+
+/* Fehlerberichte (Admin) */
+.err-head { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--surface-2); }
+.err-list { list-style: none; margin: 8px 0 0; padding: 0; max-height: 320px; overflow: auto; }
+.err-list li { padding: 6px 0; border-top: 1px solid var(--surface-2); font-size: 13px; }
+.err-list summary { cursor: pointer; display: flex; flex-direction: column; line-height: 1.3; }
+.err-list small { color: var(--muted); font-size: 11px; overflow-wrap: anywhere; }
+.err-msg { overflow-wrap: anywhere; }
+.err-list pre { margin: 6px 0 0; font-size: 11px; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--muted); }

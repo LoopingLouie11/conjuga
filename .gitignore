@@ -2,3 +2,7 @@
 # Benutzerdaten des lokalen Servers
 storage/
 __pycache__/
+
+# Vorkomprimierte Dateien (server/precompress.py)
+*.gz
+*.br

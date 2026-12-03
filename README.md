@@ -73,9 +73,21 @@ python3 server/conjuga_server.py serve
 # → http://localhost:8080  (Daten liegen in ./storage, nicht im Git)
 ```
 
+## Tests
+```sh
+python3 -m unittest server/test_server.py     # im Projektordner; nur Standardbibliothek
+node test/conjugate.test.js                   # Konjugations-Tests (ebenso conjugate-pt/-fr/-it)
+```
+Der Servertest startet den Server auf einem freien Port mit temporärem Datenordner und prüft Datei-Whitelist
+(Pfad-Tricks inbegriffen), Anmeldung/Cookie, Daten (ETag/412, Kurse), Profil/Profilbild, Freunde, Admin, Duelle,
+Fehlerberichte und das persönliche Manifest.
+
 ## Server auf dem Raspberry Pi
 Gedacht für Raspberry Pi OS **Lite** (ohne Desktop) – auch auf Pi 1 / Zero (ARMv6, 256 MB).
 Python 3 ist dort vorinstalliert; für HTTPS kommt [Caddy](https://caddyserver.com) dazu (~30 MB RAM).
+**Caddy liefert die App-Dateien direkt aus `/opt/conjuga` aus** (nur `/`, `index.html`, `sw.js`, `manifest.webmanifest`,
+`css/`, `js/`, `icons/`; alles andere → 404, vorkomprimiert per `precompress.py`); nur `/api/*` und das persönliche
+Manifest (`manifest.webmanifest?c=…`) gehen an den Python-Server, der damit kaum Arbeit hat.
 
 **1. App installieren**
 ```sh
@@ -84,6 +96,7 @@ sudo git clone https://github.com/LoopingLouie11/conjuga.git /opt/conjuga
 sudo useradd --system --no-create-home conjuga
 sudo cp /opt/conjuga/deploy/conjuga.service /etc/systemd/system/
 sudo systemctl enable --now conjuga
+sudo python3 /opt/conjuga/server/precompress.py     # .gz-Dateien für Caddy (siehe „Updates“)
 ```
 
 **2. Von außen per HTTPS erreichbar machen** (nötig für iPhone-App und Offline-Modus)
@@ -93,7 +106,9 @@ sudo systemctl enable --now conjuga
    ```sh
    sudo cp /opt/conjuga/deploy/Caddyfile /etc/caddy/Caddyfile && sudo systemctl reload caddy
    ```
-   Caddy holt das Zertifikat automatisch und erneuert es.
+   Caddy holt das Zertifikat automatisch und erneuert es. Statt die Adresse in der Datei zu ändern, kann man auch
+   die Umgebungsvariable `CONJUGA_HOST` setzen (`sudo systemctl edit caddy` → `[Service]` `Environment=CONJUGA_HOST=…`);
+   `CONJUGA_ROOT` ändert den App-Ordner (Standard `/opt/conjuga`). Caddy muss `/opt/conjuga` lesen dürfen.
 
 Ohne Portweiterleitung geht es auch über Cloudflare Tunnel oder Tailscale Funnel → dort auf `http://127.0.0.1:8080` zeigen.
 
@@ -116,11 +131,20 @@ Nur falls das auf einem Gerät nicht greift: Code im Tab „Statistik“ eingebe
 
 **4. Updates**
 ```sh
-cd /opt/conjuga && sudo git pull && sudo systemctl restart conjuga
+cd /opt/conjuga && sudo git pull && sudo python3 server/precompress.py && sudo systemctl restart conjuga
 ```
+`precompress.py` schreibt neben große css/js/json/html-Dateien (≥ 1 KB) `.gz` (und `.br`, falls das Python-Modul
+`brotli` installiert ist); unveränderte Dateien werden übersprungen, `--clean` löscht alle wieder. **Nach jedem `git pull`
+ausführen** – sonst liefert Caddy veraltete `.gz`-Dateien aus. Die `.gz`/`.br`-Dateien sind in `.gitignore`.
+Caching: Caddy sendet überall `Cache-Control: no-cache` (ETag/Last-Modified → billige 304); das Offline-Caching übernimmt der
+Service Worker, `sw.js` muss immer frisch sein – daher kein `max-age`.
 Bei Änderungen an der App in `sw.js` die `VERSION` erhöhen, damit Geräte die neuen Dateien laden.
 
-**5. Sicherung**: Alle Benutzerdaten liegen in `/var/lib/conjuga` – diesen Ordner regelmäßig kopieren, z. B.
+**5. Fehlerprotokoll**: Die App meldet JavaScript-Fehler angemeldeter Nutzer an den Server (`js/errlog.js`).
+Sie landen in `/var/lib/conjuga/errors.jsonl` (die letzten 500 Zeilen). Admins sehen sie in der App unter
+Profile › Friends › „App errors“ (antippen = Stack, „Clear“ leert die Liste); per Shell: `tail -n 20 /var/lib/conjuga/errors.jsonl`.
+
+**6. Sicherung**: Alle Benutzerdaten liegen in `/var/lib/conjuga` – diesen Ordner regelmäßig kopieren, z. B.
 `sudo tar czf ~/conjuga-$(date +%F).tgz -C /var/lib conjuga`.
 
 ### Umzug von der GitHub-Pages-Version

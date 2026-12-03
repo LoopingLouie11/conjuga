@@ -26,6 +26,7 @@
       weeklyEmpty: 'Practice this week – your recap shows up here next Monday.', friendsSignedOut: 'Sign in to see your friends, the weekly ranking and to challenge them to duels.',
       signIn: 'Sign in', noFriends2: 'You are the only one here so far. Friends are invited by the admin and then show up here.', photoCard: 'Profile photo',
       appearance: 'Appearance', modeSystem: 'System', modeLight: 'Light', modeDark: 'Dark', themeGroup: 'Color theme',
+      appErrors: 'App errors ({n})', clear: 'Clear', noErrors: 'No errors reported.', clearConfirm: 'Clear all error reports?',
       photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share',
     },
   };
@@ -259,6 +260,22 @@
 
   let inviteCourse = COURSE.id; // Sprache, in der der Einladungslink startet
 
+  async function renderErrors() {
+    const box = $('#errLog');
+    if (!box) return;
+    const list = await Sync.request('admin/errors');
+    const when = (t) => new Date(t * 1000).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+    box.innerHTML = `<div class="err-head"><b>${esc(tt('appErrors', { n: list.length }))}</b>${list.length ? `<button class="btn ghost small danger-text" id="errClear">${esc(tt('clear'))}</button>` : ''}</div>
+      ${list.length ? `<ul class="err-list">${list.map((e) => `<li><details><summary><small>${esc(when(e.t))} · ${esc(e.user)} · ${esc(e.course || '')}</small>
+        <span class="err-msg">${esc(e.message)}</span><small>${esc(e.source || '')}${e.line ? ':' + e.line : ''}</small></summary>
+        <pre>${esc(e.stack || '(no stack)')}\n${esc(e.version || '')} ${esc(e.path || '')}\n${esc(e.ua || '')}</pre></details></li>`).join('')}</ul>` : `<p class="hint">${esc(tt('noErrors'))}</p>`}`;
+    $('#errClear')?.addEventListener('click', async () => {
+      if (!confirm(tt('clearConfirm'))) return;
+      await Sync.request('admin/errors', { method: 'DELETE' });
+      renderErrors();
+    });
+  }
+
   async function renderAdmin() {
     const wrap = $('#adminWrap');
     if (!wrap || !me || !me.admin) return;
@@ -270,7 +287,8 @@
       <div id="inviteOut"></div>
       <ul class="admin-users">${users.map((u) => `<li data-user="${esc(u.user)}">${avatarHtml(u.user, u.display, null, 28)}
         <span><b>${esc(u.user)}</b>${u.admin ? ' ★' : ''}<small>${esc(tt('lastActive', { when: ago(u.last) }))} ${u.courses.map((c) => COURSE.ALL[c]?.flag || '').join('')}</small></span>
-        ${u.admin ? '' : `<button class="btn ghost small" data-act="code">${esc(tt('newCode'))}</button><button class="btn ghost small danger-text" data-act="del">${esc(tt('remove'))}</button>`}</li>`).join('')}</ul></div>`;
+        ${u.admin ? '' : `<button class="btn ghost small" data-act="code">${esc(tt('newCode'))}</button><button class="btn ghost small danger-text" data-act="del">${esc(tt('remove'))}</button>`}</li>`).join('')}</ul>
+      <div id="errLog"></div></div>`;
     const showLink = (name, code) => {
       const cid = inviteCourse;
       const link = `${location.origin}${location.pathname}?course=${cid}#code=${code}`;
@@ -294,6 +312,7 @@
         showLink(r.user, r.code);
       } catch (e) { alert(tt('loadFail', { msg: e.message })); }
     });
+    renderErrors().catch(() => {});
     wrap.querySelectorAll('.admin-users [data-act]').forEach((b) => b.addEventListener('click', async () => {
       const name = b.closest('li').dataset.user;
       if (b.dataset.act === 'code') {
