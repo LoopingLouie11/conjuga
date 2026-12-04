@@ -175,12 +175,14 @@
         </div>
         <details class="hint"><summary>${esc(t('sync.showCode'))}</summary><p>${esc(t('sync.codeHint'))}</p><p><code>${esc(cfg.code)}</code></p></details>`;
     }
-    h += `<div class="sub-title">${esc(t('sync.asFile'))}</div>
+    const fileBlock = `<div class="sub-title">${esc(t('sync.asFile'))}</div>
       <div class="sync-actions">
         <button class="btn" id="exportBtn">${esc(t('sync.export'))}</button>
         <button class="btn" id="importBtn">${esc(t('sync.import'))}</button>
       </div>
       <input type="file" id="importFile" accept="application/json,.json" hidden>`;
+    // einfacher Modus: Export/Import eingeklappt unter „Mehr“
+    h += window.Theme && window.Theme.getSimple && window.Theme.getSimple() ? `<details class="file-more"><summary>${esc(t('sync.more'))}</summary>${fileBlock}</details>` : fileBlock;
     el.innerHTML = h;
 
     const on = (id, fn) => { const b = $('#' + id); if (b) b.addEventListener('click', fn); };

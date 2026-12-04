@@ -34,6 +34,8 @@
   let seg = 'lessons';
   try { const s = localStorage.getItem('conjuga:learnSeg'); if (ORDER.includes(s)) seg = s; } catch (e) { /* kein Speicher */ }
   let built = false;
+  // Wirksamer Bereich: im einfachen Modus nur „Lektionen“ (der gemerkte Bereich bleibt gespeichert)
+  const cur = () => (A.simple() ? 'lessons' : seg);
   const root = () => document.getElementById('view-lessons');
 
   function register(id, mod) { mods[id] = mod; }
@@ -49,7 +51,7 @@
     root().querySelector('#learn-lessons').id = 'learnLessons';
     root().querySelector('#learnSeg').addEventListener('click', (e) => {
       const b = e.target.closest('button[data-seg]');
-      if (b && b.dataset.seg !== seg) select(b.dataset.seg);
+      if (b && b.dataset.seg !== cur()) select(b.dataset.seg);
     });
     built = true;
   }
@@ -58,12 +60,12 @@
 
   function drawSeg() {
     root().querySelector('#learnSeg').innerHTML = ORDER.map((id) =>
-      `<button type="button" role="tab" data-seg="${id}" class="${id === seg ? 'on' : ''}" aria-selected="${id === seg}">${esc(tx(id))}</button>`).join('');
-    ORDER.forEach((id) => pane(id).classList.toggle('hidden', id !== seg));
+      `<button type="button" role="tab" data-seg="${id}" class="${id === cur() ? 'on' : ''}" aria-selected="${id === cur()}">${esc(tx(id))}</button>`).join('');
+    ORDER.forEach((id) => pane(id).classList.toggle('hidden', id !== cur()));
   }
 
   function select(id) {
-    const prev = mods[seg];
+    const prev = mods[cur()];
     if (prev && prev.stop) prev.stop();
     stopAudio();
     seg = id;
@@ -74,16 +76,16 @@
   function render() {
     if (!built || !root().querySelector('#learnSeg')) { built = false; build(); }
     drawSeg();
-    const m = mods[seg];
-    if (seg === 'lessons') { if (window.Lessons) window.Lessons.render(); return; }
-    if (m) m.render(pane(seg));
+    const m = mods[cur()];
+    if (cur() === 'lessons') { if (window.Lessons) window.Lessons.render(); return; }
+    if (m) m.render(pane(cur()));
     window.scrollTo(0, 0);
   }
 
   // Zurück-Taste der Kopfzeile: true = behandelt
   function back() {
-    if (seg === 'lessons') return window.Lessons ? window.Lessons.back() : false;
-    const m = mods[seg];
+    if (cur() === 'lessons') return window.Lessons ? window.Lessons.back() : false;
+    const m = mods[cur()];
     return !!(m && m.back && m.back());
   }
 

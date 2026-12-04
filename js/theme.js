@@ -1,6 +1,7 @@
 // Farbthema + Darstellung (System/Hell/Dunkel). Gerätebezogen (nicht synchronisiert).
 // Läuft im <head> vor dem ersten Paint und setzt data-theme / data-mode auf <html>.
 // Schriftgröße: data-size auf <html> ('normal' | 'large' | 'xlarge', 'conjuga:fontsize'), umgesetzt per CSS-Variable --fs (css/style.css: --fs).
+// Einfacher Modus: data-simple="1" auf <html> ('conjuga:simple' = '1'), blendet per CSS (css/simple.css) alles außer den Kernfunktionen aus. Gerätebezogen, Standard aus.
 // data-mode ist immer der wirksame Modus ("light"|"dark"); die Auswahl steht in 'conjuga:mode'.
 (function () {
   // [Anzeigename, [bg, surface, accent] hell, [bg, surface, accent] dunkel] – Spiegel von css/themes.css
@@ -21,6 +22,7 @@
   const getTheme = () => { const t = read('conjuga:theme'); return THEMES[t] ? t : 'terracotta'; };
   const getMode = () => { const m = read('conjuga:mode'); return MODES.includes(m) ? m : 'system'; };
   const getSize = () => { const z = read('conjuga:fontsize'); return SIZES.includes(z) ? z : 'normal'; };
+  const getSimple = () => read('conjuga:simple') === '1';
   const effective = (m) => (m === 'system' ? (mq && mq.matches ? 'dark' : 'light') : m);
 
   function apply() {
@@ -30,6 +32,7 @@
     el.dataset.mode = eff;
     const size = getSize();
     if (size === 'normal') delete el.dataset.size; else el.dataset.size = size;
+    if (getSimple()) el.dataset.simple = '1'; else delete el.dataset.simple;
     const bg = THEMES[theme][eff === 'dark' ? 2 : 1][0];
     let meta = document.querySelector('meta[name="theme-color"]');
     if (!meta) { meta = document.createElement('meta'); meta.name = 'theme-color'; document.head.appendChild(meta); }
@@ -37,9 +40,16 @@
   }
   function setTheme(t) { if (!THEMES[t]) return; write('conjuga:theme', t); apply(); }
   function setSize(z) { if (!SIZES.includes(z)) return; write('conjuga:fontsize', z); apply(); }
+  function setSimple(on) {
+    on = !!on;
+    if (on === getSimple()) return;
+    write('conjuga:simple', on ? '1' : '0');
+    apply();
+    try { document.dispatchEvent(new CustomEvent('simple-change', { detail: { on } })); } catch (e) { /* ignorieren */ }
+  }
   function setMode(m) { if (!MODES.includes(m)) return; write('conjuga:mode', m); apply(); }
 
   if (mq) (mq.addEventListener ? mq.addEventListener('change', apply) : mq.addListener(apply));
   apply();
-  window.Theme = { THEMES, MODES, SIZES, getTheme, getMode, getSize, setTheme, setMode, setSize, effective };
+  window.Theme = { THEMES, MODES, SIZES, getTheme, getMode, getSize, getSimple, setTheme, setMode, setSize, setSimple, effective };
 })();

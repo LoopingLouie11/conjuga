@@ -1,7 +1,7 @@
 /*
  * Geheimwort des Tages: pro Datum und Kurs deterministisch (gleich für alle Freunde, anderes Salz als js/wotd.js), aus dem Grundwortschatz
  * (A1–B1, Nomen/Adjektive/Verben, ein Wort ohne Artikel, 4–10 Buchstaben, bevorzugt mit Beispielsatz, der das Wort enthält).
- * Chip „🕵️“ in der Leiste im Tab Üben (js/motiv.js). Drei Hinweise nacheinander (Lückensatz, Anfangsbuchstabe, Bedeutung) → 4/3/2/1 Punkte,
+ * Panel „✨ Daily“ (Rätsel oben, Wort des Tages darunter) in der Leiste im Tab Üben (js/motiv.js). Drei Hinweise nacheinander (Lückensatz, Anfangsbuchstabe, Bedeutung) → 4/3/2/1 Punkte,
  * „Aufgeben“ → 0. Ergebnis je Tag in state.stats.riddle[dayKey] = { ok, h, pts, w, t } (wird geräteübergreifend zusammengeführt, 60 Tage);
  * Kurz-Statistik (summary.riddle / riddleWeek, js/core/sync-glue.js) für „Friends today“. Das Wort wird nie an den Server geschickt.
  */
@@ -100,7 +100,7 @@
     A.save();
   }
   const played = () => !!result();
-  function dot() { const d = $('#chipRiddleDot'); if (d) d.classList.toggle('hidden', played()); }
+  function dot() { if (A.motivSync) A.motivSync(); } // Punkt am Knopf „Daily“ (js/motiv.js)
 
   // ——— Anzeige ———
   const blanks = (n, first) => Array.from({ length: n }, (_, i) => (i === 0 && first ? first.toUpperCase() : '_')).join(' ');
@@ -224,7 +224,7 @@
     if (!panel) return;
     panel.innerHTML = '<div class="wotd-card riddle-card" id="riddleBody"></div>';
     dot();
-    $('#chipRiddle').addEventListener('click', () => { if ($('#motiv').dataset.open === 'riddle') render(); });
+    document.addEventListener('daily-open', render);
   }
   window.Riddle = { today, hash, baseOf, gapIn, result, played, pickFrom };
   init();

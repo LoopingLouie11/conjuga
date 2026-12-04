@@ -70,12 +70,6 @@
 .pet-mini.asleep .pet-mini-e { opacity: .75; }
 @media (prefers-reduced-motion: reduce) { .pet-stage.happy .pet-body, .rd-shake { animation: none; } }
 
-/* Leiste im Tab Üben: bei vielen Knöpfen auf schmalen Handys „Word“/„Riddle“ nur als Symbol, damit „Today“ lesbar bleibt */
-@media (max-width: 480px) {
-  #chipWord .s-lbl, #chipRiddle .s-lbl { display: none; }
-  #chipWord, #chipRiddle { flex: 0 0 auto; padding-left: 14px; padding-right: 14px; }
-}
-
 /* Gezeichnete Tiere: leichte Animationen (Luftblasen, Zzz, Funkeln) */
 .pet-stage .pa-zz { animation: paFloat 2.4s ease-in-out infinite; }
 .pet-stage .pa-spark { animation: paTwinkle 1.6s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
@@ -83,3 +77,12 @@
 @keyframes paFloat { 50% { transform: translateY(-3px); opacity: .7; } }
 @keyframes paTwinkle { 50% { transform: scale(.6); opacity: .5; } }
 @media (prefers-reduced-motion: reduce) { .pet-stage .pa-zz, .pet-stage .pa-spark, .pet-stage .pa-bubbles { animation: none; } }
+
+/* Haustier: „Wie wächst …?“ */
+.pet-how { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.pet-how summary { cursor: pointer; font-size: calc(14px * var(--fs, 1)); font-weight: 600; color: var(--accent); list-style: none; }
+.pet-how summary::-webkit-details-marker { display: none; }
+.pet-how ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.pet-how li { padding: 5px 0; font-size: calc(13px * var(--fs, 1)); line-height: 1.4; color: var(--muted); }
+/* lange Tiernamen (z. B. „Pez dorado“) dürfen umbrechen statt abgeschnitten zu werden */
+.pet-kind small { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }

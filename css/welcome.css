@@ -37,3 +37,6 @@ body.welcome-open { overflow: hidden; }
 .wl-btns .btn { flex: 1; font-size: calc(17px * var(--fs, 1)); padding: 15px; }
 .wl-btns .btn.primary { flex: 2; }
 @media (max-height: 640px) { .wl-ic { font-size: calc(40px * var(--fs, 1)); margin-bottom: 6px; } .wl-flag span { font-size: calc(40px * var(--fs, 1)); } .wl-opt { padding: 12px 8px; } }
+.wl-mode { padding: 18px 8px; text-align: center; }
+.wl-mode span { font-size: calc(40px * var(--fs, 1)); line-height: 1.1; }
+.wl-mode b { font-size: calc(17px * var(--fs, 1)); }

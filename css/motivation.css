@@ -87,3 +87,8 @@ body.duel-open { overflow: hidden; }
 .badge .b-prog { color: var(--muted); font-size: calc(11px * var(--fs, 1)); font-variant-numeric: tabular-nums; }
 .badge .b-bar { width: 80%; height: 3px; border-radius: 2px; background: var(--line); overflow: hidden; }
 .badge .b-bar i { display: block; height: 100%; background: var(--accent); }
+/* Duell: Sprache wählen */
+.duel-pick { width: 100%; }
+.duel-pick .duel-pick-ic { font-size: calc(40px * var(--fs, 1)); }
+.duel-pick .btn small { font-weight: 400; opacity: .8; }
+.duel-pick .hint { margin: 0 0 4px; }

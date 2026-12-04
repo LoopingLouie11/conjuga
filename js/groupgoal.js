@@ -1,7 +1,7 @@
 /*
  * Gemeinsames Wochenziel: Summe aller Antworten aller Nutzer in dieser Woche (Mo–So, alle Kurse), nur aus den Kurz-Statistiken von /api/friends
  * (Feld days der letzten 14 Tage) – keine Server-Änderung. Ziel = 500 × Anzahl der Nutzer. Anzeige: Fortschrittsbalken mit Beitrag je Freund,
- * als Karte im Profil (Friends) und als Chip „🤝“ in der Leiste im Tab Üben. Beim Erreichen einmal pro Woche eine kleine Konfetti-Animation.
+ * als Karte im Profil (Friends) und als Zeile im Panel „Heute“ der Leiste im Tab Üben (js/motiv.js, js/today.js). Beim Erreichen einmal pro Woche eine kleine Konfetti-Animation.
  */
 (function () {
   'use strict';
@@ -85,17 +85,17 @@
     setTimeout(() => box.remove(), 2600);
   }
 
-  // Chip + Panel im Tab Üben
-  function updateChip(g) {
-    const chip = $('#chipGroup'), panel = $('#motivGroup');
-    if (!chip || !panel) return;
+  // Zeile im Panel „Heute“ (Tab Üben); Tippen springt zur Karte in Profil › Friends
+  function updateLine(g) {
+    const el = $('#motivGroup');
+    if (!el) return;
     const show = !!g && g.users.length > 1;
     if (show) {
-      panel.innerHTML = `<div class="gg-card">${cardHtml(g)}</div>`;
-      $('#chipGroupTxt').textContent = Math.min(100, Math.round(g.total / g.goal * 100)) + '%';
-    } else panel.innerHTML = '';
-    chip.classList.toggle('hidden', !show);
-    chip.classList.toggle('done', !!(g && g.reached));
+      const pct = Math.min(100, Math.round(g.total / g.goal * 100));
+      el.innerHTML = `<div class="tl-row"><span class="tl-ic" aria-hidden="true">${g.reached ? '🎉' : '🤝'}</span><b>${esc(STR.chip)}</b><span class="tl-n">${fmt(g.total)} / ${fmt(g.goal)}</span><span class="tl-chev" aria-hidden="true">›</span></div>
+        <div class="gg-mini${g.reached ? ' full' : ''}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>`;
+    } else el.innerHTML = '';
+    el.classList.toggle('hidden', !show);
   }
   function renderCard(el, list) {
     if (!el) return;
@@ -108,14 +108,15 @@
     if (list) last = list;
     if (!last) return;
     const g = compute(last);
-    updateChip(g);
+    updateLine(g);
     const el = $('#groupGoal');
     if (el) renderCard(el, last);
     celebrate(g);
   }
   // Rahmen für den Reiter Friends
-  const sectionHtml = () => `<div class="gg-section"><div class="section-title">${esc(STR.title)}</div><div class="card gg-card" id="groupGoal"></div></div>`;
+  const sectionHtml = () => `<div class="gg-section adv"><div class="section-title">${esc(STR.title)}</div><div class="card gg-card" id="groupGoal"></div></div>`;
 
   window.GroupGoal = { compute, update, sectionHtml, refresh: () => update() };
-  document.addEventListener('click', (e) => { if (e.target.closest('#chipGroup')) update(); });
+  const line = $('#motivGroup');
+  if (line) line.addEventListener('click', () => { A.motivClose(); A.openProfile('friends', '#groupGoal'); });
 })();

@@ -1,6 +1,7 @@
 /*
- * Tab „Üben“, oben: eine schmale Leiste (Heute · Duell · Rückblick · Freunde, siehe App.motivWrap) mit (1) Wochenrückblick (Montag bzw. erster Start in der neuen Woche, schließbar, pro Woche gemerkt)
- * und (2) Karte „Heute“ mit den Aufgaben des Tages (fällige Formen, Vokabeln, Lektionen-Auffrischung, Tagesziel).
+ * Tab „Üben“, oben: eine schmale Leiste (Heute · Täglich · Duell, siehe App.motivWrap) mit der Karte „Heute“: Aufgaben des Tages (fällige Formen,
+ * Vokabeln, Lektionen-Auffrischung, Tagesziel) plus je eine Zeile für das Gruppenziel (js/groupgoal.js) und „Freunde heute“ (js/social.js).
+ * Der Wochenrückblick steht nur noch in Profil › Friends („Last week“, Today.fillWeekly).
  */
 (function () {
   'use strict';
@@ -48,12 +49,11 @@
   }
   function draw() {
     wrap();
-    const el = $('#motivToday');
+    const el = $('#todayList');
     if (!el) return;
     const list = tasks(), nDone = list.filter((x) => x.done).length, all = nDone === list.length;
-    const g = list.find((x) => x.id === 'goal');
     $('#chipToday').classList.toggle('all', all);
-    $('#chipTodayTxt').innerHTML = all ? `<b>${esc(tt('allDone'))}</b>` : `<b>${esc(tt('today'))}</b><span class="s-sub">${nDone}/${list.length} ${esc(tt('done'))}${g ? ` · 🎯 ${esc(g.text)}` : ''}</span>`;
+    $('#chipTodayTxt').innerHTML = all ? `<b>${esc(tt('allDone'))}</b>` : `<b>${esc(tt('today'))}</b><span class="s-sub">${nDone}/${list.length} ${esc(tt('done'))}</span>`;
     el.innerHTML = `<div class="today-card ${all ? 'all' : ''}"><ul class="today-list">${list.map((x) => `<li class="${x.done ? 'done' : ''}"><span class="t-mark">${x.done ? '✓' : ''}</span><span class="t-ic">${x.icon}</span>
         <span class="t-lbl">${esc(x.label)}</span><span class="t-n">${esc(x.text)}</span>${x.go ? `<button class="btn small" data-go="${x.id}">${esc(tt('go'))}</button>` : '<span class="t-go"></span>'}</li>`).join('')}</ul></div>`;
     el.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => {
@@ -104,18 +104,6 @@
   }
   const gridHtml = (d) => `<div class="wk-grid"><div><b>${d.answers}</b><small>${esc(tt('answers'))}</small></div><div><b>${d.active}/7</b><small>${esc(tt('days'))}</small></div>
       <div><b>${d.words}</b><small>${esc(tt('words'))}</small></div><div><b>${d.lessons}</b><small>${esc(tt('lessonsDone'))}</small></div></div>`;
-  async function renderWeekly() {
-    wrap();
-    const el = $('#motivWeekly');
-    if (!el) return;
-    const cur = weekStart(Date.now()), key = A.dayKey(cur.getTime());
-    if (LS('conjuga:weeklyDone') === key) { el.innerHTML = ''; return; }
-    const d = await weeklyData();
-    if (!d.answers) { el.innerHTML = ''; return; }
-    el.innerHTML = `<div class="weekly-card"><div class="wk-head"><b>📊 ${esc(tt('weekly'))}</b>${d.rank ? `<span class="wk-rank">🏅 ${esc(d.rank)}</span>` : '<span class="wk-rank"></span>'}
-        <button class="icon-btn small" id="weeklyX" aria-label="${esc(tt('dismiss'))}">✕</button></div>${gridHtml(d)}</div>`;
-    $('#weeklyX').addEventListener('click', () => { LS('conjuga:weeklyDone', key); el.innerHTML = ''; A.motivClose(); });
-  }
   // Wochenrückblick als feste Karte im Profil › Friends
   async function fillWeekly(el) {
     if (!el) return;
@@ -127,14 +115,13 @@
   function init() {
     wrap();
     draw();
-    renderWeekly();
     const g = $('#scoreGoal');
     if (g) new MutationObserver(renderToday).observe(g, { childList: true, characterData: true, subtree: true });
     document.querySelector('.tabbar [data-tab="practice"]').addEventListener('click', renderToday);
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { renderToday(); renderWeekly(); } });
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') renderToday(); });
   }
   setTimeout(init, 400);
   // nach dem Abgleich mit dem Server ändern sich Stände → neu zeichnen (Vokabeln werden spät geladen)
   setTimeout(renderToday, 2500);
-  window.Today = { render: renderToday, renderWeekly, fillWeekly };
+  window.Today = { render: renderToday, fillWeekly };
 })();

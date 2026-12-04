@@ -427,7 +427,6 @@
       return;
     }
     h += `<div class="vinfo"><span>${esc(dueCount === 1 ? t('vocab.reviews1') : t('vocab.reviews', { n: dueCount }))} · ${esc(t('vocab.nNew', { n: newCount }))}</span>
-      <span class="vgoal">${A.goalHtml()}</span>
       <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="${esc(t('vocab.undo'))}">↶</button></div>
       <div class="vstage" id="vstage">${deck[1] ? cardHtml(deck[1], false) : ''}${cardHtml(deck[0], true)}</div>
       <div class="vactions">
@@ -661,9 +660,6 @@
       sh.querySelector('.sheet-body').innerHTML = `
         <h3>${esc(t('vocab.direction'))}</h3>
         <div class="segmented">${seg([['es-de', t('vocab.dir.esde')], ['de-es', t('vocab.dir.dees')], ['mixed', t('vocab.dir.mixedSeg')]], f.dir, 'dir')}</div>
-        <h3>${esc(t('vocab.newPerDay'))}</h3>
-        <div class="segmented">${seg([[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30'], [50, '50']], f.newPerDay, 'new')}</div>
-        <p class="hint">${esc(t('vocab.newHint'))}</p>
         <h3>${esc(t('vocab.pos'))} <span class="quick"><button data-clear="pos">${esc(t('common.all'))}</button></span></h3>
         <div class="chips wrap">${chips(POS_GROUPS.map(([v, l]) => [v, l]), f.pos, 'pos')}</div>
         <h3>${esc(t('vocab.level'))} <span class="quick"><button data-clear="lvl">${esc(t('common.all'))}</button></span></h3>
@@ -678,7 +674,6 @@
       const body = sh.querySelector('.sheet-body');
       const tog = (arr, v) => { const i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); };
       body.querySelectorAll('[data-dir]').forEach((b) => b.onclick = () => { f.dir = b.dataset.dir; draw(sh); });
-      body.querySelectorAll('[data-new]').forEach((b) => b.onclick = () => { f.newPerDay = +b.dataset.new; draw(sh); });
       body.querySelectorAll('[data-pos],[data-lvl],[data-topic],[data-clear]').forEach((b) => b.addEventListener('click', () => { f.focusCat = null; }, true));
       body.querySelectorAll('[data-pos]').forEach((b) => b.onclick = () => { tog(f.pos, b.dataset.pos); draw(sh); });
       body.querySelectorAll('[data-lvl]').forEach((b) => b.onclick = () => { tog(f.lvl, b.dataset.lvl); draw(sh); });
@@ -981,6 +976,7 @@
         .catch(() => { const b = $('#vocabLoading'); if (b) b.innerHTML = `${esc(t('vocab.loadFail'))}<br><button class="btn small" id="vocabRetry">${esc(t('les.retryLoad'))}</button>`; const r = $('#vocabRetry'); if (r) r.addEventListener('click', render); });
       return;
     }
+    if (A.simple() && mode !== 'learn') mode = 'learn'; // einfacher Modus: nur Lernkarten
     // Lernansicht passt genau auf den Bildschirm (kein Scrollen)
     document.body.classList.toggle('vfit', mode === 'learn');
     renderSeg();
@@ -1009,7 +1005,7 @@
       c[statusOf(it)]++;
       if (it && !it.del && it.due <= now) dueNow++;
     }
-    return `<div class="section-title">${esc(t('vocab.title'))}</div>
+    return `<div class="sub-title">${esc(t('vocab.title'))}</div>
       <div class="stat-grid">
         <div class="stat"><div class="v">${dueNow}</div><div class="l">${esc(t('stats.dueNow'))}</div></div>
         <div class="stat"><div class="v">${c.known + c.learning}</div><div class="l">${esc(t('stats.inReview'))}</div></div>
@@ -1021,6 +1017,9 @@
   window.Vocab = {
     show() { render(); },
     openSettings,
+    // „Neue Wörter pro Tag“ wurde im Profil geändert: Lernstapel neu aufbauen
+    goalsChanged() { built = false; },
+    settings: VS,
     addCustom, lookup: lookupWord, hasWord, allWords: () => words(),
     invalidate() { invalidate(); },
     onSync() { loadPacks().then((changed) => { if (changed && A.currentTab() === 'vocab') { built = false; render(); } }); invalidate(); if (A.currentTab() === 'vocab' && mode === 'list') renderList(); },

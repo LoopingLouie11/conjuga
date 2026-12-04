@@ -1,6 +1,6 @@
 /*
  * Willkommensbildschirm beim ersten Start auf einem Gerät (Schlüssel conjuga:welcome):
- * 1) Sprache wählen, 2) Tagesziel, 3) Tipp „Zum Home-Bildschirm“ (nur wenn nicht schon installiert).
+ * 1) Sprache wählen, 2) Tagesziel, 3) Voll oder einfacher Modus (Standard: voll), 4) Tipp „Zum Home-Bildschirm“ (nur wenn nicht schon installiert).
  * Schnittstelle: Welcome.maybeShow({ user }) – user = Name aus dem Einladungslink (für die Begrüßung).
  */
 (function () {
@@ -14,6 +14,8 @@
       lang: 'Which language do you want to learn?', langSub: 'You can switch any time later.',
       goal: 'How much do you want to practise daily?', goalSub: 'Answers per day – pick a goal that suits you.',
       goalHint: { 10: 'relaxed', 20: 'steady', 30: 'ambitious', 50: 'intense' },
+      mode: 'How much do you want to see?', modeSub: 'You can change this any time in Profile › Settings.',
+      modeFull: 'Everything', modeFullSub: 'all practice modes, daily riddle, duels, statistics', modeSimple: 'Simple', modeSimpleSub: 'just the essentials: review, cards, lessons',
       a2hs: 'Add it to your home screen', a2hsSub: 'él ías then opens like a real app – even offline.',
       step1: 'In Safari, tap Share', step2: 'Choose “Add to Home Screen”',
       next: 'Next', done: 'Let’s go', back: 'Back',
@@ -23,6 +25,8 @@
       lang: '¿Qué idioma quieres aprender?', langSub: 'Puedes cambiarlo cuando quieras.',
       goal: '¿Cuánto quieres practicar al día?', goalSub: 'Respuestas al día – elige un objetivo que te venga bien.',
       goalHint: { 10: 'relajado', 20: 'constante', 30: 'ambicioso', 50: 'intenso' },
+      mode: '¿Cuánto quieres ver?', modeSub: 'Puedes cambiarlo cuando quieras en Perfil › Ajustes.',
+      modeFull: 'Todo', modeFullSub: 'todos los modos, enigma diario, duelos, estadísticas', modeSimple: 'Simple', modeSimpleSub: 'solo lo esencial: repaso, tarjetas, lecciones',
       a2hs: 'Añádela a tu pantalla de inicio', a2hsSub: 'Así él ías se abre como una app de verdad – incluso sin conexión.',
       step1: 'En Safari, toca Compartir', step2: 'Elige “Añadir a pantalla de inicio”',
       next: 'Siguiente', done: 'Vamos', back: 'Atrás',
@@ -52,7 +56,8 @@
   function show(user) {
     let course = COURSE.id;
     let goal = [10, 20, 30, 50].includes(A.S().dailyGoal) ? A.S().dailyGoal : 30;
-    const steps = ['lang', 'goal'];
+    let simple = false;
+    const steps = ['lang', 'goal', 'mode'];
     if (!standalone()) steps.push('a2hs');
     let i = 0;
 
@@ -76,6 +81,10 @@
         return `<div class="wl-ic">🎯</div><h2>${esc(tt('goal'))}</h2><p>${esc(tt('goalSub'))}</p>
           <div class="wl-grid">${[10, 20, 30, 50].map((g) => `<button type="button" class="wl-opt wl-goal ${g === goal ? 'on' : ''}" data-goal="${g}"><b>${g}</b><small>${esc(goalHints()[g])}</small></button>`).join('')}</div>`;
       }
+      if (step === 'mode') {
+        return `<div class="wl-ic">🧭</div><h2>${esc(tt('mode'))}</h2><p>${esc(tt('modeSub'))}</p>
+          <div class="wl-grid">${[[false, '🧰', 'modeFull'], [true, '🌿', 'modeSimple']].map(([v, ic, k]) => `<button type="button" class="wl-opt wl-mode ${v === simple ? 'on' : ''}" data-simple="${v ? 1 : 0}"><span>${ic}</span><b>${esc(tt(k))}</b><small>${esc(tt(k + 'Sub'))}</small></button>`).join('')}</div>`;
+      }
       return `<div class="wl-ic">📲</div><h2>${esc(tt('a2hs'))}</h2><p>${esc(tt('a2hsSub'))}</p>
         <ol class="wl-tip"><li><span class="wl-share"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 11H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-1"/></svg></span>${esc(tt('step1'))}</li>
         <li><span class="wl-share">＋</span>${esc(tt('step2'))}</li></ol>`;
@@ -97,6 +106,10 @@
         goal = +b.dataset.goal;
         root.querySelectorAll('[data-goal]').forEach((x) => x.classList.toggle('on', x === b));
       }));
+      root.querySelectorAll('[data-simple]').forEach((b) => b.addEventListener('click', () => {
+        simple = b.dataset.simple === '1';
+        root.querySelectorAll('[data-simple]').forEach((x) => x.classList.toggle('on', x === b));
+      }));
       const back = root.querySelector('#wlBack');
       if (back) back.addEventListener('click', () => { i--; render(); });
       root.querySelector('#wlNext').addEventListener('click', () => { if (i < steps.length - 1) { i++; render(); } else finish(); });
@@ -106,6 +119,7 @@
       markSeen();
       A.S().dailyGoal = goal;
       A.save();
+      if (simple && window.Theme && window.Theme.setSimple) window.Theme.setSimple(true);
       root.remove();
       document.body.classList.remove('welcome-open');
       A.renderScore();

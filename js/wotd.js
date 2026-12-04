@@ -1,6 +1,6 @@
 /*
  * Wort des Tages: pro Datum und Kurs deterministisch (gleich für alle Freunde), Auswahl per Hash aus Vokabeln und Zusatzpaketen
- * (bevorzugt A2–B2, Nomen/Verben/Redewendungen mit Beispielsatz). Chip „📖 Word“ in der Leiste im Tab Üben (js/motiv.js) klappt die Karte auf.
+ * (bevorzugt A2–B2, Nomen/Verben/Redewendungen mit Beispielsatz). Panel „✨ Daily“ in der Leiste im Tab Üben (js/motiv.js) klappt die Karte unter dem Rätsel auf.
  * Die großen Vokabeldaten werden erst beim Aufklappen geladen; „gesehen“ wird pro Tag und Kurs gemerkt.
  */
 (function () {
@@ -65,7 +65,7 @@
   }
   const seenToday = () => LS(SEEN_KEY) === A.dayKey();
   function markSeen() { if (!seenToday()) { LS(SEEN_KEY, A.dayKey()); dot(); } }
-  function dot() { const d = $('#chipWordDot'); if (d) d.classList.toggle('hidden', seenToday()); }
+  function dot() { if (A.motivSync) A.motivSync(); } // Punkt am Knopf „Daily“ (js/motiv.js)
 
   const tr = (w) => I18N.pick(w.de, w.en) || '';
   const POS_NAME = { noun: 'noun', verb: 'verb', phrase: 'phrase', adj: 'adj.', adv: 'adv.' };
@@ -100,9 +100,7 @@
     if (!panel) return;
     panel.innerHTML = '<div class="wotd-card" id="wotdBody"></div>';
     dot();
-    $('#chipWord').addEventListener('click', () => {
-      if ($('#motiv').dataset.open === 'word') { markSeen(); render(); }
-    });
+    document.addEventListener('daily-open', () => { markSeen(); render(); });
   }
   window.WordOfDay = { today, hash, wordFor, seen: seenToday };
   init();

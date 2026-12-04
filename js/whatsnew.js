@@ -8,6 +8,19 @@
   const KEY = 'conjuga:news';
   const NEWS = [
     {
+      id: 4,
+      items: [
+        { en: '🧹 Tidier Conjugate tab: just 📅 Today and ✨ Daily (riddle + word of the day). Group goal and “friends practised today” now live inside Today.',
+          es: '🧹 Pestaña Conjugar más ordenada: solo 📅 Hoy y ✨ Diario (enigma + palabra del día). El objetivo del grupo y «amigos que practicaron hoy» ahora están dentro de Hoy.' },
+        { en: '🎯 All goals in one place: Profile › Settings › Goals (daily goal, new forms and new words per day).',
+          es: '🎯 Todos los objetivos en un solo lugar: Perfil › Ajustes › Objetivos (objetivo diario, formas y palabras nuevas al día).' },
+        { en: '📊 Simpler Overview: pet, numbers and calendar, then Progress, Weak spots and Badges.',
+          es: '📊 Resumen más sencillo: mascota, números y calendario, y luego Progreso, Puntos débiles e Insignias.' },
+        { en: '🌿 New: Simple mode – only review, vocabulary cards, lessons, your pet and the ranking. Switch it on in Profile › Settings › Appearance; nothing is lost.',
+          es: '🌿 Nuevo: Modo simple – solo repaso, tarjetas de vocabulario, lecciones, tu mascota y la clasificación. Actívalo en Perfil › Ajustes › Apariencia; no se pierde nada.' },
+      ],
+    },
+    {
       id: 3,
       items: [
         { en: '❌ Mistakes are now split: wrong verb forms under Conjugate › More › Mistakes, words in Vocab › Mistakes.',

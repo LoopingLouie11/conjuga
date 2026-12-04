@@ -18,7 +18,6 @@
 .strip-b.done .s-lbl { color: var(--ok); }
 .s-dot { position: absolute; top: 6px; right: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 .s-dot.hidden { display: none; }
-#motiv[data-open="group"] #motivGroup, #motiv[data-open="word"] #motivWord { display: block; }
 
 /* ——— Lernkalender ——— */
 .heatmap { padding: 12px 12px 10px; position: relative; }
@@ -53,7 +52,6 @@
 .gg-who { display: inline-flex; align-items: center; gap: 4px; font-size: calc(13px * var(--fs, 1)); }
 .gg-who.zero { opacity: .5; }
 .gg-section.hidden { display: none; }
-.strip-b.done { box-shadow: 0 0 0 2px var(--ok) inset; }
 .confetti { position: fixed; inset: 0; z-index: 200; pointer-events: none; overflow: hidden; }
 .confetti span { position: absolute; top: -30px; font-size: calc(24px * var(--fs, 1)); animation: confall 2.2s ease-in forwards; }
 @keyframes confall { to { transform: translate(var(--dx, 0), 105vh) rotate(360deg); opacity: .8; } }

@@ -330,7 +330,7 @@
     register(id, label, fn) {
       EXTRA[id] = { label, render: fn };
       if (typeof A.renderPracticeSeg === 'function') A.renderPracticeSeg();
-      if (A.S().practiceMode === id && A.currentTab() === 'practice') A.nextQuestion(); // gespeicherter Modus beim Start
+      if (A.S().practiceMode === id && !A.simple() && A.currentTab() === 'practice') A.nextQuestion(); // gespeicherter Modus beim Start
     },
     modes() { return [['cloze', tx('cloze')], ['listen', tx('listen')], ...Object.entries(EXTRA).map(([id, x]) => [id, x.label])]; },
     handles(mode) { return mode === 'cloze' || mode === 'listen' || !!EXTRA[mode]; },

@@ -10,6 +10,7 @@
 
   // ——— Navigation ———
   let currentTab = 'practice';
+  let simpleDirty = false; // einfacher Modus wurde umgeschaltet, Tab „Üben“ muss neu aufgebaut werden
   let detailFrom = 'verbs'; // Tab, zu dem „Zurück“ aus dem Verb-Detail führt
   function show(view) {
     document.body.classList.remove('vfit'); // Vokabel-Lernansicht setzt das wieder
@@ -29,7 +30,11 @@
     if (tab === 'grammar') K.renderGrammar();
     if (tab === 'lessons' && (window.Learn || window.Lessons)) (window.Learn || window.Lessons).render();
     if (tab === 'vocab' && window.Vocab) window.Vocab.show();
-    if (tab === 'practice') { K.renderFocusBanner(); if (!K.hasQuestion()) K.nextQuestion(); }
+    if (tab === 'practice') {
+      K.renderFocusBanner();
+      if (simpleDirty) { simpleDirty = false; K.renderPracticeSeg(); K.nextQuestion(); } // Modus gewechselt: Übungsart neu bestimmen
+      else if (!K.hasQuestion()) K.nextQuestion();
+    }
   }
   document.querySelectorAll('.tabbar button').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
   const scrollPos = {};
@@ -54,9 +59,13 @@
     hasVerb: (inf) => !!DB[inf],
     openVerb: (inf, from) => K.openDetail(inf, from),
     currentTab: () => currentTab,
+    simple: () => !!(window.Theme && window.Theme.getSimple && window.Theme.getSimple()),
+    motivSync: K.motivSync,
     needVocab: () => COURSE.needVocab(),
   };
   Object.assign(K, { show, setTab, rememberDetail, currentTab: () => currentTab });
+
+  document.addEventListener('simple-change', () => { simpleDirty = true; });
 
   // Vokabeldaten nachgeladen: Statistik-Ansicht aktualisieren
   document.addEventListener('vocab-ready', () => { if (currentTab === 'stats') K.renderStats(); });

@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  // Einstellungs-Blatt (Zeitformen, Personen, Verbmenge, Modus, Ziele) – öffnet über das Zahnrad oben rechts.
+  // Einstellungs-Blatt (Zeitformen, Personen, Verbmenge, Modus, Akzente; die Ziele stehen in Profil › Settings › Goals) – öffnet über das Zahnrad oben rechts.
   const K = window.AppCore;
   const { Conj } = window;
   const { TENSES, PERSONS } = Conj;
@@ -58,8 +58,6 @@
       row.appendChild(chip(g.name, s.verbSet === 'group:' + g.id && !s.focusVerb, pickSet('group:' + g.id)));
     });
     segmented($('#modeSeg'), [['single', t('settings.single')], ['table', t('settings.table')]], s.mode, (v) => (s.mode = v), renderSettings);
-    segmented($('#goalSeg'), [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], s.dailyGoal, (v) => (s.dailyGoal = v), renderSettings);
-    segmented($('#newSeg'), [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], s.newPerDay, (v) => (s.newPerDay = v), renderSettings);
     segmented($('#accentSeg'), [['lenient', t('settings.lenient')], ['strict', t('settings.strict')]], s.accents, (v) => (s.accents = v), renderSettings);
     // Kurs ohne Akzente (Englisch): Abschnitt „Accents“ ausblenden
     const noAcc = !(Conj.ACCENT_KEYS && Conj.ACCENT_KEYS.length);

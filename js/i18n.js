@@ -27,7 +27,7 @@
       'nav.course': 'Course',
       'practice.more': 'More',
       'motiv.today': 'Today', 'motiv.duels': 'Duels', 'motiv.duel': 'Duel', 'motiv.lastWeek': 'Last week', 'motiv.recap': 'Recap',
-      'motiv.group': 'Group goal', 'motiv.wotd': 'Word of the day', 'motiv.word': 'Word', 'motiv.riddle': 'Secret word of the day', 'motiv.riddleShort': 'Riddle', 'motiv.friends': 'Friends today',
+      'motiv.group': 'Group goal', 'motiv.wotd': 'Word of the day', 'motiv.word': 'Word', 'motiv.riddle': 'Secret word of the day', 'motiv.riddleShort': 'Riddle', 'motiv.friends': 'Friends today', 'motiv.daily': 'Daily', 'motiv.dailyFull': 'Riddle and word of the day',
       'nav.settings': 'Settings',
       'common.done': 'Done',
       'common.all': 'All',
@@ -124,6 +124,7 @@
 
       'prof.startPractice': 'Start practicing',
       'prof.goals': 'Goals', 'prof.dailyGoal': 'Daily goal (answers per day)', 'prof.newPerDay': 'New forms per day', 'prof.moreSettings': 'More practice settings',
+      'ov.progress': 'Progress', 'ov.weak': 'Weak spots', 'ov.showAll': 'Show all', 'sync.more': 'More',
       'prof.account': 'Account & sync', 'prof.danger': 'Danger zone',
 
       'stats.answers': 'answers',
@@ -287,7 +288,7 @@
       'nav.course': 'Curso',
       'practice.more': 'Más',
       'motiv.today': 'Hoy', 'motiv.duels': 'Duelos', 'motiv.duel': 'Duelo', 'motiv.lastWeek': 'Semana pasada', 'motiv.recap': 'Resumen',
-      'motiv.group': 'Objetivo del grupo', 'motiv.wotd': 'Palabra del día', 'motiv.word': 'Palabra', 'motiv.riddle': 'Palabra secreta del día', 'motiv.riddleShort': 'Enigma', 'motiv.friends': 'Amigos hoy',
+      'motiv.group': 'Objetivo del grupo', 'motiv.wotd': 'Palabra del día', 'motiv.word': 'Palabra', 'motiv.riddle': 'Palabra secreta del día', 'motiv.riddleShort': 'Enigma', 'motiv.friends': 'Amigos hoy', 'motiv.daily': 'Diario', 'motiv.dailyFull': 'Enigma y palabra del día',
       'nav.settings': 'Ajustes',
       'common.done': 'Listo',
       'common.all': 'Todo',
@@ -384,6 +385,7 @@
 
       'prof.startPractice': 'Empezar a practicar',
       'prof.goals': 'Objetivos', 'prof.dailyGoal': 'Objetivo diario (respuestas al día)', 'prof.newPerDay': 'Formas nuevas al día', 'prof.moreSettings': 'Más ajustes de práctica',
+      'ov.progress': 'Progreso', 'ov.weak': 'Puntos débiles', 'ov.showAll': 'Mostrar todo', 'sync.more': 'Más',
       'prof.account': 'Cuenta y sincronización', 'prof.danger': 'Zona de peligro',
 
       'stats.answers': 'respuestas',

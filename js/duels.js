@@ -16,6 +16,7 @@
       question: 'Question {n}/{total}', check: 'Check', next: 'Next', finish: 'Result', close: 'Close', quit: 'Quit',
       correct: 'Correct', accent: 'Correct (mind the accent): {x}', wrong: 'Correct answer: {x}', answerPh: 'Type the form',
       yourScore: 'Your result', score: '{n}/{total} correct', saving: 'Saving …', retry: 'Send again', failed: 'Could not send: {msg}',
+      pickCourse: 'Challenge {name} in which language?', pickHint: 'Only the languages {name} is learning.', current: 'current course', cancel: 'Cancel',
       otherCourse: 'This duel is in the {course} course.', switchCourse: 'Switch to {course}', creating: 'Creating duel …',
       noQuestions: 'Not enough verbs or words for a duel.', recent: 'Recent duels', none: 'No duels yet – tap ⚔️ in the ranking.',
       sent: 'Duel sent to {name}. You will see the result here once {name} has played.', seen: 'Dismiss',
@@ -28,6 +29,7 @@
       question: 'Pregunta {n}/{total}', check: 'Comprobar', next: 'Siguiente', finish: 'Resultado', close: 'Cerrar', quit: 'Salir',
       correct: 'Correcto', accent: 'Correcto (ojo con el acento): {x}', wrong: 'Respuesta correcta: {x}', answerPh: 'Escribe la forma',
       yourScore: 'Tu resultado', score: '{n}/{total} correctas', saving: 'Guardando …', retry: 'Enviar de nuevo', failed: 'No se pudo enviar: {msg}',
+      pickCourse: '¿En qué idioma retas a {name}?', pickHint: 'Solo los idiomas que {name} está aprendiendo.', current: 'curso actual', cancel: 'Cancelar',
       otherCourse: 'Este duelo es del curso {course}.', switchCourse: 'Cambiar a {course}', creating: 'Creando duelo …',
       noQuestions: 'No hay suficientes verbos o palabras para un duelo.', recent: 'Duelos recientes', none: 'Aún no hay duelos – toca ⚔️ en la clasificación.',
       sent: 'Duelo enviado a {name}. Verás el resultado aquí cuando {name} haya jugado.', seen: 'Descartar',
@@ -40,6 +42,7 @@
     return s;
   };
   const CACHE_KEY = 'conjuga:duels', SEEN_KEY = 'conjuga:duelSeen', OPEN_KEY = 'conjuga:duelOpen';
+  const CHALLENGE_KEY = 'conjuga:duelChallenge'; // Herausforderung nach Kurswechsel fortsetzen
   const meUser = () => (Sync.load() || {}).user || '';
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
@@ -126,7 +129,30 @@
     return duels;
   }
 
-  async function challenge(user) {
+  // Sprache wählen: die Kurse, die der Freund lernt (ohne Daten: der aktuelle Kurs).
+  // Anderer Kurs → dorthin wechseln, die Herausforderung startet danach automatisch (Fragen brauchen das Sprachpaket).
+  function challenge(user) {
+    if (!Sync.load()) return;
+    const fr = ((window.Social && window.Social.cached && window.Social.cached()) || []).find((f) => f.user === user);
+    let opts = COURSE.ORDER.filter((c) => fr && fr.courses && fr.courses[c]);
+    if (!opts.length) opts = [COURSE.id];
+    if (opts.length === 1 && opts[0] === COURSE.id) { startChallenge(user); return; }
+    const name = display(user);
+    const o = overlay();
+    o.innerHTML = `<div class="duel-msg duel-pick"><div class="duel-pick-ic">⚔️</div><b>${esc(tt('pickCourse', { name }))}</b><p class="hint">${esc(tt('pickHint', { name }))}</p>
+      ${opts.map((c) => `<button type="button" class="btn block${c === COURSE.id ? ' primary' : ''}" data-c="${c}">${flag(c)} ${esc(cname(c))}${c === COURSE.id ? ` <small>· ${esc(tt('current'))}</small>` : ''}</button>`).join('')}
+      <button type="button" class="btn ghost block" id="duelPickCancel">${esc(tt('cancel'))}</button></div>`;
+    o.querySelector('#duelPickCancel').addEventListener('click', closeOverlay);
+    o.querySelectorAll('[data-c]').forEach((b) => b.addEventListener('click', () => {
+      const c = b.dataset.c;
+      if (c === COURSE.id) { startChallenge(user); return; }
+      store.set(CHALLENGE_KEY, user);
+      COURSE.select(c);
+      location.href = location.pathname + '?course=' + c;
+    }));
+  }
+
+  async function startChallenge(user) {
     if (!Sync.load()) return;
     try { await A.needVocab(); } catch (e) { alert(tt('failed', { msg: e.message })); return; }
     const qs = makeQuestions();
@@ -322,7 +348,7 @@
   // ——— Statistik-Tab ———
   function statsHtml() {
     if (!Sync.load()) return '';
-    return `<div class="section-title">⚔️ ${esc(tt('title'))}</div><div class="card duels-card" id="duelsCard"></div>`;
+    return `<div class="adv"><div class="section-title">⚔️ ${esc(tt('title'))}</div><div class="card duels-card" id="duelsCard"></div></div>`;
   }
   function renderList() {
     const el = $('#duelsCard');
@@ -357,6 +383,13 @@
     if (Sync.load()) {
       refresh().then(() => {
         // Nach dem Kurswechsel per Duell-Banner: Duell gleich öffnen
+        const ch = store.get(CHALLENGE_KEY, null);
+        if (ch) {
+          try { localStorage.removeItem(CHALLENGE_KEY); } catch (e) { /* egal */ }
+          if (/[?&]course=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash);
+          startChallenge(ch);
+          return;
+        }
         const want = store.get(OPEN_KEY, null);
         if (want) {
           try { localStorage.removeItem(OPEN_KEY); } catch (e) { /* egal */ }

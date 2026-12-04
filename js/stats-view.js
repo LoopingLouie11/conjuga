@@ -7,7 +7,8 @@
   const { $, esc, t, TENSE, isImp, GROUP, conj, DAY, srsOf, startOfDay, dayKey, dayStreak, groupsOfVerb, segmented } = K;
   const { state, defaults, S, save, allStats } = K;
   // ═════════════════ PROFIL (Tab „stats“) ═════════════════
-  // Kopfkarte (Avatar, Name, Kurs, Serie, Tagesziel, Abzeichen) + Reiter Overview · Friends · Settings
+  // Kopfkarte (Avatar, Name, Serie, Tagesziel, Abzeichen-Zahl) + Reiter Overview · Friends · Settings
+  const pct = (r, w) => (r + w ? Math.round((r / (r + w)) * 100) : 0);
   let profSeg = 'overview';
   const PROF_SEGS = [['overview', 'prof.overview'], ['friends', 'prof.friends'], ['settings', 'prof.settings']];
   function setProfSeg(id) {
@@ -27,7 +28,6 @@
   function renderStats() {
     const st = allStats();
     const total = st.total.r + st.total.w;
-    const pct = (r, w) => (r + w ? Math.round((r / (r + w)) * 100) : 0);
     // ——— Overview ———
     let ov = (window.Pet ? window.Pet.html() : '') + `<div class="stat-grid">
       <div class="stat"><div class="v">${total}</div><div class="l">${esc(t('stats.answers'))}</div></div>
@@ -36,35 +36,11 @@
     </div>`;
     if (!total) ov += `<div class="card empty-card"><div class="empty-ic">📈</div><p>${esc(t('stats.empty'))}</p><button class="btn primary" id="goPractice">${esc(t('prof.startPractice'))}</button></div>`;
     if (window.Heatmap) ov += window.Heatmap.html();
-    ov += srsStatsHtml(st);
-    ov += analysisHtml(st);
-    if (window.Vocab) ov += window.Vocab.statsHtml();
-    const tenseRows = TENSES.filter((tn) => st.byTense[tn.id]);
-    if (tenseRows.length) {
-      ov += `<div class="section-title">${esc(t('stats.byTense'))}</div><div class="bars">`;
-      tenseRows.forEach((tn) => {
-        const b = st.byTense[tn.id];
-        const p = pct(b.r, b.w);
-        ov += `<div class="bar-row"><span>${esc(tn.name)}</span><span class="n">${p}% · ${b.r + b.w}</span><div class="bar"><i style="width:${p}%"></i></div></div>`;
-      });
-      ov += '</div>';
-    }
-    const mistakes = Object.entries(st.items)
-      .filter(([, it]) => it.w > 0)
-      .sort((a, b) => (b[1].last === false) - (a[1].last === false) || b[1].w - b[1].r - (a[1].w - a[1].r) || b[1].w - a[1].w)
-      .slice(0, 20);
-    if (mistakes.length) {
-      ov += `<div class="section-title">${esc(t('stats.mistakes'))}</div><ul class="mistakes">`;
-      mistakes.forEach(([k, it]) => {
-        const [v, tid, p] = k.split('|');
-        const c = conj(v);
-        if (!c || !c.tenses[tid]) return;
-        const labels = isImp(tid) ? IMP_PERSONS : PERSONS;
-        ov += `<li><div><b>${esc(c.tenses[tid][p])}</b><div class="meta">${esc(v)} · ${esc(TENSE[tid].name)} · ${esc(labels[p])}</div></div><span class="cnt">${it.w}✗ ${it.r}✓</span></li>`;
-      });
-      ov += '</ul>';
-    }
-    if (window.Badges) ov += `<div class="card badges-card" id="allBadges">${window.Badges.html()}</div>`;
+    // Lernstand: Wiederholung + Vokabeln in einem Block
+    const prog = srsStatsHtml(st) + (window.Vocab ? window.Vocab.statsHtml() : '');
+    if (prog) ov += `<div class="ov-block adv" id="ovProgress"><div class="section-title">${esc(t('ov.progress'))}</div>${prog}</div>`;
+    ov += weakHtml(st);
+    if (window.Badges) ov += `<div class="card badges-card adv" id="allBadges">${window.Badges.html()}</div>`;
     // ——— Friends ———
     const fr = window.Social ? window.Social.friendsHtml() : '';
     // ——— Settings ———
@@ -74,10 +50,12 @@
     se += `<div class="section-title">${esc(t('prof.goals'))}</div><div class="card goals-card">
       <div class="tense-group">${esc(t('prof.dailyGoal'))}</div><div class="segmented" id="pGoalSeg"></div>
       <div class="tense-group">${esc(t('prof.newPerDay'))}</div><div class="segmented" id="pNewSeg"></div>
+      <p class="hint">${esc(t('settings.reviewHint'))}</p>
+      ${window.Vocab ? `<div class="tense-group">${esc(t('vocab.newPerDay'))}</div><div class="segmented" id="pWordSeg"></div><p class="hint">${esc(t('vocab.newHint'))}</p>` : ''}
       <button class="btn block row-btn" id="moreSettings"><span>${esc(t('prof.moreSettings'))}</span><span aria-hidden="true">›</span></button></div>`;
     se += `<div class="section-title" id="accountTitle">${esc(t('prof.account'))}</div><div class="card sync-card" id="syncCard"></div>`;
     if (window.Social) se += window.Social.settingsHtml();
-    se += `<div class="section-title danger-title">${esc(t('prof.danger'))}</div><button class="btn danger-btn" id="resetStats">${esc(t('stats.reset'))}</button>`;
+    se += `<div class="adv"><div class="section-title danger-title">${esc(t('prof.danger'))}</div><button class="btn danger-btn" id="resetStats">${esc(t('stats.reset'))}</button></div>`;
     $('#view-stats').innerHTML = `<div class="card prof-head" id="profHead"></div>
       <div class="segmented prof-seg" id="profSeg" role="tablist">${PROF_SEGS.map(([id, k]) => `<button role="tab" data-seg="${id}">${esc(t(k))}</button>`).join('')}</div>
       <div class="prof-pane" id="pp-overview">${ov}</div>
@@ -120,6 +98,10 @@
     const again = () => { save(); K.renderScore(); renderProfileGoals(); if (window.Social) window.Social.renderHead(); };
     segmented($('#pGoalSeg'), [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], s.dailyGoal, (v) => (s.dailyGoal = v), again);
     segmented($('#pNewSeg'), [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], s.newPerDay, (v) => (s.newPerDay = v), again);
+    if ($('#pWordSeg') && window.Vocab) {
+      const vs = window.Vocab.settings();
+      segmented($('#pWordSeg'), [[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30'], [50, '50']], vs.newPerDay, (v) => { vs.newPerDay = v; window.Vocab.goalsChanged(); }, again);
+    }
   }
 
   // ——— Fehleranalyse: Schwachstellen nach Zeitform, Person, Sonderfall-Gruppe und Verb ———
@@ -152,6 +134,38 @@
     if (type === 'person') return PERSONS[id];
     if (type === 'group') return GROUP[id].name;
     return id;
+  }
+  // „Schwächen“: Fehleranalyse; Balken je Zeitform und die häufigsten Fehler hinter „Alle anzeigen“
+  function weakHtml(st) {
+    const main = analysisHtml(st);
+    let more = '';
+    const tenseRows = TENSES.filter((tn) => st.byTense[tn.id]);
+    if (tenseRows.length) {
+      more += `<div class="sub-title">${esc(t('stats.byTense'))}</div><div class="bars">`;
+      tenseRows.forEach((tn) => {
+        const b = st.byTense[tn.id];
+        const p = pct(b.r, b.w);
+        more += `<div class="bar-row"><span>${esc(tn.name)}</span><span class="n">${p}% · ${b.r + b.w}</span><div class="bar"><i style="width:${p}%"></i></div></div>`;
+      });
+      more += '</div>';
+    }
+    const mistakes = Object.entries(st.items)
+      .filter(([, it]) => it.w > 0)
+      .sort((a, b) => (b[1].last === false) - (a[1].last === false) || b[1].w - b[1].r - (a[1].w - a[1].r) || b[1].w - a[1].w)
+      .slice(0, 20);
+    let rows = '';
+    mistakes.forEach(([k, it]) => {
+      const [v, tid, p] = k.split('|');
+      const c = conj(v);
+      if (!c || !c.tenses[tid]) return;
+      const labels = isImp(tid) ? IMP_PERSONS : PERSONS;
+      rows += `<li><div><b>${esc(c.tenses[tid][p])}</b><div class="meta">${esc(v)} · ${esc(TENSE[tid].name)} · ${esc(labels[p])}</div></div><span class="cnt">${it.w}✗ ${it.r}✓</span></li>`;
+    });
+    if (rows) more += `<div class="sub-title">${esc(t('stats.mistakes'))}</div><ul class="mistakes">${rows}</ul>`;
+    if (!main && !more) return '';
+    const body = main ? main.replace(/^<div class="section-title">.*?<\/div>/, '') : `<div class="card analysis"><p class="hint">${esc(t('an.none'))}</p></div>`;
+    return `<div class="ov-block adv" id="ovWeak"><div class="section-title">${esc(t('ov.weak'))}</div>${body}
+      ${more ? `<details class="ov-more"><summary>${esc(t('ov.showAll'))}</summary>${more}</details>` : ''}</div>`;
   }
   function analysisHtml(st) {
     const { rows, accent } = analysis(st);
@@ -210,18 +224,21 @@
       const v = days[dayKey(ts)] || 0;
       act.push({ v, l: i === 0 ? `<em>${esc(t('time.today'))}</em>` : String(new Date(ts).getDate()), cls: v >= goal ? 'goal' : '' });
     }
-    return `<div class="section-title">${esc(t('stats.review'))}</div>
+    return `<div class="sub-title">${esc(t('stats.review'))}</div>
       <div class="stat-grid">
         <div class="stat"><div class="v">${dueNow}</div><div class="l">${esc(t('stats.dueNow'))}</div></div>
         <div class="stat"><div class="v">${learned}</div><div class="l">${esc(t('stats.inReview'))}</div></div>
         <div class="stat"><div class="v">${solid}</div><div class="l">${esc(t('stats.solid'))}</div></div>
       </div>
-      <div class="section-title">${esc(t('stats.next7'))}</div>
+      <div class="sub-title">${esc(t('stats.next7'))}</div>
       ${colChart(fc.map((v, i) => ({ v, l: wd(i) })))}
-      <div class="section-title">${esc(t('stats.last14'))}</div>
+      <div class="sub-title">${esc(t('stats.last14'))}</div>
       ${colChart(act)}
       <p class="hint">${esc(t('stats.srsHint', { n: dayStreak(days, goal), goal }))}</p>`;
   }
+
+  // Einfacher Modus an/aus: Blöcke werden per CSS ein-/ausgeblendet; nur die Konto-Karte (Export/Import unter „Mehr“) ändert sich
+  document.addEventListener('simple-change', () => { if ($('#syncCard')) K.renderSyncCard(); });
 
   Object.assign(K, { renderStats, openProfile });
 })();

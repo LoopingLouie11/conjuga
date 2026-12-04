@@ -13,18 +13,34 @@
       yours: 'Your pet', adopt: 'Adopt a learning pet!', adoptHint: 'It grows with everything you learn, in every course – and your friends can see it.', change: 'Change',
       choose: 'Choose your pet', namePh: 'Give it a name', save: 'Save', cancel: 'Cancel', remove: 'Remove pet', removeAsk: 'Really remove your pet?',
       level: 'Level {n}', toNext: '{n} points to level {m}', maxed: '{xp} points', baby: 'Baby', young: 'Young', grown: 'Grown-up', legend: 'Legend',
+      howT: 'How does {name} grow?',
+      how: [
+        '⭐ Every answer is 1 point – in all your courses: conjugating, vocabulary cards, lessons, reading, dialogues, speaking, races and the secret word.',
+        '📈 Levels: 30, 80, 150, 250, 400 … points. Baby (level 1–2) → Young (3–5) → Grown-up (6–9) → Legend (10+).',
+        '🎀 Unlocks: bow at level 3, 🕶️ sunglasses at 5, 🎩 top hat at 8, 👑 crown at 12.',
+        '😊 Mood: learned today → happy · yesterday → content · 2–3 days → sad · 4+ days → asleep. Points are never lost – one answer wakes it up.',
+      ],
       signIn: 'Sign in to adopt a learning pet – it grows with your progress and your friends can see it.', signInBtn: 'Sign in', fail: 'Could not load your pet.', saveFail: 'Could not save: {msg}',
     },
     es: {
       yours: 'Tu mascota', adopt: '¡Adopta una mascota de estudio!', adoptHint: 'Crece con todo lo que aprendes, en todos los cursos – y tus amigos la ven.', change: 'Cambiar',
       choose: 'Elige tu mascota', namePh: 'Ponle un nombre', save: 'Guardar', cancel: 'Cancelar', remove: 'Quitar mascota', removeAsk: '¿Seguro que quieres quitar tu mascota?',
       level: 'Nivel {n}', toNext: '{n} puntos para el nivel {m}', maxed: '{xp} puntos', baby: 'Cría', young: 'Joven', grown: 'Adulto', legend: 'Leyenda',
+      howT: '¿Cómo crece {name}?',
+      how: [
+        '⭐ Cada respuesta vale 1 punto – en todos tus cursos: conjugar, tarjetas de vocabulario, lecciones, lecturas, diálogos, hablar, carreras y la palabra secreta.',
+        '📈 Niveles: 30, 80, 150, 250, 400 … puntos. Cría (nivel 1–2) → Joven (3–5) → Adulto (6–9) → Leyenda (10+).',
+        '🎀 Desbloqueos: lazo en el nivel 3, 🕶️ gafas de sol en el 5, 🎩 sombrero de copa en el 8, 👑 corona en el 12.',
+        '😊 Ánimo: aprendiste hoy → feliz · ayer → contenta · 2–3 días → triste · 4+ días → dormida. Los puntos nunca se pierden – una respuesta la despierta.',
+      ],
       signIn: 'Inicia sesión para adoptar una mascota de estudio – crece con tu progreso y tus amigos la ven.', signInBtn: 'Iniciar sesión', fail: 'No se pudo cargar tu mascota.', saveFail: 'No se pudo guardar: {msg}',
     },
   });
   const f = (s, v) => String(s).replace(/\{(\w+)\}/g, (m, k) => (v && v[k] != null ? v[k] : m));
   const ES = I18N.lang === 'es';
   const KINDS = ['goldfish', 'llama', 'parrot', 'sloth', 'octopus'];
+  // Erklärung, wie das Haustier Punkte bekommt (aufklappbar)
+  const howHtml = (name) => `<details class="pet-how"><summary>ℹ️ ${esc(f(STR.howT, { name: name || (ES ? 'tu mascota' : 'your pet') }))}</summary><ul>${STR.how.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
   const EMOJI = { goldfish: '🐠', llama: '🦙', parrot: '🦜', sloth: '🦥', octopus: '🐙' };
   const NAME = ES ? { goldfish: 'Pez dorado', llama: 'Llama', parrot: 'Loro', sloth: 'Perezoso', octopus: 'Pulpo' }
     : { goldfish: 'Goldfish', llama: 'Llama', parrot: 'Parrot', sloth: 'Sloth', octopus: 'Octopus' };
@@ -185,7 +201,7 @@
     try { mine = await load(); } catch (e) { el.innerHTML = `<p class="hint">${esc(STR.fail)}</p>`; return; }
     const pet = mine.pet && EMOJI[mine.pet.kind] ? mine.pet : null;
     if (!pet || editing) {
-      el.innerHTML = `${pet ? '' : `<div class="pet-top"><span class="pet-empty-e">🐾</span><div><b>${esc(STR.adopt)}</b><p class="hint">${esc(STR.adoptHint)}</p></div></div>`}${pickerHtml(pet)}`;
+      el.innerHTML = `${pet ? '' : `<div class="pet-top"><span class="pet-empty-e">🐾</span><div><b>${esc(STR.adopt)}</b><p class="hint">${esc(STR.adoptHint)}</p></div></div>`}${pickerHtml(pet)}${pet ? '' : howHtml('')}`;
       let kind = pet ? pet.kind : 'llama';
       el.querySelectorAll('.pet-kind').forEach((b) => b.addEventListener('click', () => {
         kind = b.dataset.kind;
@@ -206,7 +222,7 @@
       <button type="button" class="btn small" id="petChange">${esc(STR.change)}</button></div>
       <div class="pet-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v.pct}"><i style="width:${v.pct}%"></i></div>
       <div class="pet-next">${esc(f(STR.toNext, { n: v.to - v.xp, m: v.lvl + 1 }))}</div>
-      <p class="pet-mood">${esc(line(pet, v.mood))}</p>`;
+      <p class="pet-mood">${esc(line(pet, v.mood))}</p>${howHtml(pet.name)}`;
     el.querySelector('#petChange').addEventListener('click', () => render(true));
   }
   const html = () => '<div class="card pet-card" id="petCard"></div>';

@@ -1,0 +1,20 @@
+/* Einfacher Modus (Profil › Settings › Appearance → Theme.setSimple, <html data-simple="1">):
+ * blendet per CSS alles außer den Kernfunktionen aus. Der Lernstand bleibt unberührt; Ausschalten zeigt alles wieder.
+ * Zusätzliche Weichen im Code: practice.js (immer „Review“), vocab.js (nur Lernkarten), learn.js (nur Lektionen), motiv.js (nur „Heute“),
+ * social.js (Rangliste ohne ⚔️), core/sync-glue.js (Export/Import unter „Mehr“). Elemente mit class="adv" gehören nur zum vollen Modus. */
+html[data-simple] .adv { display: none !important; }
+/* Conjugate: nur Review-Quiz */
+html[data-simple] #practiceSeg,
+html[data-simple] #goFree,
+html[data-simple] #chipDaily,
+html[data-simple] #chipDuel,
+html[data-simple] #motivDuel,
+html[data-simple] #motivDaily,
+html[data-simple] #motivGroup { display: none !important; }
+/* Vocab: nur Lernkarten */
+html[data-simple] #vocabSeg,
+html[data-simple] .vfilter { display: none !important; }
+/* Learn: nur Lektionen */
+html[data-simple] #learnSeg { display: none !important; }
+/* Profil: Kopfkarte ohne Abzeichen-Zeile */
+html[data-simple] .ph-badges { display: none !important; }

@@ -34,6 +34,8 @@
       stServer: 'App server restarted', stVersion: 'App version', stLoadErr: 'Status unavailable.',
       reports: 'Reported words ({n})', noReports: 'No words reported.', clearReportsConfirm: 'Clear all reported words?',
       photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share', raceBest: 'Race best',
+      practisedToday: '{names} practised today', practisedToday1: '{names} practised today', andMore: '+{n}', badgesN: '{n} badges – show all', badgesWord: 'badges', badgesWord1: 'badge',
+      simpleMode: 'Simple mode', simpleHint: 'Only the essentials: the review quiz, vocabulary cards, lessons, your pet and the ranking. Everything else is just hidden – your progress is kept. Switch it off to see everything again.',
     },
     es: {
       friends: 'Amigos', week: 'Semana', today: 'hoy', you: 'tú', noFriends: 'Aún no hay otros usuarios – ¡invita a tus amigos!',
@@ -59,6 +61,8 @@
       stServer: 'Servidor reiniciado', stVersion: 'Versión de la app', stLoadErr: 'Estado no disponible.',
       reports: 'Palabras reportadas ({n})', noReports: 'No hay palabras reportadas.', clearReportsConfirm: '¿Borrar todas las palabras reportadas?',
       photoHint: 'Tus amigos ven tu foto y tu nombre en la clasificación.', share2: 'Compartir', raceBest: 'Mejor carrera',
+      practisedToday: '{names} han practicado hoy', practisedToday1: '{names} ha practicado hoy', andMore: '+{n}', badgesN: '{n} insignias – ver todas', badgesWord: 'insignias', badgesWord1: 'insignia',
+      simpleMode: 'Modo simple', simpleHint: 'Solo lo esencial: el cuestionario de repaso, las tarjetas de vocabulario, las lecciones, tu mascota y la clasificación. Lo demás solo se oculta – tu progreso se conserva. Desactívalo para verlo todo de nuevo.',
     },
   });
   const tt = (k, v) => {
@@ -123,11 +127,13 @@
       const active = (list || []).filter((f) => !f.me).map((f) => ({ f, n: figures(f.courses).today })).filter((x) => x.n > 0)
         .sort((a, b) => b.n - a.n).slice(0, 3);
       if (!active.length) { el.classList.add('hidden'); return; }
-      el.innerHTML = '👥 ' + active.map(({ f, n }) => `${avatarHtml(f.user, f.display, f.avatar, 20)}<b>${esc(f.display)}</b> ${n}`).join(' · ') + ` <span>${esc(tt('todayLine'))}</span>`;
+      const all = (list || []).filter((f) => !f.me && figures(f.courses).today > 0).length;
+      const names = active.map(({ f }) => `<b>${esc(f.display)}</b>`).join(', ') + (all > active.length ? ` ${esc(tt('andMore', { n: all - active.length }))}` : '');
+      el.innerHTML = `<div class="tl-row"><span class="tl-ic" aria-hidden="true">👥</span><span class="tl-t">${tt(all === 1 ? 'practisedToday1' : 'practisedToday', { names })}</span><span class="tl-chev" aria-hidden="true">›</span></div>`;
       el.classList.remove('hidden');
     } catch (e) { el.classList.add('hidden'); }
   }
-  $('#friendsLine')?.addEventListener('click', () => A.openProfile('friends'));
+  $('#friendsLine')?.addEventListener('click', () => { A.motivClose(); A.openProfile('friends'); });
 
   // ——— Tab Profil: Kopfkarte ———
   function ring(n, goal) {
@@ -142,17 +148,17 @@
     const name = signed ? (p ? p.display : user) : tt('guest');
     const goal = A.S().dailyGoal || 30, days = A.allStats().days || {};
     const today = days[A.dayKey()] || 0, streak = A.dayStreak(days, goal);
-    const top = window.Badges ? window.Badges.top(6) : [];
+    const nBadges = window.Badges ? window.Badges.list().filter((b) => b.earned).length : 0;
     return `<div class="ph-top">
         <button class="avatar-btn big" id="avatarBtn" aria-label="${esc(signed ? tt('photo') : tt('signInCta'))}">${avatarHtml(user || 'guest', name, p && p.avatar, 64)}${signed ? '<span class="cam" aria-hidden="true">📷</span>' : ''}</button>
         <div class="ph-info">
           <button class="ph-name" id="nameBtn" aria-label="${esc(tt('editName'))}"><span>${esc(name)}</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
-          <div class="ph-meta"><button class="ph-chip" id="courseChip" aria-label="${esc(tt('course'))}">${COURSE.flag} ${esc(COURSE.name)}</button><span class="ph-chip static" aria-label="${esc(tt('streakAria', { n: streak }))}">🔥 ${streak}</span></div>
+          <div class="ph-meta"><span class="ph-chip static" aria-label="${esc(tt('streakAria', { n: streak }))}">🔥 ${streak}</span></div>
         </div>
         <div class="ring-wrap" role="img" aria-label="${esc(tt('goalAria', { n: Math.min(today, goal), goal }))}">${ring(today, goal)}</div>
       </div>
       ${signed ? '' : `<button class="btn primary block ph-cta" id="signInCta">${esc(tt('signInCta'))}</button>`}
-      <button class="ph-badges" id="badgesBtn" aria-label="${esc(tt('allBadges'))}">${top.length ? top.map((b) => `<span class="ph-b" title="${esc(b.name)}">${b.emoji}</span>`).join('') : `<span class="ph-nob">${esc(tt('noBadges'))}</span>`}<span class="ph-all">${esc(tt('allBadges'))} ›</span></button>
+      ${window.Badges ? `<button class="ph-badges" id="badgesBtn" aria-label="${esc(tt('badgesN', { n: nBadges }))}"><span class="ph-b-n">🏅 ${nBadges} <small>${esc(tt(nBadges === 1 ? 'badgesWord1' : 'badgesWord'))}</small></span><span class="ph-all">›</span></button>` : ''}
       <input type="file" id="avatarFile" accept="image/*" hidden>`;
   }
   async function saveProfile(changes) {
@@ -167,8 +173,7 @@
     el.innerHTML = headHtml();
     const signed = !!Sync.load();
     $('#signInCta')?.addEventListener('click', toAccount);
-    $('#courseChip').addEventListener('click', () => A.openProfile('settings', '#courseCard'));
-    $('#badgesBtn').addEventListener('click', () => A.openProfile('overview', '#allBadges'));
+    $('#badgesBtn')?.addEventListener('click', () => A.openProfile('overview', '#allBadges'));
     $('#avatarBtn').addEventListener('click', () => (signed && me ? $('#avatarFile').click() : toAccount()));
     $('#nameBtn').addEventListener('click', () => {
       if (!signed || !me) { toAccount(); return; }
@@ -215,7 +220,7 @@
     }
     return `${window.GroupGoal ? window.GroupGoal.sectionHtml() : ''}<div class="section-title${window.GroupGoal ? '' : ' first'}">${esc(tt('friends'))} · ${esc(tt('ranking'))}</div><div class="card friends-card" id="friendsCard"><p class="loading"><i class="spin"></i>${esc(tt('loading'))}</p></div>
       ${window.Duels ? window.Duels.statsHtml() : ''}
-      <div class="section-title">${esc(tt('lastWeek'))}</div><div class="card weekly-info" id="friendsWeekly"></div>
+      <div class="adv"><div class="section-title">${esc(tt('lastWeek'))}</div><div class="card weekly-info" id="friendsWeekly"></div></div>
       <div id="adminWrap"></div>`;
   }
   // ——— Reiter „Settings“: Profilfoto ———
@@ -223,7 +228,7 @@
     // Darstellung steht immer im Reiter (wird in bindStats unter „I'm learning“ verschoben)
     const ap = `<div id="appearanceWrap"><div class="section-title">${esc(tt('appearance'))}</div><div class="card appearance-card" id="appearanceCard"></div></div>`;
     if (!Sync.load()) return ap;
-    return ap + `<div class="section-title">${esc(tt('photoCard'))}</div><div class="card profile-card" id="profileCard"></div>`;
+    return ap + `<div class="adv"><div class="section-title">${esc(tt('photoCard'))}</div><div class="card profile-card" id="profileCard"></div></div>`;
   }
 
   // ——— Darstellung: Farbthema + System/Hell/Dunkel ———
@@ -240,9 +245,11 @@
         <span class="sw-name">${esc(I18N.lang === 'es' ? THEME_ES[id] || name : name)}</span></button>`;
     }).join('')}</div>
       <div class="segmented" id="modeSegAp" role="radiogroup">${T.MODES.map((m) => `<button type="button" role="radio" aria-checked="${m === mode}" class="${m === mode ? 'on' : ''}" data-mode-id="${m}">${esc(tt('mode' + m[0].toUpperCase() + m.slice(1)))}</button>`).join('')}</div>
-      ${T.SIZES ? `<div class="ap-label">${esc(tt('textSize'))}</div><div class="segmented size-seg" role="radiogroup" aria-label="${esc(tt('textSize'))}">${T.SIZES.map((z) => `<button type="button" role="radio" aria-checked="${z === T.getSize()}" class="${z === T.getSize() ? 'on' : ''}" data-size-id="${z}">${esc(tt('size' + z[0].toUpperCase() + z.slice(1)))}</button>`).join('')}</div>` : ''}`;
+      ${T.SIZES ? `<div class="ap-label">${esc(tt('textSize'))}</div><div class="segmented size-seg" role="radiogroup" aria-label="${esc(tt('textSize'))}">${T.SIZES.map((z) => `<button type="button" role="radio" aria-checked="${z === T.getSize()}" class="${z === T.getSize() ? 'on' : ''}" data-size-id="${z}">${esc(tt('size' + z[0].toUpperCase() + z.slice(1)))}</button>`).join('')}</div>` : ''}
+      ${T.setSimple ? `<button type="button" class="switch-row" id="simpleSwitch" role="switch" aria-checked="${T.getSimple()}"><span class="sw-txt"><b>${esc(tt('simpleMode'))}</b><small>${esc(tt('simpleHint'))}</small></span><span class="sw-track" aria-hidden="true"><i></i></span></button>` : ''}`;
     el.querySelectorAll('[data-theme-id]').forEach((b) => b.addEventListener('click', () => { T.setTheme(b.dataset.themeId); renderAppearance(); }));
     el.querySelectorAll('[data-mode-id]').forEach((b) => b.addEventListener('click', () => { T.setMode(b.dataset.modeId); renderAppearance(); }));
+    $('#simpleSwitch')?.addEventListener('click', () => { T.setSimple(!T.getSimple()); renderAppearance(); });
     el.querySelectorAll('[data-size-id]').forEach((b) => b.addEventListener('click', () => { T.setSize(b.dataset.sizeId); renderAppearance(); }));
   }
 
@@ -267,7 +274,7 @@
     const rows = friends.map((f) => ({ f, ...figures(f.courses) }))
       .sort((a, b) => b.week - a.week || b.streak - a.streak || a.f.display.localeCompare(b.f.display));
     if (rows.length <= 1) { el.innerHTML = `<div class="empty-inline"><div class="empty-ic">👥</div><p>${esc(tt('noFriends2'))}</p></div>`; return; }
-    const duels = !!window.Duels;
+    const duels = !!window.Duels && !A.simple();
     const head = `<div class="rk-row rk-head${duels ? '' : ' no-duel'}"><span></span><span></span><span></span><span>${esc(tt('week'))}</span><span>${esc(tt('today'))}</span><span>🔥</span>${duels ? '<span></span>' : ''}</div>`;
     el.innerHTML = `<div class="ranking rk">${head}` + rows.map((r, i) => {
       const pet = window.Pet && window.Pet.parts ? window.Pet.parts(r.f) : null;
@@ -449,9 +456,11 @@
   window.Social = {
     friendsHtml, settingsHtml, renderHead,
     bindStats() { renderAppearance(); renderHead(); if (Sync.load()) refresh(); },
-    refreshLine: renderFriendsLine,
+    refreshLine: renderFriendsLine, renderFriends,
     loadFriends, avatarHtml, me: () => me, cached: () => friends,
   };
+
+  document.addEventListener('simple-change', () => { if (friends) renderFriends(); });
 
   // Beim Start und beim Zurückkehren die Zeile im Tab „Üben“ aktualisieren
   if (Sync.load()) setTimeout(renderFriendsLine, 1500);

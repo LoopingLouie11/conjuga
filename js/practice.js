@@ -77,9 +77,11 @@
     const [verb, tense, p] = x.k.split('|');
     return { key: x.k, verb, tense, person: +p, kind };
   }
+  // Wirksame Übungsart: im einfachen Modus immer „Review“ (der gespeicherte Modus bleibt unverändert und gilt wieder, wenn der Modus ausgeschaltet wird)
+  const pmode = () => (window.Theme && window.Theme.getSimple && window.Theme.getSimple() ? 'srs' : S().practiceMode);
   function renderSrsInfo(st) {
     const el = $('#srsInfo');
-    if (S().practiceMode === 'free' || !st) { el.textContent = ''; return; }
+    if (pmode() === 'free' || !st) { el.textContent = ''; return; }
     el.textContent = t('practice.srsInfo', { due: st.due.length, n: st.newLeft });
   }
   // Review · Free + Menü „More“ (Gaps, Listen, Race, Mistakes …) – so bleibt die Leiste auf 375 px lesbar
@@ -90,7 +92,7 @@
     const core = [['srs', t('practice.srs')], ['free', t('practice.free')]];
     const more = window.Exercises ? window.Exercises.modes() : []; // Lückensätze, Hören, Race, Mistakes
     const all = core.concat(more);
-    const cur = all.some(([v]) => v === S().practiceMode) ? S().practiceMode : 'srs';
+    const cur = all.some(([v]) => v === pmode()) ? pmode() : 'srs';
     const pick = (v) => { modeMenuOpen = false; S().practiceMode = v; save(); renderPracticeSeg(); nextQuestion(); };
     core.forEach(([v, l]) => {
       const b = document.createElement('button');
@@ -136,7 +138,7 @@
 
   function nextQuestion() {
     // Eigene Übungsarten (Lückensätze, Hören) übernehmen die Karte
-    const ex = window.Exercises && window.Exercises.handles(S().practiceMode);
+    const ex = window.Exercises && window.Exercises.handles(pmode());
     $('#quiz').classList.toggle('hidden', !!ex);
     $('#exercise').classList.toggle('hidden', !ex);
     if (ex) { current = null; window.Exercises.render($('#exercise')); return; }
@@ -159,7 +161,7 @@
     $('#checkBtn').disabled = false;
     const tenses = S().tenses;
 
-    if (S().practiceMode !== 'free') {
+    if (pmode() !== 'free') {
       const st = srsState(verbs);
       renderSrsInfo(st);
       const q = pickSrs(verbs, st);
@@ -392,7 +394,7 @@
       const before = (allStats().days || {})[dayKey()] || 0;
       const rec = record(verb, tense, p, correct, r.res === 'accent');
       if (before < goal && before + 1 >= goal) extra.push(`<span class="ok">${esc(t('fb.goalReached'))}</span>`);
-      if (current.single && S().practiceMode !== 'free' && rec.changed) {
+      if (current.single && pmode() !== 'free' && rec.changed) {
         extra.push(`<span class="next-review">${esc(t('fb.nextReview', { when: ivLabel(rec.iv) }))}</span>`);
       }
       if (current.single) {
@@ -412,7 +414,7 @@
     fb.innerHTML = msgs.concat(extra).join('<br>');
     $('#quiz').classList.add('answered');
     if (current.single) showConjTable(verb, tense, persons[0]);
-    if (S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
+    if (pmode() !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
     $('#checkBtn').textContent = t('practice.next');
     $('#revealBtn').classList.add('hidden');
   }
@@ -487,7 +489,7 @@
   const resetSession = () => { session = { r: 0, w: 0, streak: 0 }; };
   // Nach einem Abgleich: Anzeige im Tab „Üben“ auffrischen
   function refreshPractice() {
-    if (current && !current.answered && S().practiceMode !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
+    if (current && !current.answered && pmode() !== 'free') renderSrsInfo(srsState(verbsForSet(S().verbSet)));
     if (!current) nextQuestion();
   }
   Object.assign(K, {
