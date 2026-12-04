@@ -1,0 +1,10 @@
+# Backup der Lerndaten in ein privates Git-Repo (ausgelöst von conjuga-backup.timer)
+[Unit]
+Description=él ías – Backup der Lerndaten
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/conjuga-backup.env
+ExecStart=/bin/sh /opt/conjuga/deploy/backup.sh

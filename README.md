@@ -153,8 +153,19 @@ Bei Änderungen an der App in `sw.js` die `VERSION` erhöhen, damit Geräte die 
 Sie landen in `/var/lib/conjuga/errors.jsonl` (die letzten 500 Zeilen). Admins sehen sie in der App unter
 Profile › Friends › „App errors“ (antippen = Stack, „Clear“ leert die Liste); per Shell: `tail -n 20 /var/lib/conjuga/errors.jsonl`.
 
-**6. Sicherung**: Alle Benutzerdaten liegen in `/var/lib/conjuga` – diesen Ordner regelmäßig kopieren, z. B.
-`sudo tar czf ~/conjuga-$(date +%F).tgz -C /var/lib conjuga`.
+**6. Sicherung** (tägliches Backup in ein **privates** GitHub-Repo): Alle Benutzerdaten liegen in `/var/lib/conjuga`.
+`deploy/backup.sh` kopiert den Ordner jede Nacht (03:30, verpasste Läufe werden nach dem Start nachgeholt) nach
+`/var/backups/conjuga` und pusht ihn per Git. Einrichtung einmalig:
+```sh
+sudo ssh-keygen -t ed25519 -N "" -f /root/.ssh/backup_ed25519      # öffentlichen Teil im Backup-Repo als
+                                                                   # Deploy Key mit Schreibrecht eintragen
+printf 'BACKUP_REPO=git@github.com:<name>/<repo>.git\nBACKUP_KEY=/root/.ssh/backup_ed25519\n' | sudo tee /etc/conjuga-backup.env
+sudo cp /opt/conjuga/deploy/conjuga-backup.{service,timer} /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now conjuga-backup.timer
+sudo systemctl start conjuga-backup && journalctl -u conjuga-backup -n 5   # sofort testen
+```
+Wiederherstellen: Repo klonen, `data/` nach `/var/lib/conjuga` kopieren, `sudo chown -R conjuga: /var/lib/conjuga`,
+`sudo systemctl restart conjuga`. Ältere Stände über die Git-History.
 
 ### Umzug von der GitHub-Pages-Version
 Die neue Adresse hat einen eigenen Speicher. Daher: in der alten App unter „Statistik“ → **Exportieren**,
