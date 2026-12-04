@@ -28,7 +28,7 @@
       textSize: 'Text size', sizeNormal: 'Normal', sizeLarge: 'Large', sizeXlarge: 'Extra large',
       appearance: 'Appearance', modeSystem: 'System', modeLight: 'Light', modeDark: 'Dark', themeGroup: 'Color theme',
       appErrors: 'App errors ({n})', clear: 'Clear', noErrors: 'No errors reported.', clearConfirm: 'Clear all error reports?',
-      status: 'Server status', stBackup: 'Backup', stBackupOk: 'OK · {when}', stBackupOld: 'Last success {when} – older than 36 h!',
+      status: 'Server status', refresh: 'Refresh', asOf: 'As of {time}', stBackup: 'Backup', stBackupOk: 'OK · {when}', stBackupOld: 'Last success {when} – older than 36 h!',
       stBackupFail: 'Failed {when}: {msg}', stBackupNone: 'No backup recorded yet', stDisk: 'SD card', stDiskVal: '{free} free of {total}',
       stMem: 'Memory', stMemVal: '{free} MB free of {total} MB', stData: 'User data', stTemp: 'Temperature', stUp: 'Pi running for',
       stServer: 'App server restarted', stVersion: 'App version', stLoadErr: 'Status unavailable.',
@@ -53,7 +53,7 @@
       textSize: 'Tamaño del texto', sizeNormal: 'Normal', sizeLarge: 'Grande', sizeXlarge: 'Muy grande',
       appearance: 'Apariencia', modeSystem: 'Sistema', modeLight: 'Claro', modeDark: 'Oscuro', themeGroup: 'Tema de color',
       appErrors: 'Errores de la app ({n})', clear: 'Borrar', noErrors: 'No hay errores registrados.', clearConfirm: '¿Borrar todos los informes de errores?',
-      status: 'Estado del servidor', stBackup: 'Copia de seguridad', stBackupOk: 'OK · {when}', stBackupOld: 'Último éxito {when} – ¡hace más de 36 h!',
+      status: 'Estado del servidor', refresh: 'Actualizar', asOf: 'Actualizado a las {time}', stBackup: 'Copia de seguridad', stBackupOk: 'OK · {when}', stBackupOld: 'Último éxito {when} – ¡hace más de 36 h!',
       stBackupFail: 'Falló {when}: {msg}', stBackupNone: 'Todavía no hay copias registradas', stDisk: 'Tarjeta SD', stDiskVal: '{free} libres de {total}',
       stMem: 'Memoria', stMemVal: '{free} MB libres de {total} MB', stData: 'Datos de usuarios', stTemp: 'Temperatura', stUp: 'Pi encendido desde hace',
       stServer: 'Servidor reiniciado', stVersion: 'Versión de la app', stLoadErr: 'Estado no disponible.',
@@ -352,8 +352,13 @@
     if (st.uptime != null) rows.push([tt('stUp'), dur(st.uptime), false]);
     rows.push([tt('stServer'), when(st.serverStarted), false]);
     if (st.version) rows.push([tt('stVersion'), st.version.replace('conjuga-', ''), false]);
-    box.innerHTML = `<div class="err-head"><b>${esc(tt('status'))}</b><span>${rows.some((r) => r[2]) ? '⚠️' : '✅'}</span></div>
-      <dl class="srv-status">${rows.map(([k, v, warn]) => `<dt>${esc(k)}</dt><dd class="${warn ? 'warn' : ''}">${warn ? '⚠️ ' : ''}${esc(v)}</dd>`).join('')}</dl>`;
+    box.innerHTML = `<div class="err-head"><b>${esc(tt('status'))} ${rows.some((r) => r[2]) ? '⚠️' : '✅'}</b><button type="button" class="btn ghost small" id="srvRefresh">↻ ${esc(tt('refresh'))}</button></div>
+      <dl class="srv-status">${rows.map(([k, v, warn]) => `<dt>${esc(k)}</dt><dd class="${warn ? 'warn' : ''}">${warn ? '⚠️ ' : ''}${esc(v)}</dd>`).join('')}</dl>
+      <p class="srv-asof">${esc(tt('asOf', { time: new Date(st.now * 1000).toLocaleTimeString(loc, { hour: '2-digit', minute: '2-digit', second: '2-digit' }) }))}</p>`;
+    box.querySelector('#srvRefresh').addEventListener('click', (e) => {
+      e.currentTarget.disabled = true;
+      Promise.all([renderStatus(), renderReports().catch(() => {}), renderErrors().catch(() => {})]).catch(() => {});
+    });
   }
 
   // Von Nutzern gemeldete Vokabeln („stimmt nicht“) – zum Korrigieren der Daten

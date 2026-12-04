@@ -110,3 +110,4 @@
 .rk-n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 .rk-duel { display: flex; justify-content: flex-end; }
 .rk-duel .duel-btn { width: 34px; height: 34px; }
+.srv-asof { margin: 6px 0 0; font-size: calc(11px * var(--fs, 1)); color: var(--muted); text-align: right; }

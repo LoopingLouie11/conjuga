@@ -42,9 +42,19 @@
     } catch (e) { flushing = false; }
   }
 
+  // Rauschen, das nicht aus der App stammt, gar nicht erst melden:
+  // „Script error.“ ohne Quelle/Stack (Safari verbirgt Fehler fremder Skripte: Übersetzen, Ausfüllen, Inhaltsblocker)
+  // und alles aus Browser-Erweiterungen.
+  var FOREIGN = /(?:-extension|safari-web-extension|webkit-masked-url):\/\/|^Unhandled rejection: No Listener:|\bdebugger eval code\b/;
+  function noise(message, source, stack) {
+    if (/^Script error\.?$/.test(message) && !source && !stack) return true;
+    return FOREIGN.test(message) || FOREIGN.test(source || '') || FOREIGN.test(stack || '');
+  }
+
   function report(message, source, line, col, stack) {
     try {
       message = String(message || '').slice(0, 400);
+      if (noise(message, String(source || ''), String(stack || ''))) return;
       source = String(source || '').replace(location.origin, '').slice(0, 300);
       var key = message + '|' + source + '|' + line + '|' + col;
       if (seen[key] || sent >= MAX_PAGE) return;
