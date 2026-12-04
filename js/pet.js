@@ -141,6 +141,14 @@
     return `<span class="pet-mini ${v.mood}" title="${esc(fr.pet.name)} · ${esc(f(STR.level, { n: v.lvl }))}"><span class="pet-mini-e">${art(fr.pet.kind, v.mood, v.acc)}</span><i>${esc(fr.pet.name)}</i></span>`;
   }
 
+  // Für die Rangliste: kleines Bild (Blase am Profilbild) + Name, oder null
+  function parts(fr) {
+    if (!fr || !fr.pet || !EMOJI[fr.pet.kind]) return null;
+    const v = view(fr.pet, figures(fr, !!fr.me));
+    return { svg: art(fr.pet.kind, v.mood, v.acc), name: fr.pet.name, mood: v.mood,
+      title: `${fr.pet.name} · ${NAME[fr.pet.kind]} · ${f(STR.level, { n: v.lvl })}` };
+  }
+
   // ——— Karte im Profil ———
   let me = null;
   const S = () => window.Social;
@@ -202,5 +210,5 @@
     el.querySelector('#petChange').addEventListener('click', () => render(true));
   }
   const html = () => '<div class="card pet-card" id="petCard"></div>';
-  window.Pet = { html, bind() { render(false); }, badge, levelOf, moodOf, stageOf, accessoryOf, figures, KINDS };
+  window.Pet = { html, bind() { render(false); }, badge, parts, levelOf, moodOf, stageOf, accessoryOf, figures, KINDS };
 })();

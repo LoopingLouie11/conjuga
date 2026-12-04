@@ -81,3 +81,32 @@
 .appearance-card .ap-label { margin: 14px 0 6px; font-size: calc(13px * var(--fs, 1)); color: var(--muted); }
 .err-list .fb-word { margin-top: 2px; }
 .err-list .fb-text { margin-top: 2px; color: var(--muted); white-space: pre-wrap; }
+
+/* Rangliste als Liste: Profilbild mit Haustier-Blase, zwei Zeilen Text, feste Zahlenspalten */
+.rk { display: block; font-size: calc(14px * var(--fs, 1)); }
+.rk-row { display: grid; grid-template-columns: 14px 44px minmax(0, 1fr) 34px 40px 22px 36px; align-items: center; column-gap: 6px;
+  padding: 8px 4px; border-top: 1px solid var(--surface-2); }
+.rk-row.no-duel { grid-template-columns: 14px 44px minmax(0, 1fr) 34px 40px 22px; }
+.rk-head { border-top: 0; padding-top: 0; padding-bottom: 4px; font-size: calc(10px * var(--fs, 1)); font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .04em; }
+.rk-head span { text-align: right; white-space: nowrap; }
+.rk-row.me { background: var(--surface-2); border-radius: 12px; border-top-color: transparent; }
+.rk-row.me + .rk-row { border-top-color: transparent; }
+.rk-pos { color: var(--muted); text-align: center; font-size: calc(13px * var(--fs, 1)); }
+.rk-av { position: relative; width: 38px; height: 38px; }
+.rk-av .avatar { width: 38px; height: 38px; }
+.rk-pet { position: absolute; right: -8px; bottom: -6px; width: 22px; height: 22px; border-radius: 50%; background: var(--surface);
+  box-shadow: 0 0 0 2px var(--surface), 0 1px 3px rgba(0, 0, 0, .18); display: grid; place-items: center; overflow: hidden; }
+.rk-row.me .rk-pet { background: var(--surface); }
+.rk-pet svg { width: 22px; height: 22px; }
+.rk-pet.asleep svg { opacity: .75; }
+.rk-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.rk-l1 { display: flex; align-items: baseline; gap: 4px; min-width: 0; white-space: nowrap; }
+.rk-l1 b { overflow: hidden; text-overflow: ellipsis; }
+.rk-l1 i { color: var(--muted); font-style: normal; font-size: calc(12px * var(--fs, 1)); }
+.rk-flags { font-size: calc(11px * var(--fs, 1)); letter-spacing: 1px; }
+.rk-l2 { font-size: calc(12px * var(--fs, 1)); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rk-petname { font-style: italic; }
+.rk-n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.rk-duel { display: flex; justify-content: flex-end; }
+.rk-duel .duel-btn { width: 34px; height: 34px; }

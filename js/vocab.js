@@ -967,7 +967,9 @@
 
   function renderSeg() {
     const seg = $('#vocabSeg');
-    seg.innerHTML = [['learn', t('vocab.learn')], ['cats', t('vocab.cats')], ['list', t('vocab.list')]].map(([v, l]) => `<button class="${mode === v ? 'on' : ''}" data-mode="${v}">${esc(l)}</button>`).join('');
+    const tabs = [['learn', t('vocab.learn')], ['cats', t('vocab.cats')], ['list', t('vocab.list')]];
+    if (window.Mistakes) tabs.push(['mistakes', t('vocab.mistakes')]);
+    seg.innerHTML = tabs.map(([v, l]) => `<button class="${mode === v ? 'on' : ''}" data-mode="${v}">${esc(l)}</button>`).join('');
     seg.querySelectorAll('button').forEach((b) => b.onclick = () => { mode = b.dataset.mode; render(); window.scrollTo(0, 0); });
   }
   function render() {
@@ -983,7 +985,14 @@
     document.body.classList.toggle('vfit', mode === 'learn');
     renderSeg();
     $('#vocabScore').innerHTML = A.goalHtml();
-    if (mode === 'learn') renderLearn(); else if (mode === 'cats') renderCats(); else renderList();
+    if (mode === 'learn') renderLearn(); else if (mode === 'cats') renderCats();
+    else if (mode === 'mistakes') renderMistakes(); else renderList();
+  }
+  // Bereich „Mistakes“: Vokabeln, die noch nicht sitzen (js/mistakes.js, nur Wörter)
+  function renderMistakes() {
+    const body = $('#vocabBody');
+    body.innerHTML = '<div class="card vmistakes" id="vMistakes"></div>';
+    window.Mistakes.render($('#vMistakes'), { kind: 'word', onBack: () => { mode = 'learn'; render(); } });
   }
 
   // Statistik-Abschnitt

@@ -267,10 +267,18 @@
     const rows = friends.map((f) => ({ f, ...figures(f.courses) }))
       .sort((a, b) => b.week - a.week || b.streak - a.streak || a.f.display.localeCompare(b.f.display));
     if (rows.length <= 1) { el.innerHTML = `<div class="empty-inline"><div class="empty-ic">👥</div><p>${esc(tt('noFriends2'))}</p></div>`; return; }
-    el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th>${window.Duels ? '<th></th>' : ''}</tr>` +
-      rows.map((r, i) => `<tr class="${r.f.me ? 'me' : ''}"><td class="rank">${i + 1}</td>
-        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${window.Pet ? window.Pet.badge(r.f) : ''}${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}${raceLine(r.f)}</small></span></td>
-        <td class="num">${r.week}</td><td class="num">${r.today}</td><td class="num">${r.streak}</td>${window.Duels ? `<td class="duel-cell">${r.f.me ? '' : `<button class="duel-btn" data-duel="${esc(r.f.user)}" title="${esc(window.Duels.label())}" aria-label="${esc(window.Duels.label())}">⚔️</button>`}</td>` : ''}</tr>`).join('') + '</table>';
+    const duels = !!window.Duels;
+    const head = `<div class="rk-row rk-head${duels ? '' : ' no-duel'}"><span></span><span></span><span></span><span>${esc(tt('week'))}</span><span>${esc(tt('today'))}</span><span>🔥</span>${duels ? '<span></span>' : ''}</div>`;
+    el.innerHTML = `<div class="ranking rk">${head}` + rows.map((r, i) => {
+      const pet = window.Pet && window.Pet.parts ? window.Pet.parts(r.f) : null;
+      // Zeile 2: Haustier-Name · Abzeichen · Bestwert Zeitrennen (Helfer liefern „ · …“)
+      const l2 = [pet ? `<span class="rk-petname">${esc(pet.name)}</span>` : '', badgeLine(r.f).replace(/^ · /, '').replace(/^(🏅\d+).*$/u, '$1'), raceLine(r.f).replace(/^ · /, '')].filter(Boolean).join(' · ');
+      return `<div class="rk-row${r.f.me ? ' me' : ''}${duels ? '' : ' no-duel'}"><span class="rk-pos">${i + 1}</span>
+        <span class="rk-av">${avatarHtml(r.f.user, r.f.display, r.f.avatar, 38)}${pet ? `<span class="rk-pet ${pet.mood}" title="${esc(pet.title)}">${pet.svg}</span>` : ''}</span>
+        <span class="rk-who"><span class="rk-l1"><b${r.f.me ? ` title="${esc(tt('you'))}"` : ''}>${esc(r.f.display)}</b><span class="rk-flags">${r.flags}</span></span>${l2 ? `<span class="rk-l2">${l2}</span>` : ''}</span>
+        <span class="rk-n">${r.week}</span><span class="rk-n">${r.today}</span><span class="rk-n">${r.streak}</span>
+        ${duels ? `<span class="rk-duel">${r.f.me ? '' : `<button class="duel-btn" data-duel="${esc(r.f.user)}" title="${esc(window.Duels.label())}" aria-label="${esc(window.Duels.label())}">⚔️</button>`}</span>` : ''}</div>`;
+    }).join('') + '</div>';
     el.querySelectorAll('[data-duel]').forEach((b) => b.addEventListener('click', () => window.Duels.challenge(b.dataset.duel)));
   }
 

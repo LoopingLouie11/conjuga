@@ -8,6 +8,15 @@
   const KEY = 'conjuga:news';
   const NEWS = [
     {
+      id: 3,
+      items: [
+        { en: '❌ Mistakes are now split: wrong verb forms under Conjugate › More › Mistakes, words in Vocab › Mistakes.',
+          es: '❌ Los errores ahora están separados: formas verbales en Conjugar › Más › Errores, palabras en Vocabulario › Errores.' },
+        { en: '👥 Tidier friends list – pets sit on the profile pictures.',
+          es: '👥 Lista de amigos más ordenada – las mascotas aparecen en las fotos de perfil.' },
+      ],
+    },
+    {
       id: 2,
       items: [
         { en: '🔤 The “Practice” tab is now called “Conjugate” – same place, clearer name.', es: '🔤 La pestaña «Practicar» ahora se llama «Conjugar».' },

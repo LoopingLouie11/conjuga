@@ -1,5 +1,6 @@
 /*
- * Übungsart „Mistakes“ („Meine Fehler“): schneller Mix aus Verbformen und Vokabeln, die noch nicht sitzen.
+ * „Mistakes“ („Meine Fehler“), getrennt nach Tab: im Tab Conjugate nur Verbformen (Übungsart), im Tab Vocab nur Vokabeln
+ * (Bereich „Mistakes“ in js/vocab.js: Mistakes.render(el, { kind: 'word', onBack })). Wörter/Formen, die noch nicht sitzen.
  * Verbformen: stats.items mit last === false oder mehr falsch als richtig (neuester Fehler zuerst) – getippt, über den normalen Pfad
  * (App.record → Statistik und Wiederholungsplan). Vokabeln: Status „learning“/Fehler (Vocab.mistakes) – Karte umdrehen, „Got it“/„Missed it“ (Vocab.grade).
  * 2× richtig in Folge → erledigt (stats.mistakesCleared, siehe practice.js). Meldet sich über Exercises.register an (js/exercises.js).
@@ -11,25 +12,28 @@
   const STR = I18N.dict({
     en: {
       label: 'Mistakes', title: 'My mistakes', left: ['{n} mistake left', '{n} mistakes left'], empty: 'No mistakes – great!',
-      emptyHint: 'Wrong answers show up here until you get them right twice in a row.', back: 'Back to review',
+      emptyHint: 'Wrong answers show up here until you get them right twice in a row.', back: 'Back to review', backVocab: 'Back to learning',
+      titleVerbs: 'My verb mistakes', titleWords: 'My vocabulary mistakes',
       check: 'Check', next: 'Next', skip: 'Skip', show: 'Show answer', got: 'Got it', missed: 'Missed it', placeholder: 'Answer',
       ok: 'Correct!', almost: 'Almost – watch the accents.', accentBad: 'Accent is wrong.', wrong: 'Not quite.', solution: 'Solution:',
       streak: 'Right in a row', loading: 'Loading …', word: 'Word', form: 'Verb form', listen: 'Listen',
     },
     es: {
       label: 'Errores', title: 'Mis errores', left: ['queda {n} error', 'quedan {n} errores'], empty: '¡Sin errores – genial!',
-      emptyHint: 'Las respuestas incorrectas aparecen aquí hasta que aciertes dos veces seguidas.', back: 'Volver al repaso',
+      emptyHint: 'Las respuestas incorrectas aparecen aquí hasta que aciertes dos veces seguidas.', back: 'Volver al repaso', backVocab: 'Volver a aprender',
+      titleVerbs: 'Mis errores de verbos', titleWords: 'Mis errores de vocabulario',
       check: 'Comprobar', next: 'Siguiente', skip: 'Omitir', show: 'Mostrar respuesta', got: 'Lo sabía', missed: 'No lo sabía', placeholder: 'Respuesta',
       ok: '¡Correcto!', almost: 'Casi – cuidado con los acentos.', accentBad: 'El acento no es correcto.', wrong: 'Casi.', solution: 'Solución:',
       streak: 'Aciertos seguidos', loading: 'Cargando …', word: 'Palabra', form: 'Forma verbal', listen: 'Escuchar',
     },
   });
-  const st = { cur: null, recent: [], flipped: false, answered: false };
+  const st = { cur: null, recent: [], flipped: false, answered: false, kind: 'verb', onBack: null };
 
   const wordKey = (id) => 'v:' + id;
-  function deck() {
+  // kind: 'verb' | 'word' | 'all'
+  function deck(kind = 'all') {
     const out = [];
-    const items = A.allStats().items || {};
+    const items = kind === 'word' ? {} : A.allStats().items || {};
     for (const [k, it] of Object.entries(items)) {
       if (!(A.isMistake(it) || A.mistakeProgress(k) === 1) || A.mistakeCleared(k, it.w)) continue;
       const [verb, tense, p] = k.split('|');
@@ -38,7 +42,7 @@
       out.push({ kind: 'verb', key: k, verb, tense, person: +p, t: it.t || 0 });
     }
     const V = window.Vocab;
-    if (V && window.VOCAB) {
+    if (kind !== 'verb' && V && window.VOCAB) {
       const ids = new Map(V.mistakes().map((m) => [m.id, m]));
       const mc = A.allStats().mistakesCleared || {};
       for (const [k, c] of Object.entries(mc)) if (k.startsWith('v:') && c.s === 1 && !ids.has(k.slice(2))) { const it = (V.stats().items || {})[k.slice(2)]; if (it && !it.del) ids.set(k.slice(2), { id: k.slice(2), w: it.w || 0, t: it.t || 0 }); }
@@ -68,24 +72,28 @@
     });
   }
 
-  function render(el) {
-    if (!window.VOCAB && A.needVocab) {
-      // Vokabeldaten für den Wortteil nachladen; Verben gehen sofort
-      A.needVocab().then(() => { if (el.isConnected && A.S().practiceMode === 'mistakes') render(el); }).catch(() => {});
+  function render(el, opts) {
+    if (opts) { st.kind = opts.kind || 'verb'; st.onBack = opts.onBack || null; st.recent = []; }
+    if (st.kind !== 'verb' && !window.VOCAB && A.needVocab) {
+      // Vokabeldaten für den Wortteil nachladen
+      A.needVocab().then(() => { if (el.isConnected) render(el); }).catch(() => {});
     }
-    const list = deck();
+    const list = deck(st.kind);
     if (!list.length) {
       st.cur = null;
       el.innerHTML = `<div class="mk-empty"><div class="empty-ic">🎉</div><b>${esc(STR.empty)}</b><p class="hint">${esc(STR.emptyHint)}</p>
-        <button class="btn" id="mkBack">${esc(STR.back)}</button></div>`;
-      el.querySelector('#mkBack').addEventListener('click', () => { A.S().practiceMode = 'srs'; A.save(); A.renderPracticeSeg(); A.nextQuestion(); });
+        <button class="btn" id="mkBack">${esc(st.kind === 'word' ? STR.backVocab : STR.back)}</button></div>`;
+      el.querySelector('#mkBack').addEventListener('click', () => {
+        if (st.onBack) { st.onBack(); return; }
+        A.S().practiceMode = 'srs'; A.save(); A.renderPracticeSeg(); A.nextQuestion();
+      });
       return;
     }
     const pool = list.filter((x) => !st.recent.includes(x.key));
     const q = (pool.length ? pool : list)[0];
     st.recent.push(q.key); while (st.recent.length > Math.min(3, list.length - 1)) st.recent.shift();
     st.cur = q; st.answered = false; st.flipped = false;
-    const head = `<div class="ex-head"><span class="ex-title">${esc(STR.title)}</span><span class="mk-left" id="mkLeft">${esc(leftText(list.length))}</span></div>`;
+    const head = `<div class="ex-head"><span class="ex-title">${esc(st.kind === 'word' ? STR.titleWords : st.kind === 'verb' ? STR.titleVerbs : STR.title)}</span><span class="mk-left" id="mkLeft">${esc(leftText(list.length))}</span></div>`;
     if (q.kind === 'verb') renderVerb(el, q, head); else renderWord(el, q, head);
   }
 
@@ -154,5 +162,6 @@
   }
 
   window.Mistakes = { deck, render, _cur: () => st.cur };
-  window.Exercises.register('mistakes', STR.label, render);
+  // Tab Conjugate: nur Verbformen
+  window.Exercises.register('mistakes', STR.label, (el) => render(el, { kind: 'verb' }));
 })();
