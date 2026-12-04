@@ -8,7 +8,8 @@
 "lvl": "B1",
 "ex": "El mensaje ha acabado en el correo no deseado.",
 "exDe": "Die Nachricht ist im Spam-Ordner gelandet.",
-"exEn": "The message ended up in the spam folder."
+"exEn": "The message ended up in the spam folder.",
+"note": "Latin America: el spam / el correo basura"
 },
 {
 "w": "la descarga",
@@ -40,7 +41,8 @@
 "lvl": "B2",
 "ex": "El cortafuegos bloquea la conexión.",
 "exDe": "Die Firewall blockiert die Verbindung.",
-"exEn": "The firewall blocks the connection."
+"exEn": "The firewall blocks the connection.",
+"note": "Latin America: el firewall is more common"
 },
 {
 "w": "la copia de seguridad",
@@ -51,7 +53,8 @@
 "lvl": "B1",
 "ex": "Haz una copia de seguridad de tus fotos.",
 "exDe": "Mach ein Backup deiner Fotos.",
-"exEn": "Make a backup of your photos."
+"exEn": "Make a backup of your photos.",
+"note": "Latin America: el respaldo (Mexico, Chile, Colombia, Peru) · el backup"
 },
 {
 "w": "la pantalla táctil",
@@ -83,7 +86,8 @@
 "lvl": "B1",
 "ex": "Inicia sesión con tu correo.",
 "exDe": "Melde dich mit deiner E-Mail-Adresse an.",
-"exEn": "Log in with your email address."
+"exEn": "Log in with your email address.",
+"note": "Latin America: also ingresar · loguearse"
 },
 {
 "w": "cerrar sesión",
@@ -115,7 +119,8 @@
 "lvl": "B1",
 "ex": "Reinicia el router si no hay señal.",
 "exDe": "Starte den Router neu, wenn kein Signal da ist.",
-"exEn": "Restart the router if there's no signal."
+"exEn": "Restart the router if there's no signal.",
+"note": "Latin America: el ruteador (Mexico) · el módem"
 },
 {
 "w": "el fallo",
@@ -126,7 +131,8 @@
 "lvl": "B1",
 "ex": "Hay un fallo en el sistema.",
 "exDe": "Im System gibt es eine Störung.",
-"exEn": "There's a fault in the system."
+"exEn": "There's a fault in the system.",
+"note": "Latin America: la falla (Mexico, Colombia, Peru, Chile)"
 },
 {
 "w": "colgarse",
@@ -136,7 +142,8 @@
 "lvl": "B1",
 "ex": "El ordenador se ha colgado otra vez.",
 "exDe": "Der Computer hat sich schon wieder aufgehängt.",
-"exEn": "The computer has frozen again."
+"exEn": "The computer has frozen again.",
+"note": "Latin America: colgarse · trabarse (Mexico, Argentina)"
 },
 {
 "w": "el parche",
@@ -191,7 +198,8 @@
 "lvl": "B1",
 "ex": "Te envío una captura de pantalla.",
 "exDe": "Ich schicke dir einen Screenshot.",
-"exEn": "I'll send you a screenshot."
+"exEn": "I'll send you a screenshot.",
+"note": "Latin America: el pantallazo (Colombia, Chile, Argentina) · el screenshot"
 },
 {
 "w": "la tarifa de datos",
@@ -202,7 +210,8 @@
 "lvl": "B1",
 "ex": "Mi tarifa de datos tiene veinte gigas.",
 "exDe": "Mein Datentarif hat zwanzig Gigabyte.",
-"exEn": "My data plan has twenty gigs."
+"exEn": "My data plan has twenty gigs.",
+"note": "Latin America: el plan de datos"
 },
 {
 "w": "el ciberacoso",
@@ -299,7 +308,8 @@
 "lvl": "B1",
 "ex": "El móvil tiene poca memoria interna.",
 "exDe": "Das Handy hat wenig internen Speicher.",
-"exEn": "The phone has little internal storage."
+"exEn": "The phone has little internal storage.",
+"note": "Latin America: el almacenamiento interno"
 },
 {
 "w": "el sistema operativo",
@@ -376,7 +386,8 @@
 "g": "m",
 "ex": "El altavoz no suena.",
 "exDe": "Der Lautsprecher gibt keinen Ton von sich.",
-"exEn": "The speaker isn't making any sound."
+"exEn": "The speaker isn't making any sound.",
+"note": "Latin America: el parlante (Argentina, Chile, Peru, Colombia) · la bocina (Mexico)"
 },
 {
 "w": "el software",
@@ -409,7 +420,8 @@
 "g": "m",
 "ex": "Guarda el archivo en el pendrive.",
 "exDe": "Speicher die Datei auf dem USB-Stick.",
-"exEn": "Save the file on the USB stick."
+"exEn": "Save the file on the USB stick.",
+"note": "Latin America: la memoria USB (Mexico) · el pendrive (Argentina, Chile)"
 },
 {
 "w": "la red social",

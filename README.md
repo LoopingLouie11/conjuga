@@ -148,6 +148,8 @@ ausführen** – sonst liefert Caddy veraltete `.gz`-Dateien aus. Die `.gz`/`.br
 Caching: Caddy sendet überall `Cache-Control: no-cache` (ETag/Last-Modified → billige 304); das Offline-Caching übernimmt der
 Service Worker, `sw.js` muss immer frisch sein – daher kein `max-age`.
 Bei Änderungen an der App in `sw.js` die `VERSION` erhöhen, damit Geräte die neuen Dateien laden.
+Für sichtbare Neuerungen zusätzlich einen Eintrag in `js/whatsnew.js` anlegen – Nutzer sehen ihn einmal nach dem Update.
+Der Admin-Bereich (Profil › Freunde) zeigt den Server-Status: letztes Backup, SD-Karte, Arbeitsspeicher, Temperatur, Version.
 
 **5. Fehlerprotokoll**: Die App meldet JavaScript-Fehler angemeldeter Nutzer an den Server (`js/errlog.js`).
 Sie landen in `/var/lib/conjuga/errors.jsonl` (die letzten 500 Zeilen). Admins sehen sie in der App unter

@@ -12,6 +12,8 @@
 
   const TXT = I18N.dict({
     en: {
+      how: 'Listen to the sentence, then tap 🎤 and repeat it. At least 80 % of the words must be recognised.',
+      needs: 'Needs access to the microphone and speech recognition (on iPhone: Siri & Dictation must be on). Your voice is processed by your phone’s speech service, not stored by this app.',
       title: 'Say the sentence', listen: 'Listen', slow: 'Slow', next: 'Next', skip: 'Another sentence', tapMic: 'Tap to speak',
       listening: 'Listening … speak now', processing: 'One moment …',
       score: '{pct}% correct', good: 'Well spoken!', retry: 'Almost – try again.', heard: 'Heard:',
@@ -24,6 +26,8 @@
       empty: 'There are no sentences to practise for this course yet.',
     },
     es: {
+      how: 'Escucha la frase, luego toca 🎤 y repítela. Se debe reconocer al menos el 80 % de las palabras.',
+      needs: 'Necesita acceso al micrófono y al reconocimiento de voz (en iPhone: Siri y Dictado deben estar activados). Tu voz la procesa el servicio de voz del teléfono; esta app no la guarda.',
       title: 'Di la frase', listen: 'Escuchar', slow: 'Lento', next: 'Siguiente', skip: 'Otra frase', tapMic: 'Toca para hablar',
       listening: 'Escuchando … habla ahora', processing: 'Un momento …',
       score: '{pct} % correcto', good: '¡Bien dicho!', retry: 'Casi – inténtalo de nuevo.', heard: 'Se oyó:',
@@ -97,6 +101,7 @@
     el().innerHTML = `${SR ? '' : `<div class="card sp-warn"><b>${esc(t('unsupportedT'))}</b><p>${esc(t('unsupported'))}</p></div>`}
       <div class="card sp-card">
         <div class="sp-title">${esc(t('title'))}</div>
+        <p class="sp-how">${esc(t('how'))}</p>
         <div class="sp-sent" id="spSent">${esc(cur.text)}</div>
         <div class="sp-tr">${esc(cur.tr)}</div>
         <div class="sp-listen"><button type="button" class="btn small" id="spListen">🔊 ${esc(t('listen'))}</button><button type="button" class="btn small" id="spSlow">🐢 ${esc(t('slow'))}</button></div>
@@ -105,7 +110,8 @@
         <div class="sp-result hidden" id="spResult"></div>
       </div>
       <div class="sp-actions"><button type="button" class="btn block" id="spNext">${esc(t('skip'))}</button></div>
-      <p class="sp-stats" id="spStats">${esc(t('stats', { tries: st.tries, good: st.good }))}</p>`;
+      <p class="sp-stats" id="spStats">${esc(t('stats', { tries: st.tries, good: st.good }))}</p>
+      ${SR ? `<p class="sp-needs">🎤 ${esc(t('needs'))}</p>` : ''}`;
     el().querySelector('#spListen').addEventListener('click', () => { abort(); U.speak(cur.text); });
     el().querySelector('#spSlow').addEventListener('click', () => { abort(); U.speak(cur.text, { rate: 0.6 }); });
     el().querySelector('#spNext').addEventListener('click', () => { abort(); cur = pick(); render(); });

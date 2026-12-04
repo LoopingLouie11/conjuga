@@ -1,7 +1,7 @@
 // Offline-Cache. Bei Änderungen an der App VERSION erhöhen.
 // Vorab nur der gemeinsame Kern; das Sprachpaket des genutzten Kurses (und hinzugefügte Vokabelpakete)
 // meldet die App per postMessage → wird dann gecacht. So lädt niemand alle vier Sprachen herunter.
-const VERSION = 'conjuga-v31';
+const VERSION = 'conjuga-v33';
 const ASSETS = [
   './',
   './index.html',
@@ -49,6 +49,7 @@ const ASSETS = [
   './js/speaking.js',
   './js/learn.js',
   './js/welcome.js',
+  './js/whatsnew.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',

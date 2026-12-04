@@ -1,40 +1,40 @@
 /* Zusätzliche Übungsarten: Lückensätze und Hören */
 .exercise.hidden { display: none; }
 .ex-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 10px; }
-.ex-title { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
-.ex-count { display: flex; gap: 10px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.ex-title { font-size: calc(13px * var(--fs, 1)); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.ex-count { display: flex; gap: 10px; font-size: calc(14px * var(--fs, 1)); font-weight: 600; white-space: nowrap; }
 .ex-count .ok { color: var(--ok); }
 .ex-count .bad { color: var(--bad); }
-.ex-sentence { font-size: 24px; line-height: 1.4; font-weight: 600; margin: 10px 0 6px; overflow-wrap: anywhere; }
+.ex-sentence { font-size: calc(24px * var(--fs, 1)); line-height: 1.4; font-weight: 600; margin: 10px 0 6px; overflow-wrap: anywhere; }
 .ex-gap { display: inline-block; border-bottom: 3px solid var(--accent); vertical-align: baseline; }
 .ex-sol { background: transparent; border-radius: 6px; padding: 0 4px; }
 .ex-sol.ok { color: var(--ok); background: var(--ok-bg); }
 .ex-sol.bad { color: var(--bad); background: var(--bad-bg); }
-.ex-hint { font-size: 15px; font-weight: 600; color: var(--accent); margin: 4px 0; }
-.ex-tr { font-size: 15px; color: var(--muted); margin: 2px 0 16px; line-height: 1.4; }
+.ex-hint { font-size: calc(15px * var(--fs, 1)); font-weight: 600; color: var(--accent); margin: 4px 0; }
+.ex-tr { font-size: calc(15px * var(--fs, 1)); color: var(--muted); margin: 2px 0 16px; line-height: 1.4; }
 .ex-input { margin-top: 4px; }
-.ex-feedback { min-height: 22px; margin: 4px 0 10px; font-size: 16px; }
+.ex-feedback { min-height: 22px; margin: 4px 0 10px; font-size: calc(16px * var(--fs, 1)); }
 .ex-feedback .sol { font-weight: 700; }
 .ex-empty { color: var(--muted); padding: 12px 0; }
 .ex-level { margin: 0 0 14px; }
 .ex-play { display: flex; justify-content: center; align-items: center; gap: 18px; margin: 10px 0 18px; }
 .ex-bigplay {
-  width: 96px; height: 96px; border-radius: 50%; border: 0; font-size: 40px; line-height: 1;
+  width: 96px; height: 96px; border-radius: 50%; border: 0; font-size: calc(40px * var(--fs, 1)); line-height: 1;
   background: var(--accent); color: var(--accent-ink); touch-action: manipulation;
 }
 .ex-bigplay:active { transform: scale(.96); }
 .ex-bigplay.speaking { animation: speakpulse 1s ease-in-out infinite; }
 .ex-slow {
-  width: 56px; height: 56px; border-radius: 50%; border: 0; font-size: 26px; line-height: 1;
+  width: 56px; height: 56px; border-radius: 50%; border: 0; font-size: calc(26px * var(--fs, 1)); line-height: 1;
   background: var(--surface-2); touch-action: manipulation;
 }
 .ex-slow:active { background: var(--line); }
-.ex-note { text-align: center; font-size: 13px; color: var(--muted); margin: -8px 0 10px; }
+.ex-note { text-align: center; font-size: calc(13px * var(--fs, 1)); color: var(--muted); margin: -8px 0 10px; }
 .ex-reveal { background: var(--surface-2); border-radius: 12px; padding: 12px 14px; margin: 0 0 12px; }
-.ex-rv-word { font-size: 22px; font-weight: 700; }
-.ex-rv-tr { color: var(--muted); font-size: 16px; margin-top: 2px; }
-.ex-rv-ex { margin-top: 10px; font-size: 16px; line-height: 1.4; }
-.ex-rv-ex small { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+.ex-rv-word { font-size: calc(22px * var(--fs, 1)); font-weight: 700; }
+.ex-rv-tr { color: var(--muted); font-size: calc(16px * var(--fs, 1)); margin-top: 2px; }
+.ex-rv-ex { margin-top: 10px; font-size: calc(16px * var(--fs, 1)); line-height: 1.4; }
+.ex-rv-ex small { display: block; color: var(--muted); font-size: calc(14px * var(--fs, 1)); margin-top: 2px; }
 .ex-accents { display: flex; flex-wrap: wrap; gap: 6px; }
 .ex-accents button { flex: 1 0 40px; }
 
@@ -42,10 +42,10 @@
 .ex-accents { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-bottom: 8px; }
 .ex-accents button { flex: none; min-width: 0; }
 @media (max-height: 700px) {
-  .ex-bigplay { width: 72px; height: 72px; font-size: 32px; }
-  .ex-slow { width: 48px; height: 48px; font-size: 22px; }
+  .ex-bigplay { width: 72px; height: 72px; font-size: calc(32px * var(--fs, 1)); }
+  .ex-slow { width: 48px; height: 48px; font-size: calc(22px * var(--fs, 1)); }
   .ex-play { margin: 4px 0 8px; }
   .ex-head { margin-bottom: 6px; }
-  .ex-sentence { font-size: 21px; margin: 4px 0; }
+  .ex-sentence { font-size: calc(21px * var(--fs, 1)); margin: 4px 0; }
   .ex-tr { margin-bottom: 8px; }
 }

@@ -86,7 +86,8 @@
 "lvl": "B1",
 "ex": "Tengo una revisión anual con el dentista.",
 "exDe": "Ich habe jährlich eine Kontrolluntersuchung beim Zahnarzt.",
-"exEn": "I have an annual check-up with the dentist."
+"exEn": "I have an annual check-up with the dentist.",
+"note": "Latin America: el chequeo (médico) · el control (Chile)"
 },
 {
 "w": "el informe médico",
@@ -109,7 +110,8 @@
 "ex": "Necesito cita previa para la consulta.",
 "exDe": "Ich brauche einen Termin im Voraus für die Sprechstunde.",
 "exEn": "I need an appointment in advance for the consultation.",
-"noteDe": "Termin muss vorab vereinbart werden (Spanien: 'cita previa')."
+"noteDe": "Termin muss vorab vereinbart werden (Spanien: 'cita previa').",
+"note": "Latin America: la cita · Argentina: el turno · Chile: la hora"
 },
 {
 "w": "el ingreso",
@@ -120,7 +122,8 @@
 "lvl": "B1",
 "ex": "El ingreso duró dos días.",
 "exDe": "Der Krankenhausaufenthalt dauerte zwei Tage.",
-"exEn": "The hospital stay lasted two days."
+"exEn": "The hospital stay lasted two days.",
+"note": "Latin America: la internación (Argentina, Chile, Uruguay)"
 },
 {
 "w": "ingresar",
@@ -131,7 +134,8 @@
 "ex": "Lo han ingresado en la UCI.",
 "exDe": "Er wurde auf die Intensivstation eingeliefert.",
 "exEn": "He has been admitted to the ICU.",
-"noteDe": "Achtung: ingresar heißt auch einzahlen (Bank)."
+"noteDe": "Achtung: ingresar heißt auch einzahlen (Bank).",
+"note": "Latin America: internarse (Argentina, Chile)"
 },
 {
 "w": "la intervención",
@@ -142,7 +146,8 @@
 "lvl": "B2",
 "ex": "La intervención dura una hora.",
 "exDe": "Der Eingriff dauert eine Stunde.",
-"exEn": "The procedure takes an hour."
+"exEn": "The procedure takes an hour.",
+"note": "Latin America: la cirugía / la operación is more common"
 },
 {
 "w": "la anestesia",
@@ -312,7 +317,8 @@
 "lvl": "B1",
 "ex": "Tengo acidez después de cenar.",
 "exDe": "Nach dem Abendessen habe ich Sodbrennen.",
-"exEn": "I get heartburn after dinner."
+"exEn": "I get heartburn after dinner.",
+"note": "Mexico: las agruras"
 },
 {
 "w": "el quirófano",
@@ -345,7 +351,8 @@
 "ex": "Necesito un volante para ir al especialista.",
 "exDe": "Ich brauche eine Überweisung zum Facharzt.",
 "exEn": "I need a referral to see the specialist.",
-"noteDe": "Nicht 'Lenkrad'. Heißt Überweisung zum Facharzt."
+"noteDe": "Nicht 'Lenkrad'. Heißt Überweisung zum Facharzt.",
+"note": "Spain; Latin America: la derivación (Argentina, Chile) · la remisión (Colombia) · la referencia (Mexico)"
 },
 {
 "w": "el picor",
@@ -356,7 +363,8 @@
 "lvl": "B1",
 "ex": "Tengo picor en la piel desde ayer.",
 "exDe": "Seit gestern juckt meine Haut.",
-"exEn": "My skin has been itching since yesterday."
+"exEn": "My skin has been itching since yesterday.",
+"note": "Latin America: la picazón · Mexico: la comezón"
 },
 {
 "w": "la quemadura",
@@ -399,7 +407,8 @@
 "g": "m",
 "ex": "Fija la gasa con esparadrapo.",
 "exDe": "Befestige die Kompresse mit Heftpflaster.",
-"exEn": "Secure the gauze with medical tape."
+"exEn": "Secure the gauze with medical tape.",
+"note": "Latin America: la cinta adhesiva médica / el micropore"
 },
 {
 "w": "el termómetro",
@@ -432,6 +441,7 @@
 "g": "m",
 "ex": "Le ha salido un sarpullido en el brazo.",
 "exDe": "Er bzw. sie hat einen Ausschlag am Arm bekommen.",
-"exEn": "He or she has developed a rash on the arm."
+"exEn": "He or she has developed a rash on the arm.",
+"note": "Latin America: el salpullido / la erupción"
 }
 ]

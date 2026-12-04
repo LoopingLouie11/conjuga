@@ -19,7 +19,8 @@
 "lvl": "B1",
 "ex": "Recibo la nómina el día treinta.",
 "exDe": "Ich bekomme die Gehaltsabrechnung am Dreißigsten.",
-"exEn": "I get my payslip on the thirtieth."
+"exEn": "I get my payslip on the thirtieth.",
+"note": "Latin America: el recibo de sueldo (Argentina) · el recibo de nómina (Mexico)"
 },
 {
 "w": "el ascenso",
@@ -41,7 +42,8 @@
 "lvl": "B1",
 "ex": "Estoy de baja por una gripe.",
 "exDe": "Ich bin wegen einer Grippe krankgeschrieben.",
-"exEn": "I'm on sick leave with the flu."
+"exEn": "I'm on sick leave with the flu.",
+"note": "Latin America: la licencia médica (Argentina, Chile) · la incapacidad (Mexico, Colombia)"
 },
 {
 "w": "la jornada laboral",
@@ -85,7 +87,8 @@
 "ex": "Dimitió por motivos personales.",
 "exDe": "Er bzw. sie ist aus persönlichen Gründen zurückgetreten.",
 "exEn": "He resigned for personal reasons.",
-"noteDe": "Nicht 'demütigen'! Heißt zurücktreten oder kündigen (aus einem Amt)."
+"noteDe": "Nicht 'demütigen'! Heißt zurücktreten oder kündigen (aus einem Amt).",
+"note": "Latin America: renunciar is the usual word"
 },
 {
 "w": "la contratación",
@@ -107,7 +110,8 @@
 "lvl": "B1",
 "ex": "La plantilla tiene cincuenta personas.",
 "exDe": "Die Belegschaft umfasst fünfzig Personen.",
-"exEn": "The staff has fifty people."
+"exEn": "The staff has fifty people.",
+"note": "Latin America: el personal"
 },
 {
 "w": "las prácticas",
@@ -118,7 +122,8 @@
 "lvl": "B1",
 "ex": "Hago prácticas en una agencia de publicidad.",
 "exDe": "Ich mache ein Praktikum bei einer Werbeagentur.",
-"exEn": "I'm doing an internship at an advertising agency."
+"exEn": "I'm doing an internship at an advertising agency.",
+"note": "Latin America: la pasantía (Argentina, Colombia) · las prácticas profesionales (Mexico, Peru)"
 },
 {
 "w": "la carta de presentación",
@@ -172,7 +177,8 @@
 "lvl": "B2",
 "ex": "El albarán va con la mercancía.",
 "exDe": "Der Lieferschein liegt der Ware bei.",
-"exEn": "The delivery note comes with the goods."
+"exEn": "The delivery note comes with the goods.",
+"note": "Latin America: el remito (Argentina, Uruguay)"
 },
 {
 "w": "el encargo",
@@ -225,7 +231,8 @@
 "lvl": "B2",
 "ex": "Me cuesta compaginar el trabajo y los estudios.",
 "exDe": "Es fällt mir schwer, Arbeit und Studium unter einen Hut zu bringen.",
-"exEn": "I find it hard to combine work and studies."
+"exEn": "I find it hard to combine work and studies.",
+"note": "Latin America: also combinar"
 },
 {
 "w": "el teletrabajo",
@@ -236,7 +243,8 @@
 "lvl": "B1",
 "ex": "Hago teletrabajo dos días a la semana.",
 "exDe": "Ich arbeite zwei Tage pro Woche im Homeoffice.",
-"exEn": "I work remotely two days a week."
+"exEn": "I work remotely two days a week.",
+"note": "Latin America: el home office (Mexico, Argentina) · el trabajo remoto"
 },
 {
 "w": "la huelga",
@@ -247,7 +255,8 @@
 "lvl": "B1",
 "ex": "Mañana hay huelga de transportes.",
 "exDe": "Morgen wird im Verkehr gestreikt.",
-"exEn": "There is a transport strike tomorrow."
+"exEn": "There is a transport strike tomorrow.",
+"note": "Latin America: also el paro (Argentina, Chile, Colombia)"
 },
 {
 "w": "estar en paro",
@@ -257,7 +266,8 @@
 "lvl": "B1",
 "ex": "Mi hermana lleva un año en paro.",
 "exDe": "Meine Schwester ist seit einem Jahr arbeitslos.",
-"exEn": "My sister has been unemployed for a year."
+"exEn": "My sister has been unemployed for a year.",
+"note": "Latin America: estar desempleado/a (Argentina: desocupado/a); there el paro often means “strike”"
 },
 {
 "w": "el sindicato",
@@ -279,7 +289,8 @@
 "lvl": "B2",
 "ex": "Recibí el finiquito al terminar el contrato.",
 "exDe": "Bei Vertragsende habe ich die Schlussabrechnung bekommen.",
-"exEn": "I received my final settlement when the contract ended."
+"exEn": "I received my final settlement when the contract ended.",
+"note": "Latin America: la liquidación (Mexico, Argentina, Colombia)"
 },
 {
 "w": "fichar",
@@ -289,7 +300,8 @@
 "lvl": "B1",
 "ex": "Ficho a las nueve en la entrada.",
 "exDe": "Ich stemple um neun am Eingang ein.",
-"exEn": "I clock in at nine at the entrance."
+"exEn": "I clock in at nine at the entrance.",
+"note": "Mexico: checar tarjeta · Chile/Argentina: marcar tarjeta"
 },
 {
 "w": "el turno",
@@ -355,7 +367,8 @@
 "lvl": "B1",
 "ex": "Llama a mi despacho, por favor.",
 "exDe": "Ruf bitte in meinem Büro an.",
-"exEn": "Please call my office."
+"exEn": "Please call my office.",
+"note": "Latin America: la oficina is more common"
 },
 {
 "w": "el preaviso",

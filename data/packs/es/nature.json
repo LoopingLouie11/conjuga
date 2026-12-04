@@ -152,7 +152,8 @@
 "lvl": "B2",
 "ex": "Mucha basura acaba en el vertedero.",
 "exDe": "Viel Müll landet auf der Deponie.",
-"exEn": "A lot of rubbish ends up in the landfill."
+"exEn": "A lot of rubbish ends up in the landfill.",
+"note": "Latin America: el basural (Argentina, Chile) · el relleno sanitario (Colombia, Mexico) · el tiradero (Mexico)"
 },
 {
 "w": "contaminar",
@@ -206,7 +207,8 @@
 "lvl": "B1",
 "ex": "Tenemos placas solares en el tejado.",
 "exDe": "Wir haben Solarpanels auf dem Dach.",
-"exEn": "We have solar panels on the roof."
+"exEn": "We have solar panels on the roof.",
+"note": "Latin America: los paneles solares"
 },
 {
 "w": "el ecosistema",
@@ -294,7 +296,8 @@
 "lvl": "B1",
 "ex": "El coche quedó lleno de lodo.",
 "exDe": "Das Auto war voller Schlamm.",
-"exEn": "The car was covered in mud."
+"exEn": "The car was covered in mud.",
+"note": "Latin America: also el barro"
 },
 {
 "w": "el estanque",
@@ -346,7 +349,8 @@
 "lvl": "B1",
 "ex": "Los domingos hacemos senderismo.",
 "exDe": "Sonntags gehen wir wandern.",
-"exEn": "On Sundays we go hiking."
+"exEn": "On Sundays we go hiking.",
+"note": "Latin America: hacer una caminata / hacer trekking (Argentina, Chile)"
 },
 {
 "w": "el sendero",
@@ -423,7 +427,8 @@
 "lvl": "B2",
 "ex": "Un desprendimiento cortó la carretera.",
 "exDe": "Ein Steinschlag hat die Straße blockiert.",
-"exEn": "A rockfall blocked the road."
+"exEn": "A rockfall blocked the road.",
+"note": "Latin America: el derrumbe / el deslizamiento (de tierra) · el deslave (Mexico)"
 },
 {
 "w": "la humedad",

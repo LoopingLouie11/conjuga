@@ -189,6 +189,35 @@ class ServerTest(unittest.TestCase):
         self.assertTrue(d['done'])
         self.assertEqual(d['results']['anna']['score'], 1)
 
+    # ——— Server-Status für Admins ———
+    def test_status(self):
+        self.assertEqual(self.req('GET', '/api/admin/status', 'anna').status, 403)
+        st = self.req('GET', '/api/admin/status', 'admin').json()
+        for k in ('now', 'serverStarted', 'disk', 'dataKB', 'version', 'backup'):
+            self.assertIn(k, st)
+        self.assertIsNone(st['backup'])
+        self.assertTrue(st['version'].startswith('conjuga-v'))
+        with open(os.path.join(self.tmp.name, '.backup-status'), 'w') as f:
+            f.write('{"t": 1700000000, "ok": false, "msg": "push failed"}')
+        st = self.req('GET', '/api/admin/status', 'admin').json()
+        self.assertEqual(st['backup'], {'t': 1700000000, 'ok': False, 'msg': 'push failed'})
+
+    # ——— Gemeldete Vokabeln ———
+    def test_feedback(self):
+        self.assertEqual(self.req('POST', '/api/feedback', body={'id': 'x', 'text': 'y'}).status, 401)
+        self.assertEqual(self.req('GET', '/api/admin/feedback', 'anna').status, 403)
+        self.assertEqual(self.req('POST', '/api/feedback', 'anna', {'text': ' '}).status, 400)
+        r = self.req('POST', '/api/feedback', 'anna', {'course': 'es', 'id': 'casa.noun', 'word': 'la casa',
+                                                       'tr': 'the house', 'text': 'z' * 3000, 'line': 4})
+        self.assertEqual(r.status, 200)
+        lst = self.req('GET', '/api/admin/feedback', 'admin').json()
+        self.assertEqual(len(lst), 1)
+        self.assertEqual((lst[0]['user'], lst[0]['id'], lst[0]['word']), ('anna', 'casa.noun', 'la casa'))
+        self.assertEqual(len(lst[0]['text']), 1000)
+        self.assertNotIn('line', lst[0])
+        self.assertEqual(self.req('DELETE', '/api/admin/feedback', 'admin').status, 200)
+        self.assertEqual(self.req('GET', '/api/admin/feedback', 'admin').json(), [])
+
     # ——— Fehlerberichte ———
     def test_errors(self):
         self.assertEqual(self.req('POST', '/api/errors', body={'message': 'x'}).status, 401)

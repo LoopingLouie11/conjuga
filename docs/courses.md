@@ -38,6 +38,7 @@ Gemeinsame Hilfen und Funktionen hängen in `window.AppCore`; die öffentliche S
 | `js/motiv.js` | Leiste „Today · Duel · Recap · Friends“ im Tab Üben |
 | `js/heatmap.js`, `js/groupgoal.js`, `js/wotd.js`, `js/race.js`, `js/mistakes.js` | Lernkalender, Gruppenziel, Wort des Tages, Übungsarten Race/Mistakes (über `Exercises.register`) |
 | `js/app.js` | Tabs/Navigation, `window.App`, Start |
+| `js/whatsnew.js` | „Was ist neu?“ nach Updates – neue Einträge oben in `NEWS` mit höherer `id` (Texte `en`/`es`, optional `courses`) |
 
 ## 1. `js/<kurs>/verbs.js` → `window.VERBS`
 Objekt `{ infinitiv: { en: 'to speak', …Grammatik-Schlüssel } }`, ca. 250 häufigste Verben (A1–B1),

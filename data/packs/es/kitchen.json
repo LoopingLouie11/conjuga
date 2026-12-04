@@ -77,7 +77,8 @@
 "lvl": "B1",
 "ex": "Escurre la pasta y sírvela enseguida.",
 "exDe": "Gieß die Nudeln ab und serviere sie sofort.",
-"exEn": "Drain the pasta and serve it straight away."
+"exEn": "Drain the pasta and serve it straight away.",
+"note": "Latin America: also colar"
 },
 {
 "w": "empanar",
@@ -87,7 +88,8 @@
 "lvl": "B2",
 "ex": "Empana el pescado con huevo y pan rallado.",
 "exDe": "Panier den Fisch mit Ei und Paniermehl.",
-"exEn": "Bread the fish with egg and breadcrumbs."
+"exEn": "Bread the fish with egg and breadcrumbs.",
+"note": "Latin America: empanizar (Mexico, Colombia, Central America)"
 },
 {
 "w": "el aliño",
@@ -98,7 +100,8 @@
 "lvl": "B2",
 "ex": "El aliño lleva aceite, vinagre y sal.",
 "exDe": "Das Dressing besteht aus Öl, Essig und Salz.",
-"exEn": "The dressing contains oil, vinegar and salt."
+"exEn": "The dressing contains oil, vinegar and salt.",
+"note": "Latin America: el aderezo (dressing)"
 },
 {
 "w": "la masa madre",
@@ -142,7 +145,8 @@
 "lvl": "B1",
 "ex": "Estira la masa con el rodillo.",
 "exDe": "Roll den Teig mit dem Nudelholz aus.",
-"exEn": "Roll out the dough with the rolling pin."
+"exEn": "Roll out the dough with the rolling pin.",
+"note": "Latin America: el palote (Argentina, Chile, Uruguay)"
 },
 {
 "w": "el molde",
@@ -164,7 +168,8 @@
 "lvl": "B1",
 "ex": "Tritura la sopa con la batidora de mano.",
 "exDe": "Püriere die Suppe mit dem Stabmixer.",
-"exEn": "Blend the soup with the hand blender."
+"exEn": "Blend the soup with the hand blender.",
+"note": "Argentina: la minipimer"
 },
 {
 "w": "crujiente",
@@ -281,7 +286,8 @@
 "lvl": "B1",
 "ex": "Pon agua a hervir en el hervidor.",
 "exDe": "Koch Wasser im Wasserkocher auf.",
-"exEn": "Boil some water in the kettle."
+"exEn": "Boil some water in the kettle.",
+"note": "Latin America: la pava (Argentina, Uruguay) · el hervidor (Chile) · la tetera (Mexico)"
 },
 {
 "w": "rebanar",
@@ -302,7 +308,8 @@
 "lvl": "B1",
 "ex": "Monta la nata para montar con el azúcar.",
 "exDe": "Schlag die Schlagsahne mit dem Zucker steif.",
-"exEn": "Whip the cream with the sugar."
+"exEn": "Whip the cream with the sugar.",
+"note": "Latin America: la crema para batir (Mexico) · la crema de leche (Argentina, Colombia)"
 },
 {
 "w": "sofreír",
@@ -323,7 +330,8 @@
 "lvl": "B1",
 "ex": "Llevo la comida en un táper.",
 "exDe": "Ich nehme mein Essen in einer Dose mit.",
-"exEn": "I take my lunch in a food container."
+"exEn": "I take my lunch in a food container.",
+"note": "Latin America: el tupper / el recipiente"
 },
 {
 "w": "aromatizar",
@@ -365,7 +373,8 @@
 "lvl": "B1",
 "ex": "Hazme un puré de patatas con leche.",
 "exDe": "Mach mir ein Kartoffelpüree mit Milch.",
-"exEn": "Make me a potato purée with milk."
+"exEn": "Make me a potato purée with milk.",
+"note": "Latin America: el puré de papas"
 },
 {
 "w": "al vapor",
@@ -397,7 +406,8 @@
 "lvl": "B1",
 "ex": "Forra la bandeja con papel de horno.",
 "exDe": "Belege das Blech mit Backpapier.",
-"exEn": "Line the tray with baking paper."
+"exEn": "Line the tray with baking paper.",
+"note": "Argentina: el papel manteca · Mexico: el papel pergamino"
 },
 {
 "w": "la masa",

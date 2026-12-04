@@ -62,7 +62,8 @@
 "lvl": "B2",
 "ex": "Está cabreado con su jefe.",
 "exDe": "Er ist stinksauer auf seinen Chef.",
-"exEn": "He's pissed off with his boss."
+"exEn": "He's pissed off with his boss.",
+"note": "Mostly Spain; Latin America: enojado/a, molesto/a"
 },
 {
 "w": "conmovido/a",
@@ -125,7 +126,8 @@
 "lvl": "B1",
 "ex": "Su enfado duró poco.",
 "exDe": "Sein bzw. ihr Ärger hielt nicht lange.",
-"exEn": "His or her anger didn't last long."
+"exEn": "His or her anger didn't last long.",
+"note": "Latin America: el enojo"
 },
 {
 "w": "indignarse",
@@ -156,7 +158,8 @@
 "lvl": "B1",
 "ex": "Ha roto con su novio.",
 "exDe": "Sie hat mit ihrem Freund Schluss gemacht.",
-"exEn": "She has broken up with her boyfriend."
+"exEn": "She has broken up with her boyfriend.",
+"note": "Latin America: also terminar con alguien · cortar con alguien (Argentina, Chile)"
 },
 {
 "w": "reconciliarse",

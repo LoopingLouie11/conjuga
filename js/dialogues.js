@@ -123,6 +123,17 @@
     advance();
   }
 
+  // Zeile vorlesen, danach eine Sprechpause wie im echten Gespräch, dann weiter.
+  // Die nächste Zeile startet erst, wenn die vorige fertig gesprochen ist (sonst würde sie sie abschneiden).
+  const PAUSE = 1100;
+  function speakThen(text, me) {
+    let moved = false;
+    const go = () => { if (moved || me !== run || screen !== 'play') return; moved = true; advance(); };
+    const spoken = U.speak(text, { onend: () => setTimeout(go, PAUSE), onfail: () => setTimeout(go, 400) });
+    // Fallback ohne Ton oder wenn onend ausbleibt (großzügig, damit nichts abgeschnitten wird)
+    setTimeout(go, spoken ? Math.max(3500, text.length * 140) + PAUSE : 1500);
+  }
+
   // Nächste Zeile abspielen
   function advance() {
     const me = run;
@@ -131,11 +142,7 @@
     if (line.who !== 'B' || !line.choices) {
       idx++;
       bubble(line, line.text, L(line.tr), line.who || 'A');
-      let moved = false;
-      const go = () => { if (moved || me !== run || screen !== 'play') return; moved = true; advance(); };
-      const spoken = U.speak(line.text, { onend: () => setTimeout(go, 350), onfail: () => setTimeout(go, 200) });
-      // Fallback ohne Ton oder wenn onend ausbleibt
-      setTimeout(go, spoken ? Math.max(2500, line.text.length * 130) : 900);
+      speakThen(line.text, me);
       return;
     }
     showChoices(line, me);
@@ -160,8 +167,7 @@
         box.innerHTML = '';
         idx++;
         bubble(line, c.text, L(c.tr), 'B');
-        U.speak(c.text);
-        setTimeout(() => { if (me === run && screen === 'play') advance(); }, 900);
+        speakThen(c.text, me);
       } else {
         missed = true;
         b.disabled = true;

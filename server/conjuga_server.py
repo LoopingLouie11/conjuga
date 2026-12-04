@@ -27,6 +27,9 @@ API:
   POST /api/duels/<id>/result {score, ms} → jede Seite einmal
   POST /api/errors {message, source, line, col, stack, …} → Fehlerbericht der App (≤ 8 KB) → <data>/errors.jsonl (letzte 500)
   GET/DELETE /api/admin/errors → (nur Admin) Fehlerliste, neueste zuerst (max. 200) / leeren
+  POST /api/feedback {course, id, word, tr, text} → Meldung „Vokabel fehlerhaft“ → <data>/feedback.jsonl (letzte 500)
+  GET/DELETE /api/admin/feedback → (nur Admin) gemeldete Vokabeln, neueste zuerst / leeren
+  GET  /api/admin/status → (nur Admin) Zustand des Pi: Backup, Speicher, Arbeitsspeicher, Laufzeit, App-Version
 """
 import argparse
 import hashlib
@@ -34,6 +37,7 @@ import hmac
 import json
 import os
 import re
+import shutil
 import secrets
 import sys
 import threading
@@ -43,6 +47,7 @@ from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 APP_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STARTED = time.time()
 DEFAULT_DATA = os.environ.get('CONJUGA_DATA') or os.path.join(APP_ROOT, 'storage')
 MAX_BODY = 8 * 1024 * 1024
 NAME_RE = re.compile(r'^[a-z0-9_-]{1,32}$')
@@ -89,6 +94,7 @@ class Store:
         self._summaries = {}
         self.duels = Duels(data_dir)
         self.errors = ErrorLog(data_dir)
+        self.feedback = Feedback(data_dir)
 
     def users(self):
         # users.json neu einlesen, wenn per Kommandozeile geändert – kein Neustart nötig
@@ -229,9 +235,11 @@ MAX_ERRORS = 500
 
 class ErrorLog:
     FIELDS = {'message': 400, 'source': 300, 'stack': 1500, 'ua': 200, 'path': 200, 'course': 8, 'version': 40}
+    INTS = ('line', 'col')
+    FILE = 'errors.jsonl'
 
     def __init__(self, data_dir):
-        self.path = os.path.join(data_dir, 'errors.jsonl')
+        self.path = os.path.join(data_dir, self.FILE)
         self.lock = threading.Lock()
 
     def _lines(self):
@@ -245,7 +253,7 @@ class ErrorLog:
         entry = {'t': int(time.time()), 'user': user}
         for k, n in self.FIELDS.items():
             entry[k] = str(body.get(k) or '')[:n]
-        for k in ('line', 'col'):
+        for k in self.INTS:
             v = body.get(k)
             entry[k] = v if isinstance(v, int) and not isinstance(v, bool) and 0 <= v < 10**7 else None
         line = json.dumps(entry, ensure_ascii=False, separators=(',', ':')).encode()
@@ -271,6 +279,63 @@ class ErrorLog:
                 os.remove(self.path)
             except FileNotFoundError:
                 pass
+
+
+# ——— Zustand des Servers für den Admin-Bereich (alles optional: fehlt etwas, steht null) ———
+def _read(path):
+    try:
+        with open(path, encoding='utf-8') as f:
+            return f.read()
+    except OSError:
+        return None
+
+
+def server_status(data_dir):
+    out = {'now': int(time.time()), 'serverStarted': int(STARTED)}
+    up = _read('/proc/uptime')
+    out['uptime'] = int(float(up.split()[0])) if up else None
+    mem = _read('/proc/meminfo')
+    if mem:
+        kv = {ln.split(':')[0]: int(ln.split()[1]) for ln in mem.splitlines() if ln.split()[1:2] and ln.split()[1].isdigit()}
+        out['mem'] = {'total': kv.get('MemTotal', 0) // 1024, 'available': kv.get('MemAvailable', 0) // 1024}
+    else:
+        out['mem'] = None
+    try:
+        du = shutil.disk_usage(data_dir)
+        out['disk'] = {'total': du.total // 2**20, 'free': du.free // 2**20}
+    except OSError:
+        out['disk'] = None
+    size = 0
+    for root, _dirs, files in os.walk(data_dir):
+        for fn in files:
+            try:
+                size += os.path.getsize(os.path.join(root, fn))
+            except OSError:
+                pass
+    out['dataKB'] = size // 1024
+    temp = _read('/sys/class/thermal/thermal_zone0/temp')
+    out['tempC'] = round(int(temp) / 1000, 1) if temp and temp.strip().isdigit() else None
+    try:
+        out['load'] = round(os.getloadavg()[0], 2)
+    except OSError:
+        out['load'] = None
+    sw = _read(os.path.join(APP_ROOT, 'sw.js')) or ''
+    m = re.search(r"VERSION = '([^']+)'", sw)
+    out['version'] = m.group(1) if m else None
+    # deploy/backup.sh schreibt nach jedem Lauf <data>/.backup-status = {"t": …, "ok": true|false, "msg": "…"}
+    try:
+        b = json.loads(_read(os.path.join(data_dir, '.backup-status')) or 'null')
+        out['backup'] = {'t': int(b['t']), 'ok': bool(b['ok']), 'msg': str(b.get('msg', ''))[:300]} if isinstance(b, dict) and 't' in b else None
+    except (ValueError, TypeError, KeyError):
+        out['backup'] = None
+    return out
+
+
+# ——— Gemeldete Vokabeln („stimmt nicht“): <data>/feedback.jsonl, gleiche Mechanik wie ErrorLog ———
+class Feedback(ErrorLog):
+    FIELDS = {'course': 8, 'id': 120, 'word': 200, 'tr': 300, 'text': 1000, 'ua': 200}
+    INTS = ()
+    FILE = 'feedback.jsonl'
 
 
 def valid_questions(qs):
@@ -531,6 +596,15 @@ class Handler(BaseHTTPRequestHandler):
                 return self.error(status, res)
             return self.send(HTTPStatus.OK, res, headers=headers)
 
+        if path == '/api/feedback' and self.command == 'POST':
+            body = self.read_json(8 * 1024)
+            if body is None:
+                return
+            if not str(body.get('text') or '').strip() and not str(body.get('id') or '').strip():
+                return self.error(HTTPStatus.BAD_REQUEST, 'empty')
+            self.store.feedback.add(user, body)
+            return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
+
         if path == '/api/errors' and self.command == 'POST':
             body = self.read_json(8 * 1024)
             if body is None:
@@ -578,6 +652,13 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(HTTPStatus.OK, self.store.errors.recent(200), headers=headers)
         if parts == ['errors'] and self.command == 'DELETE':
             self.store.errors.clear()
+            return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
+        if parts == ['status'] and self.command == 'GET':
+            return self.send(HTTPStatus.OK, server_status(self.store.dir), headers=headers)
+        if parts == ['feedback'] and self.command == 'GET':
+            return self.send(HTTPStatus.OK, self.store.feedback.recent(200), headers=headers)
+        if parts == ['feedback'] and self.command == 'DELETE':
+            self.store.feedback.clear()
             return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
         if parts == ['users'] and self.command == 'POST':
             body = self.read_json()

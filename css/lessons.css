@@ -1,7 +1,7 @@
 /* Tab „Lektionen“ */
 .les-msg { color: var(--muted); text-align: center; padding: 40px 0; line-height: 2; }
 .les-overall { padding: 14px 16px; margin-bottom: 4px; }
-.les-ov-text { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+.les-ov-text { font-size: calc(15px * var(--fs, 1)); font-weight: 600; margin-bottom: 8px; }
 .les-list { list-style: none; margin: 0; padding: 0; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .les-list li + li { border-top: 1px solid var(--sep); }
 .les-row {
@@ -9,20 +9,20 @@
   color: var(--text); font: inherit; text-align: left; touch-action: manipulation;
 }
 .les-row:active { background: var(--press); }
-.les-ic { font-size: 26px; width: 34px; text-align: center; flex: none; }
+.les-ic { font-size: calc(26px * var(--fs, 1)); width: 34px; text-align: center; flex: none; }
 .les-tt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-.les-tt b { font-size: 16px; font-weight: 600; }
-.les-tt small { font-size: 13px; color: var(--muted); }
-.les-st { flex: none; font-size: 14px; font-weight: 600; color: var(--muted); }
+.les-tt b { font-size: calc(16px * var(--fs, 1)); font-weight: 600; }
+.les-tt small { font-size: calc(13px * var(--fs, 1)); color: var(--muted); }
+.les-st { flex: none; font-size: calc(14px * var(--fs, 1)); font-weight: 600; color: var(--muted); }
 .les-st.done { color: var(--ok); background: var(--ok-bg); border-radius: 50%; width: 26px; height: 26px; display: grid; place-items: center; }
-.les-st.new { color: var(--accent); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+.les-st.new { color: var(--accent); font-size: calc(12px * var(--fs, 1)); text-transform: uppercase; letter-spacing: .05em; }
 
 .les-intro { padding: 16px; }
-.les-intro-ic { font-size: 40px; line-height: 1; margin-bottom: 8px; }
-.les-body { font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+.les-intro-ic { font-size: calc(40px * var(--fs, 1)); line-height: 1; margin-bottom: 8px; }
+.les-body { font-size: calc(16px * var(--fs, 1)); line-height: 1.5; overflow-wrap: anywhere; }
 .les-body p { margin: 0 0 10px; }
 .les-body ul, .les-body ol { margin: 0 0 10px; padding-left: 22px; }
-.les-body table { border-collapse: collapse; width: 100%; margin: 6px 0 12px; font-size: 15px; }
+.les-body table { border-collapse: collapse; width: 100%; margin: 6px 0 12px; font-size: calc(15px * var(--fs, 1)); }
 .les-body th, .les-body td { border: 1px solid var(--line); padding: 5px 8px; text-align: left; }
 .les-body th { background: var(--surface-2); }
 .les-body em, .les-body i { color: var(--accent); font-style: normal; font-weight: 600; }
@@ -37,27 +37,27 @@
 .les-opts { display: grid; gap: 8px; margin-top: 12px; }
 .les-opt {
   padding: 13px 14px; border-radius: 12px; border: 2px solid transparent; background: var(--surface-2); color: var(--text);
-  font: inherit; font-size: 17px; font-weight: 600; text-align: left; touch-action: manipulation;
+  font: inherit; font-size: calc(17px * var(--fs, 1)); font-weight: 600; text-align: left; touch-action: manipulation;
 }
 .les-opt:active:not(:disabled) { background: var(--line); }
 .les-opt:disabled { opacity: 1; }
 .les-opt.ok { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
 .les-opt.bad { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
 .les-after { background: var(--surface-2); border-radius: 12px; padding: 10px 14px; margin: 0 0 12px; }
-.les-tr { color: var(--muted); font-size: 15px; line-height: 1.4; }
-.les-explain { font-size: 15px; line-height: 1.4; margin-top: 6px; }
+.les-tr { color: var(--muted); font-size: calc(15px * var(--fs, 1)); line-height: 1.4; }
+.les-explain { font-size: calc(15px * var(--fs, 1)); line-height: 1.4; margin-top: 6px; }
 .les-tr + .les-explain { border-top: 1px solid var(--sep); padding-top: 6px; }
 .les-ex .quiz-actions .btn { flex: 1; }
 
 .les-end { text-align: center; padding: 24px 16px; }
-.les-end-ic { font-size: 48px; line-height: 1; }
-.les-end-pct { font-size: 48px; font-weight: 700; margin: 6px 0 0; }
+.les-end-ic { font-size: calc(48px * var(--fs, 1)); line-height: 1; }
+.les-end-pct { font-size: calc(48px * var(--fs, 1)); font-weight: 700; margin: 6px 0 0; }
 .les-end-pct.ok { color: var(--ok); }
 .les-end-pct.bad { color: var(--bad); }
-.les-end-sc { font-size: 17px; font-weight: 600; }
-.les-end-msg { margin-top: 8px; font-size: 16px; }
-.les-end-best { margin-top: 6px; font-size: 14px; color: var(--muted); }
+.les-end-sc { font-size: calc(17px * var(--fs, 1)); font-weight: 600; }
+.les-end-msg { margin-top: 8px; font-size: calc(16px * var(--fs, 1)); }
+.les-end-best { margin-top: 6px; font-size: calc(14px * var(--fs, 1)); color: var(--muted); }
 
 /* Auffrischen */
-.les-due { flex: none; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--warn); background: var(--warn-bg); border-radius: 999px; padding: 3px 8px; margin-right: 8px; }
+.les-due { flex: none; font-size: calc(11px * var(--fs, 1)); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--warn); background: var(--warn-bg); border-radius: 999px; padding: 3px 8px; margin-right: 8px; }
 .les-row .les-due:last-child { margin-right: 0; }

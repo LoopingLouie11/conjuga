@@ -1,0 +1,62 @@
+/*
+ * „Was ist neu?“: nach einem Update einmalig eine kurze Liste der Neuerungen (gerätebezogen, 'conjuga:news').
+ * Neue Geräte (Willkommensbildschirm noch nicht gesehen) bekommen sie nicht – für sie ist ja alles neu.
+ * Neue Einträge OBEN in NEWS anfügen, mit höherer id. courses: nur für diese Kurse zeigen (sonst für alle).
+ */
+(function () {
+  'use strict';
+  const KEY = 'conjuga:news';
+  const NEWS = [
+    {
+      id: 1,
+      items: [
+        { en: '🌎 Latin American words in the vocabulary notes – e.g. el celular, la papa, el carro.', es: '', courses: ['es'] },
+        { en: '✏️ Tap a word in the word list: edit it just for you, or ⚠️ report a mistake so it gets fixed for everyone.',
+          es: '✏️ Toca una palabra en la lista: edítala solo para ti o ⚠️ reporta un error para que se corrija para todos.' },
+        { en: '✋ “Very well” now double-checks if you got the word wrong before.',
+          es: '✋ «Muy bien» ahora te pregunta antes si ya habías fallado la palabra.' },
+        { en: '💬 Dialogues have more natural pauses between the lines.',
+          es: '💬 Los diálogos tienen pausas más naturales entre las frases.' },
+        { en: '🎤 Speak mode now explains how it works and which access it needs.',
+          es: '🎤 El modo Hablar ahora explica cómo funciona y qué permisos necesita.' },
+        { en: '🔠 New: text size – Profile › Settings › Appearance.',
+          es: '🔠 Nuevo: tamaño del texto – Perfil › Ajustes › Apariencia.' },
+        { en: '🇺🇸 New course: English for Spanish speakers – invite your Spanish-speaking friends.', es: '' },
+      ],
+    },
+  ];
+  const TXT = {
+    en: { title: 'What’s new', ok: 'Got it' },
+    es: { title: 'Novedades', ok: 'Entendido' },
+  };
+  const read = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const write = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* kein Speicher */ } };
+  const latest = NEWS.reduce((m, n) => Math.max(m, n.id), 0);
+
+  function show() {
+    const seen = +read(KEY) || 0;
+    if (seen >= latest) return;
+    if (!read('conjuga:welcome')) { write(KEY, String(latest)); return; } // neues Gerät
+    const lang = (window.I18N && I18N.lang) === 'es' ? 'es' : 'en';
+    const course = (window.COURSE && COURSE.id) || 'es';
+    const items = NEWS.filter((n) => n.id > seen).flatMap((n) => n.items)
+      .filter((it) => (!it.courses || it.courses.includes(course)) && it[lang]);
+    if (!items.length) { write(KEY, String(latest)); return; }
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const box = document.createElement('div');
+    box.className = 'news-overlay';
+    box.innerHTML = `<div class="news-card" role="dialog" aria-modal="true" aria-labelledby="newsTitle">
+      <h2 id="newsTitle">✨ ${esc(TXT[lang].title)}</h2>
+      <ul>${items.map((it) => `<li>${esc(it[lang])}</li>`).join('')}</ul>
+      <button type="button" class="btn primary block" id="newsOk">${esc(TXT[lang].ok)}</button></div>`;
+    document.body.appendChild(box);
+    requestAnimationFrame(() => box.classList.add('show'));
+    const close = () => { write(KEY, String(latest)); box.classList.remove('show'); setTimeout(() => box.remove(), 250); };
+    box.querySelector('#newsOk').addEventListener('click', close);
+    box.addEventListener('click', (e) => { if (e.target === box) close(); });
+  }
+
+  window.WhatsNew = { show, NEWS };
+  if (document.readyState === 'complete') setTimeout(show, 1200);
+  else window.addEventListener('load', () => setTimeout(show, 1200));
+})();

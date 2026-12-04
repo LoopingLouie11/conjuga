@@ -25,8 +25,14 @@
       ranking: 'This week', lastWeek: 'Last week', answers: 'answers', days: 'active days', words: 'new words', lessons: 'lessons', rank: 'Rank {n} of {total}',
       weeklyEmpty: 'Practice this week – your recap shows up here next Monday.', friendsSignedOut: 'Sign in to see your friends, the weekly ranking and to challenge them to duels.',
       signIn: 'Sign in', noFriends2: 'You are the only one here so far. Friends are invited by the admin and then show up here.', photoCard: 'Profile photo',
+      textSize: 'Text size', sizeNormal: 'Normal', sizeLarge: 'Large', sizeXlarge: 'Extra large',
       appearance: 'Appearance', modeSystem: 'System', modeLight: 'Light', modeDark: 'Dark', themeGroup: 'Color theme',
       appErrors: 'App errors ({n})', clear: 'Clear', noErrors: 'No errors reported.', clearConfirm: 'Clear all error reports?',
+      status: 'Server status', stBackup: 'Backup', stBackupOk: 'OK · {when}', stBackupOld: 'Last success {when} – older than 36 h!',
+      stBackupFail: 'Failed {when}: {msg}', stBackupNone: 'No backup recorded yet', stDisk: 'SD card', stDiskVal: '{free} free of {total}',
+      stMem: 'Memory', stMemVal: '{free} MB free of {total} MB', stData: 'User data', stTemp: 'Temperature', stUp: 'Pi running for',
+      stServer: 'App server restarted', stVersion: 'App version', stLoadErr: 'Status unavailable.',
+      reports: 'Reported words ({n})', noReports: 'No words reported.', clearReportsConfirm: 'Clear all reported words?',
       photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share', raceBest: 'Race best',
     },
     es: {
@@ -44,8 +50,14 @@
       ranking: 'Esta semana', lastWeek: 'Semana pasada', answers: 'respuestas', days: 'días activos', words: 'palabras nuevas', lessons: 'lecciones', rank: 'Puesto {n} de {total}',
       weeklyEmpty: 'Practica esta semana – tu resumen aparecerá aquí el próximo lunes.', friendsSignedOut: 'Inicia sesión para ver a tus amigos, la clasificación semanal y retarlos a duelos.',
       signIn: 'Iniciar sesión', noFriends2: 'Por ahora eres el único aquí. El administrador invita a los amigos y luego aparecen aquí.', photoCard: 'Foto de perfil',
+      textSize: 'Tamaño del texto', sizeNormal: 'Normal', sizeLarge: 'Grande', sizeXlarge: 'Muy grande',
       appearance: 'Apariencia', modeSystem: 'Sistema', modeLight: 'Claro', modeDark: 'Oscuro', themeGroup: 'Tema de color',
       appErrors: 'Errores de la app ({n})', clear: 'Borrar', noErrors: 'No hay errores registrados.', clearConfirm: '¿Borrar todos los informes de errores?',
+      status: 'Estado del servidor', stBackup: 'Copia de seguridad', stBackupOk: 'OK · {when}', stBackupOld: 'Último éxito {when} – ¡hace más de 36 h!',
+      stBackupFail: 'Falló {when}: {msg}', stBackupNone: 'Todavía no hay copias registradas', stDisk: 'Tarjeta SD', stDiskVal: '{free} libres de {total}',
+      stMem: 'Memoria', stMemVal: '{free} MB libres de {total} MB', stData: 'Datos de usuarios', stTemp: 'Temperatura', stUp: 'Pi encendido desde hace',
+      stServer: 'Servidor reiniciado', stVersion: 'Versión de la app', stLoadErr: 'Estado no disponible.',
+      reports: 'Palabras reportadas ({n})', noReports: 'No hay palabras reportadas.', clearReportsConfirm: '¿Borrar todas las palabras reportadas?',
       photoHint: 'Tus amigos ven tu foto y tu nombre en la clasificación.', share2: 'Compartir', raceBest: 'Mejor carrera',
     },
   });
@@ -227,9 +239,11 @@
         <span class="sw-prev" style="background:${c[0]}"><span class="sw-card" style="background:${c[1]}"><i style="background:${c[2]}"></i></span><span class="sw-dot" style="background:${c[2]}"></span><span class="sw-check" aria-hidden="true">✓</span></span>
         <span class="sw-name">${esc(I18N.lang === 'es' ? THEME_ES[id] || name : name)}</span></button>`;
     }).join('')}</div>
-      <div class="segmented" id="modeSegAp" role="radiogroup">${T.MODES.map((m) => `<button type="button" role="radio" aria-checked="${m === mode}" class="${m === mode ? 'on' : ''}" data-mode-id="${m}">${esc(tt('mode' + m[0].toUpperCase() + m.slice(1)))}</button>`).join('')}</div>`;
+      <div class="segmented" id="modeSegAp" role="radiogroup">${T.MODES.map((m) => `<button type="button" role="radio" aria-checked="${m === mode}" class="${m === mode ? 'on' : ''}" data-mode-id="${m}">${esc(tt('mode' + m[0].toUpperCase() + m.slice(1)))}</button>`).join('')}</div>
+      ${T.SIZES ? `<div class="ap-label">${esc(tt('textSize'))}</div><div class="segmented size-seg" role="radiogroup" aria-label="${esc(tt('textSize'))}">${T.SIZES.map((z) => `<button type="button" role="radio" aria-checked="${z === T.getSize()}" class="${z === T.getSize() ? 'on' : ''}" data-size-id="${z}">${esc(tt('size' + z[0].toUpperCase() + z.slice(1)))}</button>`).join('')}</div>` : ''}`;
     el.querySelectorAll('[data-theme-id]').forEach((b) => b.addEventListener('click', () => { T.setTheme(b.dataset.themeId); renderAppearance(); }));
     el.querySelectorAll('[data-mode-id]').forEach((b) => b.addEventListener('click', () => { T.setMode(b.dataset.modeId); renderAppearance(); }));
+    el.querySelectorAll('[data-size-id]').forEach((b) => b.addEventListener('click', () => { T.setSize(b.dataset.sizeId); renderAppearance(); }));
   }
 
   // Abzeichen der Freunde (Vereinigung über alle Kurse): Anzahl + die wichtigsten
@@ -305,6 +319,51 @@
     });
   }
 
+  // Zustand des Pi: Backup, Speicher, Arbeitsspeicher, Laufzeit (GET /api/admin/status)
+  async function renderStatus() {
+    const box = $('#srvStatus');
+    if (!box) return;
+    let st;
+    try { st = await Sync.request('admin/status'); } catch (e) { box.innerHTML = `<p class="hint">${esc(tt('stLoadErr'))}</p>`; return; }
+    const loc = I18N.lang === 'es' ? I18N.locale : [];
+    const when = (ts) => new Date(ts * 1000).toLocaleString(loc, { weekday: 'short', hour: '2-digit', minute: '2-digit' });
+    const dur = (sec) => { const d = Math.floor(sec / 86400), h = Math.floor(sec % 86400 / 3600), m = Math.floor(sec % 3600 / 60); return d ? `${d} d ${h} h` : h ? `${h} h ${m} min` : `${m} min`; };
+    const size = (mb) => (mb >= 1024 ? (mb / 1024).toFixed(1) + ' GB' : mb + ' MB');
+    const rows = [];
+    const b = st.backup;
+    let bk, bad = false;
+    if (!b) { bk = tt('stBackupNone'); bad = true; }
+    else if (!b.ok) { bk = tt('stBackupFail', { when: when(b.t), msg: b.msg }); bad = true; }
+    else if (st.now - b.t > 36 * 3600) { bk = tt('stBackupOld', { when: when(b.t) }); bad = true; }
+    else bk = tt('stBackupOk', { when: when(b.t) });
+    rows.push([tt('stBackup'), bk, bad]);
+    if (st.disk) rows.push([tt('stDisk'), tt('stDiskVal', { free: size(st.disk.free), total: size(st.disk.total) }), st.disk.free < st.disk.total * 0.1]);
+    if (st.mem) rows.push([tt('stMem'), tt('stMemVal', { free: st.mem.available, total: st.mem.total }), st.mem.available < 40]);
+    rows.push([tt('stData'), st.dataKB >= 1024 ? (st.dataKB / 1024).toFixed(1) + ' MB' : st.dataKB + ' KB', false]);
+    if (st.tempC != null) rows.push([tt('stTemp'), st.tempC + ' °C', st.tempC >= 75]);
+    if (st.uptime != null) rows.push([tt('stUp'), dur(st.uptime), false]);
+    rows.push([tt('stServer'), when(st.serverStarted), false]);
+    if (st.version) rows.push([tt('stVersion'), st.version.replace('conjuga-', ''), false]);
+    box.innerHTML = `<div class="err-head"><b>${esc(tt('status'))}</b><span>${rows.some((r) => r[2]) ? '⚠️' : '✅'}</span></div>
+      <dl class="srv-status">${rows.map(([k, v, warn]) => `<dt>${esc(k)}</dt><dd class="${warn ? 'warn' : ''}">${warn ? '⚠️ ' : ''}${esc(v)}</dd>`).join('')}</dl>`;
+  }
+
+  // Von Nutzern gemeldete Vokabeln („stimmt nicht“) – zum Korrigieren der Daten
+  async function renderReports() {
+    const box = $('#fbLog');
+    if (!box) return;
+    const list = await Sync.request('admin/feedback');
+    const when = (t) => new Date(t * 1000).toLocaleString(I18N.lang === 'es' ? I18N.locale : [], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+    box.innerHTML = `<div class="err-head"><b>${esc(tt('reports', { n: list.length }))}</b>${list.length ? `<button class="btn ghost small danger-text" id="fbClear">${esc(tt('clear'))}</button>` : ''}</div>
+      ${list.length ? `<ul class="err-list">${list.map((e) => `<li><small>${esc(when(e.t))} · ${esc(e.user)} · ${esc(COURSE.ALL[e.course]?.flag || e.course || '')}</small>
+        <div class="fb-word"><b>${esc(e.word)}</b> – ${esc(e.tr)}</div><div class="fb-text">💬 ${esc(e.text)}</div></li>`).join('')}</ul>` : `<p class="hint">${esc(tt('noReports'))}</p>`}`;
+    $('#fbClear')?.addEventListener('click', async () => {
+      if (!confirm(tt('clearReportsConfirm'))) return;
+      await Sync.request('admin/feedback', { method: 'DELETE' });
+      renderReports();
+    });
+  }
+
   async function renderAdmin() {
     const wrap = $('#adminWrap');
     if (!wrap || !me || !me.admin) return;
@@ -317,7 +376,7 @@
       <ul class="admin-users">${users.map((u) => `<li data-user="${esc(u.user)}">${avatarHtml(u.user, u.display, null, 28)}
         <span><b>${esc(u.user)}</b>${u.admin ? ' ★' : ''}<small>${esc(tt('lastActive', { when: ago(u.last) }))} ${u.courses.map((c) => COURSE.ALL[c]?.flag || '').join('')}</small></span>
         ${u.admin ? '' : `<button class="btn ghost small" data-act="code">${esc(tt('newCode'))}</button><button class="btn ghost small danger-text" data-act="del">${esc(tt('remove'))}</button>`}</li>`).join('')}</ul>
-      <div id="errLog"></div></div>`;
+      <div id="srvStatus"></div><div id="fbLog"></div><div id="errLog"></div></div>`;
     const showLink = (name, code) => {
       const cid = inviteCourse;
       const link = `${location.origin}${location.pathname}?course=${cid}#code=${code}`;
@@ -341,6 +400,8 @@
         showLink(r.user, r.code);
       } catch (e) { alert(tt('loadFail', { msg: e.message })); }
     });
+    renderStatus().catch(() => {});
+    renderReports().catch(() => {});
     renderErrors().catch(() => {});
     wrap.querySelectorAll('.admin-users [data-act]').forEach((b) => b.addEventListener('click', async () => {
       const name = b.closest('li').dataset.user;

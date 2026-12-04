@@ -35,6 +35,7 @@
     st.vocab = st.vocab || {};
     st.vocab.items = st.vocab.items || {};
     st.vocab.custom = st.vocab.custom || {};
+    st.vocab.edits = st.vocab.edits || {}; // eigene Korrekturen an mitgelieferten Wörtern: { id: { es, de, ex, exDe, note, t } | { del, t } }
     return st.vocab;
   }
   function VS() {
@@ -44,8 +45,8 @@
   }
 
   // Lernstand aller Geräte: pro Wort gewinnt der zuletzt geänderte Eintrag
-  let mergedItems = null, mergedCustom = null, WORDS = null, BY_ID = null;
-  function invalidate() { mergedItems = null; mergedCustom = null; WORDS = null; BY_ID = null; }
+  let mergedItems = null, mergedCustom = null, mergedEdits = null, WORDS = null, BY_ID = null;
+  function invalidate() { mergedItems = null; mergedCustom = null; mergedEdits = null; WORDS = null; BY_ID = null; }
   function slices() {
     return [vs(), ...Object.values(A.state.others || {}).map((d) => d && d.vocab).filter(Boolean)];
   }
@@ -73,6 +74,17 @@
     for (const id of Object.keys(m)) if (m[id].del) delete m[id];
     return (mergedCustom = m);
   }
+
+  function allEdits() {
+    if (mergedEdits) return mergedEdits;
+    const m = {};
+    for (const sl of slices()) {
+      for (const [id, e] of Object.entries(sl.edits || {})) if (!m[id] || (e.t || 0) > (m[id].t || 0)) m[id] = e;
+    }
+    for (const id of Object.keys(m)) if (m[id].del) delete m[id];
+    return (mergedEdits = m);
+  }
+  const EDIT_FIELDS = ['es', 'de', 'ex', 'exDe', 'note'];
 
   // ——— Zusatzpakete (js/packs/<kurs>/…): werden erst geladen, wenn hinzugefügt ———
   // Auswahl liegt im eigenen Lernstand (vs().packs = { id: { on, t } }) und wird über alle Geräte abgeglichen.
@@ -118,6 +130,17 @@
     const packs = Object.entries(packWords).filter(([id]) => packOn(id))
       .flatMap(([id, list]) => list.map((w) => ({ ...w, cat: 'pack:' + id, pack: id })));
     WORDS = base.concat(packs, custom);
+    // eigene Korrekturen anwenden (de/exDe/note haben Vorrang vor en/exEn/noteEn, siehe I18N.pick)
+    const edits = allEdits();
+    for (const w of WORDS) {
+      const e = !w.custom && edits[w.id];
+      if (!e) continue;
+      w.orig = { es: w.es, de: tr(w), ex: w.ex || '', exDe: exTr(w), note: noteTr(w) };
+      // Anzeige nutzt pick(de, en) = en || de → beide Felder setzen
+      const PAIR = { de: 'en', exDe: 'exEn', note: 'noteEn' };
+      for (const k of EDIT_FIELDS) if (e[k] != null) { w[k] = e[k]; if (PAIR[k]) w[PAIR[k]] = e[k]; }
+      w.edited = true;
+    }
     const rank = {};
     for (const w of WORDS) { rank[w.topic] = (rank[w.topic] || 0) + 1; w.rank = rank[w.topic]; }
     BY_ID = Object.fromEntries(WORDS.map((w) => [w.id, w]));
@@ -504,10 +527,18 @@
     el.style.transform = '';
     overlay(el, 0, 0);
   }
+  // „Sehr gut“ schiebt ein Wort ~6 Monate weg – war es schon einmal falsch, erst nachfragen
+  function confirmMaster(id) {
+    const it = allItems()[id];
+    const n = (it && it.w) || 0;
+    return !n || confirm(t('vocab.masterConfirm', { n }));
+  }
+
   let flinging = false;
   function fling(dir, dx = 0, dy = 0) {
     const el = $('#vcard');
     if (!el || flinging || !deck.length) return;
+    if (DIRS[dir] === 'master' && !confirmMaster(deck[0].id)) { reset(el); return; }
     flinging = true;
     const W = window.innerWidth, H = window.innerHeight;
     const tx = dir === 'left' ? -W * 1.3 : dir === 'right' ? W * 1.3 : dx;
@@ -681,7 +712,7 @@
       : t('vocab.info.next', { when: A.inTime(it.due), n: it.iv });
     sheet(w.es, `
       <div class="vword">
-        <div class="vc-tags">${[POS[w.pos], w.g ? t('gender.' + w.g) : '', w.custom ? '' : w.lvl, topicName(w.topic)].filter(Boolean).map(esc).join(' · ')}</div>
+        <div class="vc-tags">${[POS[w.pos], w.g ? t('gender.' + w.g) : '', w.custom ? '' : w.lvl, topicName(w.topic), w.edited ? '✏️ ' + t('vocab.edited') : ''].filter(Boolean).map(esc).join(' · ')}</div>
         <div class="vword-es">${w.icon ? `<span class="vword-icon">${esc(w.icon)}</span>` : ''}${articleHtml(w.es)} <button class="vc-speak" id="vwSpeak" aria-label="${esc(t('vocab.speak'))}">🔊</button></div>
         <div class="vword-de">${esc(tr(w))}</div>
         ${w.ex ? `<div class="vc-ex"><div>${esc(w.ex)}</div><div class="de">${esc(exTr(w))}</div></div>` : ''}
@@ -694,13 +725,21 @@
           <button class="btn" data-set="master">${esc(t('vocab.master'))}</button>
           ${s === 'deleted' ? `<button class="btn" data-set="restore">${esc(t('vocab.restore'))}</button>` : `<button class="btn" data-set="delete">${esc(t('vocab.delete'))}</button>`}
         </div>
-        ${w.custom ? `<div class="vword-actions"><button class="btn ghost" id="vwEdit">${esc(t('vocab.edit'))}</button><button class="btn ghost danger-text" id="vwRemove">${esc(t('vocab.remove'))}</button></div>` : ''}
+        ${w.custom ? `<div class="vword-actions"><button class="btn ghost" id="vwEdit">${esc(t('vocab.edit'))}</button><button class="btn ghost danger-text" id="vwRemove">${esc(t('vocab.remove'))}</button></div>`
+          : `<div class="vword-actions"><button class="btn ghost" id="vwFix">${esc(t('vocab.fix'))}</button><button class="btn ghost" id="vwReport">${esc(t('vocab.report'))}</button></div>`}
       </div>`, (sh) => {
       onSheetClose = () => render();
       sh.querySelector('#vwSpeak').onclick = (e) => speak(w.es, e.currentTarget);
       const c = sh.querySelector('#vwConj');
       if (c) c.onclick = () => { closeSheet(); A.openVerb(w.es, 'vocab'); };
-      sh.querySelectorAll('[data-set]').forEach((b) => b.onclick = () => { setWord(id, b.dataset.set); closeSheet(); });
+      sh.querySelectorAll('[data-set]').forEach((b) => b.onclick = () => {
+        if (b.dataset.set === 'master' && !confirmMaster(id)) return;
+        setWord(id, b.dataset.set); closeSheet();
+      });
+      const fx = sh.querySelector('#vwFix');
+      if (fx) fx.onclick = () => { closeSheet(); openFix(id); };
+      const rp = sh.querySelector('#vwReport');
+      if (rp) rp.onclick = () => { closeSheet(); openReport(id); };
       const ed = sh.querySelector('#vwEdit');
       if (ed) ed.onclick = () => { closeSheet(); openEditor(id.slice(2)); };
       const rm = sh.querySelector('#vwRemove');
@@ -730,6 +769,72 @@
     A.state.statsUpdated = now;
     mergedItems = null; built = false;
     A.save();
+  }
+
+  // ——— Mitgeliefertes Wort korrigieren (nur für mich) ———
+  const vfield = (id, label, val, ph) => `<label class="vfield"><span>${esc(label)}</span><input class="search" id="${id}" value="${esc(val || '')}" placeholder="${esc(ph || '')}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"></label>`;
+  function openFix(id) {
+    const w = byId(id);
+    if (!w) return;
+    const o = w.orig || { es: w.es, de: tr(w), ex: w.ex || '', exDe: exTr(w), note: noteTr(w) };
+    const cur = { es: w.es, de: tr(w), ex: w.ex || '', exDe: exTr(w), note: noteTr(w) };
+    sheet(t('vocab.fixTitle'), `
+      <p class="hint">${esc(t('vocab.fixHint'))}</p>
+      ${vfield('fEs', t('vocab.f.es'), cur.es)}
+      ${vfield('fDe', t('vocab.f.native'), cur.de)}
+      ${vfield('fEx', t('vocab.f.ex'), cur.ex)}
+      ${vfield('fExDe', t('vocab.f.exTr'), cur.exDe)}
+      ${vfield('fNote', t('vocab.f.note'), cur.note)}
+      <button class="btn primary block" id="fSave">${esc(t('vocab.save'))}</button>
+      ${w.edited ? `<button class="btn ghost block" id="fReset">${esc(t('vocab.fixReset'))}</button>` : ''}
+      <p class="sync-err" id="fErr"></p>`, (sh) => {
+      onSheetClose = () => render();
+      const v = (k) => sh.querySelector('#' + k).value.trim();
+      sh.querySelector('#fSave').onclick = () => {
+        if (!v('fEs') || !v('fDe')) { sh.querySelector('#fErr').textContent = t('vocab.fillBoth'); return; }
+        const next = { es: v('fEs'), de: v('fDe'), ex: v('fEx'), exDe: v('fExDe'), note: v('fNote') };
+        const e = { t: Date.now() };
+        for (const k of EDIT_FIELDS) if (next[k] !== (o[k] || '')) e[k] = next[k]; // nur Abweichungen vom Original speichern
+        vs().edits[id] = Object.keys(e).length > 1 ? e : { del: true, t: e.t };
+        A.state.statsUpdated = e.t;
+        invalidate(); built = false; A.save(); closeSheet();
+      };
+      const rs = sh.querySelector('#fReset');
+      if (rs) rs.onclick = () => {
+        vs().edits[id] = { del: true, t: Date.now() };
+        A.state.statsUpdated = Date.now();
+        invalidate(); built = false; A.save(); closeSheet();
+      };
+    });
+  }
+
+  // ——— Fehler im Wort melden (geht an den Admin: /api/feedback) ———
+  function openReport(id) {
+    const w = byId(id);
+    if (!w) return;
+    const word = (w.orig || w).es, trn = w.orig ? w.orig.de : tr(w);
+    sheet(t('vocab.reportTitle'), `
+      <div class="vword-es">${esc(word)}</div><div class="vword-de">${esc(trn)}</div>
+      <p class="hint">${esc(t('vocab.reportHint'))}</p>
+      <textarea class="search" id="rText" rows="4" maxlength="1000" placeholder="${esc(t('vocab.reportPh'))}"></textarea>
+      <button class="btn primary block" id="rSend">${esc(t('vocab.reportSend'))}</button>
+      <p class="sync-err" id="rErr"></p>`, (sh) => {
+      onSheetClose = () => render();
+      sh.querySelector('#rSend').onclick = async (ev) => {
+        const text = sh.querySelector('#rText').value.trim();
+        if (!text) { sh.querySelector('#rText').focus(); return; }
+        ev.currentTarget.disabled = true;
+        try {
+          await window.Sync.request('feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ course: (window.COURSE && window.COURSE.id) || 'es', id, word, tr: trn, text }) });
+          closeSheet();
+          toast(t('vocab.reportThanks'));
+        } catch (e) {
+          ev.currentTarget.disabled = false;
+          sh.querySelector('#rErr').textContent = t('vocab.reportFail');
+        }
+      };
+    });
   }
 
   // ——— Eigene Wörter ———

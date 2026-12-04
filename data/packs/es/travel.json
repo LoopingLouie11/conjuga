@@ -9,7 +9,8 @@
 "ex": "El embarque empieza a las diez.",
 "exDe": "Das Boarding beginnt um zehn.",
 "exEn": "Boarding starts at ten.",
-"icon": "🛫"
+"icon": "🛫",
+"note": "Latin America: el abordaje / abordar (Mexico, Colombia)"
 },
 {
 "w": "la escala",
@@ -52,7 +53,8 @@
 "lvl": "B1",
 "ex": "¿Puedo facturar esta maleta?",
 "exDe": "Kann ich diesen Koffer aufgeben?",
-"exEn": "Can I check this suitcase in?"
+"exEn": "Can I check this suitcase in?",
+"note": "Latin America: documentar el equipaje (Mexico) · despachar el equipaje (Argentina, Chile) · hacer el check-in"
 },
 {
 "w": "el exceso de equipaje",
@@ -74,7 +76,8 @@
 "lvl": "B1",
 "ex": "Quiero un billete de ida y vuelta a Sevilla.",
 "exDe": "Ich möchte eine Hin- und Rückfahrkarte nach Sevilla.",
-"exEn": "I'd like a return ticket to Seville."
+"exEn": "I'd like a return ticket to Seville.",
+"note": "Latin America: el boleto redondo (Mexico) · el pasaje de ida y vuelta (Argentina, Chile, Peru)"
 },
 {
 "w": "alojarse",
@@ -127,7 +130,8 @@
 "lvl": "B1",
 "ex": "¿Tienes un plano de la ciudad?",
 "exDe": "Hast du einen Stadtplan?",
-"exEn": "Do you have a city map?"
+"exEn": "Do you have a city map?",
+"note": "Latin America: el mapa (de la ciudad)"
 },
 {
 "w": "el mirador",
@@ -159,7 +163,8 @@
 "lvl": "B1",
 "ex": "Mi pasaporte caduca en marzo.",
 "exDe": "Mein Reisepass läuft im März ab.",
-"exEn": "My passport expires in March."
+"exEn": "My passport expires in March.",
+"note": "Latin America: vencer (El pasaporte vence)"
 },
 {
 "w": "el control de seguridad",
@@ -274,7 +279,8 @@
 "lvl": "B1",
 "ex": "La autopista tiene varios peajes.",
 "exDe": "Die Autobahn hat mehrere Mautstellen.",
-"exEn": "The motorway has several tolls."
+"exEn": "The motorway has several tolls.",
+"note": "Mexico: la caseta (de cobro)"
 },
 {
 "w": "el recorrido",
@@ -363,7 +369,8 @@
 "g": "f",
 "ex": "Duermo en la litera de arriba.",
 "exDe": "Ich schlafe im oberen Bett.",
-"exEn": "I sleep in the top bunk."
+"exEn": "I sleep in the top bunk.",
+"note": "Argentina: la cucheta"
 },
 {
 "w": "el billete sencillo",
@@ -374,7 +381,8 @@
 "g": "m",
 "ex": "Un billete sencillo a Málaga, por favor.",
 "exDe": "Eine einfache Fahrkarte nach Málaga, bitte.",
-"exEn": "A single ticket to Málaga, please."
+"exEn": "A single ticket to Málaga, please.",
+"note": "Latin America: el boleto sencillo (Mexico) · el pasaje de ida (Argentina, Chile)"
 },
 {
 "w": "el tren de alta velocidad",
@@ -396,7 +404,8 @@
 "g": "m",
 "ex": "Compré un abono de transporte mensual.",
 "exDe": "Ich habe eine Monatskarte für den Nahverkehr gekauft.",
-"exEn": "I bought a monthly transport pass."
+"exEn": "I bought a monthly transport pass.",
+"note": "Latin America: la tarjeta de transporte / el pase"
 },
 {
 "w": "el transbordo",
@@ -407,7 +416,8 @@
 "g": "m",
 "ex": "Hay que hacer un transbordo en Madrid.",
 "exDe": "In Madrid muss man umsteigen.",
-"exEn": "You have to change trains in Madrid."
+"exEn": "You have to change trains in Madrid.",
+"note": "Latin America: el trasbordo · hacer combinación (Argentina)"
 },
 {
 "w": "el suplemento",

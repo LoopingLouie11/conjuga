@@ -46,7 +46,7 @@
  "tio.noun": {
   "en": "the uncle",
   "exEn": "My uncle lives in Mexico.",
-  "noteEn": "los tíos = uncle and aunt"
+  "noteEn": "los tíos = uncle and aunt · Spain only: tío/tía as “guy/girl” (colloquial); Latin America: el tipo, el hombre"
  },
  "tia.noun": {
   "en": "the aunt",
@@ -102,7 +102,7 @@
  "nino.noun": {
   "en": "the boy, the child",
   "exEn": "The boy is playing in the park.",
-  "noteEn": "los niños = the children"
+  "noteEn": "los niños = the children · Argentina: el nene / la nena · Mexico (colloquial): el chavo / la chava"
  },
  "nina.noun": {
   "en": "the girl",
@@ -110,7 +110,8 @@
  },
  "chico.noun": {
   "en": "the boy, the young man",
-  "exEn": "That guy is my classmate."
+  "exEn": "That guy is my classmate.",
+  "noteEn": "Latin America: el muchacho · Mexico: el chavo · Argentina: el pibe"
  },
  "chica.noun": {
   "en": "the girl, the young woman",
@@ -133,7 +134,8 @@
  },
  "amigo.noun": {
   "en": "the friend (male)",
-  "exEn": "My friend Pablo lives near here."
+  "exEn": "My friend Pablo lives near here.",
+  "noteEn": "Latin America (colloquial): el cuate (Mexico) · el pana (Venezuela, Ecuador) · el parce (Colombia)"
  },
  "amiga.noun": {
   "en": "the friend (female)",
@@ -519,7 +521,8 @@
  },
  "consulta.noun": {
   "en": "the doctor's office, the consultation",
-  "exEn": "The doctor's office opens at nine."
+  "exEn": "The doctor's office opens at nine.",
+  "noteEn": "Latin America: el consultorio"
  },
  "centro-de-salud.noun": {
   "en": "the health center, the clinic",
@@ -533,7 +536,7 @@
  "urgencias.noun": {
   "en": "the emergency room, the ER",
   "exEn": "Last night they took him to the ER.",
-  "noteEn": "usually plural"
+  "noteEn": "usually plural · Latin America: la sala de emergencias / las emergencias"
  },
  "ambulancia.noun": {
   "en": "the ambulance",
@@ -607,7 +610,8 @@
  },
  "resfriado.noun": {
   "en": "the cold",
-  "exEn": "I have a really bad cold."
+  "exEn": "I have a really bad cold.",
+  "noteEn": "Latin America: el catarro (Mexico) · el resfrío (Argentina, Chile)"
  },
  "estar-resfriado-a.phrase": {
   "en": "to have a cold",
@@ -657,7 +661,8 @@
  },
  "camiseta.noun": {
   "en": "the T-shirt",
-  "exEn": "In summer I always wear a T-shirt."
+  "exEn": "In summer I always wear a T-shirt.",
+  "noteEn": "Latin America: la playera (Mexico) · la remera (Argentina) · la polera (Chile)"
  },
  "pantalones.noun": {
   "en": "the pants, the trousers",
@@ -679,7 +684,8 @@
  },
  "chaqueta.noun": {
   "en": "the jacket",
-  "exEn": "Take your jacket, it's cold."
+  "exEn": "Take your jacket, it's cold.",
+  "noteEn": "Latin America: la chamarra (Mexico) · la campera (Argentina) · la casaca (Peru)"
  },
  "abrigo.noun": {
   "en": "the coat",
@@ -688,11 +694,12 @@
  "jersey.noun": {
   "en": "the sweater, the jumper",
   "exEn": "This sweater is made of wool.",
-  "noteEn": "plural: los jerséis; in Latin America: el suéter"
+  "noteEn": "plural: los jerséis; in Latin America: el suéter · Argentina: el pulóver"
  },
  "sudadera.noun": {
   "en": "the sweatshirt, the hoodie",
-  "exEn": "I'm wearing a hooded sweatshirt."
+  "exEn": "I'm wearing a hooded sweatshirt.",
+  "noteEn": "Latin America: el buzo (Argentina) · el polerón (Chile)"
  },
  "zapato.noun": {
   "en": "the shoe",
@@ -701,7 +708,7 @@
  "zapatilla.noun": {
   "en": "the sneaker, the slipper",
   "exEn": "I put on my sneakers to go running.",
-  "noteEn": "usually plural"
+  "noteEn": "usually plural · Latin America: sneakers = los tenis (Mexico, Colombia) / las zapatillas (Argentina, Chile, Peru); slippers = las pantuflas"
  },
  "bota.noun": {
   "en": "the boot",
@@ -714,7 +721,7 @@
  "calcetin.noun": {
   "en": "the sock",
   "exEn": "I have a hole in my sock.",
-  "noteEn": "plural: los calcetines"
+  "noteEn": "plural: los calcetines · Argentina/Colombia: las medias"
  },
  "ropa-interior.noun": {
   "en": "the underwear",
@@ -726,7 +733,8 @@
  },
  "banador.noun": {
   "en": "the swimsuit, the swim trunks",
-  "exEn": "Don't forget your swimsuit for the pool."
+  "exEn": "Don't forget your swimsuit for the pool.",
+  "noteEn": "Latin America: el traje de baño · Argentina/Uruguay: la malla"
  },
  "traje.noun": {
   "en": "the suit",
@@ -765,7 +773,8 @@
  },
  "bolso.noun": {
   "en": "the purse, the handbag",
-  "exEn": "The keys are in my purse."
+  "exEn": "The keys are in my purse.",
+  "noteEn": "Latin America: la bolsa (Mexico) · la cartera (Argentina, Chile, Peru)"
  },
  "mochila.noun2": {
   "en": "the backpack",
@@ -773,7 +782,8 @@
  },
  "cartera.noun": {
   "en": "the wallet",
-  "exEn": "I've lost my wallet."
+  "exEn": "I've lost my wallet.",
+  "noteEn": "Argentina/Chile/Peru: la cartera = handbag; wallet = la billetera"
  },
  "bolsillo.noun": {
   "en": "the pocket",
@@ -782,7 +792,7 @@
  "gafas.noun": {
   "en": "the glasses",
   "exEn": "I can't see well without my glasses.",
-  "noteEn": "always plural; las gafas de sol = the sunglasses"
+  "noteEn": "always plural; las gafas de sol = the sunglasses · Latin America: los lentes / los anteojos (Argentina)"
  },
  "reloj.noun": {
   "en": "the watch, the clock",
@@ -819,7 +829,8 @@
  },
  "talla.noun": {
   "en": "the size (clothing)",
-  "exEn": "Do you have this skirt in a size 38?"
+  "exEn": "Do you have this skirt in a size 38?",
+  "noteEn": "Argentina/Uruguay: el talle"
  },
  "numero.noun": {
   "en": "the number; the shoe size",
@@ -828,7 +839,8 @@
  },
  "probador.noun": {
   "en": "the fitting room",
-  "exEn": "Where are the fitting rooms?"
+  "exEn": "Where are the fitting rooms?",
+  "noteEn": "Latin America: el vestidor (Mexico) · el probador (Argentina, Chile)"
  },
  "moda.noun": {
   "en": "the fashion",
@@ -1002,7 +1014,7 @@
  "vago-a.adj": {
   "en": "lazy",
   "exEn": "My brother is a bit lazy.",
-  "noteEn": "also: perezoso/a"
+  "noteEn": "also: perezoso/a · Latin America: also flojo/a (Mexico, Central America) · haragán/haragana"
  },
  "generoso-a.adj": {
   "en": "generous",
@@ -1183,7 +1195,7 @@
  "carta.noun": {
   "en": "the letter",
   "exEn": "My grandmother still writes letters.",
-  "noteEn": "also: the menu (in a restaurant)"
+  "noteEn": "also: the menu (in a restaurant) · Latin America: el menú for the restaurant menu"
  },
  "sobre.noun": {
   "en": "the envelope",
@@ -1191,7 +1203,8 @@
  },
  "sello.noun": {
   "en": "the stamp",
-  "exEn": "I need a stamp for this letter."
+  "exEn": "I need a stamp for this letter.",
+  "noteEn": "Latin America: la estampilla (also el timbre in Mexico)"
  },
  "postal.noun2": {
   "en": "the postcard",
@@ -1324,7 +1337,8 @@
  },
  "de-nada.phrase": {
   "en": "you're welcome",
-  "exEn": "—Thank you. —You're welcome."
+  "exEn": "—Thank you. —You're welcome.",
+  "noteEn": "Latin America: also con gusto (Colombia, Mexico, Chile) · a la orden (Colombia)"
  },
  "perdon.phrase": {
   "en": "sorry, excuse me",
@@ -1343,7 +1357,7 @@
  "vale.other": {
   "en": "OK, all right",
   "exEn": "—Shall we go to the movies? —OK!",
-  "noteEn": "very common in Spain"
+  "noteEn": "very common in Spain · Spain only; Latin America: está bien / bueno / okey · dale (Argentina) · sale (Mexico)"
  },
  "claro.other": {
   "en": "of course, sure",
@@ -1369,7 +1383,7 @@
  "digame.phrase": {
   "en": "Hello? (on the phone)",
   "exEn": "—Hello? —Hi, it's Juan.",
-  "noteEn": "Spain, when answering the phone; also: ¿Diga?, ¿Sí?"
+  "noteEn": "Spain, when answering the phone; also: ¿Diga?, ¿Sí? · Latin America: ¿Aló? (Chile, Colombia, Peru…) · ¿Bueno? (Mexico) · ¿Hola? (Argentina)"
  },
  "en-serio.phrase": {
   "en": "Seriously? Really?",
