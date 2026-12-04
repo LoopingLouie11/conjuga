@@ -269,7 +269,7 @@
     if (rows.length <= 1) { el.innerHTML = `<div class="empty-inline"><div class="empty-ic">👥</div><p>${esc(tt('noFriends2'))}</p></div>`; return; }
     el.innerHTML = `<table class="ranking"><tr><th></th><th></th><th>${esc(tt('week'))}</th><th>${esc(tt('today'))}</th><th>🔥</th>${window.Duels ? '<th></th>' : ''}</tr>` +
       rows.map((r, i) => `<tr class="${r.f.me ? 'me' : ''}"><td class="rank">${i + 1}</td>
-        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}${raceLine(r.f)}</small></span></td>
+        <td class="who">${avatarHtml(r.f.user, r.f.display, r.f.avatar)}<span><b>${esc(r.f.display)}</b>${window.Pet ? window.Pet.badge(r.f) : ''}${r.f.me ? ` <i>(${esc(tt('you'))})</i>` : ''}<small>${r.flags}${badgeLine(r.f)}${raceLine(r.f)}</small></span></td>
         <td class="num">${r.week}</td><td class="num">${r.today}</td><td class="num">${r.streak}</td>${window.Duels ? `<td class="duel-cell">${r.f.me ? '' : `<button class="duel-btn" data-duel="${esc(r.f.user)}" title="${esc(window.Duels.label())}" aria-label="${esc(window.Duels.label())}">⚔️</button>`}</td>` : ''}</tr>`).join('') + '</table>';
     el.querySelectorAll('[data-duel]').forEach((b) => b.addEventListener('click', () => window.Duels.challenge(b.dataset.duel)));
   }

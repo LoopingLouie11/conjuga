@@ -8,6 +8,16 @@
   const KEY = 'conjuga:news';
   const NEWS = [
     {
+      id: 2,
+      items: [
+        { en: '🔤 The “Practice” tab is now called “Conjugate” – same place, clearer name.', es: '🔤 La pestaña «Practicar» ahora se llama «Conjugar».' },
+        { en: '🕵️ New: the secret word of the day – tap 🕵️ on the Conjugate tab. Fewer hints, more points – and see how your friends did.',
+          es: '🕵️ Nuevo: la palabra secreta del día – toca 🕵️ en la pestaña Conjugar. Menos pistas, más puntos – y mira cómo les fue a tus amigos.' },
+        { en: '🦙 New: adopt a learning pet! It grows with everything you learn, reacts to your streak and shows up in the friends ranking – Profile › Overview.',
+          es: '🦙 Nuevo: ¡adopta una mascota de estudio! Crece con todo lo que aprendes, reacciona a tu racha y aparece en la clasificación de amigos – Perfil › Resumen.' },
+      ],
+    },
+    {
       id: 1,
       items: [
         { en: '🌎 Latin American words in the vocabulary notes – e.g. el celular, la papa, el carro.', es: '', courses: ['es'] },

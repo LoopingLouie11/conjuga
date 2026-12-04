@@ -141,6 +141,22 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(self.req('DELETE', '/api/avatar', 'ben').json()['avatar'], None)
         self.assertEqual(self.req('GET', '/api/avatar/ben', 'anna').status, 404)
 
+    def test_pet(self):
+        self.assertIsNone(self.req('GET', '/api/me', 'ben').json()['profile']['pet'])
+        r = self.req('PUT', '/api/profile', 'ben', {'pet': {'kind': 'llama', 'name': '  Vin\x00cent\n '}})
+        self.assertEqual(r.json()['pet'], {'kind': 'llama', 'name': 'Vincent'})
+        self.assertEqual(self.req('GET', '/api/me', 'ben').json()['profile']['pet']['kind'], 'llama')
+        fr = {f['user']: f for f in self.req('GET', '/api/friends', 'anna').json()}
+        self.assertEqual(fr['ben']['pet'], {'kind': 'llama', 'name': 'Vincent'})
+        self.assertIsNone(fr['anna']['pet'])
+        self.assertEqual(self.req('PUT', '/api/profile', 'ben', {'pet': {'kind': 'dog', 'name': 'x'}}).status, 400)
+        self.assertEqual(self.req('PUT', '/api/profile', 'ben', {'pet': {'kind': 'llama', 'name': '   '}}).status, 400)
+        r = self.req('PUT', '/api/profile', 'ben', {'pet': {'kind': 'sloth', 'name': 'x' * 40}})
+        self.assertEqual(len(r.json()['pet']['name']), 20)
+        r = self.req('PUT', '/api/profile', 'ben', {'display': 'B'})  # Haustier bleibt bei anderen Änderungen
+        self.assertEqual(r.json()['pet']['kind'], 'sloth')
+        self.assertIsNone(self.req('PUT', '/api/profile', 'ben', {'pet': None}).json()['pet'])
+
     def test_friends(self):
         r = self.req('GET', '/api/friends', 'anna')
         self.assertEqual(r.status, 200)

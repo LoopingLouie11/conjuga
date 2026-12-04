@@ -37,6 +37,7 @@ Gemeinsame Hilfen und Funktionen hängen in `window.AppCore`; die öffentliche S
 | `js/stats-view.js` | Profil-Tab: Übersicht, Fehleranalyse, Einstellungen |
 | `js/motiv.js` | Leiste „Today · Duel · Recap · Friends“ im Tab Üben |
 | `js/heatmap.js`, `js/groupgoal.js`, `js/wotd.js`, `js/race.js`, `js/mistakes.js` | Lernkalender, Gruppenziel, Wort des Tages, Übungsarten Race/Mistakes (über `Exercises.register`) |
+| `js/riddle.js`, `js/pet.js`, `css/fun.css` | Geheimwort des Tages (Chip 🕵️ im Tab Üben; Ergebnis in `stats.riddle`, `summary.riddle/riddleWeek`) und Lern-Haustier (Server-Profil `pet {kind,name}`; Karte in Profil › Overview, Mini-Tier in der Rangliste) |
 | `js/app.js` | Tabs/Navigation, `window.App`, Start |
 | `js/whatsnew.js` | „Was ist neu?“ nach Updates – neue Einträge oben in `NEWS` mit höherer `id` (Texte `en`/`es`, optional `courses`) |
 

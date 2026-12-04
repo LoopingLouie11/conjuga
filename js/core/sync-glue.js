@@ -44,6 +44,11 @@
       total: Object.values(days).reduce((a, b) => a + b, 0), days: recent,
       badges: window.Badges ? window.Badges.earnedIds() : undefined,
     };
+    const rd = allStats().riddle || {};
+    if (rd[dayKey()]) { const r = rd[dayKey()]; doc.summary.riddle = { d: dayKey(), ok: !!r.ok, h: r.h || 0, pts: r.pts || 0 }; }
+    let rw = 0;
+    for (let i = 0; i < 7; i++) rw += (rd[dayKey(Date.now() - i * DAY)] || {}).pts || 0;
+    if (rw) doc.summary.riddleWeek = rw; // Punkte der letzten 7 Tage (Geheimwort, js/riddle.js)
     const rb = (allStats().race || {}).best || 0;
     if (rb) doc.summary.raceBest = rb; // Bestwert im Zeitrennen (Anzeige in der Rangliste)
     if (state.favUpdated >= (doc.favUpdated || 0)) {

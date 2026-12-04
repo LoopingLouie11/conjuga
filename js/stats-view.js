@@ -29,7 +29,7 @@
     const total = st.total.r + st.total.w;
     const pct = (r, w) => (r + w ? Math.round((r / (r + w)) * 100) : 0);
     // ——— Overview ———
-    let ov = `<div class="stat-grid">
+    let ov = (window.Pet ? window.Pet.html() : '') + `<div class="stat-grid">
       <div class="stat"><div class="v">${total}</div><div class="l">${esc(t('stats.answers'))}</div></div>
       <div class="stat"><div class="v">${pct(st.total.r, st.total.w)}%</div><div class="l">${esc(t('stats.correct'))}</div></div>
       <div class="stat"><div class="v">${st.best || 0}</div><div class="l">${esc(t('stats.best'))}</div></div>
@@ -98,6 +98,7 @@
     $('#moreSettings').addEventListener('click', K.openSheet);
     K.renderSyncCard();
     if (window.Heatmap) window.Heatmap.bind();
+    if (window.Pet) window.Pet.bind();
     if (window.Social) window.Social.bindStats();
     document.querySelectorAll('[data-drill]').forEach((b) => b.addEventListener('click', () => drill(b.dataset.drill)));
     document.querySelectorAll('[data-open-seg]').forEach((b) => b.addEventListener('click', () => openProfile(b.dataset.openSeg, b.dataset.target)));

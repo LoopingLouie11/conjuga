@@ -143,7 +143,8 @@ class Store:
             avatar = int(os.stat(self.avatar_path(name)).st_mtime)
         except FileNotFoundError:
             avatar = None
-        return {'display': p.get('display') or name, 'ranking': p.get('ranking', True), 'avatar': avatar}
+        return {'display': p.get('display') or name, 'ranking': p.get('ranking', True), 'avatar': avatar,
+                'pet': clean_pet(p.get('pet'))}
 
     def save_profile(self, name, changes):
         p = self.profile(name)
@@ -171,6 +172,17 @@ class Store:
                 return f.read()
         except FileNotFoundError:
             return None
+
+
+# ——— Lern-Haustier: { kind, name } im Profil ———
+PET_KINDS = ('goldfish', 'llama', 'parrot', 'sloth', 'octopus')
+
+
+def clean_pet(pet):
+    if not isinstance(pet, dict) or pet.get('kind') not in PET_KINDS:
+        return None
+    name = ''.join(ch for ch in str(pet.get('name') or '') if ch.isprintable()).strip()[:20].strip()
+    return {'kind': pet['kind'], 'name': name} if name else None
 
 
 # ——— Duelle: eine JSON-Datei <data>/duels.json, im Speicher gehalten (klein: max. 400 Duelle) ———
@@ -530,6 +542,14 @@ class Handler(BaseHTTPRequestHandler):
                 changes['display'] = str(body['display'] or '').strip()[:40]
             if 'ranking' in body:
                 changes['ranking'] = bool(body['ranking'])
+            if 'pet' in body:
+                if body['pet'] is None:
+                    changes['pet'] = None
+                else:
+                    pet = clean_pet(body['pet'])
+                    if not pet:
+                        return self.error(HTTPStatus.BAD_REQUEST, 'invalid pet')
+                    changes['pet'] = pet
             self.store.save_profile(user, changes)
             return self.send(HTTPStatus.OK, self.store.profile(user), headers=headers)
 
@@ -563,7 +583,7 @@ class Handler(BaseHTTPRequestHandler):
             for name in sorted(self.store.users()):
                 prof = self.store.profile(name)  # alle Nutzer sind für alle sichtbar (nur Freunde auf dem Server)
                 courses = {c: s for c in COURSES if (s := self.store.summary(name, c))}
-                out.append({'user': name, 'display': prof['display'], 'avatar': prof['avatar'],
+                out.append({'user': name, 'display': prof['display'], 'avatar': prof['avatar'], 'pet': prof['pet'],
                             'me': name == user, 'courses': courses})
             return self.send(HTTPStatus.OK, out, headers=headers)
 
