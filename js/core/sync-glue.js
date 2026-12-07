@@ -163,12 +163,15 @@
         <button class="btn primary block" id="syncConnect">${esc(t('sync.connect'))}</button>
         <p class="sync-err" id="syncMsg"></p>`;
     } else {
-      const devices = Object.values(state.others).filter((d) => d.updated >= state.resetAt);
+      // Nur Anzeige: Geräte > 60 Tage inaktiv (oder ohne Zeitstempel) zu einer Zeile zusammenfassen – ihre Statistik zählt weiter mit
+      const all = Object.values(state.others).filter((d) => d.updated >= state.resetAt).sort((a, b) => (b.updated || 0) - (a.updated || 0));
+      const cut = Date.now() - 60 * 864e5;
+      const devices = all.filter((d) => (d.updated || 0) >= cut), older = all.length - devices.length;
       h = `<p class="sync-ok">${esc(t('sync.connected', { user: cfg.user || '' }))}</p>
         <p class="hint">${esc(syncing ? t('sync.syncing') : cfg.lastSync ? t('sync.lastSync', { when: ago(cfg.lastSync) }) : t('sync.never'))}</p>
         ${cfg.error && !syncing ? `<p class="sync-err">⚠︎ ${esc(cfg.error)}</p>` : ''}
         <div class="sub-title">${esc(t('sync.devices'))}</div>
-        <ul class="devices"><li><b>${esc(deviceName())}</b> <span>${esc(t('sync.thisDevice'))}</span></li>${devices.map((d) => `<li>${esc(d.name || t('sync.device'))} <span>${d.updated ? ago(d.updated) : ''}</span></li>`).join('')}</ul>
+        <ul class="devices"><li><b>${esc(deviceName())}</b> <span>${esc(t('sync.thisDevice'))}</span></li>${devices.map((d) => `<li>${esc(d.name || t('sync.device'))} <span>${d.updated ? ago(d.updated) : ''}</span></li>`).join('')}${older ? `<li class="muted">${esc(t('sync.olderDevices', { n: older }))}</li>` : ''}</ul>
         <div class="sync-actions">
           <button class="btn" id="syncNowBtn" ${syncing ? 'disabled' : ''}>${esc(t('sync.now'))}</button>
           <button class="btn ghost" id="syncDisconnect">${esc(t('sync.disconnect'))}</button>
