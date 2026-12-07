@@ -17,7 +17,7 @@
      "options": [
       "O",
       "A",
-      "Um"
+      "Uma"
      ],
      "answer": 0,
      "tr": {
@@ -32,7 +32,7 @@
        "en": "problema is masculine, not feminine."
       },
       {
-       "en": "um is indefinite ('a problem'), but here we mean a specific problem: 'the'."
+       "en": "problema is masculine, so the feminine uma is wrong."
       }
      ]
     },
@@ -284,14 +284,14 @@
      "options": [
       "um",
       "uma",
-      "a"
+      "umas"
      ],
      "answer": 1,
      "tr": {
       "en": "She is a famous doctor."
      },
      "explain": {
-      "en": "The feminine profession médica takes uma; a plain 'a' isn't used for 'a doctor'."
+      "en": "The feminine profession médica takes uma (a doctor)."
      },
      "why": [
       {
@@ -299,7 +299,7 @@
       },
       null,
       {
-       "en": "'a' is the definite article ('the'), not 'a/an'."
+       "en": "umas is plural, but médica is singular."
       }
      ]
     },
@@ -561,7 +561,7 @@
     },
     {
      "type": "choice",
-     "q": "Preciso de dois ___ de papel.",
+     "q": "Os ___ estão em cima da mesa.",
      "options": [
       "papéis",
       "papels",
@@ -569,7 +569,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "I need two pieces of paper."
+      "en": "The papers are on the table."
      },
      "explain": {
       "en": "-l becomes -is: papel → papéis."
@@ -1017,14 +1017,6 @@
      "mistakes": [
       {
        "a": [
-        "em uma"
-       ],
-       "why": {
-        "en": "The contracted form numa is standard."
-       }
-      },
-      {
-       "a": [
         "na"
        ],
        "why": {
@@ -1108,7 +1100,7 @@
     },
     {
      "type": "choice",
-     "q": "Falei ___ professor ontem.",
+     "q": "Dei o livro ___ professor ontem.",
      "options": [
       "ao",
       "no",
@@ -1116,15 +1108,15 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "I spoke to the teacher yesterday."
+      "en": "I gave the book to the teacher yesterday."
      },
      "explain": {
-      "en": "falar a/com; a + o = ao (to the)."
+      "en": "dar a alguém; a + o = ao (to the)."
      },
      "why": [
       null,
       {
-       "en": "no = em + o doesn't fit 'speak to'."
+       "en": "no = em + o: 'in the'; it doesn't fit 'give to'."
       },
       {
        "en": "pelo = por + o: 'through/by the'."
@@ -1305,7 +1297,6 @@
      "mistakes": [
       {
        "a": [
-        "inteligenta",
         "inteligenta"
        ],
        "why": {
@@ -1840,18 +1831,18 @@
     },
     {
      "type": "choice",
-     "q": "Ele ___ muito feliz com o resultado.",
+     "q": "Ele ___ muito feliz quando viu o resultado.",
      "options": [
       "é",
-      "fica",
+      "ficou",
       "sendo"
      ],
      "answer": 1,
      "tr": {
-      "en": "He is (gets) very happy with the result."
+      "en": "He became very happy when he saw the result."
      },
      "explain": {
-      "en": "ficar = to become/get: a reaction to the result."
+      "en": "ficar = to become: a reaction to the result."
      },
      "why": [
       {
@@ -2309,16 +2300,7 @@
      "explain": {
       "en": "With body parts Portuguese uses the article: lavei as mãos."
      },
-     "mistakes": [
-      {
-       "a": [
-        "minhas"
-       ],
-       "why": {
-        "en": "With body parts the article is more natural than a possessive."
-       }
-      }
-     ]
+     "mistakes": []
     },
     {
      "type": "choice",
@@ -3172,8 +3154,7 @@
      "type": "gap",
      "q": "Para ___ vamos agora? (where)",
      "answer": [
-      "onde",
-      "aonde"
+      "onde"
      ],
      "tr": {
       "en": "Where are we going now?"
@@ -3306,7 +3287,7 @@
     "en": "Estar + gerúndio"
    },
    "intro": {
-    "en": "<p>Brazilian Portuguese forms the progressive with <b>estar + gerund</b> (the \"-ing\" form): <i>Estou estudando.</i> (I am studying.) It describes an action in progress, right now or around now.</p>\n<p><b>Formation:</b> drop the infinitive ending and add:</p>\n<table><tr><th>infinitive</th><th>gerund</th><th>example</th></tr><tr><td>-ar</td><td>-ando</td><td>falar → falando</td></tr><tr><td>-er</td><td>-endo</td><td>comer → comendo</td></tr><tr><td>-ir</td><td>-indo</td><td>partir → partindo</td></tr><tr><td>-or (pôr)</td><td>-ondo</td><td>pôr → pondo</td></tr></table>\n<p>Irregular stems are rare: <b>vir → vindo</b>, <b>ser → sendo</b>, <b>ter → tendo</b>, <b>ver → vendo</b>.</p>\n<p>Examples: <i>Ela está cozinhando.</i> (She is cooking.) <i>Estamos esperando o ônibus.</i> <i>O que você está fazendo?</i> <i>Eles estavam dormindo quando liguei.</i> (They were sleeping when I called.)</p>\n<p>Other uses: <b>ficar/andar/continuar/ir + gerund</b> show continuation: <i>Continuo trabalhando aqui.</i> <i>Ele vai melhorando.</i> The gerund can also express \"while/by\": <i>Aprendo ouvindo música.</i> (I learn by listening to music.)</p>\n<div class=\"warn\">⚠️ Common mistakes: in Portugal one says <i>estar a + infinitive</i> (<i>estou a estudar</i>), but in Brazil use the gerund. English speakers also say \"estar + particípio\" (<i>\"estou estudado\"</i>) or use the present simple for \"right now\" actions when the progressive is more natural. Never use ser: <i>\"sou estudando\"</i> is wrong.</div>\n<div class=\"tip\">💡 Tip: -ar → -ando, -er → -endo, -ir → -indo: just match the \"a-e-i\" vowel and add \"ndo\". Pronouns usually come before estar in Brazil: <i>Estou me preparando.</i></div>"
+    "en": "<p>Brazilian Portuguese forms the progressive with <b>estar + gerund</b> (the \"-ing\" form): <i>Estou estudando.</i> (I am studying.) It describes an action in progress, right now or around now.</p>\n<p><b>Formation:</b> drop the infinitive ending and add:</p>\n<table><tr><th>infinitive</th><th>gerund</th><th>example</th></tr><tr><td>-ar</td><td>-ando</td><td>falar → falando</td></tr><tr><td>-er</td><td>-endo</td><td>comer → comendo</td></tr><tr><td>-ir</td><td>-indo</td><td>partir → partindo</td></tr><tr><td>-or (pôr)</td><td>-ondo</td><td>pôr → pondo</td></tr></table>\n<p>Only <b>vir → vindo</b> and <b>pôr → pondo</b> need care; the short verbs are regular: <b>ser → sendo</b>, <b>ter → tendo</b>, <b>ver → vendo</b>.</p>\n<p>Examples: <i>Ela está cozinhando.</i> (She is cooking.) <i>Estamos esperando o ônibus.</i> <i>O que você está fazendo?</i> <i>Eles estavam dormindo quando liguei.</i> (They were sleeping when I called.)</p>\n<p>Other uses: <b>ficar/andar/continuar/ir + gerund</b> show continuation: <i>Continuo trabalhando aqui.</i> <i>Ele vai melhorando.</i> The gerund can also express \"while/by\": <i>Aprendo ouvindo música.</i> (I learn by listening to music.)</p>\n<div class=\"warn\">⚠️ Common mistakes: in Portugal one says <i>estar a + infinitive</i> (<i>estou a estudar</i>), but in Brazil use the gerund. English speakers also say \"estar + particípio\" (<i>\"estou estudado\"</i>) or use the present simple for \"right now\" actions when the progressive is more natural. Never use ser: <i>\"sou estudando\"</i> is wrong.</div>\n<div class=\"tip\">💡 Tip: -ar → -ando, -er → -endo, -ir → -indo: just match the \"a-e-i\" vowel and add \"ndo\". Pronouns usually come before estar in Brazil: <i>Estou me preparando.</i></div>"
    },
    "exercises": [
     {
@@ -6204,7 +6185,7 @@
     "en": "Negation"
    },
    "intro": {
-    "en": "<p>To negate a sentence, put <b>não</b> before the verb: <i>Eu não falo alemão.</i> Object pronouns come between: <i>Eu não o vi / Eu não te vi.</i></p>\n<p><b>Double negatives are required:</b> when a negative word comes after the verb, <b>não</b> must also appear before it.</p>\n<table><tr><th>word</th><th>meaning</th><th>example</th></tr><tr><td>nada</td><td>nothing</td><td>Não quero nada.</td></tr><tr><td>ninguém</td><td>nobody</td><td>Não vi ninguém.</td></tr><tr><td>nunca</td><td>never</td><td>Nunca como carne. / Não como nunca carne</td></tr><tr><td>nenhum(a)</td><td>none / not any</td><td>Não tenho nenhum problema.</td></tr><tr><td>nem</td><td>nor, not even</td><td>Não bebo nem fumo.</td></tr><tr><td>jamais</td><td>never (strong)</td><td>Jamais esquecerei.</td></tr></table>\n<p><b>Rule:</b> if the negative word comes <b>before</b> the verb, no <i>não</i> is needed (<i>Ninguém sabe.</i> / <i>Nunca vou lá.</i>); if it comes <b>after</b>, use <i>não</i> too (<i>Não sei nada.</i>).</p>\n<p>Examples: <i>Ele não come carne.</i> <i>Não tenho tempo nenhum.</i> <i>Ninguém me ligou.</i> <i>Não vi nem ele nem ela.</i> <i>Nunca fui ao Japão.</i></p>\n<p>Short answers: <i>Você gosta? Não.</i> / <i>Não, não gosto.</i> Emphasis: <i>Não, nunca!</i></p>\n<div class=\"warn\">⚠️ Common mistakes: using the English single negative: <i>\"Eu vi ninguém\"</i> must be <i>Eu não vi ninguém</i>; \"I don't have anything\" → <i>Não tenho nada</i>, not \"Tenho nada\". Also <i>nada</i> and <i>nenhum</i> can't stand alone as an object without não.</div>\n<div class=\"tip\">💡 Tip: negative before the verb = single negative (Ninguém sabe); negative after the verb = add não (Não sei nada). More negatives don't cancel each other, they reinforce.</div>"
+    "en": "<p>To negate a sentence, put <b>não</b> before the verb: <i>Eu não falo alemão.</i> Object pronouns come between: <i>Eu não o vi / Eu não te vi.</i></p>\n<p><b>Double negatives are required:</b> when a negative word comes after the verb, <b>não</b> must also appear before it.</p>\n<table><tr><th>word</th><th>meaning</th><th>example</th></tr><tr><td>nada</td><td>nothing</td><td>Não quero nada.</td></tr><tr><td>ninguém</td><td>nobody</td><td>Não vi ninguém.</td></tr><tr><td>nunca</td><td>never</td><td>Nunca como carne. / Não como carne nunca</td></tr><tr><td>nenhum(a)</td><td>none / not any</td><td>Não tenho nenhum problema.</td></tr><tr><td>nem</td><td>nor, not even</td><td>Não bebo nem fumo.</td></tr><tr><td>jamais</td><td>never (strong)</td><td>Jamais esquecerei.</td></tr></table>\n<p><b>Rule:</b> if the negative word comes <b>before</b> the verb, no <i>não</i> is needed (<i>Ninguém sabe.</i> / <i>Nunca vou lá.</i>); if it comes <b>after</b>, use <i>não</i> too (<i>Não sei nada.</i>).</p>\n<p>Examples: <i>Ele não come carne.</i> <i>Não tenho tempo nenhum.</i> <i>Ninguém me ligou.</i> <i>Não vi nem ele nem ela.</i> <i>Nunca fui ao Japão.</i></p>\n<p>Short answers: <i>Você gosta? Não.</i> / <i>Não, não gosto.</i> Emphasis: <i>Não, nunca!</i></p>\n<div class=\"warn\">⚠️ Common mistakes: using the English single negative: <i>\"Eu vi ninguém\"</i> must be <i>Eu não vi ninguém</i>; \"I don't have anything\" → <i>Não tenho nada</i>, not \"Tenho nada\". Also <i>nada</i> and <i>nenhum</i> can't stand alone as an object without não.</div>\n<div class=\"tip\">💡 Tip: negative before the verb = single negative (Ninguém sabe); negative after the verb = add não (Não sei nada). More negatives don't cancel each other, they reinforce.</div>"
    },
    "exercises": [
     {
@@ -6714,12 +6695,12 @@
     },
     {
      "type": "gap",
-     "q": "Ontem eu ___ muito trabalho. (ter)",
+     "q": "Ontem eu ___ um acidente. (ter)",
      "answer": [
       "tive"
      ],
      "tr": {
-      "en": "Yesterday I had a lot of work."
+      "en": "Yesterday I had an accident."
      },
      "explain": {
       "en": "ter in the preterite: tive."
@@ -6730,7 +6711,7 @@
         "tinha"
        ],
        "why": {
-        "en": "tinha is imperfect, habitual or background."
+        "en": "tinha is imperfect (habit or background); a single event needs tive."
        }
       }
      ]
@@ -7112,7 +7093,7 @@
      "q": "Eu ___ ligar para você amanhã.",
      "options": [
       "vou",
-      "ligo",
+      "vão",
       "liguei"
      ],
      "answer": 0,
@@ -7125,7 +7106,7 @@
      "why": [
       null,
       {
-       "en": "ligo is present; it could imply a plan but is less clear here."
+       "en": "vão is for eles/vocês, not eu."
       },
       {
        "en": "liguei is the past."
@@ -7941,7 +7922,7 @@
     },
     {
      "type": "choice",
-     "q": "Não acho que ele ___ verdade.",
+     "q": "Não acho que ele ___ a verdade.",
      "options": [
       "diga",
       "diz",
@@ -8956,7 +8937,7 @@
      "q": "Tudo ___ ele disse é verdade.",
      "options": [
       "que",
-      "o que",
+      "cujo",
       "quem"
      ],
      "answer": 0,
@@ -8969,7 +8950,7 @@
      "why": [
       null,
       {
-       "en": "After tudo we use que."
+       "en": "cujo means 'whose'."
       },
       {
        "en": "quem is for people."
@@ -9305,23 +9286,23 @@
     },
     {
      "type": "gap",
-     "q": "Ele sorriu ___. (feliz)",
+     "q": "Ele sorriu ___. (alegre)",
      "answer": [
-      "felizmente"
+      "alegremente"
      ],
      "tr": {
       "en": "He smiled happily."
      },
      "explain": {
-      "en": "feliz + mente."
+      "en": "alegre + mente. (felizmente means \"fortunately\" in Portuguese.)"
      },
      "mistakes": [
       {
        "a": [
-        "felismente"
+        "alegramente"
        ],
        "why": {
-        "en": "feliz keeps the z."
+        "en": "alegre has no feminine -a form: alegre + mente."
        }
       }
      ]
@@ -11415,7 +11396,8 @@
      "type": "gap",
      "q": "Os alunos ___ estudar para a prova. (ter que)",
      "answer": [
-      "têm que"
+      "têm que",
+      "têm de"
      ],
      "tr": {
       "en": "The students have to study for the test."
@@ -12144,7 +12126,7 @@
     },
     {
      "type": "choice",
-     "q": "Eu ___ visto esse filme duas vezes.",
+     "q": "Ultimamente eu ___ visto esse filme várias vezes.",
      "options": [
       "tenho",
       "tem",
@@ -12152,7 +12134,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "I have seen this movie twice."
+      "en": "Lately I have been watching that movie many times."
      },
      "explain": {
       "en": "tenho + visto (participle of ver)."
@@ -12376,7 +12358,8 @@
      "type": "gap",
      "q": "Eu volto ___ cinco minutos. (in)",
      "answer": [
-      "daqui a"
+      "daqui a",
+      "em"
      ],
      "tr": {
       "en": "I'll be back in five minutes."
@@ -12391,14 +12374,6 @@
        ],
        "why": {
         "en": "há refers to the past."
-       }
-      },
-      {
-       "a": [
-        "em"
-       ],
-       "why": {
-        "en": "em would mean 'within' for a duration."
        }
       }
      ]
@@ -14281,7 +14256,8 @@
      "type": "gap",
      "q": "\"Vou chegar tarde.\" → Disse que ___ chegar tarde. (ir, imperfect)",
      "answer": [
-      "ia"
+      "ia",
+      "iria"
      ],
      "tr": {
       "en": "He said he would arrive late."
@@ -14289,16 +14265,7 @@
      "explain": {
       "en": "ir → ia."
      },
-     "mistakes": [
-      {
-       "a": [
-        "iria"
-       ],
-       "why": {
-        "en": "iria + infinitive is not the usual pattern; use ia."
-       }
-      }
-     ]
+     "mistakes": []
     },
     {
      "type": "choice",

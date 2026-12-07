@@ -77,7 +77,7 @@
 "pos": "noun",
 "lvl": "A1",
 "ex": "Can I buy you a drink?",
-"exEn": "¿Te invito a una bebida?"
+"exEn": "¿Te invito a una copa?"
 },
 {
 "w": "cocktail",
@@ -169,11 +169,11 @@
 },
 {
 "w": "to sober up",
-"en": "desembriagarse",
+"en": "pasársele la borrachera",
 "pos": "verb",
 "lvl": "B2",
 "ex": "Drink some water to sober up.",
-"exEn": "Toma agua para desembriagarte."
+"exEn": "Toma agua para que se te pase la borrachera."
 },
 {
 "w": "to book a table",

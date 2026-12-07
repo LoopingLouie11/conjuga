@@ -924,7 +924,7 @@
     "en": "Gender and plural of nouns"
    },
    "intro": {
-    "en": "<p>French nouns are masculine or feminine, and most form the plural with <b>-s</b> (silent in speech; the article carries the plural sound: <i>le chat / les chats</i>).</p>\n<table><tr><th>Singular</th><th>Plural</th><th>Rule</th></tr><tr><td>un journal</td><td>des journaux</td><td>-al → -aux</td></tr><tr><td>un gâteau</td><td>des gâteaux</td><td>-eau/-eu → -x</td></tr><tr><td>un prix, un fils</td><td>des prix, des fils</td><td>-s, -x, -z unchanged</td></tr></table>\n<p><b>Feminine forms of people:</b> add <b>-e</b> (étudiant → étudiante); -eur → -euse (vendeur → vendeuse); -ien → -ienne (musicien → musicienne); -teur → -trice (acteur → actrice). <b>Gender clues:</b> -tion, -té, -ure, -ette are feminine; -ment, -age, -isme, -eau are masculine.</p>\n<ul><li><b>un cheval, des chevaux</b> <i>a horse, horses</i></li><li><b>la nation</b> <i>the nation (feminine, -tion)</i></li><li><b>un ami, une amie</b> <i>a male / female friend</i></li><li><b>le problème</b> <i>the problem (masculine despite the -e)</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: English speakers add -s everywhere (<b>des journals</b> instead of <b>journaux</b>) or assume an ending -e means feminine: <b>le problème, le système, le thème</b> are masculine. Remember too that gender is arbitrary: <b>la voiture</b>, but <b>le camion</b>.</div>\n<div class=\"tip\">💡 Tip: Memorize \"bijou, caillou, chou, genou, hibou, joujou, pou\" (plural -oux). The word <b>vingt-</b> can help: \"-al → -aux\" is like a horse (cheval) galloping off.</div>"
+    "en": "<p>French nouns are masculine or feminine, and most form the plural with <b>-s</b> (silent in speech; the article carries the plural sound: <i>le chat / les chats</i>).</p>\n<table><tr><th>Singular</th><th>Plural</th><th>Rule</th></tr><tr><td>un journal</td><td>des journaux</td><td>-al → -aux</td></tr><tr><td>un gâteau</td><td>des gâteaux</td><td>-eau/-eu → -x</td></tr><tr><td>un prix, un fils</td><td>des prix, des fils</td><td>-s, -x, -z unchanged</td></tr></table>\n<p><b>Feminine forms of people:</b> add <b>-e</b> (étudiant → étudiante); -eur → -euse (vendeur → vendeuse); -ien → -ienne (musicien → musicienne); -teur → -trice (acteur → actrice). <b>Gender clues:</b> -tion, -té, -ure, -ette are feminine; -ment, -age, -isme, -eau are masculine.</p>\n<ul><li><b>un cheval, des chevaux</b> <i>a horse, horses</i></li><li><b>la nation</b> <i>the nation (feminine, -tion)</i></li><li><b>un ami, une amie</b> <i>a male / female friend</i></li><li><b>le problème</b> <i>the problem (masculine despite the -e)</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: English speakers add -s everywhere (<b>des journals</b> instead of <b>journaux</b>) or assume an ending -e means feminine: <b>le problème, le système, le thème</b> are masculine. Remember too that gender is arbitrary: <b>la voiture</b>, but <b>le camion</b>.</div>\n<div class=\"tip\">💡 Tip: Memorize \"bijou, caillou, chou, genou, hibou, joujou, pou\" (plural -oux). Memory hook: cheval → chevaux shows the pattern \"-al → -aux\".</div>"
    },
    "exercises": [
     {
@@ -4325,7 +4325,7 @@
      "why": [
       null,
       {
-       "en": "quinze does not appear above 16."
+       "en": "trente-quinze does not exist: 35 is trente-cinq."
       },
       {
        "en": "quarante-cinq is 45."
@@ -7880,11 +7880,11 @@
     },
     {
      "type": "choice",
-     "q": "Je ne ___ pas de voiture.",
+     "q": "Je ne vais pas ___ de voiture.",
      "options": [
-      "vais acheter",
-      "vais acheté",
-      "allez acheter"
+      "acheter",
+      "acheté",
+      "achetez"
      ],
      "answer": 0,
      "tr": {
@@ -7899,7 +7899,7 @@
        "en": "After aller, use the infinitive, not a participle."
       },
       {
-       "en": "allez goes with vous."
+       "en": "achetez is the vous form; after aller use the infinitive."
       }
      ]
     },
@@ -9730,7 +9730,7 @@
      "options": [
       "as",
       "aies",
-      "auras"
+      "avoir"
      ],
      "answer": 0,
      "tr": {
@@ -9745,7 +9745,7 @@
        "en": "aies is the subjunctive."
       },
       {
-       "en": "auras is the future."
+       "en": "avoir is the infinitive."
       }
      ]
     },
@@ -10290,7 +10290,8 @@
      "type": "gap",
      "q": "Je serais venu si tu ___ . (m'inviter, plus-que-parfait)",
      "answer": [
-      "m'avais invité"
+      "m'avais invité",
+      "m'avais invitée"
      ],
      "tr": {
       "en": "I would have come if you had invited me."
@@ -10352,7 +10353,7 @@
     "en": "Relative pronouns: qui, que, où, dont"
    },
    "intro": {
-    "en": "<p>Relative pronouns join two sentences. Which one you use depends on its <b>function</b> inside the relative clause, not on the antecedent's gender.</p>\n<table><tr><th>pronoun</th><th>function</th><th>example</th></tr><tr><td><b>qui</b></td><td>subject (who/which/that)</td><td>La femme <b>qui</b> parle est ma sœur.</td></tr><tr><td><b>que (qu')</b></td><td>direct object</td><td>Le livre <b>que</b> je lis est passionnant.</td></tr><tr><td><b>où</b></td><td>place or time</td><td>La ville <b>où</b> je suis né.</td></tr><tr><td><b>dont</b></td><td>de + noun (whose / of which)</td><td>Le film <b>dont</b> je te parle.</td></tr></table>\n<p><b>Step by step:</b> 1) Find the antecedent (the noun before). 2) Look at what the pronoun does in the new clause: subject (verb follows) → <b>qui</b>; object (a new subject follows) → <b>que</b>. 3) Verbs and expressions with <b>de</b> (parler de, avoir besoin de, avoir peur de, se souvenir de) → <b>dont</b>. 4) <b>dont</b> also means \"whose\": <i>L'homme dont la voiture est rouge.</i> 5) Place/time → <b>où</b>.</p>\n<ul><li><b>L'ami qui habite à Paris.</b> <i>The friend who lives in Paris.</i></li><li><b>Les amis que j'ai invités sont venus.</b> <i>The friends I invited came.</i></li><li><b>Le jour où nous sommes arrivés, il pleuvait.</b> <i>The day we arrived, it was raining.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: Dropping the relative as English does (<b>le livre je lis</b>) — French always needs it; using <b>qui</b> for objects (<b>le livre qui je lis</b>); using <b>que</b> where <b>dont</b> is needed (<b>le film que je parle</b>); and forgetting that the participle agrees with a preceding <b>que</b>: <b>la clé que j'ai trouvée</b>.</div>\n<div class=\"tip\">💡 Tip: Qui is followed by a verb; que is followed by a subject (+ verb). Dont replaces \"de + noun\", and the word after dont is never the same subject as before.</div>"
+    "en": "<p>Relative pronouns join two sentences. Which one you use depends on its <b>function</b> inside the relative clause, not on the antecedent's gender.</p>\n<table><tr><th>pronoun</th><th>function</th><th>example</th></tr><tr><td><b>qui</b></td><td>subject (who/which/that)</td><td>La femme <b>qui</b> parle est ma sœur.</td></tr><tr><td><b>que (qu')</b></td><td>direct object</td><td>Le livre <b>que</b> je lis est passionnant.</td></tr><tr><td><b>où</b></td><td>place or time</td><td>La ville <b>où</b> je suis né.</td></tr><tr><td><b>dont</b></td><td>de + noun (whose / of which)</td><td>Le film <b>dont</b> je te parle.</td></tr></table>\n<p><b>Step by step:</b> 1) Find the antecedent (the noun before). 2) Look at what the pronoun does in the new clause: subject (verb follows) → <b>qui</b>; object (a new subject follows) → <b>que</b>. 3) Verbs and expressions with <b>de</b> (parler de, avoir besoin de, avoir peur de, se souvenir de) → <b>dont</b>. 4) <b>dont</b> also means \"whose\": <i>L'homme dont la voiture est rouge.</i> 5) Place/time → <b>où</b>.</p>\n<ul><li><b>L'ami qui habite à Paris.</b> <i>The friend who lives in Paris.</i></li><li><b>Les amis que j'ai invités sont venus.</b> <i>The friends I invited came.</i></li><li><b>Le jour où nous sommes arrivés, il pleuvait.</b> <i>The day we arrived, it was raining.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: Dropping the relative as English does (<b>le livre je lis</b>) — French always needs it; using <b>qui</b> for objects (<b>le livre qui je lis</b>); using <b>que</b> where <b>dont</b> is needed (<b>le film que je parle</b>); and forgetting that the participle agrees with a preceding <b>que</b>: <b>la clé que j'ai trouvée</b>.</div>\n<div class=\"tip\">💡 Tip: Qui is followed by a verb; que is followed by a subject (+ verb). Dont replaces \"de + noun\".</div>"
    },
    "exercises": [
     {
@@ -10803,7 +10804,7 @@
     "en": "Adverbs in -ment"
    },
    "intro": {
-    "en": "<p>Adverbs describe verbs, adjectives or other adverbs. Many are made from adjectives with <b>-ment</b> (English \"-ly\").</p>\n<table><tr><th>adjective</th><th>rule</th><th>adverb</th></tr><tr><td>lent</td><td>feminine (lente) + -ment</td><td>lentement</td></tr><tr><td>heureux</td><td>feminine (heureuse) + -ment</td><td>heureusement</td></tr><tr><td>vrai, poli</td><td>ends in a vowel: + -ment</td><td>vraiment, poliment</td></tr><tr><td>constant</td><td>-ant → -amment</td><td>constamment</td></tr><tr><td>évident</td><td>-ent → -emment</td><td>évidemment</td></tr></table>\n<p><b>Step by step:</b> 1) Start from the adjective. 2) Use the feminine if it ends in a consonant. 3) Vowel-ending adjectives take -ment directly. 4) -ant/-ent become -amment/-emment (same sound). 5) <b>Irregular:</b> bon → <b>bien</b>, mauvais → <b>mal</b>, meilleur → <b>mieux</b>, petit → <b>peu</b>. <b>Position:</b> after the verb in simple tenses (<i>Il parle bien</i>) and between the auxiliary and participle for short, common adverbs (<i>Il a bien dormi</i>).</p>\n<ul><li><b>Elle conduit prudemment.</b> <i>She drives carefully.</i></li><li><b>Il a bien dormi.</b> <i>He slept well.</i></li><li><b>C'est vraiment intéressant.</b> <i>It is really interesting.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: Adding -ment to the masculine (<b>lentment</b>), using the adjective instead of the adverb (<b>Il parle bon français</b> → <b>Il parle bien</b>), and putting the adverb between subject and verb as in English (<b>Il souvent mange</b> → <b>Il mange souvent</b>).</div>\n<div class=\"tip\">💡 Tip: Start from the feminine; -amment and -emment sound the same (\"a-mon\"), so spell -ant words with \"am\" and -ent words with \"em\".</div>"
+    "en": "<p>Adverbs describe verbs, adjectives or other adverbs. Many are made from adjectives with <b>-ment</b> (English \"-ly\").</p>\n<table><tr><th>adjective</th><th>rule</th><th>adverb</th></tr><tr><td>lent</td><td>feminine (lente) + -ment</td><td>lentement</td></tr><tr><td>heureux</td><td>feminine (heureuse) + -ment</td><td>heureusement</td></tr><tr><td>vrai, poli</td><td>ends in a vowel: + -ment</td><td>vraiment, poliment</td></tr><tr><td>constant</td><td>-ant → -amment</td><td>constamment</td></tr><tr><td>évident</td><td>-ent → -emment</td><td>évidemment</td></tr></table>\n<p><b>Step by step:</b> 1) Start from the adjective. 2) Use the feminine if it ends in a consonant. 3) Vowel-ending adjectives take -ment directly. 4) -ant/-ent become -amment/-emment (same sound). 5) <b>Irregular:</b> bon → <b>bien</b>, mauvais → <b>mal</b>, meilleur → <b>mieux</b>, petit → <b>peu</b>. <b>Position:</b> after the verb in simple tenses (<i>Il parle bien</i>) and between the auxiliary and participle for short, common adverbs (<i>Il a bien dormi</i>).</p>\n<ul><li><b>Elle conduit prudemment.</b> <i>She drives carefully.</i></li><li><b>Il a bien dormi.</b> <i>He slept well.</i></li><li><b>C'est vraiment intéressant.</b> <i>It is really interesting.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: Adding -ment to the masculine (<b>lentment</b>), using the adjective instead of the adverb (<b>Il parle bon français</b> → <b>Il parle bien</b>), and putting the adverb between subject and verb as in English (<b>Il souvent mange</b> → <b>Il mange souvent</b>).</div>\n<div class=\"tip\">💡 Tip: Start from the feminine; -amment and -emment sound the same, so spell -ant words with \"am\" and -ent words with \"em\".</div>"
    },
    "exercises": [
     {
@@ -12987,7 +12988,7 @@
      "options": [
       "Ce sont",
       "Ils sont",
-      "C'est"
+      "Il est"
      ],
      "answer": 0,
      "tr": {
@@ -13002,7 +13003,7 @@
        "en": "ils sont does not introduce."
       },
       {
-       "en": "c'est is also used informally."
+       "en": "il est is singular and cannot introduce \"mes parents\"."
       }
      ]
     },
@@ -13558,8 +13559,8 @@
      "q": "___-vous m'aider ?",
      "options": [
       "Pourriez",
-      "Pouvez",
-      "Pourrez"
+      "Pourrions",
+      "Pourraient"
      ],
      "answer": 0,
      "tr": {
@@ -13571,10 +13572,10 @@
      "why": [
       null,
       {
-       "en": "Pouvez is the plain present."
+       "en": "Pourrions goes with nous."
       },
       {
-       "en": "Pourrez is the future."
+       "en": "Pourraient goes with ils/elles."
       }
      ]
     },
@@ -13717,7 +13718,7 @@
     },
     {
      "type": "gap",
-     "q": "Il ___ mieux de partir. (valoir, conditional)",
+     "q": "Il ___ mieux partir. (valoir, conditional)",
      "answer": [
       "vaudrait"
      ],
@@ -13748,7 +13749,7 @@
     },
     {
      "type": "choice",
-     "q": "Selon la radio, le ministre ___ démissionné.",
+     "q": "Le ministre ___ démissionné, mais ce n'est pas encore confirmé.",
      "options": [
       "aurait",
       "a",
@@ -13756,7 +13757,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "According to the radio, the minister has reportedly resigned."
+      "en": "The minister has reportedly resigned, but it is not yet confirmed."
      },
      "explain": {
       "en": "The conditional marks unconfirmed information."
@@ -13764,7 +13765,7 @@
      "why": [
       null,
       {
-       "en": "a states a fact."
+       "en": "a states a confirmed fact, which contradicts \"pas encore confirmé\"."
       },
       {
        "en": "aura is the future."
@@ -13863,8 +13864,8 @@
      "q": "Vous ___ aimer ce film.",
      "options": [
       "pourriez",
-      "pouvez",
-      "pourrez"
+      "pourrions",
+      "pourraient"
      ],
      "answer": 0,
      "tr": {
@@ -13876,10 +13877,10 @@
      "why": [
       null,
       {
-       "en": "pouvez is the plain present."
+       "en": "pourrions goes with nous."
       },
       {
-       "en": "pourrez is the future."
+       "en": "pourraient goes with ils/elles."
       }
      ]
     },
@@ -13980,7 +13981,7 @@
     "en": "The pluperfect: plus-que-parfait"
    },
    "intro": {
-    "en": "<p>The <b>plus-que-parfait</b> (pluperfect) describes an action that happened <b>before another past action</b>: \"had done\". It is built like the passé composé, but with the auxiliary in the <b>imparfait</b>.</p>\n<table><tr><th></th><th>avoir + participle</th><th>être + participle</th></tr><tr><td>je</td><td>j'avais mangé</td><td>j'étais allé(e)</td></tr><tr><td>tu</td><td>tu avais mangé</td><td>tu étais allé(e)</td></tr><tr><td>il/elle</td><td>il avait mangé</td><td>elle était allée</td></tr><tr><td>nous</td><td>nous avions mangé</td><td>nous étions allé(e)s</td></tr><tr><td>vous</td><td>vous aviez mangé</td><td>vous étiez allé(e)(s)</td></tr><tr><td>ils</td><td>ils avaient mangé</td><td>elles étaient allées</td></tr></table>\n<p><b>Step by step:</b> 1) Pick the auxiliary (same as for the passé composé: avoir or être). 2) Put it in the imparfait. 3) Add the past participle, with the same agreement rules. 4) Use it for the earlier of two past events: <i>Quand je suis arrivé, le film avait déjà commencé.</i> 5) It is the tense of si-clauses for unreal past: <i>Si j'avais su, je serais venu.</i> 6) Typical words: déjà, déjà (already), jamais, ne … pas encore, avant.</p>\n<ul><li><b>J'avais déjà mangé quand il a appelé.</b> <i>I had already eaten when he called.</i></li><li><b>Elle était partie avant mon arrivée.</b> <i>She had left before I arrived.</i></li><li><b>Nous n'avions jamais vu la mer.</b> <i>We had never seen the sea.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: Using the passé composé for both actions (<b>Quand je suis arrivé, il est parti</b> says he left after I came), forgetting agreement with être (<b>elle était parti</b>), and using the present auxiliary (<b>j'ai avais</b>). English \"had\" can be an auxiliary or a plain \"had\" (<b>j'avais</b>, imperfect).</div>\n<div class=\"tip\">💡 Tip: \"Had + participle\" in English = imparfait of avoir/être + participle in French. Ask yourself: which came first? That one is the plus-que-parfait.</div>"
+    "en": "<p>The <b>plus-que-parfait</b> (pluperfect) describes an action that happened <b>before another past action</b>: \"had done\". It is built like the passé composé, but with the auxiliary in the <b>imparfait</b>.</p>\n<table><tr><th></th><th>avoir + participle</th><th>être + participle</th></tr><tr><td>je</td><td>j'avais mangé</td><td>j'étais allé(e)</td></tr><tr><td>tu</td><td>tu avais mangé</td><td>tu étais allé(e)</td></tr><tr><td>il/elle</td><td>il avait mangé</td><td>elle était allée</td></tr><tr><td>nous</td><td>nous avions mangé</td><td>nous étions allé(e)s</td></tr><tr><td>vous</td><td>vous aviez mangé</td><td>vous étiez allé(e)(s)</td></tr><tr><td>ils</td><td>ils avaient mangé</td><td>elles étaient allées</td></tr></table>\n<p><b>Step by step:</b> 1) Pick the auxiliary (same as for the passé composé: avoir or être). 2) Put it in the imparfait. 3) Add the past participle, with the same agreement rules. 4) Use it for the earlier of two past events: <i>Quand je suis arrivé, le film avait déjà commencé.</i> 5) It is the tense of si-clauses for unreal past: <i>Si j'avais su, je serais venu.</i> 6) Typical words: déjà (already), jamais, ne … pas encore, avant.</p>\n<ul><li><b>J'avais déjà mangé quand il a appelé.</b> <i>I had already eaten when he called.</i></li><li><b>Elle était partie avant mon arrivée.</b> <i>She had left before I arrived.</i></li><li><b>Nous n'avions jamais vu la mer.</b> <i>We had never seen the sea.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: Using the passé composé for both actions (<b>Quand je suis arrivé, il est parti</b> says he left after I came), forgetting agreement with être (<b>elle était parti</b>), and using the present auxiliary (<b>j'ai avais</b>). English \"had\" can be an auxiliary or a plain \"had\" (<b>j'avais</b>, imperfect).</div>\n<div class=\"tip\">💡 Tip: \"Had + participle\" in English = imparfait of avoir/être + participle in French. Ask yourself: which came first? That one is the plus-que-parfait.</div>"
    },
    "exercises": [
     {
@@ -14315,7 +14316,7 @@
     },
     {
      "type": "gap",
-     "q": "Quand elle est rentrée, nous ___ déjà dîné. (avions, imparfait)",
+     "q": "Quand elle est rentrée, nous ___ déjà dîné. (avoir, imparfait)",
      "answer": [
       "avions"
      ],
@@ -14700,11 +14701,11 @@
       "en": "I saw Paul when I was leaving the cinema."
      },
      "explain": {
-      "en": "A gerund requires the same subject; here the subjects differ, so use a conjugated clause: quand."
+      "en": "Before a conjugated verb (sortais) you need a conjunction: quand."
      },
      "why": [
       {
-       "en": "A gerund needs the same subject as the main verb."
+       "en": "en must be followed by an -ant form, not a conjugated verb like sortais."
       },
       null,
       {
@@ -15060,7 +15061,8 @@
      "q": "Paul est aimé ___ tous. (by)",
      "answer": [
       "de",
-      "d'"
+      "d'",
+      "par"
      ],
      "tr": {
       "en": "Paul is loved by everyone."
@@ -15069,14 +15071,6 @@
       "en": "Verbs of feeling take de for the agent."
      },
      "mistakes": [
-      {
-       "a": [
-        "par"
-       ],
-       "why": {
-        "en": "with feelings, de is more natural."
-       }
-      },
       {
        "a": [
         "à"

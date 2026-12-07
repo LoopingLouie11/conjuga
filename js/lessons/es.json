@@ -8,7 +8,7 @@
     "en": "Articles & gender"
    },
    "intro": {
-    "en": "<p>Every Spanish noun is <b>masculine</b> or <b>feminine</b>, and the article must match it. Spanish has definite articles (the) and indefinite articles (a / an / some).</p><table><tr><th></th><th>masc.</th><th>fem.</th></tr><tr><td>the (sg.)</td><td>el</td><td>la</td></tr><tr><td>the (pl.)</td><td>los</td><td>las</td></tr><tr><td>a / an</td><td>un</td><td>una</td></tr><tr><td>some</td><td>unos</td><td>unas</td></tr></table><p>Gender rules of thumb: nouns in <b>-o</b> are mostly masculine, in <b>-a</b>, <b>-ción</b>, <b>-sión</b>, <b>-dad</b>, <b>-tad</b> feminine. Nouns in <b>-ma</b> of Greek origin are masculine: <b>el problema, el tema, el idioma</b>. Exceptions to learn: <b>el día</b>, <b>la mano</b>, <b>la foto</b>, <b>la moto</b>.</p><p>Before a stressed <b>a-</b> a feminine singular noun takes <b>el</b>, but stays feminine: <b>el agua fría</b>, <b>un águila</b> (plural: <b>las aguas</b>).</p><ul><li><b>El</b> libro es nuevo. <i>The book is new.</i></li><li><b>La</b> ciudad es grande. <i>The city is big.</i></li><li>Tengo <b>un</b> problema. <i>I have a problem.</i></li><li>Quiero <b>una</b> manzana. <i>I want an apple.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English has no gender, so learners guess. Do not say <i>la problema</i> or <i>el foto</i>. Also, Spanish uses articles where English does not: <i>La vida es corta</i> (Life is short), <i>Me gusta el café</i>. And professions need no article: <i>Soy médico</i>, not <i>soy un médico</i>.</div><div class=\"tip\">💡 Tip: always learn a noun together with its article (el problema, la mano). A noun's ending is usually a good clue to its gender.</div>"
+    "en": "<p>Every Spanish noun is <b>masculine</b> or <b>feminine</b>, and the article must match it. Spanish has definite articles (the) and indefinite articles (a / an / some).</p><table><tr><th></th><th>masc.</th><th>fem.</th></tr><tr><td>the (sg.)</td><td>el</td><td>la</td></tr><tr><td>the (pl.)</td><td>los</td><td>las</td></tr><tr><td>a / an</td><td>un</td><td>una</td></tr><tr><td>some</td><td>unos</td><td>unas</td></tr></table><p>Gender rules of thumb: nouns in <b>-o</b> are mostly masculine, in <b>-a</b>, <b>-ción</b>, <b>-sión</b>, <b>-dad</b>, <b>-tad</b> feminine. Nouns in <b>-ma</b> of Greek origin are masculine: <b>el problema, el tema, el idioma</b>. Exceptions to learn: <b>el día</b>, <b>la mano</b>, <b>la foto</b>, <b>la moto</b>.</p><p>Before a stressed <b>a-</b> a feminine singular noun takes <b>el</b>, but stays feminine: <b>el agua fría</b>, <b>un águila</b> (plural: <b>las aguas</b>, <b>unas águilas</b>).</p><ul><li><b>El</b> libro es nuevo. <i>The book is new.</i></li><li><b>La</b> ciudad es grande. <i>The city is big.</i></li><li>Tengo <b>un</b> problema. <i>I have a problem.</i></li><li>Quiero <b>una</b> manzana. <i>I want an apple.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English has no gender, so learners guess. Do not say <i>la problema</i> or <i>el foto</i>. Also, Spanish uses articles where English does not: <i>La vida es corta</i> (Life is short), <i>Me gusta el café</i>. And professions need no article: <i>Soy médico</i>, not <i>soy un médico</i>.</div><div class=\"tip\">💡 Tip: always learn a noun together with its article (el problema, la mano). A noun's ending is usually a good clue to its gender.</div>"
    },
    "exercises": [
     {
@@ -2226,7 +2226,7 @@
      "type": "choice",
      "q": "Mi madre vive con ___ hermana.",
      "options": [
-      "mi",
+      "suya",
       "sus",
       "su"
      ],
@@ -2239,7 +2239,7 @@
      },
      "why": [
       {
-       "en": "mi would mean \"my sister\"."
+       "en": "suya is the stressed form and cannot stand before the noun."
       },
       {
        "en": "sus is plural; hermana is singular."
@@ -2249,31 +2249,31 @@
     },
     {
      "type": "gap",
-     "q": "Tengo dos hermanos y ___ nombres son Ana y Luis. (my)",
+     "q": "Tengo dos hermanos y ___ nombres son Ana y Luis. (their)",
      "answer": [
-      "mis"
+      "sus"
      ],
      "tr": {
       "en": "I have two siblings and their names are Ana and Luis."
      },
      "explain": {
-      "en": "The things owned (nombres) are plural: mis."
+      "en": "The things owned (nombres) are plural: sus (their)."
      },
      "mistakes": [
       {
        "a": [
-        "mi"
+        "mis"
        ],
        "why": {
-        "en": "nombres is plural, so mis."
+        "en": "mis means \"my\"; the sentence says \"their names\" (the siblings' names)."
        }
       },
       {
        "a": [
-        "mío"
+        "su"
        ],
        "why": {
-        "en": "an unstressed possessive in front of the noun is mis, not mío."
+        "en": "nombres is plural, so sus."
        }
       }
      ]
@@ -4181,7 +4181,8 @@
      "type": "gap",
      "q": "___ bebo café por la noche. (never)",
      "answer": [
-      "Nunca"
+      "Nunca",
+      "Jamás"
      ],
      "tr": {
       "en": "I never drink coffee at night."
@@ -5303,7 +5304,7 @@
      "type": "choice",
      "q": "A mí no me gusta el café. — ___.",
      "options": [
-      "Yo tampoco",
+      "Yo no tampoco",
       "A mí tampoco",
       "A mí también"
      ],
@@ -5316,7 +5317,7 @@
      },
      "why": [
       {
-       "en": "yo with gustar isn't the usual pattern; use a mí."
+       "en": "tampoco already carries the negation; \"no tampoco\" is not standard."
       },
       null,
       {
@@ -5532,7 +5533,7 @@
      "type": "choice",
      "q": "Mi hermano mayor tiene 30 años; yo soy ___ que él.",
      "options": [
-      "más pequeño",
+      "más menor",
       "menor",
       "mayor"
      ],
@@ -5545,7 +5546,7 @@
      },
      "why": [
       {
-       "en": "más pequeño refers to size, not age."
+       "en": "más menor is a double comparative; menor already means \"younger\"."
       },
       null,
       {
@@ -5669,7 +5670,8 @@
      "type": "gap",
      "q": "Corro tan ___ como tú. (rápido)",
      "answer": [
-      "rápido"
+      "rápido",
+      "rápidamente"
      ],
      "tr": {
       "en": "I run as fast as you."
@@ -5678,14 +5680,6 @@
       "en": "tan + adverb: tan rápido."
      },
      "mistakes": [
-      {
-       "a": [
-        "rápidamente"
-       ],
-       "why": {
-        "en": "tan needs the short adverb form."
-       }
-      },
       {
        "a": [
         "más rápido"
@@ -7360,27 +7354,27 @@
     },
     {
      "type": "choice",
-     "q": "Quiero decir___ la verdad. (a ti)",
+     "q": "¿La verdad? Quiero decír___ ahora. (a ti)",
      "options": [
       "tela",
       "te la",
       "telo"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "I want to tell you the truth."
+      "en": "The truth? I want to tell it to you now."
      },
      "explain": {
-      "en": "Attached to the infinitive: decir + te + la = decírtela."
+      "en": "Attached to the infinitive: decir + te + la = decírtela (accent added)."
      },
      "why": [
+      null,
       {
-       "en": "decírtela needs an accent and gender la, not lo."
+       "en": "The pronouns attach to the infinitive as one word, not separated."
       },
       {
-       "en": "te la attached separately is wrong; pronouns attach to the verb as one word."
-      },
-      null
+       "en": "verdad is feminine, so la, not lo."
+      }
      ]
     },
     {
@@ -7530,7 +7524,7 @@
      "type": "choice",
      "q": "No ___ digas a nadie. (it, to anyone: el secreto)",
      "options": [
-      "se lo",
+      "lo se",
       "lo",
       "le"
      ],
@@ -7543,7 +7537,7 @@
      },
      "why": [
       {
-       "en": "se lo would mean \"tell it to him/her\" and doubles up with a nadie."
+       "en": "The order is wrong: se would come first (se lo), and there is no indirect object here."
       },
       null,
       {
@@ -7960,7 +7954,8 @@
      "type": "gap",
      "q": "Estuvo en Chile ___ tres meses.",
      "answer": [
-      "por"
+      "por",
+      "durante"
      ],
      "tr": {
       "en": "He was in Chile for three months."
@@ -8342,7 +8337,7 @@
      "options": [
       "has hecho",
       "hacías",
-      "hiciste"
+      "harás"
      ],
      "answer": 0,
      "tr": {
@@ -8357,7 +8352,7 @@
        "en": "hacías is imperfect."
       },
       {
-       "en": "hiciste is also possible in Latin America, but with ya in Spain perfecto is expected."
+       "en": "harás is future; the question is about something that should already be done."
       }
      ]
     },
@@ -8394,7 +8389,7 @@
     },
     {
      "type": "choice",
-     "q": "Hace dos años ___ en Madrid. (vivir, nosotros)",
+     "q": "Hace dos años ___ solo un mes en Madrid. (vivir, nosotros)",
      "options": [
       "vivíamos",
       "hemos vivido",
@@ -8402,14 +8397,14 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "Two years ago we lived in Madrid."
+      "en": "Two years ago we lived in Madrid for only a month."
      },
      "explain": {
-      "en": "hace + time = closed past → indefinido."
+      "en": "hace + time and a closed, limited period → indefinido."
      },
      "why": [
       {
-       "en": "vivíamos is imperfect (background)."
+       "en": "vivíamos is imperfect; it does not fit a period that clearly ended."
       },
       {
        "en": "hemos vivido needs an open period."
@@ -8618,7 +8613,7 @@
     "en": "Indefinido vs. imperfecto"
    },
    "intro": {
-    "en": "<p>Both are past tenses, but they do different jobs. The <b>indefinido</b> (<b>comí</b>) tells what <i>happened</i>: a completed action, a single event, a sequence. The <b>imperfecto</b> (<b>comía</b>) <i>describes</i>: background, habits, ongoing actions, age, weather, time.</p><table><tr><th>imperfect endings</th><th>-ar</th><th>-er / -ir</th></tr><tr><td>yo</td><td>habl<b>aba</b></td><td>com<b>ía</b></td></tr><tr><td>tú</td><td>habl<b>abas</b></td><td>com<b>ías</b></td></tr><tr><td>él / ella</td><td>habl<b>aba</b></td><td>com<b>ía</b></td></tr><tr><td>nosotros</td><td>habl<b>ábamos</b></td><td>com<b>íamos</b></td></tr><tr><td>ellos</td><td>habl<b>aban</b></td><td>com<b>ían</b></td></tr></table><p>Only three irregular imperfects: <b>ser → era</b>, <b>ir → iba</b>, <b>ver → veía</b>. <b>Imperfecto</b> signals: <b>siempre, a menudo, todos los días, mientras, cuando era niño</b>. <b>Indefinido</b> signals: <b>ayer, de repente, una vez, la semana pasada, en 2015</b>. They often combine: <b>Cuando llegué, llovía</b> (an event interrupts a background). Compare: <b>Fui a la playa</b> (a single trip) vs. <b>Iba a la playa todos los veranos</b> (habit).</p><ul><li>De niño <b>jugaba</b> al fútbol cada día. <i>As a child I used to play football every day.</i></li><li>Ayer <b>jugué</b> dos horas. <i>Yesterday I played for two hours.</i></li><li><b>Era</b> las ocho cuando <b>sonó</b> el teléfono. <i>It was eight when the phone rang.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English \"used to / would / was -ing\" = imperfecto; \"did\" = indefinido. Don't use imperfecto for a single completed event: <i>*Ayer jugaba al fútbol</i> sounds incomplete.</div><div class=\"tip\">💡 Tip: imperfecto = a \"film\" in progress; indefinido = a \"snapshot\" or a period with start and end.</div>"
+    "en": "<p>Both are past tenses, but they do different jobs. The <b>indefinido</b> (<b>comí</b>) tells what <i>happened</i>: a completed action, a single event, a sequence. The <b>imperfecto</b> (<b>comía</b>) <i>describes</i>: background, habits, ongoing actions, age, weather, time.</p><table><tr><th>imperfect endings</th><th>-ar</th><th>-er / -ir</th></tr><tr><td>yo</td><td>habl<b>aba</b></td><td>com<b>ía</b></td></tr><tr><td>tú</td><td>habl<b>abas</b></td><td>com<b>ías</b></td></tr><tr><td>él / ella</td><td>habl<b>aba</b></td><td>com<b>ía</b></td></tr><tr><td>nosotros</td><td>habl<b>ábamos</b></td><td>com<b>íamos</b></td></tr><tr><td>ellos</td><td>habl<b>aban</b></td><td>com<b>ían</b></td></tr></table><p>Only three irregular imperfects: <b>ser → era</b>, <b>ir → iba</b>, <b>ver → veía</b>. <b>Imperfecto</b> signals: <b>siempre, a menudo, todos los días, mientras, cuando era niño</b>. <b>Indefinido</b> signals: <b>ayer, de repente, una vez, la semana pasada, en 2015</b>. They often combine: <b>Cuando llegué, llovía</b> (an event interrupts a background). Compare: <b>Fui a la playa</b> (a single trip) vs. <b>Iba a la playa todos los veranos</b> (habit).</p><ul><li>De niño <b>jugaba</b> al fútbol cada día. <i>As a child I used to play football every day.</i></li><li>Ayer <b>jugué</b> dos horas. <i>Yesterday I played for two hours.</i></li><li><b>Eran</b> las ocho cuando <b>sonó</b> el teléfono. <i>It was eight when the phone rang.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English \"used to / would / was -ing\" = imperfecto; \"did\" = indefinido. Don't use imperfecto for a single completed event: <i>*Ayer jugaba al fútbol</i> sounds incomplete.</div><div class=\"tip\">💡 Tip: imperfecto = a \"film\" in progress; indefinido = a \"snapshot\" or a period with start and end.</div>"
    },
    "exercises": [
     {
@@ -10464,7 +10459,8 @@
      "type": "gap",
      "q": "Si ___ (yo) dinero, viajaría por el mundo. (tener)",
      "answer": [
-      "tuviera"
+      "tuviera",
+      "tuviese"
      ],
      "tr": {
       "en": "If I had money, I would travel around the world."
@@ -10576,7 +10572,9 @@
      "type": "gap",
      "q": "Si lo hubiera sabido, ___ ayudado. (yo, habría + participio)",
      "answer": [
-      "habría"
+      "habría",
+      "hubiera",
+      "hubiese"
      ],
      "tr": {
       "en": "If I had known, I would have helped."
@@ -10632,7 +10630,8 @@
      "type": "gap",
      "q": "Si ___ (nosotros) un coche, iríamos a la playa. (tener)",
      "answer": [
-      "tuviéramos"
+      "tuviéramos",
+      "tuviésemos"
      ],
      "tr": {
       "en": "If we had a car, we would go to the beach."
@@ -10736,7 +10735,8 @@
      "type": "gap",
      "q": "Si no ___ tan cansado, saldría contigo. (estar, yo)",
      "answer": [
-      "estuviera"
+      "estuviera",
+      "estuviese"
      ],
      "tr": {
       "en": "If I weren't so tired, I would go out with you."
@@ -10792,7 +10792,8 @@
      "type": "gap",
      "q": "Si ___ (yo) más joven, aprendería a bailar. (ser)",
      "answer": [
-      "fuera"
+      "fuera",
+      "fuese"
      ],
      "tr": {
       "en": "If I were younger, I would learn to dance."
@@ -10848,7 +10849,8 @@
      "type": "gap",
      "q": "Si ___ (él) a casa, te llamaría. (volver)",
      "answer": [
-      "volviera"
+      "volviera",
+      "volviese"
      ],
      "tr": {
       "en": "If he came home, he would call you."
@@ -11029,7 +11031,9 @@
      "type": "gap",
      "q": "El chico con ___ hablo es mi vecino.",
      "answer": [
-      "quien"
+      "quien",
+      "el que",
+      "el cual"
      ],
      "tr": {
       "en": "The boy I'm talking to is my neighbor."
@@ -11311,7 +11315,10 @@
      "type": "gap",
      "q": "Esta es la oficina ___ trabajo.",
      "answer": [
-      "donde"
+      "donde",
+      "en la que",
+      "en donde",
+      "en la cual"
      ],
      "tr": {
       "en": "This is the office where I work."
@@ -12987,7 +12994,8 @@
      "type": "gap",
      "q": "Es un hombre muy grande. = Es un ___. (-ón)",
      "answer": [
-      "hombretón"
+      "hombretón",
+      "hombrón"
      ],
      "tr": {
       "en": "He is a big man."
@@ -12996,14 +13004,6 @@
       "en": "hombre → hombretón (augmentative)."
      },
      "mistakes": [
-      {
-       "a": [
-        "hombrón"
-       ],
-       "why": {
-        "en": "hombretón is the standard augmentative."
-       }
-      },
       {
        "a": [
         "hombrito"
@@ -15698,7 +15698,8 @@
      "type": "gap",
      "q": "\"Hoy hace frío.\" → Dijo que ___ hacía frío. (ese día)",
      "answer": [
-      "ese día"
+      "ese día",
+      "aquel día"
      ],
      "tr": {
       "en": "He said that it was cold that day."

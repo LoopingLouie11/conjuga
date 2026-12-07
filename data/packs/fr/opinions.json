@@ -16,7 +16,7 @@
 {"w": "en effet", "en": "indeed", "pos": "adv", "lvl": "B1", "ex": "En effet, tu as raison.", "exEn": "Indeed, you are right."},
 {"w": "par contre", "en": "on the other hand", "pos": "adv", "lvl": "B1", "ex": "Il est cher ; par contre, il est solide.", "exEn": "It's expensive; on the other hand, it's sturdy."},
 {"w": "tandis que", "en": "whereas", "pos": "conj", "lvl": "B2", "ex": "Elle aime le sport, tandis que lui préfère lire.", "exEn": "She likes sport, whereas he prefers reading."},
-{"w": "alors que", "en": "while; whereas", "pos": "conj", "lvl": "B2", "ex": "Il sort alors qu'il est malade.", "exEn": "He goes out even though he is ill."},
+{"w": "alors que", "en": "while; whereas; even though", "pos": "conj", "lvl": "B2", "ex": "Il sort alors qu'il est malade.", "exEn": "He goes out even though he is ill."},
 {"w": "À mon avis...", "en": "In my opinion...", "pos": "phrase", "lvl": "A2", "ex": "À mon avis, c'est trop cher.", "exEn": "In my opinion, it's too expensive."},
 {"w": "Je suis d'accord avec toi.", "en": "I agree with you.", "pos": "phrase", "lvl": "A1", "ex": "Je suis d'accord avec toi sur ce point.", "exEn": "I agree with you on this point."},
 {"w": "Je ne suis pas d'accord.", "en": "I disagree.", "pos": "phrase", "lvl": "A2", "ex": "Désolé, je ne suis pas d'accord.", "exEn": "Sorry, I disagree."},

@@ -241,11 +241,11 @@
 "exEn": "My friend is offline today."
 },
 {
-"w": "me hace falta batería",
+"w": "me queda poca batería",
 "en": "my battery is low",
 "pos": "phrase",
 "lvl": "B1",
-"ex": "Me hace falta batería, no puedo hablar.",
+"ex": "Me queda poca batería, no puedo hablar.",
 "exEn": "My battery is low, I can't talk."
 },
 {

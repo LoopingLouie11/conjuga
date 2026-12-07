@@ -2652,7 +2652,8 @@
      "type": "gap",
      "q": "A ___ ora finisce il film? (what time)",
      "answer": [
-      "che"
+      "che",
+      "quale"
      ],
      "mistakes": [
       {
@@ -3415,7 +3416,7 @@
      "q": "Con ___ amici esco spesso.",
      "options": [
       "gli",
-      "degli",
+      "dagli",
       "negli"
      ],
      "answer": 0,
@@ -3428,7 +3429,7 @@
      "why": [
       null,
       {
-       "en": "degli => degli = di + gli ('of the'), so con degli amici means 'with some friends'"
+       "en": "dagli = da + gli ('from the'); the sentence needs 'with', which is con + the plain article"
       },
       {
        "en": "negli => negli = in the, not 'with'"
@@ -3969,7 +3970,7 @@
     },
     {
      "type": "choice",
-     "q": "Il film dura ___ due ore.",
+     "q": "Abbiamo aspettato ___ due ore.",
      "options": [
       "da",
       "tra",
@@ -3986,10 +3987,10 @@
       null
      ],
      "tr": {
-      "en": "The film lasts two hours."
+      "en": "We waited for two hours."
      },
      "explain": {
-      "en": "per marks the duration of a finished or planned event."
+      "en": "per marks the duration of a finished period (two hours of waiting are over)."
      }
     },
     {
@@ -5318,7 +5319,8 @@
      "type": "gap",
      "q": "Questo è il ___ film che abbia mai visto. (best)",
      "answer": [
-      "migliore"
+      "migliore",
+      "miglior"
      ],
      "mistakes": [
       {
@@ -6388,7 +6390,7 @@
     },
     {
      "type": "choice",
-     "q": "A lei ___ piace il caffè.",
+     "q": "Maria ama l'Italia e ___ piace il caffè.",
      "options": [
       "le",
       "la",
@@ -6396,7 +6398,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "She likes coffee."
+      "en": "Maria loves Italy and she likes coffee."
      },
      "explain": {
       "en": "Indirect pronoun for she: le."
@@ -6413,7 +6415,7 @@
     },
     {
      "type": "gap",
-     "q": "A noi ___ piacciono le feste. (us)",
+     "q": "Siamo giovani e ___ piacciono le feste. (us)",
      "answer": [
       "ci"
      ],
@@ -8100,7 +8102,7 @@
     "en": "Combined pronouns: glielo, me lo"
    },
    "intro": {
-    "en": "<p>When an <b>indirect</b> pronoun (to whom) and a <b>direct</b> pronoun (what) meet, they combine into one word: the indirect comes first and changes its form.</p>\n<table><tr><th></th><th>+ lo</th><th>+ la</th><th>+ li</th><th>+ le</th><th>+ ne</th></tr>\n<tr><td>mi</td><td>me lo</td><td>me la</td><td>me li</td><td>me le</td><td>me ne</td></tr>\n<tr><td>ti</td><td>te lo</td><td>te la</td><td>te li</td><td>te le</td><td>te ne</td></tr>\n<tr><td>gli / le</td><td>glielo</td><td>gliela</td><td>glieli</td><td>gliele</td><td>gliene</td></tr>\n<tr><td>ci</td><td>ce lo</td><td>ce la</td><td>ce li</td><td>ce le</td><td>ce ne</td></tr>\n<tr><td>vi</td><td>ve lo</td><td>ve la</td><td>ve li</td><td>ve le</td><td>ve ne</td></tr></table>\n<p>Both <i>gli</i> (to him) and <i>le</i> (to her) become <b>glie-</b> and are written together: <i>Do il libro a Marco → Glielo do.</i> I give it to him. <i>Do la penna a Maria → Gliela do.</i> The direct pronoun shows what is given, and it agrees with it: <i>le chiavi → gliele</i>. Before <b>ho/hai/ha</b> the final vowel elides: <i>Te l'ho detto.</i> <i>Gliel'ho dato.</i> After an infinitive or imperative they attach: <i>Puoi darmelo?</i> <i>Diglielo!</i> <i>Dammela!</i></p>\n<div class=\"warn\">⚠️ Common mistakes: writing them apart (<i>*gli lo</i>, <i>*mi lo</i>) or leaving mi/ti unchanged (<i>*mi lo do</i> instead of <i>me lo do</i>). Don't forget that the participle agrees with the direct pronoun: <i>Gliel'ho data</i> (la penna).</div>\n<div class=\"tip\">💡 Tip: first pronoun: mi → me, ti → te, ci → ce, vi → ve, gli/le → glie. Second pronoun: lo, la, li, le, ne. Then glue them: me + lo = melo.</div>"
+    "en": "<p>When an <b>indirect</b> pronoun (to whom) and a <b>direct</b> pronoun (what) meet, they combine into one word: the indirect comes first and changes its form.</p>\n<table><tr><th></th><th>+ lo</th><th>+ la</th><th>+ li</th><th>+ le</th><th>+ ne</th></tr>\n<tr><td>mi</td><td>me lo</td><td>me la</td><td>me li</td><td>me le</td><td>me ne</td></tr>\n<tr><td>ti</td><td>te lo</td><td>te la</td><td>te li</td><td>te le</td><td>te ne</td></tr>\n<tr><td>gli / le</td><td>glielo</td><td>gliela</td><td>glieli</td><td>gliele</td><td>gliene</td></tr>\n<tr><td>ci</td><td>ce lo</td><td>ce la</td><td>ce li</td><td>ce le</td><td>ce ne</td></tr>\n<tr><td>vi</td><td>ve lo</td><td>ve la</td><td>ve li</td><td>ve le</td><td>ve ne</td></tr></table>\n<p>Both <i>gli</i> (to him) and <i>le</i> (to her) become <b>glie-</b> and are written together: <i>Do il libro a Marco → Glielo do.</i> I give it to him. <i>Do la penna a Maria → Gliela do.</i> The direct pronoun shows what is given, and it agrees with it: <i>le chiavi → gliele</i>. Before <b>ho/hai/ha</b> the final vowel elides: <i>Te l'ho detto.</i> <i>Gliel'ho dato.</i> After an infinitive or imperative they attach: <i>Puoi darmelo?</i> <i>Diglielo!</i> <i>Dammela!</i></p>\n<div class=\"warn\">⚠️ Common mistakes: writing them apart (<i>*gli lo</i>, <i>*mi lo</i>) or leaving mi/ti unchanged (<i>*mi lo do</i> instead of <i>me lo do</i>). Don't forget that the participle agrees with the direct pronoun: <i>Gliel'ho data</i> (la penna).</div>\n<div class=\"tip\">💡 Tip: first pronoun: mi → me, ti → te, ci → ce, vi → ve, gli/le → glie. Second pronoun: lo, la, li, le, ne. Then combine: gli/le + lo = glielo (one word), while me, te, ce, ve stay separate: me lo, te lo, ce lo, ve lo.</div>"
    },
    "exercises": [
     {
@@ -9261,7 +9263,7 @@
     },
     {
      "type": "choice",
-     "q": "Signora, ___ qui, prego! (sedersi, Lei)",
+     "q": "Signora, ___ qui, prego! (accomodarsi, Lei)",
      "options": [
       "accomodati",
       "si accomodi",
@@ -10211,7 +10213,7 @@
         "generale"
        ],
        "why": {
-        "en": "-e adjectives keep the e: generalmente"
+        "en": "adjectives in -le drop the final e before -mente: generalmente"
        }
       }
      ],
@@ -10219,7 +10221,7 @@
       "en": "Generally, I don't eat meat."
      },
      "explain": {
-      "en": "generale + mente: generalmente (-e adjectives keep the e)."
+      "en": "generale + mente: the final e drops (-le adjectives): generalmente."
      }
     }
    ]
@@ -12465,7 +12467,7 @@
     "en": "Partitive: del, dei, un po' di"
    },
    "intro": {
-    "en": "<p>To say \"some\" or \"any\" (an unspecified quantity), Italian uses the <b>partitive</b>: <b>di + definite article</b>. It is the same as the articulated preposition <i>di</i>.</p>\n<table><tr><th></th><th>masc.</th><th>fem.</th></tr>\n<tr><td>sing.</td><td>del pane, dello zucchero, dell'olio</td><td>della frutta, dell'acqua</td></tr>\n<tr><td>plural</td><td>dei libri, degli amici, degli spaghetti</td><td>delle mele</td></tr></table>\n<p>Examples: <i>Vorrei del pane.</i> I'd like some bread. <i>Ho comprato delle mele.</i> I bought some apples. <i>Hai degli amici italiani?</i> Do you have any Italian friends? In negative sentences, the partitive is usually dropped: <i>Non ho soldi.</i> I have no money.</p>\n<p>Alternatives: <b>un po' di</b> + uncountable noun (<i>un po' di latte</i>, a little milk), <b>qualche</b> + <i>singular</i> noun (<i>qualche amico</i>, a few friends), <b>alcuni/alcune</b> + plural noun (<i>alcuni amici</i>). Quantities with <b>ne</b>: <i>Ne voglio un po'.</i> Also useful: <b>poco/molto/tanto/troppo/abbastanza</b> + di for amounts of uncountable nouns: <i>molto tempo, poca acqua</i>.</p>\n<div class=\"warn\">⚠️ Common mistakes: <i>*qualche mele</i> (qualche takes a <b>singular</b>: <i>qualche mela</i>), a wrong article form (<i>*dei zaini</i> → <i>degli zaini</i>), and a partitive after non (<i>*Non ho dei soldi</i> is unnatural).</div>\n<div class=\"tip\">💡 Tip: the partitive article follows the same pattern as \"di + il/lo/la...\": del, dello, dell', della, dei, degli, delle. If you can say \"di\" + article, you can say \"some\".</div>"
+    "en": "<p>To say \"some\" or \"any\" (an unspecified quantity), Italian uses the <b>partitive</b>: <b>di + definite article</b>. It is the same as the articulated preposition <i>di</i>.</p>\n<table><tr><th></th><th>masc.</th><th>fem.</th></tr>\n<tr><td>sing.</td><td>del pane, dello zucchero, dell'olio</td><td>della frutta, dell'acqua</td></tr>\n<tr><td>plural</td><td>dei libri, degli amici, degli spaghetti</td><td>delle mele</td></tr></table>\n<p>Examples: <i>Vorrei del pane.</i> I'd like some bread. <i>Ho comprato delle mele.</i> I bought some apples. <i>Hai degli amici italiani?</i> Do you have any Italian friends? In negative sentences, the partitive is usually dropped: <i>Non ho soldi.</i> I have no money.</p>\n<p>Alternatives: <b>un po' di</b> + uncountable noun (<i>un po' di latte</i>, a little milk), <b>qualche</b> + <i>singular</i> noun (<i>qualche amico</i>, a few friends), <b>alcuni/alcune</b> + plural noun (<i>alcuni amici</i>). Quantities with <b>ne</b>: <i>Ne voglio un po'.</i> Also useful: <b>poco/molto/tanto/troppo/abbastanza</b> + noun (agreeing in gender and number) for amounts: <i>molto tempo, poca acqua</i>.</p>\n<div class=\"warn\">⚠️ Common mistakes: <i>*qualche mele</i> (qualche takes a <b>singular</b>: <i>qualche mela</i>), a wrong article form (<i>*dei zaini</i> → <i>degli zaini</i>), and a partitive after non (<i>*Non ho dei soldi</i> is unnatural).</div>\n<div class=\"tip\">💡 Tip: the partitive article follows the same pattern as \"di + il/lo/la...\": del, dello, dell', della, dei, degli, delle. If you can say \"di\" + article, you can say \"some\".</div>"
    },
    "exercises": [
     {
@@ -14565,7 +14567,8 @@
      "type": "gap",
      "q": "«Possiamo uscire?» → Mi ha chiesto se ___ uscire. (they)",
      "answer": [
-      "potevano"
+      "potevano",
+      "potessero"
      ],
      "mistakes": [
       {

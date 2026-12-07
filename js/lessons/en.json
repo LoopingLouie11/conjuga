@@ -595,15 +595,15 @@
     },
     {
      "type": "gap",
-     "q": "I wait for an hour. It is ___ hour I never forget.",
+     "q": "I waited for ___ hour yesterday.",
      "answer": [
       "an"
      ],
      "tr": {
-      "es": "Espero una hora. Es una hora que nunca olvido."
+      "es": "Esperé una hora ayer."
      },
      "explain": {
-      "es": "Hour tiene h muda: an."
+      "es": "Hour tiene h muda: an hour."
      },
      "mistakes": [
       {
@@ -619,7 +619,7 @@
         "the"
        ],
        "why": {
-        "es": "Es la primera mención y se describe con «an hour…» más adelante."
+        "es": "No se habla de una hora ya conocida, sino de una hora cualquiera."
        }
       }
      ]
@@ -1395,7 +1395,7 @@
     },
     {
      "type": "gap",
-     "q": "I love ___ dog. (a dog of mine)",
+     "q": "I love ___ dog. (I)",
      "answer": [
       "my"
      ],
@@ -1724,7 +1724,7 @@
      "options": [
       "it's",
       "its",
-      "his"
+      "it"
      ],
      "answer": 1,
      "tr": {
@@ -1739,7 +1739,7 @@
       },
       null,
       {
-       "es": "un perro sin género conocido es it → its."
+       "es": "it es pronombre sujeto u objeto; el posesivo de it es its."
       }
      ]
     },
@@ -2007,7 +2007,7 @@
       "es": "Estos libros son nuevos."
      },
      "explain": {
-      "es": "Con plural se usa <b>these</b> (cerca) o <b>those</b> (lejos)."
+      "es": "Con plural se usa these (cerca) o those (lejos)."
      },
      "why": [
       null,
@@ -2794,7 +2794,7 @@
      "options": [
       "don't have",
       "doesn't have",
-      "haven't"
+      "aren't have"
      ],
      "answer": 0,
      "tr": {
@@ -2809,7 +2809,7 @@
        "es": "doesn't no concuerda con they."
       },
       {
-       "es": "haven't sin got no es natural en inglés americano."
+       "es": "aren't no se combina con have; la negativa de have es don't have."
       }
      ]
     },
@@ -2857,7 +2857,7 @@
       "es": "Tengo hambre."
      },
      "explain": {
-      "es": "«Tener hambre» en inglés es <b>be hungry</b>: I am hungry."
+      "es": "«Tener hambre» en inglés es be hungry: I am hungry."
      },
      "why": [
       null,
@@ -2907,7 +2907,7 @@
       "es": "Tengo que irme ya."
      },
      "explain": {
-      "es": "Obligación: <b>have to</b> + infinitivo."
+      "es": "Obligación: have to + infinitivo."
      },
      "why": [
       null,
@@ -3036,7 +3036,7 @@
      "q": "We ___ time for coffee. We're late.",
      "options": [
       "doesn't have",
-      "haven't",
+      "hasn't",
       "don't have"
      ],
      "answer": 2,
@@ -3051,7 +3051,7 @@
        "es": "we lleva don't."
       },
       {
-       "es": "haven't solo se usa con got en este caso."
+       "es": "hasn't va con he/she/it, no con we."
       },
       null
      ]
@@ -3884,7 +3884,8 @@
      "type": "gap",
      "q": "We ___ have a TV at home. (negative)",
      "answer": [
-      "don't"
+      "don't",
+      "do not"
      ],
      "tr": {
       "es": "No tenemos televisor en casa."
@@ -6275,10 +6276,10 @@
      ],
      "answer": 1,
      "tr": {
-      "es": "El teléfono sonó cuando estaba en la ducha."
+      "es": "Estaba cocinando cuando sonó el teléfono."
      },
      "explain": {
-      "es": "when + estado/pasado."
+      "es": "when + acción corta que interrumpe (rang)."
      },
      "why": [
       {
@@ -7813,7 +7814,8 @@
      "type": "gap",
      "q": "You ___ be late for work again. (prohibition: negative)",
      "answer": [
-      "mustn't"
+      "mustn't",
+      "must not"
      ],
      "tr": {
       "es": "No debes llegar tarde otra vez al trabajo."
@@ -8200,7 +8202,7 @@
      ],
      "answer": 0,
      "tr": {
-      "es": "Unas noticias."
+      "es": "Tengo algunas noticias."
      },
      "explain": {
       "es": "News es incontable."
@@ -9042,7 +9044,7 @@
       "es": "Lo vi ayer en la estación."
      },
      "explain": {
-      "es": "Después del verbo va el pronombre objeto: <b>him</b>. En inglés el objeto siempre se expresa."
+      "es": "Después del verbo va el pronombre objeto: him. En inglés el objeto siempre se expresa."
      },
      "why": [
       null,
@@ -9666,7 +9668,7 @@
      "q": "If I ___ rich, I would travel.",
      "options": [
       "am",
-      "was",
+      "be",
       "were"
      ],
      "answer": 2,
@@ -9681,7 +9683,7 @@
        "es": "am no es hipotético: se necesita were."
       },
       {
-       "es": "was se tolera en habla informal, pero were es la forma estándar."
+       "es": "be no se usa aquí; el verbo es were."
       },
       null
      ]
@@ -9901,26 +9903,26 @@
     },
     {
      "type": "choice",
-     "q": "Unless you hurry = ___ you hurry.",
+     "q": "Unless you hurry, you'll be late. = If you ___ hurry, you'll be late.",
      "options": [
-      "if not",
-      "if",
-      "when"
+      "don't",
+      "do",
+      "won't"
      ],
      "answer": 0,
      "tr": {
-      "es": "A menos que."
+      "es": "A menos que te apures, llegarás tarde."
      },
      "explain": {
-      "es": "unless = if not."
+      "es": "unless = if … not: unless you hurry = if you don't hurry."
      },
      "why": [
       null,
       {
-       "es": "if no negaría el sentido; unless = if not."
+       "es": "do mantendría el sentido afirmativo; unless = if + not."
       },
       {
-       "es": "when no equivale a unless."
+       "es": "tras if no se usa will/won't."
       }
      ]
     },
@@ -10015,7 +10017,7 @@
      "type": "choice",
      "q": "If you heat ice, it ___ .",
      "options": [
-      "will melt",
+      "melted",
       "melts",
       "would melt"
      ],
@@ -10028,7 +10030,7 @@
      },
      "why": [
       {
-       "es": "en hechos generales se usa presente."
+       "es": "melted es pasado; es un hecho general: presente."
       },
       null,
       {
@@ -10211,7 +10213,7 @@
      "options": [
       "do",
       "make",
-      "take"
+      "get"
      ],
      "answer": 1,
      "tr": {
@@ -10226,7 +10228,7 @@
       },
       null,
       {
-       "es": "take a decision es más británico; en EE. UU. se usa make."
+       "es": "get a decision no se usa para «tomar una decisión»."
       }
      ]
     },
@@ -10296,7 +10298,7 @@
      ],
      "answer": 1,
      "tr": {
-      "es": "Ella hizo lo mejor en el examen."
+      "es": "Ella hizo su mejor esfuerzo en el examen."
      },
      "explain": {
       "es": "do your best."
@@ -10933,7 +10935,7 @@
     "es": "Falsos amigos (false friends)"
    },
    "intro": {
-    "es": "<p>Los <b>falsos amigos</b> son palabras inglesas que se parecen a otras españolas pero significan algo distinto. Son una de las trampas más comunes para hispanohablantes.</p>\n<table><tr><th>inglés</th><th>significa</th><th>NO significa</th></tr>\n<tr><td><b>embarrassed</b></td><td>avergonzado</td><td>embarazada (= pregnant)</td></tr>\n<tr><td><b>actually</b></td><td>en realidad</td><td>actualmente (= currently)</td></tr>\n<tr><td><b>attend</b></td><td>asistir (a un evento)</td><td>ayudar (= assist)</td></tr>\n<tr><td><b>sensible</b></td><td>sensato</td><td>sensible (= sensitive)</td></tr>\n<tr><td><b>library</b></td><td>biblioteca</td><td>librería (= bookstore)</td></tr>\n<tr><td><b>realize</b></td><td>darse cuenta</td><td>realizar (= achieve)</td></tr>\n<tr><td><b>parents</b></td><td>padres (mamá y papá)</td><td>parientes (= relatives)</td></tr>\n<tr><td><b>exit</b>, <b>carpet</b></td><td>salida, alfombra</td><td>éxito (= success), carpeta (= folder)</td></tr></table>\n<ul><li>I'm <b>embarrassed</b>. <i>Me da vergüenza.</i></li><li><b>Actually</b>, I don't like coffee. <i>En realidad no me gusta el café.</i></li><li>She is seven months <b>pregnant</b>. <i>Está embarazada de siete meses.</i></li><li>I'm <b>currently</b> living in Quito. <i>Actualmente vivo en Quito.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: <i>I am embarrassed</i> cuando quieres decir «embarazada» (<b>pregnant</b>); <i>actually</i> para «actualmente»; <i>assist the meeting</i> ✗ (<b>attend</b>); <i>He is very sensible</i> si quieres decir «sensible» (<b>sensitive</b>); <i>realize my dream</i> ✗ (<b>achieve</b>).</div>\n<div class=\"tip\">💡 Tip: cuando una palabra inglesa «se parece demasiado» a una española, sospecha. Aprende el par y su opuesto en una sola frase.</div>"
+    "es": "<p>Los <b>falsos amigos</b> son palabras inglesas que se parecen a otras españolas pero significan algo distinto. Son una de las trampas más comunes para hispanohablantes.</p>\n<table><tr><th>inglés</th><th>significa</th><th>NO significa</th></tr>\n<tr><td><b>embarrassed</b></td><td>avergonzado</td><td>embarazada (= pregnant)</td></tr>\n<tr><td><b>actually</b></td><td>en realidad</td><td>actualmente (= currently)</td></tr>\n<tr><td><b>attend</b></td><td>asistir (a un evento)</td><td>ayudar (= assist)</td></tr>\n<tr><td><b>sensible</b></td><td>sensato</td><td>sensible (= sensitive)</td></tr>\n<tr><td><b>library</b></td><td>biblioteca</td><td>librería (= bookstore)</td></tr>\n<tr><td><b>realize</b></td><td>darse cuenta</td><td>realizar (= carry out)</td></tr>\n<tr><td><b>parents</b></td><td>padres (mamá y papá)</td><td>parientes (= relatives)</td></tr>\n<tr><td><b>exit</b>, <b>carpet</b></td><td>salida, alfombra</td><td>éxito (= success), carpeta (= folder)</td></tr></table>\n<ul><li>I'm <b>embarrassed</b>. <i>Me da vergüenza.</i></li><li><b>Actually</b>, I don't like coffee. <i>En realidad no me gusta el café.</i></li><li>She is seven months <b>pregnant</b>. <i>Está embarazada de siete meses.</i></li><li>I'm <b>currently</b> living in Quito. <i>Actualmente vivo en Quito.</i></li></ul>\n<div class=\"warn\">⚠️ Common mistakes: <i>I am embarrassed</i> cuando quieres decir «embarazada» (<b>pregnant</b>); <i>actually</i> para «actualmente»; <i>assist the meeting</i> ✗ (<b>attend</b>); <i>He is very sensible</i> si quieres decir «sensible» (<b>sensitive</b>); <i>realize my dream</i> ✗ (<b>achieve</b>).</div>\n<div class=\"tip\">💡 Tip: cuando una palabra inglesa «se parece demasiado» a una española, sospecha. Aprende el par y su opuesto en una sola frase.</div>"
    },
    "exercises": [
     {
@@ -11070,7 +11072,7 @@
     },
     {
      "type": "choice",
-     "q": "I need a book. Let's go to the ___ .",
+     "q": "I need to buy a book. Let's go to the ___ .",
      "options": [
       "library",
       "bookstore",
@@ -11152,22 +11154,22 @@
     },
     {
      "type": "choice",
-     "q": "He wants to ___ his dream.",
+     "q": "He wants to ___ a new project at work. (realizar)",
      "options": [
       "realize",
-      "achieve",
+      "carry out",
       "assist"
      ],
      "answer": 1,
      "tr": {
-      "es": "Quiere realizar su sueño."
+      "es": "Quiere realizar un proyecto nuevo en el trabajo."
      },
      "explain": {
-      "es": "achieve = lograr."
+      "es": "carry out = realizar, llevar a cabo; realize = darse cuenta."
      },
      "why": [
       {
-       "es": "realize significa darse cuenta, no realizar un sueño."
+       "es": "realize significa darse cuenta, no «realizar» una tarea."
       },
       null,
       {
@@ -12001,7 +12003,7 @@
       "es": "A veces voy caminando al trabajo."
      },
      "explain": {
-      "es": "Los adverbios de frecuencia van <b>antes del verbo principal</b>: I sometimes walk."
+      "es": "Los adverbios de frecuencia van antes del verbo principal: I sometimes walk."
      },
      "why": [
       null,
@@ -12823,7 +12825,8 @@
      "type": "gap",
      "q": "People ___ smoke should stop. (who)",
      "answer": [
-      "who"
+      "who",
+      "that"
      ],
      "tr": {
       "es": "La gente que fuma debería dejarlo."
@@ -13980,7 +13983,7 @@
      "q": "«I'm hungry,» she said. → She said she ___ hungry.",
      "options": [
       "was",
-      "is",
+      "were",
       "be"
      ],
      "answer": 0,
@@ -13993,7 +13996,7 @@
      "why": [
       null,
       {
-       "es": "en estilo indirecto el presente retrocede a pasado."
+       "es": "she lleva was, no were."
       },
       {
        "es": "falta concordar el verbo: was."
@@ -14004,7 +14007,7 @@
      "type": "choice",
      "q": "«I work in a bank,» he said. → He said he ___ in a bank.",
      "options": [
-      "works",
+      "working",
       "worked",
       "had worked"
      ],
@@ -14017,7 +14020,7 @@
      },
      "why": [
       {
-       "es": "retrocede a pasado."
+       "es": "working necesita be: was working."
       },
       null,
       {
@@ -14029,7 +14032,7 @@
      "type": "choice",
      "q": "«I will call you,» she said. → She said she ___ call me.",
      "options": [
-      "will",
+      "won't",
       "can",
       "would"
      ],
@@ -14042,7 +14045,7 @@
      },
      "why": [
       {
-       "es": "will retrocede a would."
+       "es": "won't es negativo; la frase original es afirmativa."
       },
       {
        "es": "can no equivale a will."
@@ -14216,7 +14219,7 @@
      "type": "choice",
      "q": "«Can you help me?» → She asked if I ___ help her.",
      "options": [
-      "can",
+      "can't",
       "will",
       "could"
      ],
@@ -14229,7 +14232,7 @@
      },
      "why": [
       {
-       "es": "can retrocede a could."
+       "es": "can't es negativo; la pregunta original no lo es."
       },
       {
        "es": "will no equivale a can."
@@ -14297,7 +14300,7 @@
      "type": "choice",
      "q": "«Where is the station?» → He asked where the station ___ .",
      "options": [
-      "is",
+      "were",
       "was",
       "did be"
      ],
@@ -14310,7 +14313,7 @@
      },
      "why": [
       {
-       "es": "retrocede a pasado."
+       "es": "station es singular: was, no were."
       },
       null,
       {
@@ -14354,7 +14357,7 @@
      "q": "«I can't swim.» → She said she ___ swim.",
      "options": [
       "couldn't",
-      "can't",
+      "wouldn't",
       "didn't"
      ],
      "answer": 0,
@@ -14367,7 +14370,7 @@
      "why": [
       null,
       {
-       "es": "retrocede a couldn't."
+       "es": "wouldn't swim sería «no quería nadar»; cambia el sentido."
       },
       {
        "es": "didn't swim cambiaría el sentido."
@@ -14678,7 +14681,8 @@
      "type": "gap",
      "q": "I don't like horror films. — ___ do I.",
      "answer": [
-      "Neither"
+      "Neither",
+      "Nor"
      ],
      "tr": {
       "es": "No me gustan las películas de terror. — A mí tampoco."
@@ -15118,7 +15122,7 @@
       "too"
      ],
      "tr": {
-      "es": "Hay demasiada azúcar en este café."
+      "es": "Hay demasiado azúcar en este café."
      },
      "explain": {
       "es": "too much + incontable."
@@ -15777,7 +15781,9 @@
      "type": "gap",
      "q": "If we had known, we ___ have helped.",
      "answer": [
-      "would"
+      "would",
+      "could",
+      "might"
      ],
      "tr": {
       "es": "Si lo hubiéramos sabido, habríamos ayudado."
@@ -15989,7 +15995,8 @@
      "type": "gap",
      "q": "I wish I ___ taller. (be)",
      "answer": [
-      "were"
+      "were",
+      "was"
      ],
      "tr": {
       "es": "Ojalá fuera más alto."
@@ -16095,7 +16102,8 @@
      "type": "gap",
      "q": "If they ___ (not/leave) earlier, they would have seen him.",
      "answer": [
-      "hadn't left"
+      "hadn't left",
+      "had not left"
      ],
      "tr": {
       "es": "Si no se hubieran ido antes, lo habrían visto."
