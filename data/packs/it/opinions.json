@@ -1,0 +1,327 @@
+[
+ {
+  "w": "Secondo me",
+  "en": "In my opinion",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Secondo me, hai ragione.",
+  "exEn": "In my opinion, you're right."
+ },
+ {
+  "w": "A mio parere",
+  "en": "In my view",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "A mio parere il progetto è troppo costoso.",
+  "exEn": "In my view the project is too expensive."
+ },
+ {
+  "w": "Dal mio punto di vista",
+  "en": "From my point of view",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dal mio punto di vista, è un errore.",
+  "exEn": "From my point of view, it's a mistake."
+ },
+ {
+  "w": "Per quanto mi riguarda",
+  "en": "As far as I'm concerned",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Per quanto mi riguarda, possiamo cominciare.",
+  "exEn": "As far as I'm concerned, we can start."
+ },
+ {
+  "w": "Penso che",
+  "en": "I think that",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Penso che sia una buona idea.",
+  "exEn": "I think it's a good idea."
+ },
+ {
+  "w": "Sono d'accordo.",
+  "en": "I agree.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Sì, sono d'accordo con te.",
+  "exEn": "Yes, I agree with you."
+ },
+ {
+  "w": "Non sono d'accordo.",
+  "en": "I disagree.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi dispiace, non sono d'accordo.",
+  "exEn": "I'm sorry, I disagree."
+ },
+ {
+  "w": "Hai torto.",
+  "en": "You're wrong.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Su questo punto hai torto.",
+  "exEn": "On this point you're wrong."
+ },
+ {
+  "w": "In effetti",
+  "en": "Indeed; actually",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "In effetti, ha ragione lui.",
+  "exEn": "Actually, he's right."
+ },
+ {
+  "w": "Infatti",
+  "en": "In fact",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Era stanco, infatti è andato a letto presto.",
+  "exEn": "He was tired; in fact, he went to bed early."
+ },
+ {
+  "w": "inoltre",
+  "en": "moreover",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "È bravo e inoltre è simpatico.",
+  "exEn": "He's good and, what's more, nice."
+ },
+ {
+  "w": "tuttavia",
+  "en": "however",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho studiato; tuttavia ho sbagliato.",
+  "exEn": "I studied; however, I made mistakes."
+ },
+ {
+  "w": "anzi",
+  "en": "on the contrary; or rather",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non è difficile, anzi, è facilissimo.",
+  "exEn": "It's not difficult, on the contrary, it's very easy."
+ },
+ {
+  "w": "quindi",
+  "en": "therefore; so",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Piove, quindi resto a casa.",
+  "exEn": "It's raining, so I'm staying at home."
+ },
+ {
+  "w": "perciò",
+  "en": "so; that's why",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Era tardi, perciò sono tornato a casa.",
+  "exEn": "It was late, so I went home."
+ },
+ {
+  "w": "comunque",
+  "en": "anyway; however",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Comunque, grazie per l'aiuto.",
+  "exEn": "Anyway, thanks for the help."
+ },
+ {
+  "w": "in ogni caso",
+  "en": "in any case",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "In ogni caso, domani lo sapremo.",
+  "exEn": "In any case, we'll know tomorrow."
+ },
+ {
+  "w": "tutto sommato",
+  "en": "all in all",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Tutto sommato, il viaggio è andato bene.",
+  "exEn": "All in all, the trip went well."
+ },
+ {
+  "w": "a dire il vero",
+  "en": "to tell the truth",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "A dire il vero, non mi è piaciuto.",
+  "exEn": "To tell the truth, I didn't like it."
+ },
+ {
+  "w": "sinceramente",
+  "en": "honestly",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Sinceramente, non ci credo.",
+  "exEn": "Honestly, I don't believe it."
+ },
+ {
+  "w": "al contrario",
+  "en": "on the contrary",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Al contrario di te, io amo il caldo.",
+  "exEn": "Unlike you, I love the heat."
+ },
+ {
+  "w": "d'altra parte",
+  "en": "on the other hand",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "D'altra parte, costa troppo.",
+  "exEn": "On the other hand, it costs too much."
+ },
+ {
+  "w": "cioè",
+  "en": "that is; I mean",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "È un po' strano, cioè non lo capisco.",
+  "exEn": "It's a bit strange, I mean I don't understand it."
+ },
+ {
+  "w": "ovviamente",
+  "en": "obviously",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ovviamente voglio venire.",
+  "exEn": "Of course I want to come."
+ },
+ {
+  "w": "Che ne pensi?",
+  "en": "What do you think?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Che ne pensi della mia idea?",
+  "exEn": "What do you think of my idea?"
+ },
+ {
+  "w": "Secondo te?",
+  "en": "In your opinion?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Secondo te, è meglio partire presto?",
+  "exEn": "In your opinion, is it better to leave early?"
+ },
+ {
+  "w": "Mi sembra che",
+  "en": "It seems to me that",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi sembra che tu abbia ragione.",
+  "exEn": "It seems to me you're right."
+ },
+ {
+  "w": "Dipende.",
+  "en": "It depends.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ti piace il calcio? Dipende.",
+  "exEn": "Do you like football? It depends."
+ },
+ {
+  "w": "Non è affatto vero.",
+  "en": "That's not true at all.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Non è affatto vero, ti sbagli!",
+  "exEn": "That's not true at all, you're mistaken!"
+ },
+ {
+  "w": "Ammetto che",
+  "en": "I admit that",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ammetto che ho sbagliato.",
+  "exEn": "I admit that I was wrong."
+ },
+ {
+  "w": "essere a favore di",
+  "en": "to be in favour of",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Sono a favore della nuova legge.",
+  "exEn": "I'm in favour of the new law."
+ },
+ {
+  "w": "essere contrario a",
+  "en": "to be against",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Sono contrario a questa proposta.",
+  "exEn": "I'm against this proposal."
+ },
+ {
+  "w": "discutere",
+  "en": "to discuss; to argue",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Abbiamo discusso per ore.",
+  "exEn": "We argued for hours."
+ },
+ {
+  "w": "il dibattito",
+  "en": "debate",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il dibattito è stato molto acceso.",
+  "exEn": "The debate was very heated.",
+  "g": "m"
+ },
+ {
+  "w": "il vantaggio",
+  "en": "advantage",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il vantaggio principale è il prezzo.",
+  "exEn": "The main advantage is the price.",
+  "g": "m"
+ },
+ {
+  "w": "lo svantaggio",
+  "en": "disadvantage",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Lo svantaggio è la distanza.",
+  "exEn": "The disadvantage is the distance.",
+  "g": "m"
+ },
+ {
+  "w": "sostenere",
+  "en": "to support; to claim",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Sostiene che sia innocente.",
+  "exEn": "He claims he is innocent."
+ },
+ {
+  "w": "il punto di vista",
+  "en": "point of view",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ognuno ha il proprio punto di vista.",
+  "exEn": "Everyone has their own point of view.",
+  "g": "m"
+ },
+ {
+  "w": "il motivo",
+  "en": "reason",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Qual è il motivo della tua scelta?",
+  "exEn": "What's the reason for your choice?",
+  "g": "m"
+ },
+ {
+  "w": "d'altronde",
+  "en": "besides; after all",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "D'altronde, nessuno è perfetto.",
+  "exEn": "After all, nobody is perfect."
+ }
+]

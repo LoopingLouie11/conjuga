@@ -1,0 +1,355 @@
+[
+ {
+  "w": "la patente",
+  "en": "driving licence",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Ho preso la patente a diciotto anni.",
+  "exEn": "I got my driving licence at eighteen.",
+  "g": "f"
+ },
+ {
+  "w": "il volante",
+  "en": "steering wheel",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Tieni il volante con due mani.",
+  "exEn": "Hold the steering wheel with both hands.",
+  "g": "m"
+ },
+ {
+  "w": "il freno",
+  "en": "brake",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho premuto il freno all'ultimo momento.",
+  "exEn": "I hit the brake at the last moment.",
+  "g": "m"
+ },
+ {
+  "w": "l'acceleratore",
+  "en": "accelerator",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Non spingere troppo l'acceleratore.",
+  "exEn": "Don't push the accelerator too hard.",
+  "g": "m"
+ },
+ {
+  "w": "la frizione",
+  "en": "clutch",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho la frizione da cambiare.",
+  "exEn": "I need to replace the clutch.",
+  "g": "f"
+ },
+ {
+  "w": "la marcia",
+  "en": "gear",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Metti la prima marcia.",
+  "exEn": "Put it in first gear.",
+  "g": "f"
+ },
+ {
+  "w": "la benzina",
+  "en": "petrol",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "La benzina costa sempre di più.",
+  "exEn": "Petrol keeps getting more expensive.",
+  "g": "f"
+ },
+ {
+  "w": "il gasolio",
+  "en": "diesel",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La mia macchina va a gasolio.",
+  "exEn": "My car runs on diesel.",
+  "g": "m"
+ },
+ {
+  "w": "fare il pieno",
+  "en": "to fill up",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Facciamo il pieno prima di partire.",
+  "exEn": "Let's fill up before leaving."
+ },
+ {
+  "w": "il distributore",
+  "en": "petrol station",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "C'è un distributore dopo la curva.",
+  "exEn": "There's a petrol station after the bend.",
+  "g": "m"
+ },
+ {
+  "w": "il parabrezza",
+  "en": "windscreen",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il parabrezza è sporco.",
+  "exEn": "The windscreen is dirty.",
+  "g": "m"
+ },
+ {
+  "w": "il tergicristallo",
+  "en": "windscreen wiper",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Accendi il tergicristallo, piove.",
+  "exEn": "Turn on the wiper, it's raining.",
+  "g": "m"
+ },
+ {
+  "w": "il faro",
+  "en": "headlight",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Un faro è fulminato.",
+  "exEn": "One headlight has blown.",
+  "g": "m"
+ },
+ {
+  "w": "la freccia",
+  "en": "indicator",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Metti la freccia prima di girare.",
+  "exEn": "Use the indicator before turning.",
+  "g": "f"
+ },
+ {
+  "w": "parcheggiare",
+  "en": "to park",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Dove posso parcheggiare?",
+  "exEn": "Where can I park?"
+ },
+ {
+  "w": "il divieto di sosta",
+  "en": "no parking",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Qui c'è il divieto di sosta.",
+  "exEn": "There's no parking here.",
+  "g": "m"
+ },
+ {
+  "w": "la multa",
+  "en": "fine; ticket",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho preso una multa per eccesso di velocità.",
+  "exEn": "I got a speeding ticket.",
+  "g": "f"
+ },
+ {
+  "w": "il casello",
+  "en": "toll booth",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Al casello pago in contanti.",
+  "exEn": "I pay cash at the toll booth.",
+  "g": "m"
+ },
+ {
+  "w": "il limite di velocità",
+  "en": "speed limit",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Rispetta il limite di velocità!",
+  "exEn": "Respect the speed limit!",
+  "g": "m"
+ },
+ {
+  "w": "l'incidente stradale",
+  "en": "road accident",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ha avuto un incidente stradale.",
+  "exEn": "He had a road accident.",
+  "g": "m"
+ },
+ {
+  "w": "il guasto",
+  "en": "breakdown",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Abbiamo avuto un guasto sull'autostrada.",
+  "exEn": "We had a breakdown on the motorway.",
+  "g": "m"
+ },
+ {
+  "w": "il carro attrezzi",
+  "en": "tow truck",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho chiamato il carro attrezzi.",
+  "exEn": "I called the tow truck.",
+  "g": "m"
+ },
+ {
+  "w": "la revisione",
+  "en": "MOT; vehicle inspection",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La macchina deve fare la revisione.",
+  "exEn": "The car has to go for its inspection.",
+  "g": "f"
+ },
+ {
+  "w": "l'assicurazione",
+  "en": "insurance",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "L'assicurazione auto scade domani.",
+  "exEn": "The car insurance expires tomorrow.",
+  "g": "f"
+ },
+ {
+  "w": "la targa",
+  "en": "number plate",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho annotato la targa.",
+  "exEn": "I noted down the number plate.",
+  "g": "f"
+ },
+ {
+  "w": "il sorpasso",
+  "en": "overtaking",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il sorpasso qui è vietato.",
+  "exEn": "Overtaking is forbidden here.",
+  "g": "m"
+ },
+ {
+  "w": "la precedenza",
+  "en": "right of way",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Qui devi dare la precedenza.",
+  "exEn": "Here you have to give way.",
+  "g": "f"
+ },
+ {
+  "w": "il senso unico",
+  "en": "one-way street",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Questa è una strada a senso unico.",
+  "exEn": "This is a one-way street.",
+  "g": "m"
+ },
+ {
+  "w": "il navigatore",
+  "en": "sat nav",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il navigatore ci ha portati fuori strada.",
+  "exEn": "The sat nav took us the wrong way.",
+  "g": "m"
+ },
+ {
+  "w": "Allaccia la cintura!",
+  "en": "Fasten your seat belt!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Allaccia la cintura, partiamo!",
+  "exEn": "Fasten your seat belt, we're off!"
+ },
+ {
+  "w": "Dove si paga il parcheggio?",
+  "en": "Where do you pay for parking?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusi, dove si paga il parcheggio?",
+  "exEn": "Excuse me, where do you pay for parking?"
+ },
+ {
+  "w": "Siamo rimasti senza benzina.",
+  "en": "We ran out of petrol.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Siamo rimasti senza benzina in autostrada.",
+  "exEn": "We ran out of petrol on the motorway."
+ },
+ {
+  "w": "la corsia",
+  "en": "lane",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Resta nella corsia di destra.",
+  "exEn": "Stay in the right lane.",
+  "g": "f"
+ },
+ {
+  "w": "la curva",
+  "en": "bend",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La curva è molto pericolosa.",
+  "exEn": "The bend is very dangerous.",
+  "g": "f"
+ },
+ {
+  "w": "la retromarcia",
+  "en": "reverse gear",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Metti la retromarcia con calma.",
+  "exEn": "Put it in reverse gently.",
+  "g": "f"
+ },
+ {
+  "w": "il cruscotto",
+  "en": "dashboard",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Una spia si è accesa sul cruscotto.",
+  "exEn": "A warning light came on on the dashboard.",
+  "g": "m"
+ },
+ {
+  "w": "il bagagliaio",
+  "en": "boot (trunk)",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Metto le valigie nel bagagliaio.",
+  "exEn": "I put the suitcases in the boot.",
+  "g": "m"
+ },
+ {
+  "w": "il clacson",
+  "en": "horn",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Non suonare il clacson di notte!",
+  "exEn": "Don't honk the horn at night!",
+  "g": "m"
+ },
+ {
+  "w": "frenare",
+  "en": "to brake",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ho dovuto frenare all'improvviso.",
+  "exEn": "I had to brake suddenly."
+ },
+ {
+  "w": "accelerare",
+  "en": "to accelerate",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Non accelerare in curva!",
+  "exEn": "Don't accelerate on a bend!"
+ }
+]

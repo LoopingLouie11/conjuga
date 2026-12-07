@@ -1,0 +1,349 @@
+[
+{
+"w": "la cuenta corriente",
+"en": "checking account",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Tengo una cuenta corriente en este banco.",
+"exEn": "I have a checking account at this bank."
+},
+{
+"w": "la tarjeta de crédito",
+"en": "credit card",
+"pos": "noun",
+"lvl": "A2",
+"g": "f",
+"ex": "Pago siempre con tarjeta de crédito.",
+"exEn": "I always pay by credit card."
+},
+{
+"w": "sacar dinero",
+"en": "to withdraw money",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Necesito sacar dinero del cajero.",
+"exEn": "I need to withdraw money from the ATM."
+},
+{
+"w": "ingresar",
+"en": "to deposit",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Voy a ingresar el cheque hoy.",
+"exEn": "I'm going to deposit the check today."
+},
+{
+"w": "el ingreso",
+"en": "deposit, income",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Mi ingreso mensual es de dos mil euros.",
+"exEn": "My monthly income is two thousand euros."
+},
+{
+"w": "la transferencia",
+"en": "transfer",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Te hago la transferencia mañana.",
+"exEn": "I'll make the transfer tomorrow."
+},
+{
+"w": "el saldo",
+"en": "balance",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Mi saldo es muy bajo este mes.",
+"exEn": "My balance is very low this month."
+},
+{
+"w": "el préstamo",
+"en": "loan",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Pidió un préstamo para comprar el coche.",
+"exEn": "He applied for a loan to buy the car."
+},
+{
+"w": "la hipoteca",
+"en": "mortgage",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Pagamos la hipoteca cada mes.",
+"exEn": "We pay the mortgage every month."
+},
+{
+"w": "el interés",
+"en": "interest",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El interés de este préstamo es muy alto.",
+"exEn": "The interest on this loan is very high."
+},
+{
+"w": "los ahorros",
+"en": "savings",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Gastó todos sus ahorros en un coche.",
+"exEn": "He spent all his savings on a car."
+},
+{
+"w": "el presupuesto",
+"en": "budget",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Tenemos un presupuesto limitado.",
+"exEn": "We have a limited budget."
+},
+{
+"w": "la deuda",
+"en": "debt",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Tiene una deuda de mil euros.",
+"exEn": "He has a debt of a thousand euros."
+},
+{
+"w": "prestar",
+"en": "to lend",
+"pos": "verb",
+"lvl": "A2",
+"ex": "¿Me puedes prestar cinco euros?",
+"exEn": "Can you lend me five euros?"
+},
+{
+"w": "el tipo de cambio",
+"en": "exchange rate",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El tipo de cambio hoy es favorable.",
+"exEn": "The exchange rate today is favorable."
+},
+{
+"w": "cambiar dinero",
+"en": "to exchange money",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Quiero cambiar dinero a pesos.",
+"exEn": "I want to exchange money into pesos."
+},
+{
+"w": "el efectivo",
+"en": "cash",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "¿Pagas en efectivo o con tarjeta?",
+"exEn": "Do you pay in cash or by card?"
+},
+{
+"w": "la comisión",
+"en": "fee, commission",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "El banco cobra una comisión alta.",
+"exEn": "The bank charges a high fee."
+},
+{
+"w": "la nómina",
+"en": "payslip, payroll",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Necesito la nómina para pedir el préstamo.",
+"exEn": "I need the payslip to apply for the loan."
+},
+{
+"w": "cobrar",
+"en": "to charge, to earn",
+"pos": "verb",
+"lvl": "B1",
+"ex": "¿Cuánto cobras por hora?",
+"exEn": "How much do you charge per hour?"
+},
+{
+"w": "los impuestos",
+"en": "taxes",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Los impuestos suben cada año.",
+"exEn": "Taxes go up every year."
+},
+{
+"w": "el IVA",
+"en": "VAT",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El precio incluye el IVA.",
+"exEn": "The price includes VAT."
+},
+{
+"w": "caro",
+"en": "expensive",
+"pos": "adj",
+"lvl": "A1",
+"ex": "Este piso es demasiado caro.",
+"exEn": "This flat is too expensive."
+},
+{
+"w": "barato",
+"en": "cheap",
+"pos": "adj",
+"lvl": "A1",
+"ex": "El menú del día es muy barato.",
+"exEn": "The set menu is very cheap."
+},
+{
+"w": "la ganga",
+"en": "bargain",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Este abrigo fue una ganga.",
+"exEn": "This coat was a bargain."
+},
+{
+"w": "la rebaja",
+"en": "sale, discount",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Las rebajas empiezan en enero.",
+"exEn": "The sales start in January."
+},
+{
+"w": "invertir",
+"en": "to invest",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Quiere invertir en bolsa.",
+"exEn": "He wants to invest in the stock market."
+},
+{
+"w": "la inversión",
+"en": "investment",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Fue una buena inversión.",
+"exEn": "It was a good investment."
+},
+{
+"w": "estar sin blanca",
+"en": "to be broke",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Este mes estoy sin blanca.",
+"exEn": "I'm broke this month."
+},
+{
+"w": "costar un ojo de la cara",
+"en": "to cost an arm and a leg",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Ese reloj cuesta un ojo de la cara.",
+"exEn": "That watch costs an arm and a leg."
+},
+{
+"w": "la divisa",
+"en": "foreign currency",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Cambié las divisas en el aeropuerto.",
+"exEn": "I exchanged the foreign currency at the airport."
+},
+{
+"w": "el reembolso",
+"en": "refund",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Pedí el reembolso de la entrada.",
+"exEn": "I asked for a refund of the ticket."
+},
+{
+"w": "el cheque",
+"en": "check",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Pagó con un cheque.",
+"exEn": "He paid with a check."
+},
+{
+"w": "la cuota",
+"en": "installment, fee",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Pago una cuota mensual de cincuenta euros.",
+"exEn": "I pay a monthly installment of fifty euros."
+},
+{
+"w": "a plazos",
+"en": "in installments",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Compramos el sofá a plazos.",
+"exEn": "We bought the sofa in installments."
+},
+{
+"w": "tacaño",
+"en": "stingy",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Es tan tacaño que nunca invita.",
+"exEn": "He is so stingy he never treats anyone."
+},
+{
+"w": "derrochar",
+"en": "to waste, squander",
+"pos": "verb",
+"lvl": "B2",
+"ex": "No derroches el dinero en tonterías.",
+"exEn": "Don't squander your money on nonsense."
+},
+{
+"w": "el monedero",
+"en": "coin purse",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Llevo las monedas en el monedero.",
+"exEn": "I carry the coins in my coin purse."
+},
+{
+"w": "el patrimonio",
+"en": "assets, wealth",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Su patrimonio supera el millón.",
+"exEn": "His wealth exceeds a million."
+},
+{
+"w": "la quiebra",
+"en": "bankruptcy",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La empresa se declaró en quiebra.",
+"exEn": "The company declared bankruptcy."
+}
+]

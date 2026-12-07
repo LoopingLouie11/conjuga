@@ -1,0 +1,351 @@
+[
+ {
+  "w": "il conto corrente",
+  "en": "current account",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Vorrei aprire un conto corrente.",
+  "exEn": "I'd like to open a current account.",
+  "g": "m"
+ },
+ {
+  "w": "il prelievo",
+  "en": "withdrawal",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho fatto un prelievo di cento euro.",
+  "exEn": "I made a withdrawal of a hundred euros.",
+  "g": "m"
+ },
+ {
+  "w": "prelevare",
+  "en": "to withdraw",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Devo prelevare dei contanti.",
+  "exEn": "I have to withdraw some cash."
+ },
+ {
+  "w": "il versamento",
+  "en": "deposit",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho fatto un versamento in banca.",
+  "exEn": "I made a deposit at the bank.",
+  "g": "m"
+ },
+ {
+  "w": "il bonifico",
+  "en": "bank transfer",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ti faccio un bonifico oggi.",
+  "exEn": "I'll make you a bank transfer today.",
+  "g": "m"
+ },
+ {
+  "w": "il mutuo",
+  "en": "mortgage",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Paghiamo il mutuo da dieci anni.",
+  "exEn": "We've been paying the mortgage for ten years.",
+  "g": "m"
+ },
+ {
+  "w": "il prestito",
+  "en": "loan",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho chiesto un prestito alla banca.",
+  "exEn": "I asked the bank for a loan.",
+  "g": "m"
+ },
+ {
+  "w": "l'interesse",
+  "en": "interest",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "L'interesse sul prestito è alto.",
+  "exEn": "The interest on the loan is high.",
+  "g": "m"
+ },
+ {
+  "w": "il risparmio",
+  "en": "saving",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "I miei risparmi sono finiti.",
+  "exEn": "My savings are gone.",
+  "g": "m"
+ },
+ {
+  "w": "il debito",
+  "en": "debt",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho finalmente saldato il mio debito.",
+  "exEn": "I finally paid off my debt.",
+  "g": "m"
+ },
+ {
+  "w": "i contanti",
+  "en": "cash",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Pago in contanti, grazie.",
+  "exEn": "I'm paying in cash, thanks.",
+  "g": "m"
+ },
+ {
+  "w": "la fattura",
+  "en": "invoice",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Aspetto la fattura per pagare.",
+  "exEn": "I'm waiting for the invoice to pay.",
+  "g": "f"
+ },
+ {
+  "w": "le tasse",
+  "en": "taxes",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Devo pagare le tasse entro giugno.",
+  "exEn": "I have to pay taxes by June.",
+  "g": "f"
+ },
+ {
+  "w": "il saldo",
+  "en": "balance",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il saldo del conto è negativo.",
+  "exEn": "The account balance is negative.",
+  "g": "m"
+ },
+ {
+  "w": "la commissione",
+  "en": "fee; commission",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La banca applica una commissione.",
+  "exEn": "The bank charges a fee.",
+  "g": "f"
+ },
+ {
+  "w": "il tasso di cambio",
+  "en": "exchange rate",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Com'è il tasso di cambio oggi?",
+  "exEn": "What's the exchange rate today?",
+  "g": "m"
+ },
+ {
+  "w": "la valuta",
+  "en": "currency",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Qual è la valuta del paese?",
+  "exEn": "What is the country's currency?",
+  "g": "f"
+ },
+ {
+  "w": "cambiare i soldi",
+  "en": "to exchange money",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Dove posso cambiare i soldi?",
+  "exEn": "Where can I exchange money?"
+ },
+ {
+  "w": "investire",
+  "en": "to invest",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Vorrei investire i miei risparmi.",
+  "exEn": "I'd like to invest my savings."
+ },
+ {
+  "w": "la pensione",
+  "en": "pension",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mio nonno vive con la pensione.",
+  "exEn": "My grandfather lives on his pension.",
+  "g": "f"
+ },
+ {
+  "w": "il budget",
+  "en": "budget",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il nostro budget è limitato.",
+  "exEn": "Our budget is limited.",
+  "g": "m"
+ },
+ {
+  "w": "al verde",
+  "en": "broke",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Sono al verde fino a fine mese.",
+  "exEn": "I'm broke until the end of the month."
+ },
+ {
+  "w": "pagare alla romana",
+  "en": "to split the bill",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Paghiamo alla romana?",
+  "exEn": "Shall we split the bill?"
+ },
+ {
+  "w": "il PIN",
+  "en": "PIN",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho dimenticato il PIN della carta.",
+  "exEn": "I've forgotten my card's PIN.",
+  "g": "m"
+ },
+ {
+  "w": "costoso",
+  "en": "expensive",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Questo hotel è troppo costoso.",
+  "exEn": "This hotel is too expensive."
+ },
+ {
+  "w": "economico",
+  "en": "cheap; inexpensive",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Cerco un ristorante economico.",
+  "exEn": "I'm looking for a cheap restaurant."
+ },
+ {
+  "w": "l'IVA",
+  "en": "VAT",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "L'IVA è inclusa nel prezzo.",
+  "exEn": "VAT is included in the price.",
+  "g": "f"
+ },
+ {
+  "w": "rimborsare",
+  "en": "to refund",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Mi hanno rimborsato subito.",
+  "exEn": "They refunded me right away."
+ },
+ {
+  "w": "l'acconto",
+  "en": "deposit; down payment",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho versato un acconto di cento euro.",
+  "exEn": "I paid a deposit of a hundred euros.",
+  "g": "m"
+ },
+ {
+  "w": "la rata",
+  "en": "instalment",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La rata del mutuo è alta.",
+  "exEn": "The mortgage instalment is high.",
+  "g": "f"
+ },
+ {
+  "w": "il guadagno",
+  "en": "earnings; profit",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il guadagno non è molto alto.",
+  "exEn": "The earnings aren't very high.",
+  "g": "m"
+ },
+ {
+  "w": "guadagnare",
+  "en": "to earn",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Quanto guadagni al mese?",
+  "exEn": "How much do you earn a month?"
+ },
+ {
+  "w": "la carta prepagata",
+  "en": "prepaid card",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ricarico la carta prepagata online.",
+  "exEn": "I top up the prepaid card online.",
+  "g": "f"
+ },
+ {
+  "w": "pagare a rate",
+  "en": "to pay in instalments",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Posso pagare a rate?",
+  "exEn": "Can I pay in instalments?"
+ },
+ {
+  "w": "essere in rosso",
+  "en": "to be overdrawn",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Questo mese sono in rosso.",
+  "exEn": "This month I'm overdrawn."
+ },
+ {
+  "w": "l'assegno",
+  "en": "cheque",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho ricevuto un assegno per posta.",
+  "exEn": "I received a cheque in the post.",
+  "g": "m"
+ },
+ {
+  "w": "il cassiere",
+  "en": "cashier",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il cassiere mi ha dato il resto sbagliato.",
+  "exEn": "The cashier gave me the wrong change.",
+  "g": "m"
+ },
+ {
+  "w": "il costo della vita",
+  "en": "cost of living",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il costo della vita è molto alto.",
+  "exEn": "The cost of living is very high.",
+  "g": "m"
+ },
+ {
+  "w": "il dollaro",
+  "en": "dollar",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Quanti dollari ti servono?",
+  "exEn": "How many dollars do you need?",
+  "g": "m"
+ },
+ {
+  "w": "la sterlina",
+  "en": "pound (currency)",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Una sterlina vale più di un euro.",
+  "exEn": "One pound is worth more than one euro.",
+  "g": "f"
+ }
+]

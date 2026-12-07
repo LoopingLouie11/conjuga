@@ -1,0 +1,356 @@
+[
+{
+"w": "la facultad",
+"en": "faculty, school",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Estudia en la facultad de Derecho.",
+"exEn": "She studies at the law school."
+},
+{
+"w": "el catedrático",
+"en": "university professor",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El catedrático dio una conferencia magnífica.",
+"exEn": "The professor gave a magnificent lecture."
+},
+{
+"w": "el profesorado",
+"en": "teaching staff",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El profesorado se reúne cada mes.",
+"exEn": "The teaching staff meets every month."
+},
+{
+"w": "la matrícula",
+"en": "enrollment, tuition",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Tengo que pagar la matrícula hoy.",
+"exEn": "I have to pay the tuition today."
+},
+{
+"w": "matricularse",
+"en": "to enroll",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Me matriculé en tres asignaturas.",
+"exEn": "I enrolled in three subjects."
+},
+{
+"w": "el apunte",
+"en": "note",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "¿Me dejas tus apuntes de ayer?",
+"exEn": "Can I borrow your notes from yesterday?"
+},
+{
+"w": "suspender",
+"en": "to fail",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Suspendí el examen de matemáticas.",
+"exEn": "I failed the math exam."
+},
+{
+"w": "aprobar",
+"en": "to pass",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Por fin aprobé la asignatura.",
+"exEn": "I finally passed the subject."
+},
+{
+"w": "el sobresaliente",
+"en": "A grade (excellent)",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Sacó un sobresaliente en el proyecto.",
+"exEn": "She got an A on the project."
+},
+{
+"w": "repasar",
+"en": "to review",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Voy a repasar la lección esta noche.",
+"exEn": "I'm going to review the lesson tonight."
+},
+{
+"w": "licenciarse",
+"en": "to graduate",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Se licenció en Filología en 2019.",
+"exEn": "He graduated in philology in 2019."
+},
+{
+"w": "la tesis",
+"en": "thesis",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Está escribiendo su tesis doctoral.",
+"exEn": "She is writing her doctoral thesis."
+},
+{
+"w": "el máster",
+"en": "master's degree",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Quiere hacer un máster en Madrid.",
+"exEn": "He wants to do a master's in Madrid."
+},
+{
+"w": "la conferencia",
+"en": "lecture",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Asistimos a una conferencia sobre ecología.",
+"exEn": "We attended a lecture on ecology."
+},
+{
+"w": "el campus",
+"en": "campus",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El campus tiene una cafetería enorme.",
+"exEn": "The campus has a huge cafeteria."
+},
+{
+"w": "el compañero de clase",
+"en": "classmate",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Mi compañero de clase me ayudó.",
+"exEn": "My classmate helped me."
+},
+{
+"w": "la clase magistral",
+"en": "lecture class",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La clase magistral dura dos horas.",
+"exEn": "The lecture lasts two hours."
+},
+{
+"w": "la tutoría",
+"en": "office hours, tutorial",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Tengo tutoría con la profesora el jueves.",
+"exEn": "I have an office hour with the teacher on Thursday."
+},
+{
+"w": "copiar",
+"en": "to cheat, copy",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Está prohibido copiar en el examen.",
+"exEn": "Cheating on the exam is forbidden."
+},
+{
+"w": "las prácticas",
+"en": "internship",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Hace las prácticas en una empresa.",
+"exEn": "She is doing an internship at a company."
+},
+{
+"w": "la oposición",
+"en": "competitive public exam",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Prepara una oposición de profesor.",
+"exEn": "He is preparing a teaching civil-service exam."
+},
+{
+"w": "el delegado",
+"en": "class representative",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Es el delegado de curso.",
+"exEn": "He is the class representative."
+},
+{
+"w": "la selectividad",
+"en": "university entrance exam (Spain)",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Mañana tiene la selectividad.",
+"exEn": "Tomorrow she takes the university entrance exam."
+},
+{
+"w": "el trabajo en grupo",
+"en": "group work",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Prefiero el trabajo en grupo.",
+"exEn": "I prefer group work."
+},
+{
+"w": "la residencia",
+"en": "student residence",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Vive en una residencia universitaria.",
+"exEn": "She lives in a university residence."
+},
+{
+"w": "la pregunta de examen",
+"en": "exam question",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La última pregunta de examen era difícil.",
+"exEn": "The last exam question was hard."
+},
+{
+"w": "la nota media",
+"en": "grade point average",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Tiene una nota media muy alta.",
+"exEn": "He has a very high GPA."
+},
+{
+"w": "el temario",
+"en": "syllabus, curriculum",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El temario de esta asignatura es muy largo.",
+"exEn": "The syllabus of this subject is very long."
+},
+{
+"w": "el cuatrimestre",
+"en": "semester (four months)",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Empiezo el segundo cuatrimestre en febrero.",
+"exEn": "I start the second semester in February."
+},
+{
+"w": "la convocatoria",
+"en": "exam sitting",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Aprobé en la convocatoria de septiembre.",
+"exEn": "I passed in the September sitting."
+},
+{
+"w": "el rector",
+"en": "university president",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El rector inauguró el curso.",
+"exEn": "The president opened the academic year."
+},
+{
+"w": "la ponencia",
+"en": "paper, presentation",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Presentó una ponencia en el congreso.",
+"exEn": "He presented a paper at the congress."
+},
+{
+"w": "el congreso",
+"en": "conference",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Asistimos a un congreso de lingüística.",
+"exEn": "We attended a linguistics conference."
+},
+{
+"w": "la lectura",
+"en": "reading",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La lectura obligatoria es muy extensa.",
+"exEn": "The required reading is very long."
+},
+{
+"w": "la exposición oral",
+"en": "oral presentation",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La exposición oral vale el treinta por ciento.",
+"exEn": "The oral presentation is worth thirty percent."
+},
+{
+"w": "el trabajo de fin de grado",
+"en": "final degree project",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Estoy terminando el trabajo de fin de grado.",
+"exEn": "I'm finishing my final degree project."
+},
+{
+"w": "el intercambio",
+"en": "exchange",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Hice un intercambio en México.",
+"exEn": "I did an exchange in Mexico."
+},
+{
+"w": "la tasa",
+"en": "fee",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Las tasas universitarias han subido.",
+"exEn": "University fees have gone up."
+},
+{
+"w": "el estudiante de posgrado",
+"en": "graduate student",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Es estudiante de posgrado en Química.",
+"exEn": "He is a graduate student in chemistry."
+},
+{
+"w": "el expediente",
+"en": "academic record",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Su expediente académico es excelente.",
+"exEn": "Her academic record is excellent."
+}
+]

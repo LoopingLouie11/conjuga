@@ -1,0 +1,346 @@
+[
+ {
+  "w": "a rede social",
+  "en": "social network",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Uso muito as redes sociais.",
+  "exEn": "I use social networks a lot."
+ },
+ {
+  "w": "o perfil",
+  "en": "profile",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Atualizei meu perfil ontem.",
+  "exEn": "I updated my profile yesterday."
+ },
+ {
+  "w": "o seguidor",
+  "en": "follower",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ela tem mil seguidores.",
+  "exEn": "She has a thousand followers."
+ },
+ {
+  "w": "a postagem",
+  "en": "post",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A postagem teve muitas curtidas.",
+  "exEn": "The post got a lot of likes."
+ },
+ {
+  "w": "a curtida",
+  "en": "like",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Ganhei cem curtidas na foto.",
+  "exEn": "I got a hundred likes on the photo."
+ },
+ {
+  "w": "o comentário",
+  "en": "comment",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Li todos os comentários do vídeo.",
+  "exEn": "I read all the comments on the video."
+ },
+ {
+  "w": "o áudio",
+  "en": "voice message",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Prefiro mandar um áudio.",
+  "exEn": "I prefer to send a voice message."
+ },
+ {
+  "w": "a notificação",
+  "en": "notification",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Desativei as notificações.",
+  "exEn": "I turned off notifications."
+ },
+ {
+  "w": "o sinal",
+  "en": "signal",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Aqui o sinal é muito fraco.",
+  "exEn": "The signal is very weak here."
+ },
+ {
+  "w": "a captura de tela",
+  "en": "screenshot",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Tirei uma captura de tela da conversa.",
+  "exEn": "I took a screenshot of the conversation."
+ },
+ {
+  "w": "postar",
+  "en": "to post",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Vou postar a foto agora.",
+  "exEn": "I'm going to post the photo now."
+ },
+ {
+  "w": "curtir",
+  "en": "to like",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ela curtiu todas as minhas fotos.",
+  "exEn": "She liked all my photos."
+ },
+ {
+  "w": "compartilhar",
+  "en": "to share",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Compartilhei o vídeo com meus amigos.",
+  "exEn": "I shared the video with my friends."
+ },
+ {
+  "w": "baixar",
+  "en": "to download",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Preciso baixar o aplicativo.",
+  "exEn": "I need to download the app."
+ },
+ {
+  "w": "bloquear",
+  "en": "to block",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Bloqueei esse contato.",
+  "exEn": "I blocked that contact."
+ },
+ {
+  "w": "marcar",
+  "en": "to tag",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Me marca na foto!",
+  "exEn": "Tag me in the photo!"
+ },
+ {
+  "w": "viciado",
+  "en": "addicted",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ele é viciado no celular.",
+  "exEn": "He is addicted to his phone."
+ },
+ {
+  "w": "conectado",
+  "en": "connected, online",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ela está sempre conectada.",
+  "exEn": "She is always online."
+ },
+ {
+  "w": "Me manda o seu número.",
+  "en": "Send me your number.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Me manda o seu número de WhatsApp.",
+  "exEn": "Send me your WhatsApp number."
+ },
+ {
+  "w": "Fica online?",
+  "en": "Are you online?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Você fica online à noite?",
+  "exEn": "Are you online at night?"
+ },
+ {
+  "w": "Deixa no visto.",
+  "en": "Leave on read.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ele me deixou no visto o dia todo.",
+  "exEn": "He left me on read all day."
+ },
+ {
+  "w": "Tá sem sinal.",
+  "en": "There's no signal.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Aqui no sítio tá sem sinal.",
+  "exEn": "There's no signal here at the farm."
+ },
+ {
+  "w": "Vou te ligar já já.",
+  "en": "I'll call you in a bit.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Vou te ligar já já, tá?",
+  "exEn": "I'll call you in a bit, okay?"
+ },
+ {
+  "w": "Salva o meu contato.",
+  "en": "Save my contact.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Salva o meu contato no seu celular.",
+  "exEn": "Save my contact on your phone."
+ },
+ {
+  "w": "Viralizou!",
+  "en": "It went viral!",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "O vídeo viralizou em um dia!",
+  "exEn": "The video went viral in one day!"
+ },
+ {
+  "w": "Não vi a mensagem.",
+  "en": "I didn't see the message.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Desculpa, não vi a sua mensagem.",
+  "exEn": "Sorry, I didn't see your message."
+ },
+ {
+  "w": "o story",
+  "en": "story",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Postei um story agora há pouco.",
+  "exEn": "I posted a story just now."
+ },
+ {
+  "w": "a hashtag",
+  "en": "hashtag",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Use a hashtag do evento.",
+  "exEn": "Use the event's hashtag."
+ },
+ {
+  "w": "o influenciador",
+  "en": "influencer",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Ele é um influenciador digital.",
+  "exEn": "He is a digital influencer."
+ },
+ {
+  "w": "o inscrito",
+  "en": "subscriber",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Ganhei cem inscritos esta semana.",
+  "exEn": "I got a hundred subscribers this week."
+ },
+ {
+  "w": "o emoji",
+  "en": "emoji",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ela mandou um emoji de coração.",
+  "exEn": "She sent a heart emoji."
+ },
+ {
+  "w": "o meme",
+  "en": "meme",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Esse meme é muito engraçado.",
+  "exEn": "This meme is very funny."
+ },
+ {
+  "w": "o grupo",
+  "en": "group",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Entrei no grupo da turma.",
+  "exEn": "I joined the class group."
+ },
+ {
+  "w": "o anexo",
+  "en": "attachment",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Abra o anexo do e-mail.",
+  "exEn": "Open the email attachment."
+ },
+ {
+  "w": "o usuário",
+  "en": "user",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O usuário esqueceu a senha.",
+  "exEn": "The user forgot the password."
+ },
+ {
+  "w": "o nome de usuário",
+  "en": "username",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Qual é o seu nome de usuário?",
+  "exEn": "What is your username?"
+ },
+ {
+  "w": "a privacidade",
+  "en": "privacy",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Cuide da sua privacidade online.",
+  "exEn": "Take care of your privacy online."
+ },
+ {
+  "w": "o golpe",
+  "en": "scam",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Quase caí num golpe pelo celular.",
+  "exEn": "I almost fell for a phone scam."
+ },
+ {
+  "w": "a fake news",
+  "en": "fake news",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Cuidado com as fake news.",
+  "exEn": "Beware of fake news."
+ },
+ {
+  "w": "a chamada de vídeo",
+  "en": "video call",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Fizemos uma chamada de vídeo.",
+  "exEn": "We had a video call."
+ }
+]

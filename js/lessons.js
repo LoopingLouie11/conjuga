@@ -197,7 +197,8 @@
         el().querySelector(`.les-opt[data-i="${ex.answer}"]`).classList.add('ok');
         if (!ok) b.classList.add('bad');
         const sol = ex.options[ex.answer];
-        reveal(ex, ok ? 'ok' : 'bad', sol);
+        // why[i]: Erklärung, warum genau diese falsche Option nicht passt
+        reveal(ex, ok ? 'ok' : 'bad', sol, ok ? '' : L((ex.why || [])[i]));
       }));
     } else {
       const inp = el().querySelector('#lesInput');
@@ -218,7 +219,14 @@
         if (!res) return;
         inp.readOnly = true;
         inp.classList.add(res === 'bad' ? 'bad' : 'ok');
-        reveal(ex, res, answers[0]);
+        // mistakes: [{ a: [typische falsche Antworten], why: {…} }] → gezielte Erklärung
+        let why = '';
+        if (res === 'bad' && Array.isArray(ex.mistakes)) {
+          const a = norm(inp.value), sa = A.stripAccents(a);
+          const m = ex.mistakes.find((x) => (x.a || []).some((w) => norm(w) === a || A.stripAccents(norm(w)) === sa));
+          if (m) why = L(m.why);
+        }
+        reveal(ex, res, answers[0], why);
       };
       el().querySelector('#lesCheck').addEventListener('click', check);
       inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
@@ -226,7 +234,7 @@
     }
   }
 
-  function reveal(ex, res, sol) {
+  function reveal(ex, res, sol, why) {
     answered = true;
     const ok = res !== 'bad';
     results.push(ok);
@@ -239,9 +247,12 @@
     if (window.Lookup) window.Lookup.attach(el().querySelector('#lesSent'), {});
     const tr = L(ex.tr), ex2 = L(ex.explain);
     const after = el().querySelector('#lesAfter');
-    if (tr || ex2) {
+    // Bei Fehlern: gezielte Erklärung zur gewählten Antwort + Regel der Lektion zum Nachlesen
+    const rule = !ok && lesson && L(lesson.intro) ? `<details class="les-rule"><summary>📖 ${esc(t('les.rule'))}</summary><div class="les-rule-body">${L(lesson.intro)}</div></details>` : '';
+    if (tr || ex2 || why || rule) {
       after.classList.remove('hidden');
-      after.innerHTML = (tr ? `<div class="les-tr">${esc(tr)}</div>` : '') + (ex2 ? `<div class="les-explain">${esc(ex2)}</div>` : '');
+      after.innerHTML = (why ? `<div class="les-why">✗ ${esc(why)}</div>` : '') + (tr ? `<div class="les-tr">${esc(tr)}</div>` : '')
+        + (ex2 ? `<div class="les-explain">${ok ? '' : '💡 '}${esc(ex2)}</div>` : '') + rule;
     }
     const acc = el().querySelector('.ex-accents');
     if (acc) acc.classList.add('hidden');

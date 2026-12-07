@@ -1,0 +1,352 @@
+[
+ {
+  "w": "laurearsi",
+  "en": "to graduate",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi laureo l'anno prossimo.",
+  "exEn": "I graduate next year."
+ },
+ {
+  "w": "la facoltà",
+  "en": "faculty; department",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Studio alla facoltà di lettere.",
+  "exEn": "I study in the humanities department.",
+  "g": "f"
+ },
+ {
+  "w": "il professore",
+  "en": "professor; teacher",
+  "pos": "noun",
+  "lvl": "A1",
+  "ex": "Il professore ha spiegato bene.",
+  "exEn": "The professor explained it well.",
+  "g": "m"
+ },
+ {
+  "w": "le tasse universitarie",
+  "en": "tuition fees",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Le tasse universitarie sono aumentate.",
+  "exEn": "Tuition fees have gone up.",
+  "g": "f"
+ },
+ {
+  "w": "la matricola",
+  "en": "first-year student",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Sono una matricola e non conosco nessuno.",
+  "exEn": "I'm a first-year student and I don't know anyone.",
+  "g": "f"
+ },
+ {
+  "w": "iscriversi",
+  "en": "to enrol",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi sono iscritto a ingegneria.",
+  "exEn": "I enrolled in engineering."
+ },
+ {
+  "w": "l'iscrizione",
+  "en": "enrolment",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "L'iscrizione scade a ottobre.",
+  "exEn": "Enrolment closes in October.",
+  "g": "f"
+ },
+ {
+  "w": "la tesi",
+  "en": "thesis",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Sto scrivendo la tesi di laurea.",
+  "exEn": "I'm writing my degree thesis.",
+  "g": "f"
+ },
+ {
+  "w": "il relatore",
+  "en": "thesis supervisor",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il mio relatore è molto severo.",
+  "exEn": "My thesis supervisor is very strict.",
+  "g": "m"
+ },
+ {
+  "w": "la sessione d'esami",
+  "en": "exam period",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "In sessione non esco mai.",
+  "exEn": "During the exam period I never go out.",
+  "g": "f"
+ },
+ {
+  "w": "promosso",
+  "en": "passed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Sono stato promosso con il massimo dei voti.",
+  "exEn": "I passed with top marks."
+ },
+ {
+  "w": "bocciato",
+  "en": "failed",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "È stato bocciato in matematica.",
+  "exEn": "He failed maths."
+ },
+ {
+  "w": "il fuorisede",
+  "en": "student living away from home",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Da fuorisede pago un affitto alto.",
+  "exEn": "As a student away from home I pay high rent.",
+  "g": "mf"
+ },
+ {
+  "w": "gli appunti",
+  "en": "notes",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Mi presti i tuoi appunti?",
+  "exEn": "Can you lend me your notes?",
+  "g": "m"
+ },
+ {
+  "w": "il compito",
+  "en": "homework; test",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Devo finire i compiti per domani.",
+  "exEn": "I have to finish the homework for tomorrow.",
+  "g": "m"
+ },
+ {
+  "w": "l'interrogazione",
+  "en": "oral test",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Domani ho l'interrogazione di storia.",
+  "exEn": "Tomorrow I have the history oral test.",
+  "g": "f"
+ },
+ {
+  "w": "l'orario delle lezioni",
+  "en": "timetable",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Hai visto l'orario delle lezioni?",
+  "exEn": "Have you seen the timetable?",
+  "g": "m"
+ },
+ {
+  "w": "il semestre",
+  "en": "semester",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il primo semestre è già finito.",
+  "exEn": "The first semester is already over.",
+  "g": "m"
+ },
+ {
+  "w": "il credito formativo",
+  "en": "credit (ECTS)",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Mi mancano dieci crediti formativi.",
+  "exEn": "I'm missing ten credits.",
+  "g": "m"
+ },
+ {
+  "w": "ripassare",
+  "en": "to review; to revise",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Stasera ripasso la lezione.",
+  "exEn": "Tonight I'm reviewing the lesson."
+ },
+ {
+  "w": "studiare a memoria",
+  "en": "to learn by heart",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho studiato la poesia a memoria.",
+  "exEn": "I learned the poem by heart."
+ },
+ {
+  "w": "copiare",
+  "en": "to copy; to cheat",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Non si può copiare durante l'esame.",
+  "exEn": "You can't cheat during the exam."
+ },
+ {
+  "w": "la media",
+  "en": "average (grade)",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho la media del ventisette.",
+  "exEn": "My average is twenty-seven.",
+  "g": "f"
+ },
+ {
+  "w": "il diploma",
+  "en": "diploma",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho preso il diploma a diciotto anni.",
+  "exEn": "I got my diploma at eighteen.",
+  "g": "m"
+ },
+ {
+  "w": "la pagella",
+  "en": "school report",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mamma ha firmato la pagella.",
+  "exEn": "Mum signed my school report.",
+  "g": "f"
+ },
+ {
+  "w": "il preside",
+  "en": "principal; headmaster",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il preside vuole parlarti.",
+  "exEn": "The principal wants to talk to you.",
+  "g": "m"
+ },
+ {
+  "w": "il banco",
+  "en": "school desk",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mi siedo al primo banco.",
+  "exEn": "I sit at the front desk.",
+  "g": "m"
+ },
+ {
+  "w": "saltare la lezione",
+  "en": "to skip class",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Oggi ho saltato la lezione di fisica.",
+  "exEn": "Today I skipped the physics class."
+ },
+ {
+  "w": "il dottorato",
+  "en": "PhD",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Sto pensando di fare il dottorato.",
+  "exEn": "I'm thinking of doing a PhD.",
+  "g": "m"
+ },
+ {
+  "w": "la frequenza",
+  "en": "attendance",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La frequenza è obbligatoria.",
+  "exEn": "Attendance is compulsory.",
+  "g": "f"
+ },
+ {
+  "w": "il compagno di corso",
+  "en": "classmate (university)",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Studio con un compagno di corso.",
+  "exEn": "I study with a classmate.",
+  "g": "m"
+ },
+ {
+  "w": "lo studente universitario",
+  "en": "university student",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Sono uno studente universitario.",
+  "exEn": "I'm a university student.",
+  "g": "m"
+ },
+ {
+  "w": "il rettore",
+  "en": "rector",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il rettore ha tenuto un discorso.",
+  "exEn": "The rector gave a speech.",
+  "g": "m"
+ },
+ {
+  "w": "il seminario",
+  "en": "seminar",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Domani c'è un seminario di storia.",
+  "exEn": "Tomorrow there's a history seminar.",
+  "g": "m"
+ },
+ {
+  "w": "il libro di testo",
+  "en": "textbook",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il libro di testo costa quaranta euro.",
+  "exEn": "The textbook costs forty euros.",
+  "g": "m"
+ },
+ {
+  "w": "il corso di laurea",
+  "en": "degree programme",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Che corso di laurea hai scelto?",
+  "exEn": "Which degree programme did you choose?",
+  "g": "m"
+ },
+ {
+  "w": "la laurea magistrale",
+  "en": "master's degree",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Dopo la triennale faccio la laurea magistrale.",
+  "exEn": "After the bachelor's I'm doing a master's degree.",
+  "g": "f"
+ },
+ {
+  "w": "l'Erasmus",
+  "en": "Erasmus exchange",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "L'anno scorso ho fatto l'Erasmus a Madrid.",
+  "exEn": "Last year I did the Erasmus exchange in Madrid.",
+  "g": "m"
+ },
+ {
+  "w": "sostenere un esame",
+  "en": "to sit an exam",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Domani sostengo l'esame di diritto.",
+  "exEn": "Tomorrow I sit the law exam."
+ },
+ {
+  "w": "ripetere l'anno",
+  "en": "to repeat the year",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ha dovuto ripetere l'anno.",
+  "exEn": "He had to repeat the year."
+ }
+]

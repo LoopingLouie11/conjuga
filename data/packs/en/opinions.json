@@ -1,0 +1,296 @@
+[
+{
+"w": "opinion",
+"en": "la opinión",
+"pos": "noun",
+"lvl": "A2",
+"ex": "In my opinion, it's a good idea.",
+"exEn": "En mi opinión, es una buena idea."
+},
+{
+"w": "point of view",
+"en": "el punto de vista",
+"pos": "noun",
+"lvl": "B1",
+"ex": "From my point of view, it's unfair.",
+"exEn": "Desde mi punto de vista, es injusto."
+},
+{
+"w": "argument",
+"en": "el argumento",
+"pos": "noun",
+"lvl": "B1",
+"ex": "That's a strong argument.",
+"exEn": "Ese es un argumento sólido."
+},
+{
+"w": "advantage",
+"en": "la ventaja",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The main advantage is the price.",
+"exEn": "La principal ventaja es el precio."
+},
+{
+"w": "disadvantage",
+"en": "la desventaja",
+"pos": "noun",
+"lvl": "B1",
+"ex": "One disadvantage is the distance.",
+"exEn": "Una desventaja es la distancia."
+},
+{
+"w": "reason",
+"en": "la razón",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Give me one good reason.",
+"exEn": "Dame una buena razón."
+},
+{
+"w": "proof",
+"en": "la prueba",
+"pos": "noun",
+"lvl": "B2",
+"ex": "Do you have any proof?",
+"exEn": "¿Tienes alguna prueba?"
+},
+{
+"w": "fact",
+"en": "el hecho",
+"pos": "noun",
+"lvl": "A2",
+"ex": "That's a fact, not an opinion.",
+"exEn": "Eso es un hecho, no una opinión."
+},
+{
+"w": "debate",
+"en": "el debate",
+"pos": "noun",
+"lvl": "B1",
+"ex": "They had a long debate about it.",
+"exEn": "Tuvieron un largo debate sobre eso."
+},
+{
+"w": "to agree",
+"en": "estar de acuerdo",
+"pos": "verb",
+"lvl": "A2",
+"ex": "I agree with you.",
+"exEn": "Estoy de acuerdo contigo."
+},
+{
+"w": "to disagree",
+"en": "no estar de acuerdo",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I disagree with that.",
+"exEn": "No estoy de acuerdo con eso."
+},
+{
+"w": "to doubt",
+"en": "dudar",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I doubt he will come.",
+"exEn": "Dudo que venga."
+},
+{
+"w": "to support",
+"en": "apoyar",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I support your decision.",
+"exEn": "Apoyo tu decisión."
+},
+{
+"w": "to claim",
+"en": "afirmar",
+"pos": "verb",
+"lvl": "B2",
+"ex": "He claims he never saw it.",
+"exEn": "Afirma que nunca lo vio."
+},
+{
+"w": "reasonable",
+"en": "razonable",
+"pos": "adj",
+"lvl": "B1",
+"ex": "That sounds reasonable.",
+"exEn": "Eso suena razonable."
+},
+{
+"w": "obvious",
+"en": "obvio",
+"pos": "adj",
+"lvl": "B1",
+"ex": "The answer is obvious.",
+"exEn": "La respuesta es obvia."
+},
+{
+"w": "fair",
+"en": "justo",
+"pos": "adj",
+"lvl": "B1",
+"ex": "That isn't fair.",
+"exEn": "Eso no es justo."
+},
+{
+"w": "unfair",
+"en": "injusto",
+"pos": "adj",
+"lvl": "B1",
+"ex": "The rule seems unfair.",
+"exEn": "La regla parece injusta."
+},
+{
+"w": "therefore",
+"en": "por lo tanto",
+"pos": "adv",
+"lvl": "B2",
+"ex": "He was sick; therefore, he stayed home.",
+"exEn": "Estaba enfermo; por lo tanto, se quedó en casa."
+},
+{
+"w": "besides",
+"en": "además",
+"pos": "adv",
+"lvl": "B1",
+"ex": "I'm tired. Besides, it's raining.",
+"exEn": "Estoy cansado. Además, está lloviendo."
+},
+{
+"w": "on the other hand",
+"en": "por otro lado",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "On the other hand, it's cheaper.",
+"exEn": "Por otro lado, es más barato."
+},
+{
+"w": "in my opinion",
+"en": "en mi opinión",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "In my opinion, he is right.",
+"exEn": "En mi opinión, tiene razón."
+},
+{
+"w": "I think that…",
+"en": "Creo que…",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "As far as I'm concerned…",
+"en": "En lo que a mí respecta…",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "I see what you mean.",
+"en": "Entiendo lo que quieres decir.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "That's a good point.",
+"en": "Es un buen punto.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "I couldn't agree more.",
+"en": "Estoy totalmente de acuerdo.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "I'm not so sure about that.",
+"en": "No estoy tan seguro de eso.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "You're right.",
+"en": "Tienes razón.",
+"pos": "phrase",
+"lvl": "A1"
+},
+{
+"w": "I beg to differ.",
+"en": "Permíteme discrepar.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "It depends.",
+"en": "Depende.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "To be honest…",
+"en": "Para ser honesto…",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "In fact…",
+"en": "De hecho…",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "That makes no sense.",
+"en": "Eso no tiene sentido.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Let's agree to disagree.",
+"en": "Dejemos las cosas así, cada uno con su opinión.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "to admit",
+"en": "admitir",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I admit I was wrong.",
+"exEn": "Admito que me equivoqué."
+},
+{
+"w": "to point out",
+"en": "señalar",
+"pos": "verb",
+"lvl": "B2",
+"ex": "She pointed out a mistake.",
+"exEn": "Señaló un error."
+},
+{
+"w": "nevertheless",
+"en": "no obstante",
+"pos": "adv",
+"lvl": "B2",
+"ex": "It's hard; nevertheless, I'll try.",
+"exEn": "Es difícil; no obstante, lo intentaré."
+},
+{
+"w": "whereas",
+"en": "mientras que",
+"pos": "conj",
+"lvl": "B2",
+"ex": "He likes sports, whereas I prefer books.",
+"exEn": "A él le gustan los deportes, mientras que yo prefiero los libros."
+},
+{
+"w": "in addition",
+"en": "además",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "In addition, the hotel is cheap.",
+"exEn": "Además, el hotel es barato."
+}
+]

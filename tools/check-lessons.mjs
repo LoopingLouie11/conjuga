@@ -18,8 +18,17 @@ for (const c of courses) {
       ex++;
       const q = `${w}#${i + 1}`;
       if ((e.q || '').split('___').length !== 2) p.push(`${q}: genau eine Lücke ___ nötig`);
-      if (e.type === 'choice') { if (!Array.isArray(e.options) || e.options.length < 2 || !(e.answer >= 0 && e.answer < e.options.length)) p.push(`${q}: choice ungültig`); }
-      else if (e.type === 'gap') { if (!Array.isArray(e.answer) || !e.answer.length) p.push(`${q}: gap braucht answer-Liste`); }
+      if (e.type === 'choice') {
+        if (!Array.isArray(e.options) || e.options.length < 2 || !(e.answer >= 0 && e.answer < e.options.length)) p.push(`${q}: choice ungültig`);
+        // why (optional): pro Option eine Erklärung (null bei der richtigen), Übersetzungsobjekt mit Schlüssel tk
+        if (e.why != null && (!Array.isArray(e.why) || e.why.length !== (e.options || []).length || e.why.some((x, j) => j !== e.answer && x != null && !x[tk]))) p.push(`${q}: why muss je Option {${tk}} oder null sein`);
+        if (new Set((e.options || []).map((o) => String(o).trim().toLowerCase())).size !== (e.options || []).length) p.push(`${q}: doppelte Option`);
+      }
+      else if (e.type === 'gap') {
+        if (!Array.isArray(e.answer) || !e.answer.length) p.push(`${q}: gap braucht answer-Liste`);
+        // mistakes (optional): [{ a: [falsche Antworten], why: {tk} }]
+        if (e.mistakes != null && (!Array.isArray(e.mistakes) || e.mistakes.some((m) => !Array.isArray(m.a) || !m.a.length || !m.why?.[tk] || m.a.some((w) => (e.answer || []).map((x) => x.toLowerCase()).includes(String(w).toLowerCase()))))) p.push(`${q}: mistakes ungültig (a-Liste, why.${tk}, keine richtige Antwort)`);
+      }
       else p.push(`${q}: unbekannter Typ ${e.type}`);
     });
   }

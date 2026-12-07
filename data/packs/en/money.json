@@ -1,0 +1,310 @@
+[
+{
+"w": "bank",
+"en": "el banco",
+"pos": "noun",
+"lvl": "A1",
+"ex": "The bank closes at five.",
+"exEn": "El banco cierra a las cinco."
+},
+{
+"w": "account",
+"en": "la cuenta",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I opened a new account.",
+"exEn": "Abrí una cuenta nueva."
+},
+{
+"w": "checking account",
+"en": "la cuenta corriente",
+"pos": "noun",
+"lvl": "B1",
+"ex": "My salary goes into my checking account.",
+"exEn": "Mi sueldo va a mi cuenta corriente."
+},
+{
+"w": "savings",
+"en": "los ahorros",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I'm using my savings to buy a car.",
+"exEn": "Estoy usando mis ahorros para comprar un coche."
+},
+{
+"w": "balance",
+"en": "el saldo",
+"pos": "noun",
+"lvl": "B1",
+"ex": "What's your account balance?",
+"exEn": "¿Cuál es el saldo de tu cuenta?"
+},
+{
+"w": "credit card",
+"en": "la tarjeta de crédito",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Can I pay with a credit card?",
+"exEn": "¿Puedo pagar con tarjeta de crédito?"
+},
+{
+"w": "debit card",
+"en": "la tarjeta de débito",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I only use my debit card.",
+"exEn": "Solo uso mi tarjeta de débito."
+},
+{
+"w": "ATM",
+"en": "el cajero automático",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I need to find an ATM.",
+"exEn": "Necesito encontrar un cajero automático."
+},
+{
+"w": "cash",
+"en": "el efectivo",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Do you have any cash?",
+"exEn": "¿Tienes algo de efectivo?"
+},
+{
+"w": "change",
+"en": "el cambio (monedas)",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Keep the change.",
+"exEn": "Quédese con el cambio."
+},
+{
+"w": "bill",
+"en": "la factura",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I have to pay the electricity bill.",
+"exEn": "Tengo que pagar la factura de la luz."
+},
+{
+"w": "rent",
+"en": "el alquiler",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The rent is due on the first.",
+"exEn": "El alquiler vence el día primero."
+},
+{
+"w": "salary",
+"en": "el sueldo",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Her salary is quite good.",
+"exEn": "Su sueldo es bastante bueno."
+},
+{
+"w": "tax",
+"en": "el impuesto",
+"pos": "noun",
+"lvl": "B1",
+"ex": "You have to pay income tax.",
+"exEn": "Tienes que pagar impuesto sobre la renta."
+},
+{
+"w": "loan",
+"en": "el préstamo",
+"pos": "noun",
+"lvl": "B1",
+"ex": "He took out a loan for the house.",
+"exEn": "Pidió un préstamo para la casa."
+},
+{
+"w": "mortgage",
+"en": "la hipoteca",
+"pos": "noun",
+"lvl": "B2",
+"ex": "They pay the mortgage every month.",
+"exEn": "Pagan la hipoteca cada mes."
+},
+{
+"w": "interest",
+"en": "el interés",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The bank charges a high interest rate.",
+"exEn": "El banco cobra una tasa de interés alta."
+},
+{
+"w": "debt",
+"en": "la deuda",
+"pos": "noun",
+"lvl": "B1",
+"ex": "She is paying off her debt.",
+"exEn": "Está pagando su deuda."
+},
+{
+"w": "budget",
+"en": "el presupuesto",
+"pos": "noun",
+"lvl": "B1",
+"ex": "We need to stick to our budget.",
+"exEn": "Tenemos que ceñirnos al presupuesto."
+},
+{
+"w": "receipt",
+"en": "el recibo",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Keep the receipt in case you return it.",
+"exEn": "Guarda el recibo por si lo devuelves."
+},
+{
+"w": "to spend",
+"en": "gastar",
+"pos": "verb",
+"lvl": "A2",
+"ex": "He spends too much on clothes.",
+"exEn": "Gasta demasiado en ropa."
+},
+{
+"w": "to withdraw",
+"en": "retirar (dinero)",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I withdrew two hundred dollars.",
+"exEn": "Retiré doscientos dólares."
+},
+{
+"w": "to deposit",
+"en": "depositar",
+"pos": "verb",
+"lvl": "B1",
+"ex": "She deposited her check this morning.",
+"exEn": "Depositó su cheque esta mañana."
+},
+{
+"w": "to borrow",
+"en": "pedir prestado",
+"pos": "verb",
+"lvl": "A2",
+"ex": "Can I borrow ten dollars?",
+"exEn": "¿Puedo pedirte prestados diez dólares?"
+},
+{
+"w": "to owe",
+"en": "deber (dinero)",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I owe you twenty dollars.",
+"exEn": "Te debo veinte dólares."
+},
+{
+"w": "to afford",
+"en": "permitirse",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I can't afford a new phone.",
+"exEn": "No puedo permitirme un teléfono nuevo."
+},
+{
+"w": "to invest",
+"en": "invertir",
+"pos": "verb",
+"lvl": "B1",
+"ex": "They invested in real estate.",
+"exEn": "Invirtieron en bienes raíces."
+},
+{
+"w": "to transfer",
+"en": "transferir",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I'll transfer the money tomorrow.",
+"exEn": "Transferiré el dinero mañana."
+},
+{
+"w": "broke",
+"en": "sin un centavo",
+"pos": "adj",
+"lvl": "B1",
+"ex": "I'm broke until payday.",
+"exEn": "No tengo un centavo hasta el día de pago."
+},
+{
+"w": "wealthy",
+"en": "adinerado",
+"pos": "adj",
+"lvl": "B2",
+"ex": "He comes from a wealthy family.",
+"exEn": "Viene de una familia adinerada."
+},
+{
+"w": "How much does it cost?",
+"en": "¿Cuánto cuesta?",
+"pos": "phrase",
+"lvl": "A1"
+},
+{
+"w": "Could I have the bill, please?",
+"en": "¿Me trae la cuenta, por favor?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "It's a rip-off.",
+"en": "Es un robo.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "I'm saving up for a trip.",
+"en": "Estoy ahorrando para un viaje.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Can you break a twenty?",
+"en": "¿Puede cambiarme un billete de veinte?",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "It's worth the money.",
+"en": "Vale lo que cuesta.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "wallet",
+"en": "la cartera",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I lost my wallet on the bus.",
+"exEn": "Perdí mi cartera en el bus."
+},
+{
+"w": "coin",
+"en": "la moneda",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I only have a few coins.",
+"exEn": "Solo tengo unas pocas monedas."
+},
+{
+"w": "paycheck",
+"en": "el cheque del sueldo",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I get my paycheck every two weeks.",
+"exEn": "Recibo mi cheque del sueldo cada dos semanas."
+},
+{
+"w": "discount",
+"en": "el descuento",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Students get a discount.",
+"exEn": "Los estudiantes tienen descuento."
+}
+]

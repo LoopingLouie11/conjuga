@@ -61,3 +61,17 @@
 /* Auffrischen */
 .les-due { flex: none; font-size: calc(11px * var(--fs, 1)); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--warn); background: var(--warn-bg); border-radius: 999px; padding: 3px 8px; margin-right: 8px; }
 .les-row .les-due:last-child { margin-right: 0; }
+/* Bei falscher Antwort: warum die Wahl falsch war + Regel zum Nachlesen */
+.les-why { font-size: calc(15px * var(--fs, 1)); line-height: 1.4; color: var(--bad); font-weight: 600; margin-bottom: 6px; }
+.les-rule { margin-top: 8px; border-top: 1px solid var(--sep); padding-top: 6px; }
+.les-rule summary { cursor: pointer; font-weight: 600; color: var(--accent); font-size: calc(14px * var(--fs, 1)); }
+.les-rule-body { font-size: calc(14px * var(--fs, 1)); line-height: 1.45; margin-top: 6px; }
+.les-rule-body table { border-collapse: collapse; margin: 6px 0; }
+.les-rule-body td, .les-rule-body th { border: 1px solid var(--line); padding: 3px 7px; text-align: left; }
+/* reichere Einführungen: Tabellen, Tipp- und Fehlerkästen */
+.les-intro table { border-collapse: collapse; margin: 8px 0; font-size: calc(15px * var(--fs, 1)); }
+.les-intro td, .les-intro th { border: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+.les-intro th { background: var(--surface-2); }
+.les-intro .tip, .les-intro .warn, .les-rule-body .tip, .les-rule-body .warn { border-radius: 10px; padding: 8px 10px; margin: 10px 0; font-size: calc(15px * var(--fs, 1)); }
+.les-intro .tip, .les-rule-body .tip { background: color-mix(in srgb, var(--ok) 12%, transparent); }
+.les-intro .warn, .les-rule-body .warn { background: color-mix(in srgb, var(--bad) 12%, transparent); }

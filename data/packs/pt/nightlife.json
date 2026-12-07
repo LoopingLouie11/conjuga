@@ -1,0 +1,346 @@
+[
+ {
+  "w": "a boate",
+  "en": "nightclub",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A boate fica aberta até as cinco.",
+  "exEn": "The nightclub stays open until five."
+ },
+ {
+  "w": "o ingresso",
+  "en": "ticket",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Comprei dois ingressos para o show.",
+  "exEn": "I bought two tickets for the show."
+ },
+ {
+  "w": "o segurança",
+  "en": "bouncer, security guard",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O segurança não me deixou entrar.",
+  "exEn": "The bouncer wouldn't let me in."
+ },
+ {
+  "w": "a pista de dança",
+  "en": "dance floor",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A pista de dança estava lotada.",
+  "exEn": "The dance floor was packed."
+ },
+ {
+  "w": "o DJ",
+  "en": "DJ",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O DJ tocou até de madrugada.",
+  "exEn": "The DJ played until the early morning."
+ },
+ {
+  "w": "a caipirinha",
+  "en": "caipirinha (lime cocktail)",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Uma caipirinha de limão, por favor.",
+  "exEn": "A lime caipirinha, please."
+ },
+ {
+  "w": "a ressaca",
+  "en": "hangover",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Hoje estou com uma ressaca terrível.",
+  "exEn": "I have a terrible hangover today."
+ },
+ {
+  "w": "a madrugada",
+  "en": "early morning hours",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Chegamos em casa de madrugada.",
+  "exEn": "We got home in the early hours."
+ },
+ {
+  "w": "a saideira",
+  "en": "last drink of the night",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Vamos pedir a saideira?",
+  "exEn": "Shall we order the last round?"
+ },
+ {
+  "w": "a vaquinha",
+  "en": "group collection (splitting costs)",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Vamos fazer uma vaquinha para a festa.",
+  "exEn": "Let's chip in for the party."
+ },
+ {
+  "w": "curtir",
+  "en": "to enjoy, to have fun",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Curti muito a festa ontem.",
+  "exEn": "I really enjoyed the party yesterday."
+ },
+ {
+  "w": "brindar",
+  "en": "to toast",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Vamos brindar ao novo ano!",
+  "exEn": "Let's toast to the new year!"
+ },
+ {
+  "w": "pagar uma rodada",
+  "en": "to buy a round",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Hoje eu pago uma rodada para todo mundo.",
+  "exEn": "Today I'm buying a round for everyone."
+ },
+ {
+  "w": "animado",
+  "en": "lively, excited",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "A festa estava muito animada.",
+  "exEn": "The party was very lively."
+ },
+ {
+  "w": "bêbado",
+  "en": "drunk",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ele ficou bêbado e começou a cantar.",
+  "exEn": "He got drunk and started singing."
+ },
+ {
+  "w": "lotado",
+  "en": "packed, full",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O bar estava lotado.",
+  "exEn": "The bar was packed."
+ },
+ {
+  "w": "entediado",
+  "en": "bored",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Estava entediada e fui embora cedo.",
+  "exEn": "I was bored and left early."
+ },
+ {
+  "w": "de graça",
+  "en": "for free",
+  "pos": "adv",
+  "lvl": "A2",
+  "ex": "A entrada é de graça até meia-noite.",
+  "exEn": "Entry is free until midnight."
+ },
+ {
+  "w": "Que horas a festa começa?",
+  "en": "What time does the party start?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Que horas a festa começa amanhã?",
+  "exEn": "What time does the party start tomorrow?"
+ },
+ {
+  "w": "Vou nessa.",
+  "en": "I'm heading out.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Foi ótimo, mas eu vou nessa.",
+  "exEn": "It was great, but I'm heading out."
+ },
+ {
+  "w": "Quem vai dirigir?",
+  "en": "Who is driving?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Quem vai dirigir na volta?",
+  "exEn": "Who is driving on the way back?"
+ },
+ {
+  "w": "Estou na lista.",
+  "en": "I'm on the list.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Meu nome está na lista, pode conferir.",
+  "exEn": "My name is on the list, you can check."
+ },
+ {
+  "w": "A noite é uma criança.",
+  "en": "The night is young.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Calma, a noite ainda é uma criança!",
+  "exEn": "Relax, the night is still young!"
+ },
+ {
+  "w": "Vamos para outro lugar?",
+  "en": "Shall we go somewhere else?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Aqui está cheio, vamos para outro lugar?",
+  "exEn": "It's crowded here, shall we go somewhere else?"
+ },
+ {
+  "w": "Chama um táxi.",
+  "en": "Call a cab.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Já é tarde, chama um táxi.",
+  "exEn": "It's late, call a cab."
+ },
+ {
+  "w": "Foi uma noite inesquecível.",
+  "en": "It was an unforgettable night.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Foi uma noite inesquecível!",
+  "exEn": "It was an unforgettable night!"
+ },
+ {
+  "w": "o rolê",
+  "en": "outing, hangout",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Vai ter rolê no sábado?",
+  "exEn": "Is there a hangout on Saturday?"
+ },
+ {
+  "w": "o anfitrião",
+  "en": "host",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "O anfitrião serviu todo mundo.",
+  "exEn": "The host served everyone."
+ },
+ {
+  "w": "o churrasco",
+  "en": "barbecue",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Vamos fazer um churrasco no domingo.",
+  "exEn": "We're going to have a barbecue on Sunday."
+ },
+ {
+  "w": "o samba",
+  "en": "samba",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Tem roda de samba toda sexta.",
+  "exEn": "There is a samba circle every Friday."
+ },
+ {
+  "w": "o forró",
+  "en": "forró (dance and music)",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Dançamos forró a noite toda.",
+  "exEn": "We danced forró all night."
+ },
+ {
+  "w": "a roda de samba",
+  "en": "samba circle",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A roda de samba começa às sete.",
+  "exEn": "The samba circle starts at seven."
+ },
+ {
+  "w": "o pagode",
+  "en": "pagode (music genre)",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Fomos a um show de pagode.",
+  "exEn": "We went to a pagode concert."
+ },
+ {
+  "w": "o carnaval",
+  "en": "carnival",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O carnaval no Rio é famoso.",
+  "exEn": "Carnival in Rio is famous."
+ },
+ {
+  "w": "o bloco",
+  "en": "street carnival group",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Pulamos o carnaval num bloco.",
+  "exEn": "We partied at carnival in a street group."
+ },
+ {
+  "w": "o happy hour",
+  "en": "happy hour",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Vamos ao happy hour depois do trabalho?",
+  "exEn": "Shall we go to happy hour after work?"
+ },
+ {
+  "w": "o chope",
+  "en": "draft beer",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Dois chopes, por favor.",
+  "exEn": "Two draft beers, please."
+ },
+ {
+  "w": "a lista de convidados",
+  "en": "guest list",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Meu nome não está na lista de convidados.",
+  "exEn": "My name isn't on the guest list."
+ },
+ {
+  "w": "a fantasia",
+  "en": "costume",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Comprei uma fantasia para a festa.",
+  "exEn": "I bought a costume for the party."
+ },
+ {
+  "w": "o amanhecer",
+  "en": "dawn, sunrise",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Dançamos até o amanhecer.",
+  "exEn": "We danced until dawn."
+ }
+]

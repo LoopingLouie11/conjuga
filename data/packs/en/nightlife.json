@@ -1,0 +1,300 @@
+[
+{
+"w": "nightclub",
+"en": "la discoteca",
+"pos": "noun",
+"lvl": "A2",
+"ex": "We went to a nightclub on Saturday.",
+"exEn": "Fuimos a una discoteca el sábado."
+},
+{
+"w": "bar",
+"en": "el bar",
+"pos": "noun",
+"lvl": "A1",
+"ex": "Let's meet at the bar near my house.",
+"exEn": "Quedemos en el bar cerca de mi casa."
+},
+{
+"w": "party",
+"en": "la fiesta",
+"pos": "noun",
+"lvl": "A1",
+"ex": "The party starts at ten.",
+"exEn": "La fiesta empieza a las diez."
+},
+{
+"w": "DJ",
+"en": "el DJ",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The DJ plays great music.",
+"exEn": "El DJ pone muy buena música."
+},
+{
+"w": "dance floor",
+"en": "la pista de baile",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The dance floor was packed.",
+"exEn": "La pista de baile estaba llena."
+},
+{
+"w": "bouncer",
+"en": "el portero (de discoteca)",
+"pos": "noun",
+"lvl": "B2",
+"ex": "The bouncer checked our IDs.",
+"exEn": "El portero revisó nuestros documentos."
+},
+{
+"w": "cover charge",
+"en": "la entrada (que se paga)",
+"pos": "noun",
+"lvl": "B2",
+"ex": "There is a ten-dollar cover charge.",
+"exEn": "La entrada cuesta diez dólares."
+},
+{
+"w": "line",
+"en": "la fila",
+"pos": "noun",
+"lvl": "A2",
+"ex": "We waited in line for an hour.",
+"exEn": "Esperamos en la fila una hora."
+},
+{
+"w": "ID",
+"en": "el documento de identidad",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Do you have your ID with you?",
+"exEn": "¿Llevas tu documento contigo?"
+},
+{
+"w": "drink",
+"en": "la bebida",
+"pos": "noun",
+"lvl": "A1",
+"ex": "Can I buy you a drink?",
+"exEn": "¿Te invito a una bebida?"
+},
+{
+"w": "cocktail",
+"en": "el cóctel",
+"pos": "noun",
+"lvl": "A2",
+"ex": "She ordered a fruity cocktail.",
+"exEn": "Pidió un cóctel de frutas."
+},
+{
+"w": "beer",
+"en": "la cerveza",
+"pos": "noun",
+"lvl": "A1",
+"ex": "He ordered two beers.",
+"exEn": "Pidió dos cervezas."
+},
+{
+"w": "round",
+"en": "la ronda",
+"pos": "noun",
+"lvl": "B1",
+"ex": "It's my turn to buy the next round.",
+"exEn": "Me toca pagar la siguiente ronda."
+},
+{
+"w": "tab",
+"en": "la cuenta (del bar)",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Please put it on my tab.",
+"exEn": "Por favor, cárguelo a mi cuenta."
+},
+{
+"w": "hangover",
+"en": "la resaca",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I woke up with a terrible hangover.",
+"exEn": "Desperté con una resaca terrible."
+},
+{
+"w": "playlist",
+"en": "la lista de reproducción",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Who made this playlist?",
+"exEn": "¿Quién hizo esta lista de reproducción?"
+},
+{
+"w": "to go out",
+"en": "salir",
+"pos": "verb",
+"lvl": "A1",
+"ex": "Do you want to go out tonight?",
+"exEn": "¿Quieres salir esta noche?"
+},
+{
+"w": "to hang out",
+"en": "pasar el rato",
+"pos": "verb",
+"lvl": "B1",
+"ex": "We usually hang out downtown.",
+"exEn": "Solemos pasar el rato en el centro."
+},
+{
+"w": "to stay out late",
+"en": "quedarse fuera hasta tarde",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I stayed out late last night.",
+"exEn": "Anoche me quedé fuera hasta tarde."
+},
+{
+"w": "to throw a party",
+"en": "hacer una fiesta",
+"pos": "verb",
+"lvl": "B1",
+"ex": "They're throwing a party on Saturday.",
+"exEn": "Van a hacer una fiesta el sábado."
+},
+{
+"w": "to get drunk",
+"en": "emborracharse",
+"pos": "verb",
+"lvl": "B1",
+"ex": "He got drunk at the wedding.",
+"exEn": "Se emborrachó en la boda."
+},
+{
+"w": "to sober up",
+"en": "desembriagarse",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Drink some water to sober up.",
+"exEn": "Toma agua para desembriagarte."
+},
+{
+"w": "to book a table",
+"en": "reservar una mesa",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I booked a table for six.",
+"exEn": "Reservé una mesa para seis."
+},
+{
+"w": "to crash",
+"en": "quedarse a dormir (en casa ajena)",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Can I crash at your place tonight?",
+"exEn": "¿Puedo quedarme a dormir en tu casa esta noche?"
+},
+{
+"w": "crowded",
+"en": "lleno de gente",
+"pos": "adj",
+"lvl": "A2",
+"ex": "The club was too crowded.",
+"exEn": "La discoteca estaba demasiado llena."
+},
+{
+"w": "loud",
+"en": "ruidoso, fuerte",
+"pos": "adj",
+"lvl": "A2",
+"ex": "The music is too loud.",
+"exEn": "La música está demasiado fuerte."
+},
+{
+"w": "drunk",
+"en": "borracho",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Don't drive if you're drunk.",
+"exEn": "No manejes si estás borracho."
+},
+{
+"w": "tipsy",
+"en": "achispado",
+"pos": "adj",
+"lvl": "B2",
+"ex": "I'm a little tipsy.",
+"exEn": "Estoy un poco achispado."
+},
+{
+"w": "What's the plan for tonight?",
+"en": "¿Cuál es el plan para esta noche?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Are you coming out tonight?",
+"en": "¿Sales esta noche?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Let's grab a drink.",
+"en": "Vamos a tomar algo.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "It's on me.",
+"en": "Yo invito.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Let's split the bill.",
+"en": "Dividamos la cuenta.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Last call!",
+"en": "¡Última ronda!",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "I'm the designated driver.",
+"en": "Yo soy el conductor designado.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "What time does it close?",
+"en": "¿A qué hora cierra?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Can I get a ride home?",
+"en": "¿Me llevas a casa?",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "The night is young.",
+"en": "La noche es joven.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "I'm not into clubbing.",
+"en": "No me gusta ir a discotecas.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "wristband",
+"en": "la pulsera",
+"pos": "noun",
+"lvl": "B2",
+"ex": "They gave us a wristband at the door.",
+"exEn": "Nos dieron una pulsera en la puerta."
+}
+]

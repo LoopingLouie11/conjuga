@@ -1,0 +1,345 @@
+[
+{
+"w": "la red social",
+"en": "social network",
+"pos": "noun",
+"lvl": "A2",
+"g": "f",
+"ex": "Paso mucho tiempo en las redes sociales.",
+"exEn": "I spend a lot of time on social networks."
+},
+{
+"w": "el perfil",
+"en": "profile",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Actualicé mi perfil con una foto nueva.",
+"exEn": "I updated my profile with a new photo."
+},
+{
+"w": "el seguidor",
+"en": "follower",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Tiene más de mil seguidores.",
+"exEn": "He has more than a thousand followers."
+},
+{
+"w": "dejar de seguir",
+"en": "to unfollow",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Dejé de seguirlo porque publica demasiado.",
+"exEn": "I unfollowed him because he posts too much."
+},
+{
+"w": "la publicación",
+"en": "post",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Su última publicación tiene mil likes.",
+"exEn": "His latest post has a thousand likes."
+},
+{
+"w": "publicar",
+"en": "to post, publish",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Publiqué unas fotos del viaje.",
+"exEn": "I posted some photos from the trip."
+},
+{
+"w": "descargar",
+"en": "to download",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Descargué la aplicación gratis.",
+"exEn": "I downloaded the app for free."
+},
+{
+"w": "el chat",
+"en": "chat",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Estamos en el mismo chat de grupo.",
+"exEn": "We are in the same group chat."
+},
+{
+"w": "etiquetar",
+"en": "to tag",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Me etiquetaron en una foto.",
+"exEn": "They tagged me in a photo."
+},
+{
+"w": "el comentario",
+"en": "comment",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Dejó un comentario muy amable.",
+"exEn": "He left a very kind comment."
+},
+{
+"w": "el me gusta",
+"en": "like",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "La foto tiene muchos me gusta.",
+"exEn": "The photo has lots of likes."
+},
+{
+"w": "el usuario",
+"en": "user",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Elige un nombre de usuario.",
+"exEn": "Choose a username."
+},
+{
+"w": "iniciar sesión",
+"en": "to log in",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Tienes que iniciar sesión primero.",
+"exEn": "You have to log in first."
+},
+{
+"w": "cerrar sesión",
+"en": "to log out",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "No olvides cerrar sesión.",
+"exEn": "Don't forget to log out."
+},
+{
+"w": "la privacidad",
+"en": "privacy",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Cuida tu privacidad en internet.",
+"exEn": "Take care of your privacy online."
+},
+{
+"w": "bloquear",
+"en": "to block",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Lo bloqueé porque me molestaba.",
+"exEn": "I blocked him because he bothered me."
+},
+{
+"w": "el seguidor falso",
+"en": "fake follower",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Compró seguidores falsos.",
+"exEn": "He bought fake followers."
+},
+{
+"w": "el influencer",
+"en": "influencer",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Mi prima es influencer de moda.",
+"exEn": "My cousin is a fashion influencer."
+},
+{
+"w": "viral",
+"en": "viral",
+"pos": "adj",
+"lvl": "B1",
+"ex": "El vídeo se hizo viral en horas.",
+"exEn": "The video went viral in hours."
+},
+{
+"w": "la noticia falsa",
+"en": "fake news",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Esa noticia falsa se compartió mucho.",
+"exEn": "That fake news item was widely shared."
+},
+{
+"w": "el directo",
+"en": "live stream",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Haré un directo esta tarde.",
+"exEn": "I'll do a live stream this afternoon."
+},
+{
+"w": "la captura de pantalla",
+"en": "screenshot",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Hice una captura de pantalla del mensaje.",
+"exEn": "I took a screenshot of the message."
+},
+{
+"w": "la notificación",
+"en": "notification",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Me llegan cien notificaciones al día.",
+"exEn": "I get a hundred notifications a day."
+},
+{
+"w": "el grupo de WhatsApp",
+"en": "WhatsApp group",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El grupo de WhatsApp de la clase no para.",
+"exEn": "The class WhatsApp group never stops."
+},
+{
+"w": "mandar un audio",
+"en": "to send a voice message",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Te mando un audio, es más rápido.",
+"exEn": "I'll send you a voice message, it's quicker."
+},
+{
+"w": "el emoticono",
+"en": "emoji",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Pon un emoticono sonriente.",
+"exEn": "Put a smiling emoji."
+},
+{
+"w": "estar conectado",
+"en": "to be online",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Estoy conectado desde las ocho.",
+"exEn": "I've been online since eight."
+},
+{
+"w": "estar desconectado",
+"en": "to be offline",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Mi amigo está desconectado hoy.",
+"exEn": "My friend is offline today."
+},
+{
+"w": "me hace falta batería",
+"en": "my battery is low",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Me hace falta batería, no puedo hablar.",
+"exEn": "My battery is low, I can't talk."
+},
+{
+"w": "¿Me pasas tu usuario?",
+"en": "Can you give me your username?",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "¿Me pasas tu usuario de Instagram?",
+"exEn": "Can you give me your Instagram username?"
+},
+{
+"w": "Te sigo",
+"en": "I'll follow you",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Vale, te sigo ahora mismo.",
+"exEn": "OK, I'll follow you right now."
+},
+{
+"w": "Te escribo luego",
+"en": "I'll text you later",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Ahora no puedo, te escribo luego.",
+"exEn": "I can't now, I'll text you later."
+},
+{
+"w": "Mándame una foto",
+"en": "Send me a photo",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Mándame una foto del lugar.",
+"exEn": "Send me a photo of the place."
+},
+{
+"w": "estar enganchado",
+"en": "to be hooked",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Estoy enganchado al móvil.",
+"exEn": "I'm hooked on my phone."
+},
+{
+"w": "el algoritmo",
+"en": "algorithm",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El algoritmo me enseña vídeos de cocina.",
+"exEn": "The algorithm shows me cooking videos."
+},
+{
+"w": "la videollamada",
+"en": "video call",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Hacemos una videollamada cada domingo.",
+"exEn": "We have a video call every Sunday."
+},
+{
+"w": "el hilo",
+"en": "thread",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Lee el hilo completo antes de opinar.",
+"exEn": "Read the whole thread before commenting."
+},
+{
+"w": "la cobertura",
+"en": "signal coverage",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "No hay cobertura en la montaña.",
+"exEn": "There is no signal in the mountains."
+},
+{
+"w": "el titular",
+"en": "headline",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Solo leí el titular de la noticia.",
+"exEn": "I only read the headline of the news item."
+},
+{
+"w": "la foto de perfil",
+"en": "profile picture",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Cambié mi foto de perfil.",
+"exEn": "I changed my profile picture."
+}
+]

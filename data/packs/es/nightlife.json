@@ -1,0 +1,347 @@
+[
+{
+"w": "el cóctel",
+"en": "cocktail",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Pidió un cóctel de frutas.",
+"exEn": "She ordered a fruit cocktail."
+},
+{
+"w": "la barra",
+"en": "bar counter",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Nos sentamos en la barra.",
+"exEn": "We sat at the bar."
+},
+{
+"w": "la ronda",
+"en": "round (of drinks)",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Esta ronda la pago yo.",
+"exEn": "This round is on me."
+},
+{
+"w": "el portero",
+"en": "bouncer",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El portero no me dejó entrar.",
+"exEn": "The bouncer didn't let me in."
+},
+{
+"w": "el DJ",
+"en": "DJ",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El DJ puso música increíble.",
+"exEn": "The DJ played amazing music."
+},
+{
+"w": "la pista de baile",
+"en": "dance floor",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La pista de baile estaba llena.",
+"exEn": "The dance floor was full."
+},
+{
+"w": "brindar",
+"en": "to toast",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Brindemos por los novios.",
+"exEn": "Let's toast the bride and groom."
+},
+{
+"w": "la resaca",
+"en": "hangover",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Tengo una resaca terrible.",
+"exEn": "I have a terrible hangover."
+},
+{
+"w": "borracho",
+"en": "drunk",
+"pos": "adj",
+"lvl": "A2",
+"ex": "Estaba tan borracho que no recordaba nada.",
+"exEn": "He was so drunk he remembered nothing."
+},
+{
+"w": "trasnochar",
+"en": "to stay up late",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Los sábados siempre trasnochamos.",
+"exEn": "On Saturdays we always stay up late."
+},
+{
+"w": "la madrugada",
+"en": "early morning hours",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Volvimos a casa de madrugada.",
+"exEn": "We got home in the early hours."
+},
+{
+"w": "la juerga",
+"en": "spree, partying",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Se fueron de juerga toda la noche.",
+"exEn": "They partied all night."
+},
+{
+"w": "irse de fiesta",
+"en": "to go out partying",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Este fin de semana nos vamos de fiesta.",
+"exEn": "This weekend we're going out partying."
+},
+{
+"w": "el ambiente",
+"en": "atmosphere",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Hay muy buen ambiente en este local.",
+"exEn": "There is a great atmosphere in this place."
+},
+{
+"w": "animado",
+"en": "lively",
+"pos": "adj",
+"lvl": "B1",
+"ex": "La fiesta estuvo muy animada.",
+"exEn": "The party was very lively."
+},
+{
+"w": "pasarlo bien",
+"en": "to have a good time",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "¡Que lo paséis bien!",
+"exEn": "Have a good time!"
+},
+{
+"w": "¿Qué te pongo?",
+"en": "What can I get you?",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Buenas noches, ¿qué te pongo?",
+"exEn": "Good evening, what can I get you?"
+},
+{
+"w": "el guardarropa",
+"en": "cloakroom",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Dejé el abrigo en el guardarropa.",
+"exEn": "I left my coat in the cloakroom."
+},
+{
+"w": "el escenario",
+"en": "stage",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "La banda salió al escenario.",
+"exEn": "The band came onto the stage."
+},
+{
+"w": "quedarse dormido",
+"en": "to fall asleep",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Me quedé dormido en el sofá.",
+"exEn": "I fell asleep on the sofa."
+},
+{
+"w": "vamos de tapas",
+"en": "let's go for tapas",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "El jueves vamos de tapas por el centro.",
+"exEn": "On Thursday we're going for tapas downtown."
+},
+{
+"w": "el botellón",
+"en": "street drinking party",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Los jóvenes hacen botellón en la plaza.",
+"exEn": "Young people have outdoor drinking parties in the square."
+},
+{
+"w": "la caña",
+"en": "small draught beer",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Ponme una caña, por favor.",
+"exEn": "A small beer for me, please."
+},
+{
+"w": "el chupito",
+"en": "shot",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Nos tomamos un chupito de tequila.",
+"exEn": "We had a shot of tequila."
+},
+{
+"w": "el local",
+"en": "venue, premises",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Este local abre hasta las seis de la mañana.",
+"exEn": "This place stays open until six a.m."
+},
+{
+"w": "la barra libre",
+"en": "open bar",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La boda tenía barra libre.",
+"exEn": "The wedding had an open bar."
+},
+{
+"w": "el vestuario",
+"en": "outfit, wardrobe",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Elegí un vestuario elegante para la noche.",
+"exEn": "I chose an elegant outfit for the night."
+},
+{
+"w": "el anfitrión",
+"en": "host",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El anfitrión recibió a todos en la puerta.",
+"exEn": "The host welcomed everyone at the door."
+},
+{
+"w": "el invitado",
+"en": "guest",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Hay cien invitados en la boda.",
+"exEn": "There are a hundred guests at the wedding."
+},
+{
+"w": "el karaoke",
+"en": "karaoke",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Cantamos en el karaoke hasta tarde.",
+"exEn": "We sang at the karaoke until late."
+},
+{
+"w": "el cantante",
+"en": "singer",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "El cantante saludó al público.",
+"exEn": "The singer greeted the audience."
+},
+{
+"w": "la sala",
+"en": "venue, hall",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La sala de conciertos estaba llena.",
+"exEn": "The concert hall was full."
+},
+{
+"w": "el reservado",
+"en": "private area",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Tenemos un reservado para el grupo.",
+"exEn": "We have a private area for the group."
+},
+{
+"w": "mezclar",
+"en": "to mix",
+"pos": "verb",
+"lvl": "B1",
+"ex": "El camarero mezcla muy bien los cócteles.",
+"exEn": "The bartender mixes cocktails very well."
+},
+{
+"w": "animarse",
+"en": "to cheer up, to be up for it",
+"pos": "verb",
+"lvl": "B1",
+"ex": "¿Te animas a venir esta noche?",
+"exEn": "Are you up for coming tonight?"
+},
+{
+"w": "apuntarse",
+"en": "to join in, sign up",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Yo me apunto a la fiesta.",
+"exEn": "I'm in for the party."
+},
+{
+"w": "cerrar el local",
+"en": "to close the venue",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Cierran el local a las cinco.",
+"exEn": "They close the venue at five."
+},
+{
+"w": "¿Te apuntas?",
+"en": "Are you in?",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Vamos a cenar y luego al cine, ¿te apuntas?",
+"exEn": "We're going for dinner and then the cinema, are you in?"
+},
+{
+"w": "¡Qué ambiente!",
+"en": "What a vibe!",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "¡Qué ambiente hay esta noche!",
+"exEn": "What a vibe tonight!"
+},
+{
+"w": "la última copa",
+"en": "last drink",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Una última copa y nos vamos.",
+"exEn": "One last drink and we're off."
+}
+]

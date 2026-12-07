@@ -79,6 +79,46 @@
    "id": "slang",
    "icon": "😎",
    "en": "Colloquial speech"
+  },
+  {
+   "id": "dating",
+   "icon": "💘",
+   "en": "Dating & relationships"
+  },
+  {
+   "id": "nightlife",
+   "icon": "🎉",
+   "en": "Going out & parties"
+  },
+  {
+   "id": "university",
+   "icon": "🎓",
+   "en": "School & university"
+  },
+  {
+   "id": "money",
+   "icon": "💳",
+   "en": "Money & banking"
+  },
+  {
+   "id": "culture",
+   "icon": "🎬",
+   "en": "Movies, music & books"
+  },
+  {
+   "id": "driving",
+   "icon": "🚗",
+   "en": "Car & driving"
+  },
+  {
+   "id": "socialmedia",
+   "icon": "📱",
+   "en": "Phone & social media"
+  },
+  {
+   "id": "opinions",
+   "icon": "💬",
+   "en": "Opinions & discussion"
   }
  ]
 }

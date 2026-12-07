@@ -13,7 +13,9 @@ const slug = (s) => s.toLowerCase().replace(/^(el\/la|los\/las|el|la|los|las|o|a
   .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 
 // Paketnamen für den Kurs en (Spanisch); die anderen Kurse nutzen den englischen Namen aus packs.json
-const NAMES_ES = { travel: 'Viajes y aeropuerto', work: 'Trabajo y oficina', kitchen: 'Cocina', health: 'Salud y médico', tech: 'Tecnología e internet', feelings: 'Sentimientos y relaciones', nature: 'Naturaleza y medio ambiente', sport: 'Deporte y fitness', idioms: 'Modismos y refranes', travelphrases: 'Frases para viajar', restaurant: 'En el restaurante', shopping: 'De compras', smalltalk: 'Conversación informal', emergency: 'Emergencias', household: 'Vida cotidiana y hogar', slang: 'Lenguaje coloquial' };
+const NAMES_ES = { travel: 'Viajes y aeropuerto', work: 'Trabajo y oficina', kitchen: 'Cocina', health: 'Salud y médico', tech: 'Tecnología e internet', feelings: 'Sentimientos y relaciones', nature: 'Naturaleza y medio ambiente', sport: 'Deporte y fitness', idioms: 'Modismos y refranes', travelphrases: 'Frases para viajar', restaurant: 'En el restaurante', shopping: 'De compras', smalltalk: 'Conversación informal', emergency: 'Emergencias', household: 'Vida cotidiana y hogar', slang: 'Lenguaje coloquial',
+  dating: 'Citas y relaciones', nightlife: 'Salir de fiesta', university: 'Escuela y universidad', money: 'Dinero y banco',
+  culture: 'Cine, música y libros', driving: 'Coche y conducir', socialmedia: 'Móvil y redes sociales', opinions: 'Opiniones y debates' };
 
 // vorhandener Grundwortschatz je Kurs (Duplikate vermeiden)
 function baseWords(course) {

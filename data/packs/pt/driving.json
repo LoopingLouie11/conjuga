@@ -1,0 +1,347 @@
+[
+ {
+  "w": "a carteira de motorista",
+  "en": "driver's license",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Tirei a carteira de motorista aos dezoito.",
+  "exEn": "I got my driver's license at eighteen."
+ },
+ {
+  "w": "o motorista",
+  "en": "driver",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O motorista parou no sinal.",
+  "exEn": "The driver stopped at the light."
+ },
+ {
+  "w": "o pedágio",
+  "en": "toll",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Pagamos o pedágio na entrada.",
+  "exEn": "We paid the toll at the entrance."
+ },
+ {
+  "w": "a multa",
+  "en": "fine, ticket",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Levei uma multa por excesso de velocidade.",
+  "exEn": "I got a ticket for speeding."
+ },
+ {
+  "w": "a velocidade",
+  "en": "speed",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A velocidade máxima é oitenta.",
+  "exEn": "The maximum speed is eighty."
+ },
+ {
+  "w": "o acidente",
+  "en": "accident",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Houve um acidente na avenida.",
+  "exEn": "There was an accident on the avenue."
+ },
+ {
+  "w": "a gasolina",
+  "en": "gasoline",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A gasolina subiu de novo.",
+  "exEn": "Gasoline went up again."
+ },
+ {
+  "w": "o tanque",
+  "en": "tank",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Encha o tanque, por favor.",
+  "exEn": "Fill the tank, please."
+ },
+ {
+  "w": "o pneu",
+  "en": "tire",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O pneu furou na estrada.",
+  "exEn": "The tire got a flat on the road."
+ },
+ {
+  "w": "o volante",
+  "en": "steering wheel",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ele segurou o volante com força.",
+  "exEn": "He gripped the steering wheel tightly."
+ },
+ {
+  "w": "o freio",
+  "en": "brake",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O freio está falhando.",
+  "exEn": "The brake is failing."
+ },
+ {
+  "w": "o cinto de segurança",
+  "en": "seat belt",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Coloque o cinto de segurança.",
+  "exEn": "Put on your seat belt."
+ },
+ {
+  "w": "a oficina",
+  "en": "repair shop",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Levei o carro à oficina.",
+  "exEn": "I took the car to the repair shop."
+ },
+ {
+  "w": "o motor",
+  "en": "engine",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O motor está fazendo um barulho estranho.",
+  "exEn": "The engine is making a strange noise."
+ },
+ {
+  "w": "estacionar",
+  "en": "to park",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Onde posso estacionar aqui?",
+  "exEn": "Where can I park here?"
+ },
+ {
+  "w": "frear",
+  "en": "to brake",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Tive que frear de repente.",
+  "exEn": "I had to brake suddenly."
+ },
+ {
+  "w": "ultrapassar",
+  "en": "to overtake",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "É proibido ultrapassar aqui.",
+  "exEn": "Overtaking is forbidden here."
+ },
+ {
+  "w": "virar",
+  "en": "to turn",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Vire à esquerda no semáforo.",
+  "exEn": "Turn left at the traffic light."
+ },
+ {
+  "w": "abastecer",
+  "en": "to refuel",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Preciso abastecer o carro.",
+  "exEn": "I need to refuel the car."
+ },
+ {
+  "w": "acelerar",
+  "en": "to accelerate",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Não acelere tanto na curva.",
+  "exEn": "Don't speed up so much on the curve."
+ },
+ {
+  "w": "buzinar",
+  "en": "to honk",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ele buzinou para o pedestre.",
+  "exEn": "He honked at the pedestrian."
+ },
+ {
+  "w": "perigoso",
+  "en": "dangerous",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Essa curva é muito perigosa.",
+  "exEn": "That curve is very dangerous."
+ },
+ {
+  "w": "Vire à direita.",
+  "en": "Turn right.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Vire à direita na próxima rua.",
+  "exEn": "Turn right at the next street."
+ },
+ {
+  "w": "Siga em frente.",
+  "en": "Go straight ahead.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Siga em frente até o semáforo.",
+  "exEn": "Go straight ahead until the traffic light."
+ },
+ {
+  "w": "Encha o tanque, por favor.",
+  "en": "Fill it up, please.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Encha o tanque, por favor, com gasolina comum.",
+  "exEn": "Fill it up, please, with regular gasoline."
+ },
+ {
+  "w": "Estou sem gasolina.",
+  "en": "I'm out of gas.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "O carro parou, estou sem gasolina.",
+  "exEn": "The car stopped, I'm out of gas."
+ },
+ {
+  "w": "O pneu furou.",
+  "en": "I have a flat tire.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "O pneu furou no meio da estrada.",
+  "exEn": "The tire went flat in the middle of the road."
+ },
+ {
+  "w": "Qual é o caminho para...?",
+  "en": "What's the way to...?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Qual é o caminho para o aeroporto?",
+  "exEn": "What's the way to the airport?"
+ },
+ {
+  "w": "Dá para chegar de carro?",
+  "en": "Can you get there by car?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Dá para chegar lá de carro?",
+  "exEn": "Can you get there by car?"
+ },
+ {
+  "w": "o semáforo vermelho",
+  "en": "red light",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Ele passou no semáforo vermelho.",
+  "exEn": "He ran the red light."
+ },
+ {
+  "w": "o retrovisor",
+  "en": "rearview mirror",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Olhe no retrovisor antes de virar.",
+  "exEn": "Look in the rearview mirror before turning."
+ },
+ {
+  "w": "o para-brisa",
+  "en": "windshield",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "O para-brisa está sujo.",
+  "exEn": "The windshield is dirty."
+ },
+ {
+  "w": "o farol",
+  "en": "headlight",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Acenda o farol, está escuro.",
+  "exEn": "Turn on the headlights, it's dark."
+ },
+ {
+  "w": "a buzina",
+  "en": "horn",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A buzina do carro está quebrada.",
+  "exEn": "The car horn is broken."
+ },
+ {
+  "w": "o porta-malas",
+  "en": "trunk",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Coloque as malas no porta-malas.",
+  "exEn": "Put the suitcases in the trunk."
+ },
+ {
+  "w": "a marcha",
+  "en": "gear",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Troque de marcha com cuidado.",
+  "exEn": "Shift gears carefully."
+ },
+ {
+  "w": "o câmbio automático",
+  "en": "automatic transmission",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Meu carro tem câmbio automático.",
+  "exEn": "My car has automatic transmission."
+ },
+ {
+  "w": "a bateria do carro",
+  "en": "car battery",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A bateria do carro descarregou.",
+  "exEn": "The car battery is dead."
+ },
+ {
+  "w": "o guincho",
+  "en": "tow truck",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Chamamos o guincho.",
+  "exEn": "We called the tow truck."
+ },
+ {
+  "w": "o mecânico",
+  "en": "mechanic",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O mecânico consertou o freio.",
+  "exEn": "The mechanic fixed the brake."
+ }
+]

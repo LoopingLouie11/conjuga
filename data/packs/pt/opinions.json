@@ -1,0 +1,335 @@
+[
+ {
+  "w": "o argumento",
+  "en": "argument",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Seu argumento é muito convincente.",
+  "exEn": "Your argument is very convincing."
+ },
+ {
+  "w": "o ponto de vista",
+  "en": "point of view",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Do meu ponto de vista, ele está certo.",
+  "exEn": "From my point of view, he is right."
+ },
+ {
+  "w": "o debate",
+  "en": "debate",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O debate durou duas horas.",
+  "exEn": "The debate lasted two hours."
+ },
+ {
+  "w": "a razão",
+  "en": "reason, right",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Você tem razão.",
+  "exEn": "You are right."
+ },
+ {
+  "w": "a dúvida",
+  "en": "doubt",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Tenho uma dúvida sobre isso.",
+  "exEn": "I have a question about that."
+ },
+ {
+  "w": "a vantagem",
+  "en": "advantage",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Uma vantagem é o preço baixo.",
+  "exEn": "One advantage is the low price."
+ },
+ {
+  "w": "a desvantagem",
+  "en": "disadvantage",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A desvantagem é a distância.",
+  "exEn": "The disadvantage is the distance."
+ },
+ {
+  "w": "a solução",
+  "en": "solution",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Precisamos achar uma solução.",
+  "exEn": "We need to find a solution."
+ },
+ {
+  "w": "concordar",
+  "en": "to agree",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Eu concordo com você.",
+  "exEn": "I agree with you."
+ },
+ {
+  "w": "discordar",
+  "en": "to disagree",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Discordo totalmente dessa ideia.",
+  "exEn": "I totally disagree with that idea."
+ },
+ {
+  "w": "achar",
+  "en": "to think",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Acho que vai chover.",
+  "exEn": "I think it will rain."
+ },
+ {
+  "w": "opinar",
+  "en": "to give an opinion",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Todos podem opinar na reunião.",
+  "exEn": "Everyone can give their opinion at the meeting."
+ },
+ {
+  "w": "criticar",
+  "en": "to criticize",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Não gosto de criticar os outros.",
+  "exEn": "I don't like criticizing others."
+ },
+ {
+  "w": "duvidar",
+  "en": "to doubt",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Duvido que isso funcione.",
+  "exEn": "I doubt that this will work."
+ },
+ {
+  "w": "justo",
+  "en": "fair",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Acho que a decisão foi justa.",
+  "exEn": "I think the decision was fair."
+ },
+ {
+  "w": "errado",
+  "en": "wrong",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Você está errado nesse ponto.",
+  "exEn": "You are wrong on this point."
+ },
+ {
+  "w": "a favor",
+  "en": "in favor",
+  "pos": "adv",
+  "lvl": "B1",
+  "ex": "Sou a favor da proposta.",
+  "exEn": "I am in favor of the proposal."
+ },
+ {
+  "w": "contra",
+  "en": "against",
+  "pos": "prep",
+  "lvl": "A2",
+  "ex": "Sou contra essa lei.",
+  "exEn": "I am against that law."
+ },
+ {
+  "w": "Na minha opinião...",
+  "en": "In my opinion...",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Na minha opinião, é uma boa ideia.",
+  "exEn": "In my opinion, it's a good idea."
+ },
+ {
+  "w": "Concordo plenamente.",
+  "en": "I completely agree.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Concordo plenamente com você.",
+  "exEn": "I completely agree with you."
+ },
+ {
+  "w": "Não concordo.",
+  "en": "I don't agree.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Desculpe, mas não concordo.",
+  "exEn": "Sorry, but I don't agree."
+ },
+ {
+  "w": "Pelo contrário.",
+  "en": "On the contrary.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Pelo contrário, eu adorei o filme.",
+  "exEn": "On the contrary, I loved the movie."
+ },
+ {
+  "w": "Em primeiro lugar...",
+  "en": "First of all...",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Em primeiro lugar, vamos ver os fatos.",
+  "exEn": "First of all, let's look at the facts."
+ },
+ {
+  "w": "Por um lado... por outro...",
+  "en": "On one hand... on the other...",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Por um lado é caro, por outro é bom.",
+  "exEn": "On one hand it's expensive, on the other it's good."
+ },
+ {
+  "w": "Ou seja...",
+  "en": "That is to say...",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ou seja, não temos escolha.",
+  "exEn": "In other words, we have no choice."
+ },
+ {
+  "w": "Quer dizer...",
+  "en": "I mean...",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quer dizer, não é bem assim.",
+  "exEn": "I mean, it's not quite like that."
+ },
+ {
+  "w": "Tem um ponto aí.",
+  "en": "You have a point there.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Hum, tem um ponto aí.",
+  "exEn": "Hmm, you have a point there."
+ },
+ {
+  "w": "Depende.",
+  "en": "It depends.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Depende do preço.",
+  "exEn": "It depends on the price."
+ },
+ {
+  "w": "Com certeza!",
+  "en": "Definitely!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Com certeza, vou com você!",
+  "exEn": "Definitely, I'll go with you!"
+ },
+ {
+  "w": "Não faz sentido.",
+  "en": "It doesn't make sense.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Essa explicação não faz sentido.",
+  "exEn": "That explanation doesn't make sense."
+ },
+ {
+  "w": "Para ser sincero...",
+  "en": "To be honest...",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Para ser sincero, não gostei.",
+  "exEn": "To be honest, I didn't like it."
+ },
+ {
+  "w": "Sem dúvida.",
+  "en": "Without a doubt.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Sem dúvida, é o melhor da cidade.",
+  "exEn": "Without a doubt, it's the best in town."
+ },
+ {
+  "w": "Eu diria que...",
+  "en": "I would say that...",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Eu diria que é um empate.",
+  "exEn": "I would say it's a tie."
+ },
+ {
+  "w": "Concordo em parte.",
+  "en": "I partly agree.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Concordo em parte com o que você disse.",
+  "exEn": "I partly agree with what you said."
+ },
+ {
+  "w": "No fim das contas...",
+  "en": "At the end of the day...",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "No fim das contas, o preço decide.",
+  "exEn": "At the end of the day, price decides."
+ },
+ {
+  "w": "o prós e contras",
+  "en": "pros and cons",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Vamos listar os prós e contras.",
+  "exEn": "Let's list the pros and cons."
+ },
+ {
+  "w": "o motivo",
+  "en": "reason",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Qual é o motivo da sua decisão?",
+  "exEn": "What is the reason for your decision?"
+ },
+ {
+  "w": "a crítica",
+  "en": "criticism",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Aceito críticas construtivas.",
+  "exEn": "I accept constructive criticism."
+ },
+ {
+  "w": "a conclusão",
+  "en": "conclusion",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Chegamos a uma conclusão.",
+  "exEn": "We reached a conclusion."
+ },
+ {
+  "w": "a hipótese",
+  "en": "hypothesis",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Essa hipótese parece improvável.",
+  "exEn": "That hypothesis seems unlikely."
+ }
+]

@@ -1,0 +1,352 @@
+[
+{
+"w": "el carnet de conducir",
+"en": "driver's license",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Saqué el carnet de conducir a los dieciocho.",
+"exEn": "I got my driver's license at eighteen."
+},
+{
+"w": "la autoescuela",
+"en": "driving school",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Voy a la autoescuela por las tardes.",
+"exEn": "I go to driving school in the afternoons."
+},
+{
+"w": "el volante",
+"en": "steering wheel",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Agarra bien el volante.",
+"exEn": "Hold the steering wheel well."
+},
+{
+"w": "el freno",
+"en": "brake",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Pisa el freno, hay un semáforo.",
+"exEn": "Hit the brake, there is a traffic light."
+},
+{
+"w": "frenar",
+"en": "to brake",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Tuve que frenar de golpe.",
+"exEn": "I had to brake suddenly."
+},
+{
+"w": "el acelerador",
+"en": "accelerator",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "No pises tanto el acelerador.",
+"exEn": "Don't press the accelerator so hard."
+},
+{
+"w": "acelerar",
+"en": "to accelerate",
+"pos": "verb",
+"lvl": "B1",
+"ex": "El coche aceleró en la cuesta.",
+"exEn": "The car accelerated on the slope."
+},
+{
+"w": "el embrague",
+"en": "clutch",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Suelta el embrague poco a poco.",
+"exEn": "Release the clutch slowly."
+},
+{
+"w": "la marcha",
+"en": "gear",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Cambia de marcha antes de la curva.",
+"exEn": "Change gear before the curve."
+},
+{
+"w": "el cambio de marchas",
+"en": "gear shift",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Mi coche tiene cambio de marchas manual.",
+"exEn": "My car has a manual gearbox."
+},
+{
+"w": "el cinturón de seguridad",
+"en": "seat belt",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Abróchate el cinturón de seguridad.",
+"exEn": "Fasten your seat belt."
+},
+{
+"w": "el intermitente",
+"en": "turn signal",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Pon el intermitente antes de girar.",
+"exEn": "Use your turn signal before turning."
+},
+{
+"w": "el limpiaparabrisas",
+"en": "windshield wiper",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El limpiaparabrisas no funciona.",
+"exEn": "The windshield wiper doesn't work."
+},
+{
+"w": "el maletero",
+"en": "trunk",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Cabe todo en el maletero.",
+"exEn": "Everything fits in the trunk."
+},
+{
+"w": "el neumático",
+"en": "tire",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Tengo que cambiar un neumático.",
+"exEn": "I have to change a tire."
+},
+{
+"w": "pinchar",
+"en": "to get a flat tire",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Pinchamos una rueda en la autopista.",
+"exEn": "We got a flat tire on the highway."
+},
+{
+"w": "la rueda de repuesto",
+"en": "spare tire",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La rueda de repuesto está en el maletero.",
+"exEn": "The spare tire is in the trunk."
+},
+{
+"w": "el depósito",
+"en": "fuel tank",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El depósito está casi vacío.",
+"exEn": "The tank is almost empty."
+},
+{
+"w": "repostar",
+"en": "to refuel",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Tenemos que repostar antes de salir.",
+"exEn": "We have to refuel before leaving."
+},
+{
+"w": "la gasolina",
+"en": "gasoline",
+"pos": "noun",
+"lvl": "A2",
+"g": "f",
+"ex": "La gasolina está cara.",
+"exEn": "Gas is expensive."
+},
+{
+"w": "el peaje",
+"en": "toll",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Pagamos el peaje en efectivo.",
+"exEn": "We paid the toll in cash."
+},
+{
+"w": "el límite de velocidad",
+"en": "speed limit",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Respeta el límite de velocidad.",
+"exEn": "Respect the speed limit."
+},
+{
+"w": "la multa",
+"en": "fine",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Me pusieron una multa por aparcar mal.",
+"exEn": "They gave me a fine for parking badly."
+},
+{
+"w": "el radar",
+"en": "speed camera",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Hay un radar en el kilómetro cinco.",
+"exEn": "There is a speed camera at kilometer five."
+},
+{
+"w": "adelantar",
+"en": "to overtake",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Está prohibido adelantar aquí.",
+"exEn": "Overtaking is forbidden here."
+},
+{
+"w": "aparcar",
+"en": "to park",
+"pos": "verb",
+"lvl": "A2",
+"ex": "No encuentro dónde aparcar.",
+"exEn": "I can't find a place to park."
+},
+{
+"w": "la curva",
+"en": "curve",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Hay una curva peligrosa más adelante.",
+"exEn": "There is a dangerous curve ahead."
+},
+{
+"w": "el accidente",
+"en": "accident",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Hubo un accidente en la carretera.",
+"exEn": "There was an accident on the road."
+},
+{
+"w": "la grúa",
+"en": "tow truck",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La grúa se llevó mi coche.",
+"exEn": "The tow truck took my car."
+},
+{
+"w": "la avería",
+"en": "breakdown",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Tuvimos una avería en medio del camino.",
+"exEn": "We had a breakdown in the middle of the road."
+},
+{
+"w": "el taller",
+"en": "garage, workshop",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Llevé el coche al taller.",
+"exEn": "I took the car to the garage."
+},
+{
+"w": "el mecánico",
+"en": "mechanic",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El mecánico revisó el motor.",
+"exEn": "The mechanic checked the engine."
+},
+{
+"w": "el seguro",
+"en": "insurance",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El seguro cubre los daños.",
+"exEn": "The insurance covers the damage."
+},
+{
+"w": "alquilar un coche",
+"en": "to rent a car",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Queremos alquilar un coche en Málaga.",
+"exEn": "We want to rent a car in Málaga."
+},
+{
+"w": "girar",
+"en": "to turn",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Gira a la derecha en la esquina.",
+"exEn": "Turn right at the corner."
+},
+{
+"w": "el GPS",
+"en": "GPS",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El GPS nos dio una ruta equivocada.",
+"exEn": "The GPS gave us a wrong route."
+},
+{
+"w": "el carril",
+"en": "lane",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Circula por el carril de la derecha.",
+"exEn": "Drive in the right lane."
+},
+{
+"w": "ceda el paso",
+"en": "yield",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Hay que ceder el paso a la derecha.",
+"exEn": "You have to yield to the right."
+},
+{
+"w": "¿Cuánto falta?",
+"en": "How much further?",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "¿Cuánto falta para llegar?",
+"exEn": "How much further until we arrive?"
+},
+{
+"w": "el retrovisor",
+"en": "rear-view mirror",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Mira por el retrovisor antes de adelantar.",
+"exEn": "Look in the rear-view mirror before overtaking."
+}
+]

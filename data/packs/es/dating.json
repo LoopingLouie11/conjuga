@@ -1,0 +1,338 @@
+[
+{
+"w": "el flechazo",
+"en": "crush, love at first sight",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Fue un flechazo desde el primer día.",
+"exEn": "It was love at first sight from day one."
+},
+{
+"w": "el ligue",
+"en": "fling, pickup",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "No fue un ligue, es mi amor de siempre.",
+"exEn": "It wasn't a fling, he's my love for life."
+},
+{
+"w": "ligar",
+"en": "to flirt, to hook up",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Siempre intenta ligar en las fiestas.",
+"exEn": "He always tries to pick people up at parties."
+},
+{
+"w": "coquetear",
+"en": "to flirt",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Le gusta coquetear con todo el mundo.",
+"exEn": "She likes to flirt with everybody."
+},
+{
+"w": "salir con",
+"en": "to go out with, date",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Lleva tres meses saliendo con Pablo.",
+"exEn": "She has been dating Pablo for three months."
+},
+{
+"w": "el beso",
+"en": "kiss",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Me dio un beso de buenas noches.",
+"exEn": "He gave me a goodnight kiss."
+},
+{
+"w": "el abrazo",
+"en": "hug",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Necesito un abrazo fuerte.",
+"exEn": "I need a big hug."
+},
+{
+"w": "abrazar",
+"en": "to hug",
+"pos": "verb",
+"lvl": "A2",
+"ex": "Se abrazaron con mucha emoción.",
+"exEn": "They hugged each other with great emotion."
+},
+{
+"w": "el cariño",
+"en": "affection",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Le tengo mucho cariño a mi vecino.",
+"exEn": "I am very fond of my neighbor."
+},
+{
+"w": "cariñoso",
+"en": "affectionate",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Es muy cariñoso con todos.",
+"exEn": "He is very affectionate with everyone."
+},
+{
+"w": "celoso",
+"en": "jealous",
+"pos": "adj",
+"lvl": "B1",
+"ex": "No seas tan celoso, solo es un amigo.",
+"exEn": "Don't be so jealous, he's just a friend."
+},
+{
+"w": "los celos",
+"en": "jealousy",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Los celos arruinaron su relación.",
+"exEn": "Jealousy ruined their relationship."
+},
+{
+"w": "la ruptura",
+"en": "breakup",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La ruptura fue muy dolorosa.",
+"exEn": "The breakup was very painful."
+},
+{
+"w": "romper con",
+"en": "to break up with",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Rompió con su novio por teléfono.",
+"exEn": "She broke up with her boyfriend over the phone."
+},
+{
+"w": "el compromiso",
+"en": "engagement, commitment",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Anunciaron su compromiso en Navidad.",
+"exEn": "They announced their engagement at Christmas."
+},
+{
+"w": "fiel",
+"en": "faithful",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Es una persona muy fiel.",
+"exEn": "He is a very faithful person."
+},
+{
+"w": "la infidelidad",
+"en": "infidelity",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La infidelidad acabó con el matrimonio.",
+"exEn": "Infidelity ended the marriage."
+},
+{
+"w": "soltero",
+"en": "single (unmarried)",
+"pos": "adj",
+"lvl": "A2",
+"ex": "Sigue soltero a los cuarenta años.",
+"exEn": "He is still single at forty."
+},
+{
+"w": "la luna de miel",
+"en": "honeymoon",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Pasaron la luna de miel en Cuba.",
+"exEn": "They spent their honeymoon in Cuba."
+},
+{
+"w": "Me gustas",
+"en": "I like you",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Me gustas mucho, ¿quieres cenar conmigo?",
+"exEn": "I like you a lot, do you want to have dinner with me?"
+},
+{
+"w": "¿Te apetece cenar conmigo?",
+"en": "Would you like to have dinner with me?",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "¿Te apetece cenar conmigo mañana?",
+"exEn": "Would you like to have dinner with me tomorrow?"
+},
+{
+"w": "Eres encantador",
+"en": "You are charming",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Eres encantador, de verdad.",
+"exEn": "You are charming, really."
+},
+{
+"w": "Estoy loco por ti",
+"en": "I'm crazy about you",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Estoy loco por ti desde que te conocí.",
+"exEn": "I've been crazy about you since I met you."
+},
+{
+"w": "¿Salimos juntos?",
+"en": "Shall we go out together?",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "¿Salimos juntos este fin de semana?",
+"exEn": "Shall we go out together this weekend?"
+},
+{
+"w": "Necesito tiempo",
+"en": "I need time",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Lo siento, necesito tiempo para pensar.",
+"exEn": "I'm sorry, I need time to think."
+},
+{
+"w": "Hacemos buena pareja",
+"en": "We make a good couple",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Todos dicen que hacemos buena pareja.",
+"exEn": "Everyone says we make a good couple."
+},
+{
+"w": "estar colado por",
+"en": "to be head over heels for",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Está colado por su compañera de clase.",
+"exEn": "He's head over heels for his classmate."
+},
+{
+"w": "la media naranja",
+"en": "better half, soulmate",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Dice que ya encontró a su media naranja.",
+"exEn": "He says he has already found his soulmate."
+},
+{
+"w": "el desengaño",
+"en": "disappointment, heartbreak",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Sufrió un gran desengaño amoroso.",
+"exEn": "He suffered a great romantic disappointment."
+},
+{
+"w": "la pretendiente",
+"en": "admirer, suitor",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Tiene muchos pretendientes en el pueblo.",
+"exEn": "She has many suitors in the village."
+},
+{
+"w": "el galán",
+"en": "handsome guy, heartthrob",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Es el galán de la telenovela.",
+"exEn": "He is the heartthrob of the soap opera."
+},
+{
+"w": "guapo",
+"en": "good-looking",
+"pos": "adj",
+"lvl": "A2",
+"ex": "Tu hermano es muy guapo.",
+"exEn": "Your brother is very good-looking."
+},
+{
+"w": "atractivo",
+"en": "attractive",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Me parece una persona muy atractiva.",
+"exEn": "I find her a very attractive person."
+},
+{
+"w": "tímido",
+"en": "shy",
+"pos": "adj",
+"lvl": "A2",
+"ex": "Es tan tímido que no se atreve a hablarle.",
+"exEn": "He is so shy he doesn't dare talk to her."
+},
+{
+"w": "atreverse a",
+"en": "to dare to",
+"pos": "verb",
+"lvl": "B1",
+"ex": "No me atrevo a pedirle su número.",
+"exEn": "I don't dare ask him for his number."
+},
+{
+"w": "conquistar",
+"en": "to win over",
+"pos": "verb",
+"lvl": "B2",
+"ex": "Quiere conquistarla con flores.",
+"exEn": "He wants to win her over with flowers."
+},
+{
+"w": "convivir",
+"en": "to live together",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Llevan un año conviviendo.",
+"exEn": "They have been living together for a year."
+},
+{
+"w": "divorciarse",
+"en": "to get divorced",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Mis tíos se divorciaron hace tres años.",
+"exEn": "My uncle and aunt got divorced three years ago."
+},
+{
+"w": "el ex",
+"en": "ex",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Mi ex me escribió ayer.",
+"exEn": "My ex wrote to me yesterday."
+},
+{
+"w": "el romance",
+"en": "romance",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Tuvieron un romance de verano.",
+"exEn": "They had a summer romance."
+}
+]

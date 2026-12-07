@@ -1,0 +1,298 @@
+[
+{
+"w": "date",
+"en": "la cita",
+"pos": "noun",
+"lvl": "A2",
+"ex": "We have a date on Friday night.",
+"exEn": "Tenemos una cita el viernes por la noche."
+},
+{
+"w": "crush",
+"en": "el flechazo",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I have a crush on my classmate.",
+"exEn": "Tengo un flechazo con mi compañero de clase."
+},
+{
+"w": "boyfriend",
+"en": "el novio",
+"pos": "noun",
+"lvl": "A1",
+"ex": "My boyfriend cooks very well.",
+"exEn": "Mi novio cocina muy bien."
+},
+{
+"w": "girlfriend",
+"en": "la novia",
+"pos": "noun",
+"lvl": "A1",
+"ex": "Her girlfriend is from Chile.",
+"exEn": "Su novia es de Chile."
+},
+{
+"w": "partner",
+"en": "la pareja",
+"pos": "noun",
+"lvl": "A2",
+"ex": "She lives with her partner.",
+"exEn": "Vive con su pareja."
+},
+{
+"w": "fiancé",
+"en": "el prometido",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Her fiancé proposed at the beach.",
+"exEn": "Su prometido le propuso matrimonio en la playa."
+},
+{
+"w": "engagement",
+"en": "el compromiso matrimonial",
+"pos": "noun",
+"lvl": "B2",
+"ex": "Their engagement lasted two years.",
+"exEn": "Su compromiso duró dos años."
+},
+{
+"w": "wedding",
+"en": "la boda",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The wedding is in June.",
+"exEn": "La boda es en junio."
+},
+{
+"w": "ex",
+"en": "el ex / la ex",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I'm still friends with my ex.",
+"exEn": "Todavía soy amigo de mi ex."
+},
+{
+"w": "blind date",
+"en": "la cita a ciegas",
+"pos": "noun",
+"lvl": "B1",
+"ex": "My cousin set me up on a blind date.",
+"exEn": "Mi prima me organizó una cita a ciegas."
+},
+{
+"w": "to flirt",
+"en": "coquetear",
+"pos": "verb",
+"lvl": "B1",
+"ex": "He likes to flirt with everyone.",
+"exEn": "Le gusta coquetear con todo el mundo."
+},
+{
+"w": "to ask someone out",
+"en": "invitar a salir a alguien",
+"pos": "verb",
+"lvl": "B1",
+"ex": "He finally asked her out.",
+"exEn": "Por fin la invitó a salir."
+},
+{
+"w": "to go out with someone",
+"en": "salir con alguien",
+"pos": "verb",
+"lvl": "A2",
+"ex": "She is going out with a musician.",
+"exEn": "Está saliendo con un músico."
+},
+{
+"w": "to break up",
+"en": "romper (una relación)",
+"pos": "verb",
+"lvl": "A2",
+"ex": "They broke up last month.",
+"exEn": "Rompieron el mes pasado."
+},
+{
+"w": "to get back together",
+"en": "volver a estar juntos",
+"pos": "verb",
+"lvl": "B1",
+"ex": "They got back together after a year.",
+"exEn": "Volvieron a estar juntos después de un año."
+},
+{
+"w": "to propose",
+"en": "pedir matrimonio",
+"pos": "verb",
+"lvl": "B1",
+"ex": "He proposed on her birthday.",
+"exEn": "Le pidió matrimonio el día de su cumpleaños."
+},
+{
+"w": "to get engaged",
+"en": "comprometerse",
+"pos": "verb",
+"lvl": "B1",
+"ex": "We got engaged in December.",
+"exEn": "Nos comprometimos en diciembre."
+},
+{
+"w": "to miss",
+"en": "echar de menos",
+"pos": "verb",
+"lvl": "A2",
+"ex": "I miss you so much.",
+"exEn": "Te echo mucho de menos."
+},
+{
+"w": "to hug",
+"en": "abrazar",
+"pos": "verb",
+"lvl": "A2",
+"ex": "She hugged him at the airport.",
+"exEn": "Lo abrazó en el aeropuerto."
+},
+{
+"w": "romantic",
+"en": "romántico",
+"pos": "adj",
+"lvl": "A2",
+"ex": "It was a very romantic dinner.",
+"exEn": "Fue una cena muy romántica."
+},
+{
+"w": "faithful",
+"en": "fiel",
+"pos": "adj",
+"lvl": "B2",
+"ex": "He has always been faithful to her.",
+"exEn": "Siempre le ha sido fiel."
+},
+{
+"w": "attractive",
+"en": "atractivo",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Many people find him attractive.",
+"exEn": "Mucha gente lo encuentra atractivo."
+},
+{
+"w": "cute",
+"en": "lindo",
+"pos": "adj",
+"lvl": "A2",
+"ex": "Your boyfriend is really cute.",
+"exEn": "Tu novio es muy lindo."
+},
+{
+"w": "You look great tonight.",
+"en": "Te ves muy bien esta noche.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Would you like to go out with me?",
+"en": "¿Quieres salir conmigo?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "I'd love to see you again.",
+"en": "Me encantaría volver a verte.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "I think I'm falling for you.",
+"en": "Creo que me estoy enamorando de ti.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Let's just be friends.",
+"en": "Seamos solo amigos.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "We have a lot in common.",
+"en": "Tenemos mucho en común.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "I'm not ready for a relationship.",
+"en": "No estoy listo para una relación.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "We broke up on good terms.",
+"en": "Terminamos en buenos términos.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "It's complicated.",
+"en": "Es complicado.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Do you come here often?",
+"en": "¿Vienes por aquí a menudo?",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "I can't stop thinking about you.",
+"en": "No puedo dejar de pensar en ti.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Will you marry me?",
+"en": "¿Quieres casarte conmigo?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "to hit on someone",
+"en": "ligarse a alguien",
+"pos": "verb",
+"lvl": "B2",
+"ex": "He was hitting on her all night.",
+"exEn": "Estuvo ligándosela toda la noche."
+},
+{
+"w": "to stand someone up",
+"en": "dejar plantado a alguien",
+"pos": "verb",
+"lvl": "B2",
+"ex": "He stood me up on our first date.",
+"exEn": "Me dejó plantado en nuestra primera cita."
+},
+{
+"w": "to get along",
+"en": "llevarse bien",
+"pos": "verb",
+"lvl": "B1",
+"ex": "We get along really well.",
+"exEn": "Nos llevamos muy bien."
+},
+{
+"w": "to move in together",
+"en": "irse a vivir juntos",
+"pos": "verb",
+"lvl": "B2",
+"ex": "They moved in together last spring.",
+"exEn": "Se fueron a vivir juntos la primavera pasada."
+},
+{
+"w": "to cheat on someone",
+"en": "engañar a la pareja",
+"pos": "verb",
+"lvl": "B2",
+"ex": "She found out he was cheating on her.",
+"exEn": "Se enteró de que la engañaba."
+}
+]

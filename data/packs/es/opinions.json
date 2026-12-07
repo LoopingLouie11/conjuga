@@ -1,0 +1,326 @@
+[
+{
+"w": "en mi opinión",
+"en": "in my opinion",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "En mi opinión, es una buena idea.",
+"exEn": "In my opinion, it's a good idea."
+},
+{
+"w": "a mi parecer",
+"en": "in my view",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "A mi parecer, deberíamos esperar.",
+"exEn": "In my view, we should wait."
+},
+{
+"w": "desde mi punto de vista",
+"en": "from my point of view",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Desde mi punto de vista, tienes razón.",
+"exEn": "From my point of view, you're right."
+},
+{
+"w": "creo que",
+"en": "I think that",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Creo que va a llover.",
+"exEn": "I think it will rain."
+},
+{
+"w": "me parece que",
+"en": "it seems to me that",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Me parece que es demasiado caro.",
+"exEn": "It seems to me that it is too expensive."
+},
+{
+"w": "estoy de acuerdo",
+"en": "I agree",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Estoy de acuerdo contigo.",
+"exEn": "I agree with you."
+},
+{
+"w": "no estoy de acuerdo",
+"en": "I disagree",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "No estoy de acuerdo con esa idea.",
+"exEn": "I don't agree with that idea."
+},
+{
+"w": "tienes razón",
+"en": "you are right",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Tienes razón, me equivoqué.",
+"exEn": "You are right, I was wrong."
+},
+{
+"w": "eso depende",
+"en": "that depends",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Eso depende de cada persona.",
+"exEn": "That depends on each person."
+},
+{
+"w": "por un lado",
+"en": "on the one hand",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Por un lado, es barato.",
+"exEn": "On the one hand, it's cheap."
+},
+{
+"w": "por otro lado",
+"en": "on the other hand",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Por otro lado, está muy lejos.",
+"exEn": "On the other hand, it's very far."
+},
+{
+"w": "no obstante",
+"en": "nevertheless",
+"pos": "conj",
+"lvl": "B2",
+"ex": "No obstante, lo intentaremos de nuevo.",
+"exEn": "Nevertheless, we'll try again."
+},
+{
+"w": "por lo tanto",
+"en": "therefore",
+"pos": "conj",
+"lvl": "B1",
+"ex": "Está enfermo; por lo tanto, no vendrá.",
+"exEn": "He is sick; therefore, he won't come."
+},
+{
+"w": "en cambio",
+"en": "on the other hand, whereas",
+"pos": "conj",
+"lvl": "B1",
+"ex": "Yo madrugo; ella, en cambio, se levanta tarde.",
+"exEn": "I get up early; she, on the other hand, gets up late."
+},
+{
+"w": "al contrario",
+"en": "on the contrary",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Al contrario, me gustó mucho.",
+"exEn": "On the contrary, I liked it a lot."
+},
+{
+"w": "en definitiva",
+"en": "in short",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "En definitiva, fue un buen viaje.",
+"exEn": "In short, it was a good trip."
+},
+{
+"w": "en resumen",
+"en": "in summary",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "En resumen, necesitamos más tiempo.",
+"exEn": "In summary, we need more time."
+},
+{
+"w": "a pesar de",
+"en": "despite",
+"pos": "prep",
+"lvl": "B1",
+"ex": "A pesar de la lluvia, salimos.",
+"exEn": "Despite the rain, we went out."
+},
+{
+"w": "dar la razón",
+"en": "to agree with someone",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Al final le di la razón.",
+"exEn": "In the end I agreed with her."
+},
+{
+"w": "tener en cuenta",
+"en": "to take into account",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Hay que tener en cuenta el precio.",
+"exEn": "You have to take the price into account."
+},
+{
+"w": "estar a favor de",
+"en": "to be in favor of",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Estoy a favor de la propuesta.",
+"exEn": "I am in favor of the proposal."
+},
+{
+"w": "estar en contra de",
+"en": "to be against",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Estamos en contra de esa ley.",
+"exEn": "We are against that law."
+},
+{
+"w": "opinar",
+"en": "to have an opinion",
+"pos": "verb",
+"lvl": "B1",
+"ex": "¿Qué opinas del nuevo jefe?",
+"exEn": "What do you think of the new boss?"
+},
+{
+"w": "el argumento",
+"en": "argument",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Su argumento no me convence.",
+"exEn": "His argument doesn't convince me."
+},
+{
+"w": "la ventaja",
+"en": "advantage",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Una ventaja es el precio.",
+"exEn": "One advantage is the price."
+},
+{
+"w": "la desventaja",
+"en": "disadvantage",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La desventaja es la distancia.",
+"exEn": "The disadvantage is the distance."
+},
+{
+"w": "el punto de vista",
+"en": "point of view",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Respeto tu punto de vista.",
+"exEn": "I respect your point of view."
+},
+{
+"w": "sin duda",
+"en": "without a doubt",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Es, sin duda, el mejor.",
+"exEn": "He is, without a doubt, the best."
+},
+{
+"w": "claro que sí",
+"en": "of course",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "¿Vienes? Claro que sí.",
+"exEn": "Are you coming? Of course."
+},
+{
+"w": "¿Tú qué opinas?",
+"en": "What do you think?",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "¿Tú qué opinas de este plan?",
+"exEn": "What do you think of this plan?"
+},
+{
+"w": "¿Y tú qué piensas?",
+"en": "And what do you think?",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Yo prefiero ir. ¿Y tú qué piensas?",
+"exEn": "I prefer to go. What do you think?"
+},
+{
+"w": "Es cuestión de gustos",
+"en": "It's a matter of taste",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "No me gusta, pero es cuestión de gustos.",
+"exEn": "I don't like it, but it's a matter of taste."
+},
+{
+"w": "No lo veo así",
+"en": "I don't see it that way",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Perdona, pero no lo veo así.",
+"exEn": "Sorry, but I don't see it that way."
+},
+{
+"w": "Tienes parte de razón",
+"en": "You have a point",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Tienes parte de razón, pero hay más.",
+"exEn": "You have a point, but there's more to it."
+},
+{
+"w": "Para mí",
+"en": "for me",
+"pos": "phrase",
+"lvl": "A2",
+"ex": "Para mí, lo más importante es la familia.",
+"exEn": "For me, the most important thing is family."
+},
+{
+"w": "Lo que pasa es que",
+"en": "the thing is",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Lo que pasa es que no tengo tiempo.",
+"exEn": "The thing is that I don't have time."
+},
+{
+"w": "es decir",
+"en": "that is",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Es de origen peruano, es decir, de Lima.",
+"exEn": "He is of Peruvian origin, that is, from Lima."
+},
+{
+"w": "a mi juicio",
+"en": "in my judgment",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "A mi juicio, el plan es arriesgado.",
+"exEn": "In my judgment, the plan is risky."
+},
+{
+"w": "en el fondo",
+"en": "deep down",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "En el fondo, sabes que es verdad.",
+"exEn": "Deep down, you know it's true."
+},
+{
+"w": "es evidente que",
+"en": "it is clear that",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "Es evidente que hay un problema.",
+"exEn": "It is clear that there is a problem."
+}
+]

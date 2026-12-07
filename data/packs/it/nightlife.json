@@ -1,0 +1,348 @@
+[
+ {
+  "w": "il locale",
+  "en": "club; venue",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Conosci un bel locale in centro?",
+  "exEn": "Do you know a nice club downtown?",
+  "g": "m"
+ },
+ {
+  "w": "la serata",
+  "en": "evening out; night",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "È stata una serata fantastica.",
+  "exEn": "It was a fantastic night.",
+  "g": "f"
+ },
+ {
+  "w": "il DJ",
+  "en": "DJ",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il DJ ha messo musica bellissima.",
+  "exEn": "The DJ played great music.",
+  "g": "mf"
+ },
+ {
+  "w": "la pista da ballo",
+  "en": "dance floor",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La pista da ballo era piena.",
+  "exEn": "The dance floor was packed.",
+  "g": "f"
+ },
+ {
+  "w": "il cocktail",
+  "en": "cocktail",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Prendo un cocktail alla frutta.",
+  "exEn": "I'll have a fruit cocktail.",
+  "g": "m"
+ },
+ {
+  "w": "il drink",
+  "en": "drink",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ti offro un drink?",
+  "exEn": "Can I buy you a drink?",
+  "g": "m"
+ },
+ {
+  "w": "il buttafuori",
+  "en": "bouncer",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il buttafuori non mi ha fatto entrare.",
+  "exEn": "The bouncer didn't let me in.",
+  "g": "m"
+ },
+ {
+  "w": "la lista",
+  "en": "guest list",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Siamo in lista, ci fanno entrare.",
+  "exEn": "We're on the list, they'll let us in.",
+  "g": "f"
+ },
+ {
+  "w": "il guardaroba",
+  "en": "cloakroom",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Lascio la giacca al guardaroba.",
+  "exEn": "I'll leave my jacket at the cloakroom.",
+  "g": "m"
+ },
+ {
+  "w": "la musica dal vivo",
+  "en": "live music",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Stasera c'è musica dal vivo.",
+  "exEn": "There's live music tonight.",
+  "g": "f"
+ },
+ {
+  "w": "il brindisi",
+  "en": "toast",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Facciamo un brindisi agli sposi!",
+  "exEn": "Let's make a toast to the newlyweds!",
+  "g": "m"
+ },
+ {
+  "w": "brindare",
+  "en": "to toast",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Brindiamo al tuo compleanno!",
+  "exEn": "Let's toast to your birthday!"
+ },
+ {
+  "w": "ubriaco",
+  "en": "drunk",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Era troppo ubriaco per guidare.",
+  "exEn": "He was too drunk to drive."
+ },
+ {
+  "w": "la sbornia",
+  "en": "hangover; drunkenness",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ieri ho preso una bella sbornia.",
+  "exEn": "Yesterday I got really drunk.",
+  "g": "f"
+ },
+ {
+  "w": "i postumi della sbornia",
+  "en": "hangover",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Oggi ho i postumi della sbornia.",
+  "exEn": "I have a hangover today.",
+  "g": "m"
+ },
+ {
+  "w": "fare le ore piccole",
+  "en": "to stay up late",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Sabato abbiamo fatto le ore piccole.",
+  "exEn": "On Saturday we stayed up till the small hours."
+ },
+ {
+  "w": "fare tardi",
+  "en": "to stay out late",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Stasera facciamo tardi?",
+  "exEn": "Are we staying out late tonight?"
+ },
+ {
+  "w": "Andiamo a ballare?",
+  "en": "Shall we go dancing?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Che ne dici, andiamo a ballare?",
+  "exEn": "What do you say, shall we go dancing?"
+ },
+ {
+  "w": "Offro io!",
+  "en": "It's on me!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Stasera offro io!",
+  "exEn": "Tonight it's on me!"
+ },
+ {
+  "w": "offrire un giro",
+  "en": "to buy a round",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ragazzi, offro un giro a tutti!",
+  "exEn": "Guys, I'm buying everyone a round!"
+ },
+ {
+  "w": "A che ora chiude il locale?",
+  "en": "What time does the club close?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Scusi, a che ora chiude il locale?",
+  "exEn": "Excuse me, what time does the club close?"
+ },
+ {
+  "w": "Che serata!",
+  "en": "What a night!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Che serata, mi sono divertito tantissimo!",
+  "exEn": "What a night, I had so much fun!"
+ },
+ {
+  "w": "il dress code",
+  "en": "dress code",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Qual è il dress code stasera?",
+  "exEn": "What's the dress code tonight?",
+  "g": "m"
+ },
+ {
+  "w": "l'happy hour",
+  "en": "happy hour",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Dalle sei alle otto c'è l'happy hour.",
+  "exEn": "From six to eight there's happy hour.",
+  "g": "m"
+ },
+ {
+  "w": "il festeggiato",
+  "en": "guest of honour; birthday boy",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il festeggiato è arrivato in ritardo.",
+  "exEn": "The birthday boy arrived late.",
+  "g": "m"
+ },
+ {
+  "w": "la festa a sorpresa",
+  "en": "surprise party",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Prepariamo una festa a sorpresa per Anna.",
+  "exEn": "Let's plan a surprise party for Anna.",
+  "g": "f"
+ },
+ {
+  "w": "il karaoke",
+  "en": "karaoke",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Venerdì andiamo a fare il karaoke.",
+  "exEn": "On Friday we're going to do karaoke.",
+  "g": "m"
+ },
+ {
+  "w": "il pub",
+  "en": "pub",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Ci vediamo al pub dopo il lavoro.",
+  "exEn": "See you at the pub after work.",
+  "g": "m"
+ },
+ {
+  "w": "la birra alla spina",
+  "en": "draught beer",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Due birre alla spina, per favore.",
+  "exEn": "Two draught beers, please.",
+  "g": "f"
+ },
+ {
+  "w": "il tassista",
+  "en": "taxi driver",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il tassista ci ha portati a casa.",
+  "exEn": "The taxi driver took us home.",
+  "g": "m"
+ },
+ {
+  "w": "Ti accompagno a casa.",
+  "en": "I'll take you home.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "È tardi, ti accompagno a casa.",
+  "exEn": "It's late, I'll take you home."
+ },
+ {
+  "w": "Chi guida stasera?",
+  "en": "Who's driving tonight?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Chi guida stasera? Io non bevo.",
+  "exEn": "Who's driving tonight? I'm not drinking."
+ },
+ {
+  "w": "essere il re della festa",
+  "en": "to be the life of the party",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Marco è sempre il re della festa.",
+  "exEn": "Marco is always the life of the party."
+ },
+ {
+  "w": "il rumore",
+  "en": "noise",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il rumore era assordante.",
+  "exEn": "The noise was deafening.",
+  "g": "m"
+ },
+ {
+  "w": "la folla",
+  "en": "crowd",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "C'era una folla enorme davanti al palco.",
+  "exEn": "There was a huge crowd in front of the stage.",
+  "g": "f"
+ },
+ {
+  "w": "lo shot",
+  "en": "shot (drink)",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho bevuto solo uno shot.",
+  "exEn": "I only had one shot.",
+  "g": "m"
+ },
+ {
+  "w": "la compagnia",
+  "en": "group of friends; company",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Esco con la mia compagnia di sempre.",
+  "exEn": "I'm going out with my usual group of friends.",
+  "g": "f"
+ },
+ {
+  "w": "il biglietto d'ingresso",
+  "en": "entry ticket",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho già il biglietto d'ingresso.",
+  "exEn": "I already have the entry ticket.",
+  "g": "m"
+ },
+ {
+  "w": "È ora di andare.",
+  "en": "It's time to go.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Si è fatto tardi, è ora di andare.",
+  "exEn": "It's late, it's time to go."
+ },
+ {
+  "w": "Resta ancora un po'!",
+  "en": "Stay a little longer!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Dai, resta ancora un po'!",
+  "exEn": "Come on, stay a little longer!"
+ }
+]

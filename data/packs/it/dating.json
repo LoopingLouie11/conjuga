@@ -1,0 +1,338 @@
+[
+ {
+  "w": "la cotta",
+  "en": "crush",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho una cotta per il mio collega.",
+  "exEn": "I have a crush on my colleague.",
+  "g": "f"
+ },
+ {
+  "w": "essere innamorato di",
+  "en": "to be in love with",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Sono innamorato di te.",
+  "exEn": "I'm in love with you."
+ },
+ {
+  "w": "il bacio",
+  "en": "kiss",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Un bacio e ci vediamo domani.",
+  "exEn": "A kiss, and see you tomorrow.",
+  "g": "m"
+ },
+ {
+  "w": "abbracciare",
+  "en": "to hug",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Ti voglio abbracciare forte.",
+  "exEn": "I want to hug you tight."
+ },
+ {
+  "w": "flirtare",
+  "en": "to flirt",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Flirta con tutti al bar.",
+  "exEn": "He flirts with everyone at the bar."
+ },
+ {
+  "w": "uscire con qualcuno",
+  "en": "to go out with someone",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Esce con una ragazza di Torino.",
+  "exEn": "He's going out with a girl from Turin."
+ },
+ {
+  "w": "la rottura",
+  "en": "break-up",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La rottura è stata dolorosa.",
+  "exEn": "The break-up was painful.",
+  "g": "f"
+ },
+ {
+  "w": "mettersi insieme",
+  "en": "to get together (as a couple)",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Si sono messi insieme a giugno.",
+  "exEn": "They got together in June."
+ },
+ {
+  "w": "tradire",
+  "en": "to cheat on",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Non l'ho mai tradita.",
+  "exEn": "I've never cheated on her."
+ },
+ {
+  "w": "l'anima gemella",
+  "en": "soulmate",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Credi nell'anima gemella?",
+  "exEn": "Do you believe in soulmates?",
+  "g": "f"
+ },
+ {
+  "w": "il colpo di fulmine",
+  "en": "love at first sight",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Per noi è stato un colpo di fulmine.",
+  "exEn": "For us it was love at first sight.",
+  "g": "m"
+ },
+ {
+  "w": "corteggiare",
+  "en": "to court; to woo",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Lo corteggia da mesi.",
+  "exEn": "He has been courting her for months."
+ },
+ {
+  "w": "la cena a lume di candela",
+  "en": "candlelit dinner",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mi ha invitata a una cena a lume di candela.",
+  "exEn": "He invited me to a candlelit dinner.",
+  "g": "f"
+ },
+ {
+  "w": "l'ex",
+  "en": "ex (partner)",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il mio ex vive ancora in città.",
+  "exEn": "My ex still lives in town.",
+  "g": "mf"
+ },
+ {
+  "w": "Ti va di uscire?",
+  "en": "Do you feel like going out?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ciao! Ti va di uscire stasera?",
+  "exEn": "Hi! Do you feel like going out tonight?"
+ },
+ {
+  "w": "Mi piaci.",
+  "en": "I like you.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi piaci molto, lo sai?",
+  "exEn": "I like you a lot, you know?"
+ },
+ {
+  "w": "Stasera sei bellissima.",
+  "en": "You look beautiful tonight.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Stasera sei bellissima, davvero.",
+  "exEn": "You look beautiful tonight, really."
+ },
+ {
+  "w": "Posso offrirti da bere?",
+  "en": "Can I buy you a drink?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ciao, posso offrirti da bere?",
+  "exEn": "Hi, can I buy you a drink?"
+ },
+ {
+  "w": "Mi manchi.",
+  "en": "I miss you.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi manchi tanto, torna presto.",
+  "exEn": "I miss you so much, come back soon."
+ },
+ {
+  "w": "Ti amo.",
+  "en": "I love you.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Ti amo più di ogni altra cosa.",
+  "exEn": "I love you more than anything."
+ },
+ {
+  "w": "Vuoi sposarmi?",
+  "en": "Will you marry me?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mi ami? Vuoi sposarmi?",
+  "exEn": "Do you love me? Will you marry me?"
+ },
+ {
+  "w": "la fede",
+  "en": "wedding ring",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ha perso la fede in spiaggia.",
+  "exEn": "She lost her wedding ring on the beach.",
+  "g": "f"
+ },
+ {
+  "w": "l'anniversario",
+  "en": "anniversary",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Domani è il nostro anniversario.",
+  "exEn": "Tomorrow is our anniversary.",
+  "g": "m"
+ },
+ {
+  "w": "convivere",
+  "en": "to live together",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Convivono da tre anni.",
+  "exEn": "They've been living together for three years."
+ },
+ {
+  "w": "il primo appuntamento",
+  "en": "first date",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Al primo appuntamento ero molto nervoso.",
+  "exEn": "On the first date I was very nervous.",
+  "g": "m"
+ },
+ {
+  "w": "la relazione",
+  "en": "relationship",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Hanno una relazione seria.",
+  "exEn": "They have a serious relationship.",
+  "g": "f"
+ },
+ {
+  "w": "una storia a distanza",
+  "en": "long-distance relationship",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Una storia a distanza non è facile.",
+  "exEn": "A long-distance relationship isn't easy.",
+  "g": "f"
+ },
+ {
+  "w": "avere un debole per",
+  "en": "to have a soft spot for",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Ho un debole per i ragazzi timidi.",
+  "exEn": "I have a soft spot for shy guys."
+ },
+ {
+  "w": "dare buca",
+  "en": "to stand someone up",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Mi ha dato buca all'ultimo momento.",
+  "exEn": "He stood me up at the last minute."
+ },
+ {
+  "w": "fare il primo passo",
+  "en": "to make the first move",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Se ti piace, fai il primo passo!",
+  "exEn": "If you like her, make the first move!"
+ },
+ {
+  "w": "rompere con",
+  "en": "to break up with",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho rotto con lui ieri sera.",
+  "exEn": "I broke up with him last night."
+ },
+ {
+  "w": "il cuore spezzato",
+  "en": "broken heart",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho il cuore spezzato.",
+  "exEn": "I have a broken heart.",
+  "g": "m"
+ },
+ {
+  "w": "affascinante",
+  "en": "charming; fascinating",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Il tuo amico è davvero affascinante.",
+  "exEn": "Your friend is really charming."
+ },
+ {
+  "w": "la farfalla nello stomaco",
+  "en": "butterflies in the stomach",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Quando ti vedo ho le farfalle nello stomaco.",
+  "exEn": "When I see you I get butterflies in my stomach.",
+  "g": "f"
+ },
+ {
+  "w": "lo sguardo",
+  "en": "look; glance",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ci siamo scambiati uno sguardo lungo.",
+  "exEn": "We exchanged a long look.",
+  "g": "m"
+ },
+ {
+  "w": "la coppia",
+  "en": "couple",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Sono proprio una bella coppia.",
+  "exEn": "They're really a lovely couple.",
+  "g": "f"
+ },
+ {
+  "w": "romantico",
+  "en": "romantic",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Venezia è una città molto romantica.",
+  "exEn": "Venice is a very romantic city."
+ },
+ {
+  "w": "fidarsi di",
+  "en": "to trust",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Mi fido di te.",
+  "exEn": "I trust you."
+ },
+ {
+  "w": "dichiararsi",
+  "en": "to declare one's love",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Alla fine si è dichiarato.",
+  "exEn": "In the end he declared his love."
+ },
+ {
+  "w": "Stai con qualcuno?",
+  "en": "Are you seeing anyone?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusa se te lo chiedo, stai con qualcuno?",
+  "exEn": "Sorry to ask, are you seeing anyone?"
+ }
+]

@@ -1,0 +1,356 @@
+[
+{
+"w": "el estreno",
+"en": "premiere, release",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El estreno de la película es el viernes.",
+"exEn": "The premiere of the film is on Friday."
+},
+{
+"w": "el director",
+"en": "director",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "El director ganó un premio.",
+"exEn": "The director won an award."
+},
+{
+"w": "el guion",
+"en": "script",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El guion de la película es excelente.",
+"exEn": "The film's script is excellent."
+},
+{
+"w": "el argumento",
+"en": "plot",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El argumento es muy original.",
+"exEn": "The plot is very original."
+},
+{
+"w": "el desenlace",
+"en": "ending, outcome",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El desenlace me sorprendió mucho.",
+"exEn": "The ending surprised me a lot."
+},
+{
+"w": "la trama",
+"en": "storyline",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La trama es complicada pero interesante.",
+"exEn": "The storyline is complicated but interesting."
+},
+{
+"w": "el personaje",
+"en": "character",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Mi personaje favorito es el villano.",
+"exEn": "My favorite character is the villain."
+},
+{
+"w": "el actor",
+"en": "actor",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Ese actor es muy famoso.",
+"exEn": "That actor is very famous."
+},
+{
+"w": "la actriz",
+"en": "actress",
+"pos": "noun",
+"lvl": "A2",
+"g": "f",
+"ex": "La actriz principal es mexicana.",
+"exEn": "The lead actress is Mexican."
+},
+{
+"w": "el doblaje",
+"en": "dubbing",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Prefiero ver las películas sin doblaje.",
+"exEn": "I prefer watching films without dubbing."
+},
+{
+"w": "el subtítulo",
+"en": "subtitle",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Veo las series con subtítulos.",
+"exEn": "I watch series with subtitles."
+},
+{
+"w": "la butaca",
+"en": "seat (cinema/theater)",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Nuestras butacas están en la fila diez.",
+"exEn": "Our seats are in row ten."
+},
+{
+"w": "la comedia",
+"en": "comedy",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Quiero ver una comedia romántica.",
+"exEn": "I want to watch a romantic comedy."
+},
+{
+"w": "el drama",
+"en": "drama",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Es un drama familiar muy emotivo.",
+"exEn": "It is a very moving family drama."
+},
+{
+"w": "el capítulo",
+"en": "episode, chapter",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Cada capítulo dura una hora.",
+"exEn": "Each episode lasts an hour."
+},
+{
+"w": "la temporada",
+"en": "season (TV)",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La segunda temporada empieza en otoño.",
+"exEn": "The second season starts in autumn."
+},
+{
+"w": "el escritor",
+"en": "writer",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Es mi escritor favorito.",
+"exEn": "He is my favorite writer."
+},
+{
+"w": "el cuento",
+"en": "short story",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Escribió un cuento para niños.",
+"exEn": "She wrote a short story for children."
+},
+{
+"w": "la poesía",
+"en": "poetry",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Me encanta la poesía de Neruda.",
+"exEn": "I love Neruda's poetry."
+},
+{
+"w": "el poema",
+"en": "poem",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Aprendí un poema de memoria.",
+"exEn": "I learned a poem by heart."
+},
+{
+"w": "el autor",
+"en": "author",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "El autor firmó libros en la feria.",
+"exEn": "The author signed books at the fair."
+},
+{
+"w": "la reseña",
+"en": "review",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "Leí una reseña muy buena del libro.",
+"exEn": "I read a very good review of the book."
+},
+{
+"w": "la portada",
+"en": "cover",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La portada del libro es preciosa.",
+"exEn": "The book's cover is beautiful."
+},
+{
+"w": "el bestseller",
+"en": "bestseller",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Su última novela es un bestseller.",
+"exEn": "His latest novel is a bestseller."
+},
+{
+"w": "el ensayo",
+"en": "essay",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Publicó un ensayo sobre la identidad.",
+"exEn": "He published an essay on identity."
+},
+{
+"w": "la letra",
+"en": "lyrics",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Me sé la letra de esta canción.",
+"exEn": "I know the lyrics to this song."
+},
+{
+"w": "el ritmo",
+"en": "rhythm",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "La canción tiene un ritmo pegadizo.",
+"exEn": "The song has a catchy rhythm."
+},
+{
+"w": "pegadizo",
+"en": "catchy",
+"pos": "adj",
+"lvl": "B2",
+"ex": "Es una melodía muy pegadiza.",
+"exEn": "It is a very catchy melody."
+},
+{
+"w": "el álbum",
+"en": "album",
+"pos": "noun",
+"lvl": "B1",
+"g": "m",
+"ex": "Su nuevo álbum sale en mayo.",
+"exEn": "His new album comes out in May."
+},
+{
+"w": "el festival",
+"en": "festival",
+"pos": "noun",
+"lvl": "A2",
+"g": "m",
+"ex": "Vamos al festival de música este verano.",
+"exEn": "We're going to the music festival this summer."
+},
+{
+"w": "la escultura",
+"en": "sculpture",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "La escultura está en el parque.",
+"exEn": "The sculpture is in the park."
+},
+{
+"w": "la obra de teatro",
+"en": "play",
+"pos": "noun",
+"lvl": "B1",
+"g": "f",
+"ex": "Vimos una obra de teatro muy divertida.",
+"exEn": "We saw a very funny play."
+},
+{
+"w": "el aplauso",
+"en": "applause",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "El público estalló en aplausos.",
+"exEn": "The audience burst into applause."
+},
+{
+"w": "aplaudir",
+"en": "to applaud",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Todos aplaudieron al final.",
+"exEn": "Everyone applauded at the end."
+},
+{
+"w": "emocionante",
+"en": "exciting, moving",
+"pos": "adj",
+"lvl": "B1",
+"ex": "Fue un concierto muy emocionante.",
+"exEn": "It was a very moving concert."
+},
+{
+"w": "aburrido",
+"en": "boring",
+"pos": "adj",
+"lvl": "A2",
+"ex": "La película me pareció aburrida.",
+"exEn": "I found the film boring."
+},
+{
+"w": "estar de moda",
+"en": "to be in fashion",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "Esta serie está de moda.",
+"exEn": "This series is trendy."
+},
+{
+"w": "me quedé con ganas de más",
+"en": "I wanted more",
+"pos": "phrase",
+"lvl": "B2",
+"ex": "La serie terminó y me quedé con ganas de más.",
+"exEn": "The series ended and I wanted more."
+},
+{
+"w": "la banda sonora",
+"en": "soundtrack",
+"pos": "noun",
+"lvl": "B2",
+"g": "f",
+"ex": "La banda sonora de la película es preciosa.",
+"exEn": "The film's soundtrack is beautiful."
+},
+{
+"w": "el cineasta",
+"en": "filmmaker",
+"pos": "noun",
+"lvl": "B2",
+"g": "m",
+"ex": "Es un cineasta muy premiado.",
+"exEn": "He is a highly awarded filmmaker."
+}
+]

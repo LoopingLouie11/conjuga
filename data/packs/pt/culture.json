@@ -1,0 +1,353 @@
+[
+ {
+  "w": "o ator",
+  "en": "actor",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Esse ator é muito famoso.",
+  "exEn": "That actor is very famous."
+ },
+ {
+  "w": "a atriz",
+  "en": "actress",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A atriz ganhou um prêmio.",
+  "exEn": "The actress won an award."
+ },
+ {
+  "w": "o diretor",
+  "en": "director",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O diretor do filme é brasileiro.",
+  "exEn": "The film's director is Brazilian."
+ },
+ {
+  "w": "o roteiro",
+  "en": "script, plot",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O roteiro do filme é muito bom.",
+  "exEn": "The film's script is very good."
+ },
+ {
+  "w": "a trilha sonora",
+  "en": "soundtrack",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A trilha sonora é emocionante.",
+  "exEn": "The soundtrack is moving."
+ },
+ {
+  "w": "a legenda",
+  "en": "subtitle",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Prefiro assistir com legenda.",
+  "exEn": "I prefer watching with subtitles."
+ },
+ {
+  "w": "o lançamento",
+  "en": "release",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O lançamento do filme é em junho.",
+  "exEn": "The film's release is in June."
+ },
+ {
+  "w": "o cantor",
+  "en": "singer (male)",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Ele é um cantor muito talentoso.",
+  "exEn": "He is a very talented singer."
+ },
+ {
+  "w": "a cantora",
+  "en": "singer (female)",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A cantora lançou um novo álbum.",
+  "exEn": "The singer released a new album."
+ },
+ {
+  "w": "a letra",
+  "en": "lyrics",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Eu sei a letra dessa música.",
+  "exEn": "I know the lyrics of that song."
+ },
+ {
+  "w": "o álbum",
+  "en": "album",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Comprei o novo álbum dele.",
+  "exEn": "I bought his new album."
+ },
+ {
+  "w": "o autor",
+  "en": "author",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O autor assinou meu exemplar.",
+  "exEn": "The author signed my copy."
+ },
+ {
+  "w": "o poema",
+  "en": "poem",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ele escreveu um poema para ela.",
+  "exEn": "He wrote a poem for her."
+ },
+ {
+  "w": "a peça",
+  "en": "play",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A peça durou duas horas.",
+  "exEn": "The play lasted two hours."
+ },
+ {
+  "w": "emocionante",
+  "en": "moving, exciting",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O final do filme foi emocionante.",
+  "exEn": "The ending of the film was moving."
+ },
+ {
+  "w": "chato",
+  "en": "boring",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "O livro é muito chato.",
+  "exEn": "The book is very boring."
+ },
+ {
+  "w": "engraçado",
+  "en": "funny",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Esse comediante é muito engraçado.",
+  "exEn": "That comedian is very funny."
+ },
+ {
+  "w": "assustador",
+  "en": "scary",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "O filme de terror era assustador.",
+  "exEn": "The horror movie was scary."
+ },
+ {
+  "w": "Recomendo muito!",
+  "en": "I highly recommend it!",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Esse livro é ótimo, recomendo muito!",
+  "exEn": "This book is great, I highly recommend it!"
+ },
+ {
+  "w": "Não vi, sem spoiler!",
+  "en": "I haven't seen it, no spoilers!",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Não vi o final, sem spoiler, por favor!",
+  "exEn": "I haven't seen the ending, no spoilers please!"
+ },
+ {
+  "w": "Qual é a sua banda favorita?",
+  "en": "What's your favorite band?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Qual é a sua banda favorita?",
+  "exEn": "What's your favorite band?"
+ },
+ {
+  "w": "Passa em que cinema?",
+  "en": "Which theater is it showing at?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Esse filme passa em que cinema?",
+  "exEn": "Which theater is this movie showing at?"
+ },
+ {
+  "w": "Vale a pena ver.",
+  "en": "It's worth watching.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "O filme vale a pena ver.",
+  "exEn": "The movie is worth watching."
+ },
+ {
+  "w": "o cartaz",
+  "en": "poster",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Vi o cartaz do filme no metrô.",
+  "exEn": "I saw the movie poster in the subway."
+ },
+ {
+  "w": "o personagem",
+  "en": "character",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O personagem principal é um médico.",
+  "exEn": "The main character is a doctor."
+ },
+ {
+  "w": "o enredo",
+  "en": "plot",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "O enredo é cheio de reviravoltas.",
+  "exEn": "The plot is full of twists."
+ },
+ {
+  "w": "o final",
+  "en": "ending",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Não gostei do final do livro.",
+  "exEn": "I didn't like the ending of the book."
+ },
+ {
+  "w": "o capítulo",
+  "en": "chapter",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Li três capítulos hoje.",
+  "exEn": "I read three chapters today."
+ },
+ {
+  "w": "o escritor",
+  "en": "writer",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O escritor lançou um novo livro.",
+  "exEn": "The writer released a new book."
+ },
+ {
+  "w": "a biografia",
+  "en": "biography",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Estou lendo a biografia dele.",
+  "exEn": "I'm reading his biography."
+ },
+ {
+  "w": "o conto",
+  "en": "short story",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ela escreveu um conto lindo.",
+  "exEn": "She wrote a beautiful short story."
+ },
+ {
+  "w": "a ficção científica",
+  "en": "science fiction",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Adoro filmes de ficção científica.",
+  "exEn": "I love science fiction movies."
+ },
+ {
+  "w": "o terror",
+  "en": "horror",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Não gosto de filmes de terror.",
+  "exEn": "I don't like horror movies."
+ },
+ {
+  "w": "a comédia",
+  "en": "comedy",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "Prefiro uma comédia leve.",
+  "exEn": "I prefer a light comedy."
+ },
+ {
+  "w": "o desenho animado",
+  "en": "cartoon",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "As crianças adoram desenho animado.",
+  "exEn": "Kids love cartoons."
+ },
+ {
+  "w": "o documentário",
+  "en": "documentary",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Vimos um documentário sobre a Amazônia.",
+  "exEn": "We watched a documentary about the Amazon."
+ },
+ {
+  "w": "o episódio",
+  "en": "episode",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Vi três episódios ontem.",
+  "exEn": "I watched three episodes yesterday."
+ },
+ {
+  "w": "a temporada",
+  "en": "season",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A nova temporada estreia em maio.",
+  "exEn": "The new season premieres in May."
+ },
+ {
+  "w": "a estreia",
+  "en": "premiere",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A estreia será na sexta.",
+  "exEn": "The premiere will be on Friday."
+ },
+ {
+  "w": "a plateia",
+  "en": "audience",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "A plateia aplaudiu de pé.",
+  "exEn": "The audience gave a standing ovation."
+ }
+]

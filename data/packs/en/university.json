@@ -1,0 +1,310 @@
+[
+{
+"w": "university",
+"en": "la universidad",
+"pos": "noun",
+"lvl": "A1",
+"ex": "She studies at a big university.",
+"exEn": "Estudia en una universidad grande."
+},
+{
+"w": "campus",
+"en": "el campus",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The campus has a huge library.",
+"exEn": "El campus tiene una biblioteca enorme."
+},
+{
+"w": "lecture",
+"en": "la clase magistral",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The lecture starts at nine.",
+"exEn": "La clase magistral empieza a las nueve."
+},
+{
+"w": "professor",
+"en": "el profesor universitario",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The professor explained the theory.",
+"exEn": "El profesor explicó la teoría."
+},
+{
+"w": "classmate",
+"en": "el compañero de clase",
+"pos": "noun",
+"lvl": "A2",
+"ex": "My classmate lent me his notes.",
+"exEn": "Mi compañero de clase me prestó sus apuntes."
+},
+{
+"w": "roommate",
+"en": "el compañero de cuarto",
+"pos": "noun",
+"lvl": "A2",
+"ex": "My roommate studies medicine.",
+"exEn": "Mi compañero de cuarto estudia medicina."
+},
+{
+"w": "major",
+"en": "la especialidad",
+"pos": "noun",
+"lvl": "B1",
+"ex": "My major is economics.",
+"exEn": "Mi especialidad es economía."
+},
+{
+"w": "degree",
+"en": "el título universitario",
+"pos": "noun",
+"lvl": "B1",
+"ex": "He has a degree in law.",
+"exEn": "Tiene un título en derecho."
+},
+{
+"w": "semester",
+"en": "el semestre",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The first semester ends in December.",
+"exEn": "El primer semestre termina en diciembre."
+},
+{
+"w": "course",
+"en": "el curso",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I'm taking a course in statistics.",
+"exEn": "Estoy tomando un curso de estadística."
+},
+{
+"w": "syllabus",
+"en": "el programa de la asignatura",
+"pos": "noun",
+"lvl": "B2",
+"ex": "Check the syllabus for the exam dates.",
+"exEn": "Revisa el programa para las fechas de los exámenes."
+},
+{
+"w": "homework",
+"en": "la tarea",
+"pos": "noun",
+"lvl": "A1",
+"ex": "I have a lot of homework tonight.",
+"exEn": "Tengo mucha tarea esta noche."
+},
+{
+"w": "assignment",
+"en": "el trabajo asignado",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The assignment is due on Monday.",
+"exEn": "El trabajo se entrega el lunes."
+},
+{
+"w": "essay",
+"en": "el ensayo",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I have to write a ten-page essay.",
+"exEn": "Tengo que escribir un ensayo de diez páginas."
+},
+{
+"w": "grade",
+"en": "la nota",
+"pos": "noun",
+"lvl": "A2",
+"ex": "She got a good grade on the test.",
+"exEn": "Sacó una buena nota en el examen."
+},
+{
+"w": "exam",
+"en": "el examen",
+"pos": "noun",
+"lvl": "A1",
+"ex": "The final exam is next week.",
+"exEn": "El examen final es la próxima semana."
+},
+{
+"w": "scholarship",
+"en": "la beca",
+"pos": "noun",
+"lvl": "B1",
+"ex": "He won a scholarship to study abroad.",
+"exEn": "Ganó una beca para estudiar en el extranjero."
+},
+{
+"w": "tuition",
+"en": "la matrícula (costo)",
+"pos": "noun",
+"lvl": "B2",
+"ex": "Tuition is very expensive here.",
+"exEn": "La matrícula es muy cara aquí."
+},
+{
+"w": "thesis",
+"en": "la tesis",
+"pos": "noun",
+"lvl": "B2",
+"ex": "She is writing her thesis.",
+"exEn": "Está escribiendo su tesis."
+},
+{
+"w": "dorm",
+"en": "la residencia estudiantil",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I live in a dorm on campus.",
+"exEn": "Vivo en una residencia en el campus."
+},
+{
+"w": "to enroll",
+"en": "matricularse",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I enrolled in a Spanish class.",
+"exEn": "Me matriculé en una clase de español."
+},
+{
+"w": "to graduate",
+"en": "graduarse",
+"pos": "verb",
+"lvl": "A2",
+"ex": "She graduated last year.",
+"exEn": "Se graduó el año pasado."
+},
+{
+"w": "to take notes",
+"en": "tomar apuntes",
+"pos": "verb",
+"lvl": "A2",
+"ex": "I take notes during every lecture.",
+"exEn": "Tomo apuntes en cada clase."
+},
+{
+"w": "to pass",
+"en": "aprobar",
+"pos": "verb",
+"lvl": "A2",
+"ex": "Did you pass the exam?",
+"exEn": "¿Aprobaste el examen?"
+},
+{
+"w": "to fail",
+"en": "reprobar",
+"pos": "verb",
+"lvl": "A2",
+"ex": "He failed chemistry.",
+"exEn": "Reprobó química."
+},
+{
+"w": "to cheat",
+"en": "hacer trampa",
+"pos": "verb",
+"lvl": "B1",
+"ex": "He was caught cheating on the test.",
+"exEn": "Lo atraparon haciendo trampa en el examen."
+},
+{
+"w": "to drop out",
+"en": "abandonar los estudios",
+"pos": "verb",
+"lvl": "B2",
+"ex": "She dropped out in her second year.",
+"exEn": "Abandonó los estudios en su segundo año."
+},
+{
+"w": "to cram",
+"en": "estudiar a última hora",
+"pos": "verb",
+"lvl": "B2",
+"ex": "I crammed all night for the test.",
+"exEn": "Estudié toda la noche a última hora para el examen."
+},
+{
+"w": "to apply",
+"en": "solicitar admisión",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I applied to three universities.",
+"exEn": "Solicité admisión en tres universidades."
+},
+{
+"w": "to submit",
+"en": "entregar",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Submit your paper by Friday.",
+"exEn": "Entrega tu trabajo antes del viernes."
+},
+{
+"w": "deadline",
+"en": "la fecha límite",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The deadline is tomorrow at noon.",
+"exEn": "La fecha límite es mañana al mediodía."
+},
+{
+"w": "study group",
+"en": "el grupo de estudio",
+"pos": "noun",
+"lvl": "B1",
+"ex": "We meet in a study group on Tuesdays.",
+"exEn": "Nos reunimos en un grupo de estudio los martes."
+},
+{
+"w": "office hours",
+"en": "el horario de consulta",
+"pos": "noun",
+"lvl": "B2",
+"ex": "I'll ask her during office hours.",
+"exEn": "Se lo preguntaré en su horario de consulta."
+},
+{
+"w": "under pressure",
+"en": "bajo presión",
+"pos": "phrase",
+"lvl": "B1",
+"ex": "I work better under pressure.",
+"exEn": "Trabajo mejor bajo presión."
+},
+{
+"w": "What's your major?",
+"en": "¿Qué estudias?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "When is it due?",
+"en": "¿Para cuándo es?",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "I'm swamped with work.",
+"en": "Estoy hasta el cuello de trabajo.",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "I have a test tomorrow.",
+"en": "Tengo un examen mañana.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Can you lend me your notes?",
+"en": "¿Me prestas tus apuntes?",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "I pulled an all-nighter.",
+"en": "Me pasé la noche en vela estudiando.",
+"pos": "phrase",
+"lvl": "B2"
+}
+]

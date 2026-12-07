@@ -1,0 +1,351 @@
+[
+ {
+  "w": "a conta corrente",
+  "en": "checking account",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Abri uma conta corrente ontem.",
+  "exEn": "I opened a checking account yesterday."
+ },
+ {
+  "w": "a poupança",
+  "en": "savings",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Guardo dinheiro na poupança.",
+  "exEn": "I keep money in savings."
+ },
+ {
+  "w": "o cartão de crédito",
+  "en": "credit card",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Posso pagar com cartão de crédito?",
+  "exEn": "Can I pay by credit card?"
+ },
+ {
+  "w": "o cartão de débito",
+  "en": "debit card",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Prefiro pagar no cartão de débito.",
+  "exEn": "I prefer paying with my debit card."
+ },
+ {
+  "w": "o saldo",
+  "en": "balance",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Meu saldo está baixo.",
+  "exEn": "My balance is low."
+ },
+ {
+  "w": "o extrato",
+  "en": "statement",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Pedi o extrato da conta.",
+  "exEn": "I asked for the account statement."
+ },
+ {
+  "w": "o empréstimo",
+  "en": "loan",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Pedi um empréstimo ao banco.",
+  "exEn": "I asked the bank for a loan."
+ },
+ {
+  "w": "a dívida",
+  "en": "debt",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Estou pagando uma dívida antiga.",
+  "exEn": "I'm paying off an old debt."
+ },
+ {
+  "w": "os juros",
+  "en": "interest",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Os juros do cartão são altos.",
+  "exEn": "Credit card interest is high."
+ },
+ {
+  "w": "a taxa",
+  "en": "fee",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Há uma taxa para sacar no exterior.",
+  "exEn": "There is a fee for withdrawing abroad."
+ },
+ {
+  "w": "o imposto",
+  "en": "tax",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O imposto de renda vence em abril.",
+  "exEn": "Income tax is due in April."
+ },
+ {
+  "w": "o orçamento",
+  "en": "budget",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Meu orçamento é limitado.",
+  "exEn": "My budget is limited."
+ },
+ {
+  "w": "o câmbio",
+  "en": "exchange rate",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Como está o câmbio hoje?",
+  "exEn": "What is the exchange rate today?"
+ },
+ {
+  "w": "o Pix",
+  "en": "Pix (instant payment)",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Pode mandar por Pix?",
+  "exEn": "Can you send it via Pix?"
+ },
+ {
+  "w": "o boleto",
+  "en": "payment slip (bill)",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Paguei o boleto no aplicativo.",
+  "exEn": "I paid the bill in the app."
+ },
+ {
+  "w": "a parcela",
+  "en": "installment",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Vou pagar em dez parcelas.",
+  "exEn": "I'll pay in ten installments."
+ },
+ {
+  "w": "sacar",
+  "en": "to withdraw",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Preciso sacar cem reais.",
+  "exEn": "I need to withdraw a hundred reais."
+ },
+ {
+  "w": "depositar",
+  "en": "to deposit",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Vou depositar o cheque hoje.",
+  "exEn": "I'm going to deposit the check today."
+ },
+ {
+  "w": "transferir",
+  "en": "to transfer",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Transferi o dinheiro para você.",
+  "exEn": "I transferred the money to you."
+ },
+ {
+  "w": "investir",
+  "en": "to invest",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ele investe em ações.",
+  "exEn": "He invests in stocks."
+ },
+ {
+  "w": "emprestar",
+  "en": "to lend",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Pode me emprestar vinte reais?",
+  "exEn": "Can you lend me twenty reais?"
+ },
+ {
+  "w": "parcelar",
+  "en": "to pay in installments",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Posso parcelar a compra?",
+  "exEn": "Can I pay in installments?"
+ },
+ {
+  "w": "caro",
+  "en": "expensive",
+  "pos": "adj",
+  "lvl": "A1",
+  "ex": "Este restaurante é muito caro.",
+  "exEn": "This restaurant is very expensive."
+ },
+ {
+  "w": "barato",
+  "en": "cheap",
+  "pos": "adj",
+  "lvl": "A1",
+  "ex": "O hotel era barato.",
+  "exEn": "The hotel was cheap."
+ },
+ {
+  "w": "Aceita cartão?",
+  "en": "Do you take cards?",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Aceita cartão de crédito?",
+  "exEn": "Do you take credit cards?"
+ },
+ {
+  "w": "Está fora do meu orçamento.",
+  "en": "It's out of my budget.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Esse apartamento está fora do meu orçamento.",
+  "exEn": "That apartment is out of my budget."
+ },
+ {
+  "w": "Estou sem dinheiro.",
+  "en": "I'm broke.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Estou sem dinheiro até o fim do mês.",
+  "exEn": "I'm broke until the end of the month."
+ },
+ {
+  "w": "a agência",
+  "en": "branch",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A agência fica na avenida principal.",
+  "exEn": "The branch is on the main avenue."
+ },
+ {
+  "w": "o gerente",
+  "en": "manager",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "O gerente do banco me atendeu.",
+  "exEn": "The bank manager helped me."
+ },
+ {
+  "w": "o cheque",
+  "en": "check",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ninguém mais usa cheque.",
+  "exEn": "Nobody uses checks anymore."
+ },
+ {
+  "w": "o lucro",
+  "en": "profit",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "A empresa teve lucro este ano.",
+  "exEn": "The company made a profit this year."
+ },
+ {
+  "w": "o prejuízo",
+  "en": "loss",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "A loja teve um grande prejuízo.",
+  "exEn": "The shop had a big loss."
+ },
+ {
+  "w": "a renda",
+  "en": "income",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Minha renda é baixa.",
+  "exEn": "My income is low."
+ },
+ {
+  "w": "a conta de luz",
+  "en": "electricity bill",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "f",
+  "ex": "A conta de luz veio alta.",
+  "exEn": "The electricity bill came high."
+ },
+ {
+  "w": "a economia",
+  "en": "savings, economy",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Fiz uma boa economia este mês.",
+  "exEn": "I saved a good amount this month."
+ },
+ {
+  "w": "o investimento",
+  "en": "investment",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Comprar casa é um bom investimento.",
+  "exEn": "Buying a house is a good investment."
+ },
+ {
+  "w": "a ação",
+  "en": "stock",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Ele comprou ações de uma empresa.",
+  "exEn": "He bought shares in a company."
+ },
+ {
+  "w": "o limite",
+  "en": "limit",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Estourei o limite do cartão.",
+  "exEn": "I maxed out my card limit."
+ },
+ {
+  "w": "a aposentadoria",
+  "en": "retirement",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Ele está perto da aposentadoria.",
+  "exEn": "He is close to retirement."
+ },
+ {
+  "w": "o aumento",
+  "en": "raise",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Pedi um aumento no trabalho.",
+  "exEn": "I asked for a raise at work."
+ }
+]

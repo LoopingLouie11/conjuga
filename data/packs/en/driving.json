@@ -1,0 +1,308 @@
+[
+{
+"w": "driver's license",
+"en": "el carné de conducir",
+"pos": "noun",
+"lvl": "A2",
+"ex": "He just got his driver's license.",
+"exEn": "Acaba de sacar el carné de conducir."
+},
+{
+"w": "traffic",
+"en": "el tráfico",
+"pos": "noun",
+"lvl": "A2",
+"ex": "There is a lot of traffic today.",
+"exEn": "Hay mucho tráfico hoy."
+},
+{
+"w": "traffic jam",
+"en": "el atasco",
+"pos": "noun",
+"lvl": "B1",
+"ex": "We were stuck in a traffic jam.",
+"exEn": "Estuvimos atrapados en un atasco."
+},
+{
+"w": "traffic light",
+"en": "el semáforo",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Turn left at the traffic light.",
+"exEn": "Gira a la izquierda en el semáforo."
+},
+{
+"w": "intersection",
+"en": "el cruce",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Be careful at the intersection.",
+"exEn": "Ten cuidado en el cruce."
+},
+{
+"w": "highway",
+"en": "la autopista",
+"pos": "noun",
+"lvl": "A2",
+"ex": "We took the highway to Chicago.",
+"exEn": "Tomamos la autopista a Chicago."
+},
+{
+"w": "exit",
+"en": "la salida (de autopista)",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Take the next exit.",
+"exEn": "Toma la próxima salida."
+},
+{
+"w": "lane",
+"en": "el carril",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Stay in the right lane.",
+"exEn": "Mantente en el carril derecho."
+},
+{
+"w": "speed limit",
+"en": "el límite de velocidad",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The speed limit is fifty-five.",
+"exEn": "El límite de velocidad es cincuenta y cinco."
+},
+{
+"w": "ticket",
+"en": "la multa",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I got a speeding ticket.",
+"exEn": "Me pusieron una multa por exceso de velocidad."
+},
+{
+"w": "gas station",
+"en": "la gasolinera",
+"pos": "noun",
+"lvl": "A2",
+"ex": "There is a gas station around the corner.",
+"exEn": "Hay una gasolinera a la vuelta de la esquina."
+},
+{
+"w": "gas",
+"en": "la gasolina",
+"pos": "noun",
+"lvl": "A2",
+"ex": "We need to buy gas.",
+"exEn": "Tenemos que comprar gasolina."
+},
+{
+"w": "parking lot",
+"en": "el estacionamiento",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The parking lot is full.",
+"exEn": "El estacionamiento está lleno."
+},
+{
+"w": "parking space",
+"en": "el lugar para estacionar",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I can't find a parking space.",
+"exEn": "No encuentro lugar para estacionar."
+},
+{
+"w": "seat belt",
+"en": "el cinturón de seguridad",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Always wear your seat belt.",
+"exEn": "Siempre ponte el cinturón de seguridad."
+},
+{
+"w": "steering wheel",
+"en": "el volante",
+"pos": "noun",
+"lvl": "B1",
+"ex": "He kept both hands on the steering wheel.",
+"exEn": "Mantuvo las dos manos en el volante."
+},
+{
+"w": "brake",
+"en": "el freno",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I pressed the brake.",
+"exEn": "Pisé el freno."
+},
+{
+"w": "windshield",
+"en": "el parabrisas",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The windshield is dirty.",
+"exEn": "El parabrisas está sucio."
+},
+{
+"w": "trunk",
+"en": "el maletero",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Put the bags in the trunk.",
+"exEn": "Pon las maletas en el maletero."
+},
+{
+"w": "flat tire",
+"en": "el neumático pinchado",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I got a flat tire on the way.",
+"exEn": "Se me pinchó un neumático en el camino."
+},
+{
+"w": "engine",
+"en": "el motor",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The engine makes a strange noise.",
+"exEn": "El motor hace un ruido extraño."
+},
+{
+"w": "mechanic",
+"en": "el mecánico",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The mechanic fixed the car.",
+"exEn": "El mecánico arregló el coche."
+},
+{
+"w": "to park",
+"en": "estacionar",
+"pos": "verb",
+"lvl": "A2",
+"ex": "You can't park here.",
+"exEn": "No puedes estacionar aquí."
+},
+{
+"w": "to speed",
+"en": "ir a exceso de velocidad",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Don't speed in the city.",
+"exEn": "No vayas a exceso de velocidad en la ciudad."
+},
+{
+"w": "to pull over",
+"en": "detenerse a un lado",
+"pos": "verb",
+"lvl": "B2",
+"ex": "The police told him to pull over.",
+"exEn": "La policía le dijo que se detuviera a un lado."
+},
+{
+"w": "to run out of gas",
+"en": "quedarse sin gasolina",
+"pos": "verb",
+"lvl": "B2",
+"ex": "We ran out of gas on the highway.",
+"exEn": "Nos quedamos sin gasolina en la autopista."
+},
+{
+"w": "to break down",
+"en": "averiarse",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Our car broke down last night.",
+"exEn": "Nuestro coche se averió anoche."
+},
+{
+"w": "to turn around",
+"en": "dar la vuelta",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Turn around at the next corner.",
+"exEn": "Da la vuelta en la próxima esquina."
+},
+{
+"w": "to fill up",
+"en": "llenar el tanque",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Let's fill up before we leave.",
+"exEn": "Llenemos el tanque antes de salir."
+},
+{
+"w": "to rent a car",
+"en": "alquilar un coche",
+"pos": "verb",
+"lvl": "A2",
+"ex": "We rented a car for the trip.",
+"exEn": "Alquilamos un coche para el viaje."
+},
+{
+"w": "to change lanes",
+"en": "cambiar de carril",
+"pos": "verb",
+"lvl": "B1",
+"ex": "Signal before you change lanes.",
+"exEn": "Pon la direccional antes de cambiar de carril."
+},
+{
+"w": "one-way",
+"en": "de sentido único",
+"pos": "adj",
+"lvl": "B1",
+"ex": "This is a one-way street.",
+"exEn": "Esta es una calle de sentido único."
+},
+{
+"w": "Where can I park?",
+"en": "¿Dónde puedo estacionar?",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Fill it up, please.",
+"en": "Llénelo, por favor.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "I'm lost.",
+"en": "Estoy perdido.",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Can you give me a ride?",
+"en": "¿Me puedes llevar?",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Buckle up!",
+"en": "¡Abróchense los cinturones!",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "Watch out!",
+"en": "¡Cuidado!",
+"pos": "phrase",
+"lvl": "A2"
+},
+{
+"w": "Step on it!",
+"en": "¡Pisa el acelerador!",
+"pos": "phrase",
+"lvl": "B2"
+},
+{
+"w": "road trip",
+"en": "el viaje por carretera",
+"pos": "noun",
+"lvl": "B1",
+"ex": "We took a road trip across Texas.",
+"exEn": "Hicimos un viaje por carretera por Texas."
+}
+]

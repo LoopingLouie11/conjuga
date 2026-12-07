@@ -1,0 +1,316 @@
+[
+{
+"w": "movie",
+"en": "la película",
+"pos": "noun",
+"lvl": "A1",
+"ex": "We watched a funny movie.",
+"exEn": "Vimos una película divertida."
+},
+{
+"w": "movie theater",
+"en": "el cine",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The movie theater is downtown.",
+"exEn": "El cine está en el centro."
+},
+{
+"w": "screen",
+"en": "la pantalla",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The screen was huge.",
+"exEn": "La pantalla era enorme."
+},
+{
+"w": "ticket",
+"en": "la entrada",
+"pos": "noun",
+"lvl": "A1",
+"ex": "I bought two tickets online.",
+"exEn": "Compré dos entradas por internet."
+},
+{
+"w": "actor",
+"en": "el actor",
+"pos": "noun",
+"lvl": "A1",
+"ex": "He is my favorite actor.",
+"exEn": "Es mi actor favorito."
+},
+{
+"w": "actress",
+"en": "la actriz",
+"pos": "noun",
+"lvl": "A1",
+"ex": "The actress won an award.",
+"exEn": "La actriz ganó un premio."
+},
+{
+"w": "director",
+"en": "el director",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The director made three films.",
+"exEn": "El director hizo tres películas."
+},
+{
+"w": "plot",
+"en": "la trama",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The plot was hard to follow.",
+"exEn": "La trama era difícil de seguir."
+},
+{
+"w": "scene",
+"en": "la escena",
+"pos": "noun",
+"lvl": "B1",
+"ex": "My favorite scene is the last one.",
+"exEn": "Mi escena favorita es la última."
+},
+{
+"w": "subtitles",
+"en": "los subtítulos",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I watch movies with subtitles.",
+"exEn": "Veo películas con subtítulos."
+},
+{
+"w": "trailer",
+"en": "el tráiler",
+"pos": "noun",
+"lvl": "B1",
+"ex": "Have you seen the trailer?",
+"exEn": "¿Has visto el tráiler?"
+},
+{
+"w": "sequel",
+"en": "la secuela",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The sequel is better than the first one.",
+"exEn": "La secuela es mejor que la primera."
+},
+{
+"w": "series",
+"en": "la serie",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I'm addicted to this series.",
+"exEn": "Soy adicto a esta serie."
+},
+{
+"w": "episode",
+"en": "el episodio",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I watched three episodes last night.",
+"exEn": "Anoche vi tres episodios."
+},
+{
+"w": "review",
+"en": "la reseña",
+"pos": "noun",
+"lvl": "B1",
+"ex": "The review was very positive.",
+"exEn": "La reseña fue muy positiva."
+},
+{
+"w": "band",
+"en": "el grupo musical",
+"pos": "noun",
+"lvl": "A2",
+"ex": "My brother plays in a band.",
+"exEn": "Mi hermano toca en un grupo."
+},
+{
+"w": "singer",
+"en": "el cantante",
+"pos": "noun",
+"lvl": "A1",
+"ex": "She is a famous singer.",
+"exEn": "Es una cantante famosa."
+},
+{
+"w": "song",
+"en": "la canción",
+"pos": "noun",
+"lvl": "A1",
+"ex": "This song is stuck in my head.",
+"exEn": "Esta canción se me quedó pegada en la cabeza."
+},
+{
+"w": "album",
+"en": "el álbum",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Their new album comes out in May.",
+"exEn": "Su nuevo álbum sale en mayo."
+},
+{
+"w": "lyrics",
+"en": "la letra (de una canción)",
+"pos": "noun",
+"lvl": "B1",
+"ex": "I don't understand the lyrics.",
+"exEn": "No entiendo la letra."
+},
+{
+"w": "concert",
+"en": "el concierto",
+"pos": "noun",
+"lvl": "A2",
+"ex": "The concert was amazing.",
+"exEn": "El concierto fue increíble."
+},
+{
+"w": "festival",
+"en": "el festival",
+"pos": "noun",
+"lvl": "A2",
+"ex": "We went to a music festival.",
+"exEn": "Fuimos a un festival de música."
+},
+{
+"w": "novel",
+"en": "la novela",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I'm reading a detective novel.",
+"exEn": "Estoy leyendo una novela policial."
+},
+{
+"w": "author",
+"en": "el autor",
+"pos": "noun",
+"lvl": "A2",
+"ex": "Who is the author of this book?",
+"exEn": "¿Quién es el autor de este libro?"
+},
+{
+"w": "chapter",
+"en": "el capítulo",
+"pos": "noun",
+"lvl": "A2",
+"ex": "I finished chapter five.",
+"exEn": "Terminé el capítulo cinco."
+},
+{
+"w": "bestseller",
+"en": "el éxito de ventas",
+"pos": "noun",
+"lvl": "B2",
+"ex": "Her book became a bestseller.",
+"exEn": "Su libro se convirtió en un éxito de ventas."
+},
+{
+"w": "museum",
+"en": "el museo",
+"pos": "noun",
+"lvl": "A1",
+"ex": "The museum opens at ten.",
+"exEn": "El museo abre a las diez."
+},
+{
+"w": "painting",
+"en": "el cuadro",
+"pos": "noun",
+"lvl": "A2",
+"ex": "This painting is very old.",
+"exEn": "Este cuadro es muy antiguo."
+},
+{
+"w": "exhibition",
+"en": "la exposición",
+"pos": "noun",
+"lvl": "B1",
+"ex": "We saw a photography exhibition.",
+"exEn": "Vimos una exposición de fotografía."
+},
+{
+"w": "to perform",
+"en": "actuar, interpretar",
+"pos": "verb",
+"lvl": "B1",
+"ex": "The band will perform tonight.",
+"exEn": "El grupo actuará esta noche."
+},
+{
+"w": "to stream",
+"en": "ver o escuchar en línea",
+"pos": "verb",
+"lvl": "B1",
+"ex": "I stream music every day.",
+"exEn": "Escucho música en línea todos los días."
+},
+{
+"w": "to binge-watch",
+"en": "ver de un tirón",
+"pos": "verb",
+"lvl": "B2",
+"ex": "We binge-watched the whole season.",
+"exEn": "Vimos toda la temporada de un tirón."
+},
+{
+"w": "to release",
+"en": "estrenar, lanzar",
+"pos": "verb",
+"lvl": "B2",
+"ex": "They will release the film in July.",
+"exEn": "Estrenarán la película en julio."
+},
+{
+"w": "thrilling",
+"en": "emocionante",
+"pos": "adj",
+"lvl": "B1",
+"ex": "It was a thrilling movie.",
+"exEn": "Fue una película emocionante."
+},
+{
+"w": "boring",
+"en": "aburrido",
+"pos": "adj",
+"lvl": "A2",
+"ex": "The book was really boring.",
+"exEn": "El libro fue realmente aburrido."
+},
+{
+"w": "touching",
+"en": "conmovedor",
+"pos": "adj",
+"lvl": "B2",
+"ex": "It was a touching story.",
+"exEn": "Fue una historia conmovedora."
+},
+{
+"w": "hilarious",
+"en": "graciosísimo",
+"pos": "adj",
+"lvl": "B2",
+"ex": "The comedy was hilarious.",
+"exEn": "La comedia fue graciosísima."
+},
+{
+"w": "It's worth watching.",
+"en": "Vale la pena verlo.",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "No spoilers, please!",
+"en": "¡Sin spoilers, por favor!",
+"pos": "phrase",
+"lvl": "B1"
+},
+{
+"w": "It's right up my alley.",
+"en": "Es justo lo mío.",
+"pos": "phrase",
+"lvl": "B2"
+}
+]

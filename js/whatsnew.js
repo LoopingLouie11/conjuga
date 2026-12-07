@@ -8,6 +8,18 @@
   const KEY = 'conjuga:news';
   const NEWS = [
     {
+      id: 5,
+      items: [
+        { en: '📚 Grammar lessons are much more detailed: longer explanations with tables, common mistakes and tips – and 16 exercises per lesson.',
+          es: '📚 Las lecciones de gramática son mucho más completas: explicaciones con tablas, errores frecuentes y consejos – y 16 ejercicios por lección.' },
+        { en: '🆕 About 10 new grammar topics per course.', es: '🆕 Unos 8 temas de gramática nuevos.' },
+        { en: '✗ Wrong answer? You now see why exactly your answer was wrong – and can review the rule right there.',
+          es: '✗ ¿Respuesta incorrecta? Ahora ves por qué exactamente estaba mal – y puedes repasar la regla ahí mismo.' },
+        { en: '🗂️ 8 new vocabulary packs: dating, going out, university, money, culture, driving, social media, opinions.',
+          es: '🗂️ 8 paquetes nuevos de vocabulario: citas, salir de fiesta, universidad, dinero, cultura, coche, redes sociales, opiniones.' },
+      ],
+    },
+    {
       id: 4,
       items: [
         { en: '🧹 Tidier Conjugate tab: just 📅 Today and ✨ Daily (riddle + word of the day). Group goal and “friends practised today” now live inside Today.',

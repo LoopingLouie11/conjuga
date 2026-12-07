@@ -1,0 +1,358 @@
+[
+ {
+  "w": "il regista",
+  "en": "film director",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il regista ha vinto un premio.",
+  "exEn": "The director won an award.",
+  "g": "m"
+ },
+ {
+  "w": "l'attore",
+  "en": "actor",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il mio attore preferito è Servillo.",
+  "exEn": "My favourite actor is Servillo.",
+  "g": "m"
+ },
+ {
+  "w": "l'attrice",
+  "en": "actress",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "L'attrice ha recitato benissimo.",
+  "exEn": "The actress acted really well.",
+  "g": "f"
+ },
+ {
+  "w": "la trama",
+  "en": "plot",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La trama è molto originale.",
+  "exEn": "The plot is very original.",
+  "g": "f"
+ },
+ {
+  "w": "la scena",
+  "en": "scene",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La scena finale mi ha commosso.",
+  "exEn": "The final scene moved me.",
+  "g": "f"
+ },
+ {
+  "w": "il personaggio",
+  "en": "character",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il personaggio principale è un detective.",
+  "exEn": "The main character is a detective.",
+  "g": "m"
+ },
+ {
+  "w": "la colonna sonora",
+  "en": "soundtrack",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La colonna sonora è bellissima.",
+  "exEn": "The soundtrack is beautiful.",
+  "g": "f"
+ },
+ {
+  "w": "i sottotitoli",
+  "en": "subtitles",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Guardo i film con i sottotitoli.",
+  "exEn": "I watch films with subtitles.",
+  "g": "m"
+ },
+ {
+  "w": "il doppiaggio",
+  "en": "dubbing",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "In Italia il doppiaggio è molto comune.",
+  "exEn": "In Italy dubbing is very common.",
+  "g": "m"
+ },
+ {
+  "w": "la commedia",
+  "en": "comedy",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Stasera guardiamo una commedia.",
+  "exEn": "Tonight we're watching a comedy.",
+  "g": "f"
+ },
+ {
+  "w": "il giallo",
+  "en": "detective story; thriller",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mi piacciono i gialli di Camilleri.",
+  "exEn": "I like Camilleri's detective novels.",
+  "g": "m"
+ },
+ {
+  "w": "il cartone animato",
+  "en": "cartoon",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "I bambini guardano un cartone animato.",
+  "exEn": "The children are watching a cartoon.",
+  "g": "m"
+ },
+ {
+  "w": "la serie TV",
+  "en": "TV series",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Ho finito la serie in due giorni.",
+  "exEn": "I finished the series in two days.",
+  "g": "f"
+ },
+ {
+  "w": "la puntata",
+  "en": "episode",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho perso l'ultima puntata.",
+  "exEn": "I missed the last episode.",
+  "g": "f"
+ },
+ {
+  "w": "la stagione",
+  "en": "season (of a series)",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La seconda stagione è più bella.",
+  "exEn": "The second season is better.",
+  "g": "f"
+ },
+ {
+  "w": "lo scrittore",
+  "en": "writer",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Quello scrittore ha scritto dieci libri.",
+  "exEn": "That writer has written ten books.",
+  "g": "m"
+ },
+ {
+  "w": "la poesia",
+  "en": "poem; poetry",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mi piace la poesia di Montale.",
+  "exEn": "I like Montale's poetry.",
+  "g": "f"
+ },
+ {
+  "w": "il capitolo",
+  "en": "chapter",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho letto solo il primo capitolo.",
+  "exEn": "I've only read the first chapter.",
+  "g": "m"
+ },
+ {
+  "w": "il bestseller",
+  "en": "bestseller",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il suo ultimo libro è un bestseller.",
+  "exEn": "His latest book is a bestseller.",
+  "g": "m"
+ },
+ {
+  "w": "la copertina",
+  "en": "cover",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La copertina è molto bella.",
+  "exEn": "The cover is very beautiful.",
+  "g": "f"
+ },
+ {
+  "w": "il cantante",
+  "en": "singer",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il cantante è stato bravissimo.",
+  "exEn": "The singer was excellent.",
+  "g": "m"
+ },
+ {
+  "w": "il testo",
+  "en": "lyrics; text",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Conosco a memoria il testo.",
+  "exEn": "I know the lyrics by heart.",
+  "g": "m"
+ },
+ {
+  "w": "l'album",
+  "en": "album",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il nuovo album esce a maggio.",
+  "exEn": "The new album comes out in May.",
+  "g": "m"
+ },
+ {
+  "w": "il palco",
+  "en": "stage",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il cantante è salito sul palco.",
+  "exEn": "The singer came on stage.",
+  "g": "m"
+ },
+ {
+  "w": "il pittore",
+  "en": "painter",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il pittore ha esposto a Milano.",
+  "exEn": "The painter exhibited in Milan.",
+  "g": "m"
+ },
+ {
+  "w": "la scultura",
+  "en": "sculpture",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La scultura è in marmo.",
+  "exEn": "The sculpture is made of marble.",
+  "g": "f"
+ },
+ {
+  "w": "lo spettacolo",
+  "en": "show",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Lo spettacolo dura due ore.",
+  "exEn": "The show lasts two hours.",
+  "g": "m"
+ },
+ {
+  "w": "il sipario",
+  "en": "curtain (theatre)",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il sipario si è aperto alle otto.",
+  "exEn": "The curtain went up at eight.",
+  "g": "m"
+ },
+ {
+  "w": "applaudire",
+  "en": "to applaud",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Il pubblico ha applaudito a lungo.",
+  "exEn": "The audience applauded for a long time."
+ },
+ {
+  "w": "il pubblico",
+  "en": "audience",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il pubblico era entusiasta.",
+  "exEn": "The audience was enthusiastic.",
+  "g": "m"
+ },
+ {
+  "w": "lo spoiler",
+  "en": "spoiler",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Non farmi spoiler, non l'ho visto!",
+  "exEn": "Don't spoil it for me, I haven't seen it!",
+  "g": "m"
+ },
+ {
+  "w": "il finale",
+  "en": "ending",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il finale mi ha deluso.",
+  "exEn": "The ending disappointed me.",
+  "g": "m"
+ },
+ {
+  "w": "Che ne pensi del film?",
+  "en": "What do you think of the film?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Che ne pensi del film? A me è piaciuto.",
+  "exEn": "What do you think of the film? I liked it."
+ },
+ {
+  "w": "Mi è piaciuto molto.",
+  "en": "I really liked it.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Il libro? Mi è piaciuto molto.",
+  "exEn": "The book? I really liked it."
+ },
+ {
+  "w": "Te lo consiglio.",
+  "en": "I recommend it to you.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Hai visto quella serie? Te la consiglio!",
+  "exEn": "Have you seen that series? I recommend it!"
+ },
+ {
+  "w": "il critico",
+  "en": "critic",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Il critico ha scritto una recensione positiva.",
+  "exEn": "The critic wrote a positive review.",
+  "g": "m"
+ },
+ {
+  "w": "la recensione",
+  "en": "review",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho letto una recensione molto negativa.",
+  "exEn": "I read a very negative review.",
+  "g": "f"
+ },
+ {
+  "w": "la sceneggiatura",
+  "en": "screenplay",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La sceneggiatura è stata scritta da lui.",
+  "exEn": "The screenplay was written by him.",
+  "g": "f"
+ },
+ {
+  "w": "il fumetto",
+  "en": "comic",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Da piccolo leggevo molti fumetti.",
+  "exEn": "As a child I read lots of comics.",
+  "g": "m"
+ },
+ {
+  "w": "il documentario",
+  "en": "documentary",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho visto un documentario sul mare.",
+  "exEn": "I watched a documentary about the sea.",
+  "g": "m"
+ }
+]

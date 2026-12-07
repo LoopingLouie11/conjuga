@@ -1,0 +1,348 @@
+[
+ {
+  "w": "lo smartphone",
+  "en": "smartphone",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Il mio smartphone è nuovo.",
+  "exEn": "My smartphone is new.",
+  "g": "m"
+ },
+ {
+  "w": "la videochiamata",
+  "en": "video call",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Facciamo una videochiamata stasera?",
+  "exEn": "Shall we do a video call tonight?",
+  "g": "f"
+ },
+ {
+  "w": "il profilo",
+  "en": "profile",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho aggiornato il mio profilo.",
+  "exEn": "I updated my profile.",
+  "g": "m"
+ },
+ {
+  "w": "il post",
+  "en": "post",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Il tuo ultimo post è bellissimo.",
+  "exEn": "Your latest post is beautiful.",
+  "g": "m"
+ },
+ {
+  "w": "il follower",
+  "en": "follower",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ha diecimila follower su Instagram.",
+  "exEn": "She has ten thousand followers on Instagram.",
+  "g": "mf"
+ },
+ {
+  "w": "il like",
+  "en": "like",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Quella foto ha cento like.",
+  "exEn": "That photo has a hundred likes.",
+  "g": "m"
+ },
+ {
+  "w": "mettere mi piace",
+  "en": "to like (a post)",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Ho messo mi piace alla tua foto.",
+  "exEn": "I liked your photo."
+ },
+ {
+  "w": "il selfie",
+  "en": "selfie",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Facciamo un selfie insieme!",
+  "exEn": "Let's take a selfie together!",
+  "g": "m"
+ },
+ {
+  "w": "la chat",
+  "en": "chat",
+  "pos": "noun",
+  "lvl": "A2",
+  "ex": "Ti scrivo nella chat del gruppo.",
+  "exEn": "I'll write to you in the group chat.",
+  "g": "f"
+ },
+ {
+  "w": "il messaggio vocale",
+  "en": "voice message",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mi ha mandato un messaggio vocale.",
+  "exEn": "He sent me a voice message.",
+  "g": "m"
+ },
+ {
+  "w": "l'account",
+  "en": "account",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho creato un nuovo account.",
+  "exEn": "I created a new account.",
+  "g": "m"
+ },
+ {
+  "w": "la batteria scarica",
+  "en": "dead battery",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho il telefono con la batteria scarica.",
+  "exEn": "My phone has a dead battery.",
+  "g": "f"
+ },
+ {
+  "w": "il segnale",
+  "en": "signal",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Qui non c'è segnale.",
+  "exEn": "There's no signal here.",
+  "g": "m"
+ },
+ {
+  "w": "fare uno screenshot",
+  "en": "to take a screenshot",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Fammi uno screenshot della conversazione.",
+  "exEn": "Take a screenshot of the conversation for me."
+ },
+ {
+  "w": "taggare",
+  "en": "to tag",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Mi ha taggato in una foto.",
+  "exEn": "He tagged me in a photo."
+ },
+ {
+  "w": "il commento",
+  "en": "comment",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho letto i commenti sotto il video.",
+  "exEn": "I read the comments under the video.",
+  "g": "m"
+ },
+ {
+  "w": "l'hashtag",
+  "en": "hashtag",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Usa l'hashtag giusto.",
+  "exEn": "Use the right hashtag.",
+  "g": "m"
+ },
+ {
+  "w": "andare in diretta",
+  "en": "to go live",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Stasera vado in diretta alle nove.",
+  "exEn": "Tonight I'm going live at nine."
+ },
+ {
+  "w": "diventare virale",
+  "en": "to go viral",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Il suo video è diventato virale.",
+  "exEn": "His video went viral."
+ },
+ {
+  "w": "la fake news",
+  "en": "fake news",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Quella notizia è una fake news.",
+  "exEn": "That news story is fake news.",
+  "g": "f"
+ },
+ {
+  "w": "la dipendenza",
+  "en": "addiction",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "La dipendenza dal telefono è un problema.",
+  "exEn": "Phone addiction is a problem.",
+  "g": "f"
+ },
+ {
+  "w": "disattivare",
+  "en": "to turn off; to deactivate",
+  "pos": "verb",
+  "lvl": "B2",
+  "ex": "Ho disattivato le notifiche.",
+  "exEn": "I turned off the notifications."
+ },
+ {
+  "w": "Ti scrivo dopo.",
+  "en": "I'll text you later.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Ora sono in riunione, ti scrivo dopo.",
+  "exEn": "I'm in a meeting now, I'll text you later."
+ },
+ {
+  "w": "Mandami la posizione.",
+  "en": "Send me the location.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Mandami la posizione, ti raggiungo.",
+  "exEn": "Send me the location, I'll join you."
+ },
+ {
+  "w": "Sono senza campo.",
+  "en": "I have no signal.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Scusa, ero senza campo.",
+  "exEn": "Sorry, I had no signal."
+ },
+ {
+  "w": "Non mi risponde.",
+  "en": "He/she isn't answering me.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Lo chiamo da ore, ma non mi risponde.",
+  "exEn": "I've been calling him for hours, but he isn't answering."
+ },
+ {
+  "w": "Visualizzato e non risposto.",
+  "en": "Seen but not answered.",
+  "pos": "phrase",
+  "lvl": "B2",
+  "ex": "Mi ha lasciato visualizzato e non risposto.",
+  "exEn": "He left me on read."
+ },
+ {
+  "w": "Mi hai scritto?",
+  "en": "Did you text me?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Mi hai scritto ieri sera?",
+  "exEn": "Did you text me last night?"
+ },
+ {
+  "w": "Che nome utente hai?",
+  "en": "What's your username?",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Che nome utente hai su Instagram?",
+  "exEn": "What's your username on Instagram?"
+ },
+ {
+  "w": "Ti aggiungo agli amici.",
+  "en": "I'll add you as a friend.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Aspetta, ti aggiungo agli amici.",
+  "exEn": "Wait, I'll add you as a friend."
+ },
+ {
+  "w": "il social network",
+  "en": "social network",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Quale social network usi di più?",
+  "exEn": "Which social network do you use most?",
+  "g": "m"
+ },
+ {
+  "w": "l'influencer",
+  "en": "influencer",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Quell'influencer ha un milione di follower.",
+  "exEn": "That influencer has a million followers.",
+  "g": "mf"
+ },
+ {
+  "w": "l'emoji",
+  "en": "emoji",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Mandami un'emoji con il sorriso.",
+  "exEn": "Send me a smiling emoji.",
+  "g": "f"
+ },
+ {
+  "w": "il meme",
+  "en": "meme",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Mi ha mandato un meme divertentissimo.",
+  "exEn": "He sent me a hilarious meme.",
+  "g": "m"
+ },
+ {
+  "w": "la connessione",
+  "en": "connection",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "La connessione è molto lenta.",
+  "exEn": "The connection is very slow.",
+  "g": "f"
+ },
+ {
+  "w": "l'allegato",
+  "en": "attachment",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Ho aperto l'allegato dell'email.",
+  "exEn": "I opened the email attachment.",
+  "g": "m"
+ },
+ {
+  "w": "il contatto",
+  "en": "contact",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ho salvato il suo contatto.",
+  "exEn": "I saved his contact.",
+  "g": "m"
+ },
+ {
+  "w": "la rubrica",
+  "en": "address book",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Hai il suo numero in rubrica?",
+  "exEn": "Do you have his number in your contacts?",
+  "g": "f"
+ },
+ {
+  "w": "la suoneria",
+  "en": "ringtone",
+  "pos": "noun",
+  "lvl": "B2",
+  "ex": "Cambio sempre la suoneria.",
+  "exEn": "I always change my ringtone.",
+  "g": "f"
+ },
+ {
+  "w": "il gruppo WhatsApp",
+  "en": "WhatsApp group",
+  "pos": "noun",
+  "lvl": "B1",
+  "ex": "Ci sentiamo nel gruppo WhatsApp.",
+  "exEn": "We keep in touch in the WhatsApp group.",
+  "g": "m"
+ }
+]

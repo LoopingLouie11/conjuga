@@ -1,0 +1,342 @@
+[
+ {
+  "w": "o encontro",
+  "en": "date",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Tenho um encontro hoje à noite.",
+  "exEn": "I have a date tonight."
+ },
+ {
+  "w": "o noivo",
+  "en": "fiancé",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O noivo chegou atrasado à festa.",
+  "exEn": "The fiancé arrived late to the party."
+ },
+ {
+  "w": "a noiva",
+  "en": "fiancée, bride",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "A noiva estava linda de vestido branco.",
+  "exEn": "The bride looked beautiful in a white dress."
+ },
+ {
+  "w": "a paixão",
+  "en": "passion, crush",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Foi uma paixão à primeira vista.",
+  "exEn": "It was love at first sight."
+ },
+ {
+  "w": "o ciúme",
+  "en": "jealousy",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ele sente ciúme de todo mundo.",
+  "exEn": "He is jealous of everyone."
+ },
+ {
+  "w": "o beijo",
+  "en": "kiss",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Ela deu um beijo nele.",
+  "exEn": "She gave him a kiss."
+ },
+ {
+  "w": "o abraço",
+  "en": "hug",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Preciso de um abraço.",
+  "exEn": "I need a hug."
+ },
+ {
+  "w": "a saudade",
+  "en": "longing, missing someone",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Estou com muita saudade de você.",
+  "exEn": "I miss you a lot."
+ },
+ {
+  "w": "o término",
+  "en": "breakup",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "O término foi difícil para os dois.",
+  "exEn": "The breakup was hard on both of them."
+ },
+ {
+  "w": "a traição",
+  "en": "betrayal, cheating",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Ele não perdoou a traição.",
+  "exEn": "He didn't forgive the betrayal."
+ },
+ {
+  "w": "a amizade colorida",
+  "en": "friends with benefits",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Eles têm uma amizade colorida.",
+  "exEn": "They are friends with benefits."
+ },
+ {
+  "w": "paquerar",
+  "en": "to flirt with",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ele paquera todas as garotas da turma.",
+  "exEn": "He flirts with all the girls in class."
+ },
+ {
+  "w": "namorar",
+  "en": "to date, to go out with",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Eles namoram há dois anos.",
+  "exEn": "They have been dating for two years."
+ },
+ {
+  "w": "ficar com",
+  "en": "to hook up with, to be casual with",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ontem ela ficou com um cara na festa.",
+  "exEn": "Yesterday she hooked up with a guy at the party."
+ },
+ {
+  "w": "casar",
+  "en": "to marry",
+  "pos": "verb",
+  "lvl": "A2",
+  "ex": "Eles vão casar no ano que vem.",
+  "exEn": "They are going to get married next year."
+ },
+ {
+  "w": "pedir em casamento",
+  "en": "to propose",
+  "pos": "verb",
+  "lvl": "B1",
+  "ex": "Ele a pediu em casamento na praia.",
+  "exEn": "He proposed to her on the beach."
+ },
+ {
+  "w": "solteiro",
+  "en": "single",
+  "pos": "adj",
+  "lvl": "A2",
+  "ex": "Ele ainda está solteiro.",
+  "exEn": "He is still single."
+ },
+ {
+  "w": "apaixonado",
+  "en": "in love",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Estou apaixonado por ela.",
+  "exEn": "I'm in love with her."
+ },
+ {
+  "w": "ciumento",
+  "en": "jealous (by nature)",
+  "pos": "adj",
+  "lvl": "B2",
+  "ex": "Meu ex era muito ciumento.",
+  "exEn": "My ex was very jealous."
+ },
+ {
+  "w": "carinhoso",
+  "en": "affectionate",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Ela é uma pessoa muito carinhosa.",
+  "exEn": "She is a very affectionate person."
+ },
+ {
+  "w": "fofo",
+  "en": "cute, sweet",
+  "pos": "adj",
+  "lvl": "B1",
+  "ex": "Que cachorrinho fofo!",
+  "exEn": "What a cute puppy!"
+ },
+ {
+  "w": "Você quer sair comigo?",
+  "en": "Do you want to go out with me?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Você quer sair comigo no sábado?",
+  "exEn": "Do you want to go out with me on Saturday?"
+ },
+ {
+  "w": "Estou a fim de você.",
+  "en": "I'm into you.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Para ser sincero, estou a fim de você.",
+  "exEn": "To be honest, I'm into you."
+ },
+ {
+  "w": "Você é lindo(a).",
+  "en": "You are gorgeous.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Você é linda, sabia?",
+  "exEn": "You are gorgeous, you know?"
+ },
+ {
+  "w": "Gostei de você.",
+  "en": "I like you.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Gostei de você desde o primeiro dia.",
+  "exEn": "I've liked you since the first day."
+ },
+ {
+  "w": "Sinto sua falta.",
+  "en": "I miss you.",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Sinto muito a sua falta.",
+  "exEn": "I miss you so much."
+ },
+ {
+  "w": "Eu te amo.",
+  "en": "I love you.",
+  "pos": "phrase",
+  "lvl": "A1",
+  "ex": "Eu te amo mais do que tudo.",
+  "exEn": "I love you more than anything."
+ },
+ {
+  "w": "Vamos tomar um café?",
+  "en": "Shall we grab a coffee?",
+  "pos": "phrase",
+  "lvl": "A2",
+  "ex": "Vamos tomar um café depois da aula?",
+  "exEn": "Shall we grab a coffee after class?"
+ },
+ {
+  "w": "Quer namorar comigo?",
+  "en": "Will you go out with me? (be my boyfriend/girlfriend)",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Quer namorar comigo?",
+  "exEn": "Will you be my girlfriend?"
+ },
+ {
+  "w": "Precisamos conversar.",
+  "en": "We need to talk.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Amor, precisamos conversar.",
+  "exEn": "Honey, we need to talk."
+ },
+ {
+  "w": "Foi amor à primeira vista.",
+  "en": "It was love at first sight.",
+  "pos": "phrase",
+  "lvl": "B1",
+  "ex": "Para mim, foi amor à primeira vista.",
+  "exEn": "For me it was love at first sight."
+ },
+ {
+  "w": "o flerte",
+  "en": "flirtation",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Foi só um flerte de verão.",
+  "exEn": "It was just a summer fling."
+ },
+ {
+  "w": "o par",
+  "en": "partner, match",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "Ela encontrou o par perfeito.",
+  "exEn": "She found the perfect match."
+ },
+ {
+  "w": "o rolo",
+  "en": "fling, casual thing",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "m",
+  "ex": "Eles tiveram um rolo no ano passado.",
+  "exEn": "They had a fling last year."
+ },
+ {
+  "w": "o ex",
+  "en": "ex",
+  "pos": "noun",
+  "lvl": "A2",
+  "g": "m",
+  "ex": "Meu ex me mandou uma mensagem.",
+  "exEn": "My ex sent me a message."
+ },
+ {
+  "w": "a aliança",
+  "en": "wedding ring",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Ele comprou a aliança ontem.",
+  "exEn": "He bought the ring yesterday."
+ },
+ {
+  "w": "a lua de mel",
+  "en": "honeymoon",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Eles foram à Bahia na lua de mel.",
+  "exEn": "They went to Bahia on their honeymoon."
+ },
+ {
+  "w": "o pedido de casamento",
+  "en": "marriage proposal",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "m",
+  "ex": "O pedido de casamento foi romântico.",
+  "exEn": "The marriage proposal was romantic."
+ },
+ {
+  "w": "a briga",
+  "en": "fight, quarrel",
+  "pos": "noun",
+  "lvl": "B1",
+  "g": "f",
+  "ex": "Tivemos uma briga boba.",
+  "exEn": "We had a silly fight."
+ },
+ {
+  "w": "a conquista",
+  "en": "conquest",
+  "pos": "noun",
+  "lvl": "B2",
+  "g": "f",
+  "ex": "Ele se acha o rei das conquistas.",
+  "exEn": "He thinks he is the king of conquests."
+ }
+]
