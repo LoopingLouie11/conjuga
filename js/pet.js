@@ -12,12 +12,12 @@
     en: {
       yours: 'Your pet', adopt: 'Adopt a learning pet!', adoptHint: 'It grows with everything you learn, in every course – and your friends can see it.', change: 'Change',
       choose: 'Choose your pet', namePh: 'Give it a name', save: 'Save', cancel: 'Cancel', remove: 'Remove pet', removeAsk: 'Really remove your pet?',
-      level: 'Level {n}', toNext: '{n} points to level {m}', maxed: '{xp} points', baby: 'Baby', young: 'Young', grown: 'Grown-up', legend: 'Legend',
+      level: 'Level {n}', toNext: '{n} points to level {m}', maxed: '{xp} points', baby: 'Baby', young: 'Young', grown: 'Grown-up', legend: 'Legend', mythic: 'Mythic', cosmic: 'Cosmic', eternal: 'Eternal',
       howT: 'How does {name} grow?',
       how: [
         '⭐ Every answer is 1 point – in all your courses: conjugating, vocabulary cards, lessons, reading, dialogues, speaking, races and the secret word.',
-        '📈 Levels: 30, 80, 150, 250, 400 … points. Baby (level 1–2) → Young (3–5) → Grown-up (6–9) → Legend (10+).',
-        '🎀 Unlocks: bow at level 3, 🕶️ sunglasses at 5, 🎩 top hat at 8, 👑 crown at 12.',
+        '📈 Levels: 30, 80, 150, 250, 400 … points. Baby (level 1–2) → Young (3–5) → Grown-up (6–9) → Legend (10–14) → Mythic (15–19) → Cosmic (20–29) → Eternal (30+).',
+        '🎀 Unlocks: bow at level 3, 🕶️ sunglasses at 5, 🎩 top hat at 8, 👑 crown at 12, 🎓 graduation cap at 15, ✨ halo at 20, 🧙 wizard hat at 25, 🌟 star crown at 30.',
         '😊 Mood: learned today → happy · yesterday → content · 2–3 days → sad · 4+ days → asleep. Points are never lost – one answer wakes it up.',
       ],
       signIn: 'Sign in to adopt a learning pet – it grows with your progress and your friends can see it.', signInBtn: 'Sign in', fail: 'Could not load your pet.', saveFail: 'Could not save: {msg}',
@@ -25,12 +25,12 @@
     es: {
       yours: 'Tu mascota', adopt: '¡Adopta una mascota de estudio!', adoptHint: 'Crece con todo lo que aprendes, en todos los cursos – y tus amigos la ven.', change: 'Cambiar',
       choose: 'Elige tu mascota', namePh: 'Ponle un nombre', save: 'Guardar', cancel: 'Cancelar', remove: 'Quitar mascota', removeAsk: '¿Seguro que quieres quitar tu mascota?',
-      level: 'Nivel {n}', toNext: '{n} puntos para el nivel {m}', maxed: '{xp} puntos', baby: 'Cría', young: 'Joven', grown: 'Adulto', legend: 'Leyenda',
+      level: 'Nivel {n}', toNext: '{n} puntos para el nivel {m}', maxed: '{xp} puntos', baby: 'Cría', young: 'Joven', grown: 'Adulto', legend: 'Leyenda', mythic: 'Mítico', cosmic: 'Cósmico', eternal: 'Eterno',
       howT: '¿Cómo crece {name}?',
       how: [
         '⭐ Cada respuesta vale 1 punto – en todos tus cursos: conjugar, tarjetas de vocabulario, lecciones, lecturas, diálogos, hablar, carreras y la palabra secreta.',
-        '📈 Niveles: 30, 80, 150, 250, 400 … puntos. Cría (nivel 1–2) → Joven (3–5) → Adulto (6–9) → Leyenda (10+).',
-        '🎀 Desbloqueos: lazo en el nivel 3, 🕶️ gafas de sol en el 5, 🎩 sombrero de copa en el 8, 👑 corona en el 12.',
+        '📈 Niveles: 30, 80, 150, 250, 400 … puntos. Cría (nivel 1–2) → Joven (3–5) → Adulto (6–9) → Leyenda (10–14) → Mítico (15–19) → Cósmico (20–29) → Eterno (30+).',
+        '🎀 Desbloqueos: lazo en el nivel 3, 🕶️ gafas de sol en el 5, 🎩 sombrero de copa en el 8, 👑 corona en el 12, 🎓 birrete en el 15, ✨ aureola en el 20, 🧙 sombrero de mago en el 25, 🌟 corona de estrellas en el 30.',
         '😊 Ánimo: aprendiste hoy → feliz · ayer → contenta · 2–3 días → triste · 4+ días → dormida. Los puntos nunca se pierden – una respuesta la despierta.',
       ],
       signIn: 'Inicia sesión para adoptar una mascota de estudio – crece con tu progreso y tus amigos la ven.', signInBtn: 'Iniciar sesión', fail: 'No se pudo cargar tu mascota.', saveFail: 'No se pudo guardar: {msg}',
@@ -52,10 +52,11 @@
     const a = need(lvl), b = need(lvl + 1);
     return { lvl, xp, from: a, to: b, pct: Math.round(((xp - a) / (b - a)) * 100) };
   }
-  const stageOf = (lvl) => (lvl >= 10 ? 'legend' : lvl >= 6 ? 'grown' : lvl >= 3 ? 'young' : 'baby');
-  const accessoryOf = (lvl) => (lvl >= 12 ? '👑' : lvl >= 8 ? '🎩' : lvl >= 5 ? '🕶️' : lvl >= 3 ? '🎀' : '');
+  // Stufen und Freischaltungen (die Punktgrenzen der Level oben bleiben unverändert – niemand verliert ein Level)
+  const stageOf = (lvl) => (lvl >= 30 ? 'eternal' : lvl >= 20 ? 'cosmic' : lvl >= 15 ? 'mythic' : lvl >= 10 ? 'legend' : lvl >= 6 ? 'grown' : lvl >= 3 ? 'young' : 'baby');
+  const accessoryOf = (lvl) => (lvl >= 30 ? '🌟' : lvl >= 25 ? '🧙' : lvl >= 20 ? '✨' : lvl >= 15 ? '🎓' : lvl >= 12 ? '👑' : lvl >= 8 ? '🎩' : lvl >= 5 ? '🕶️' : lvl >= 3 ? '🎀' : '');
   // Gezeichnete Tiere (js/pet-art.js); Accessoire-Emoji → Zeichnung
-  const ACC_ID = { '🎀': 'bow', '🕶️': 'shades', '🎩': 'tophat', '👑': 'crown' };
+  const ACC_ID = { '🎀': 'bow', '🕶️': 'shades', '🎩': 'tophat', '👑': 'crown', '🎓': 'gradcap', '✨': 'halo', '🧙': 'wizard', '🌟': 'starcrown' };
   const art = (kind, mood, acc) => (window.PetArt ? PetArt.svg(kind, { mood, acc: ACC_ID[acc] || null }) : EMOJI[kind]);
 
   const LINES = {
@@ -148,7 +149,7 @@
     for (const ch of A.dayKey() + pet.name) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     return f(list[h % list.length], { n: pet.name });
   };
-  const STAGE = { baby: STR.baby, young: STR.young, grown: STR.grown, legend: STR.legend };
+  const STAGE = { baby: STR.baby, young: STR.young, grown: STR.grown, legend: STR.legend, mythic: STR.mythic, cosmic: STR.cosmic, eternal: STR.eternal };
 
   // ——— Kleines Tier für die Rangliste ———
   function badge(fr) {

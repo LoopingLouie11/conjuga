@@ -86,3 +86,18 @@
 .pet-how li { padding: 5px 0; font-size: calc(13px * var(--fs, 1)); line-height: 1.4; color: var(--muted); }
 /* lange Tiernamen (z. B. „Pez dorado“) dürfen umbrechen statt abgeschnitten zu werden */
 .pet-kind small { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+/* Neue Stufen ab Level 15 / 20 / 30: Mythic (violettes Leuchten), Cosmic (Regenbogen-Ring), Eternal (goldener Ring) */
+.pet-stage.mythic .pet-body svg, .pet-stage.cosmic .pet-body svg, .pet-stage.eternal .pet-body svg { width: 88px; height: 88px; }
+.pet-stage.mythic { box-shadow: 0 0 0 3px rgba(138, 92, 246, .55), 0 0 22px rgba(138, 92, 246, .5); }
+.pet-stage.cosmic::before, .pet-stage.eternal::before {
+  content: ''; position: absolute; inset: -4px; border-radius: 50%; z-index: -1;
+  background: conic-gradient(#ff5c8a, #ffcc33, #4cd964, #3fa9f5, #8a5cf6, #ff5c8a); animation: petSpin 6s linear infinite;
+}
+.pet-stage.eternal::before { background: conic-gradient(#ffe680, #ffb800, #fff6c2, #e0a800, #ffe680); }
+.pet-stage.cosmic, .pet-stage.eternal { isolation: isolate; box-shadow: 0 0 24px rgba(138, 92, 246, .45); }
+.pet-stage.eternal { box-shadow: 0 0 26px rgba(255, 200, 40, .55); }
+.pet-stage .pa-halo { animation: paFloat 2.6s ease-in-out infinite; }
+@keyframes petSpin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .pet-stage.cosmic::before, .pet-stage.eternal::before, .pet-stage .pa-halo { animation: none; } }
+/* Innenfläche über dem drehenden Verlauf → nur ein Ring bleibt sichtbar */
+.pet-stage.cosmic::after, .pet-stage.eternal::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: var(--surface-2); z-index: -1; }

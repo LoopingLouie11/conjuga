@@ -3,7 +3,7 @@
  * PetArt.svg(kind, { mood, acc, size }) → SVG-String
  *   kind: goldfish | llama | parrot | sloth | octopus
  *   mood: happy | content | sad | asleep
- *   acc:  null | bow | shades | tophat | crown
+ *   acc:  null | bow | shades | tophat | crown | gradcap | halo | wizard | starcrown
  * Jedes Tier beschreibt nur Körper + wo Augen/Mund/Wangen/Kopf sitzen; Gesicht und Accessoires sind gemeinsam.
  */
 (function (root) {
@@ -78,6 +78,35 @@
       const cw = w * 0.56, l = x - cw / 2, h = 17;
       return `<g><path d="M${l} ${y} L${l} ${y - h * 0.55} L${l + cw * 0.22} ${y - h * 0.25} L${x} ${y - h} L${l + cw * 0.78} ${y - h * 0.25} L${l + cw} ${y - h * 0.55} L${l + cw} ${y} Z" fill="#ffcc33" stroke="#e0a800" stroke-width="1.4" stroke-linejoin="round"/>
         <circle cx="${x}" cy="${y - h * 0.4}" r="2.6" fill="#e4572e"/><circle cx="${l + cw * 0.2}" cy="${y - h * 0.15}" r="1.8" fill="#3fa9f5"/><circle cx="${l + cw * 0.8}" cy="${y - h * 0.15}" r="1.8" fill="#3fa9f5"/></g>`;
+    }
+    // ab Level 15: Doktorhut mit Quaste
+    if (acc === 'gradcap') {
+      const cw = w * 0.5, bw = w * 0.78;
+      return `<g stroke-linejoin="round"><path d="M${x - cw / 2} ${y - 3} L${x - cw / 2} ${y - 10} L${x + cw / 2} ${y - 10} L${x + cw / 2} ${y - 3} Q${x} ${y + 1} ${x - cw / 2} ${y - 3}Z" fill="#2b2b36"/>
+        <path d="M${x - bw / 2} ${y - 12} L${x} ${y - 20} L${x + bw / 2} ${y - 12} L${x} ${y - 5} Z" fill="#363646" stroke="rgba(255,255,255,.45)" stroke-width="1.2"/>
+        <circle cx="${x}" cy="${y - 12.5}" r="1.8" fill="#ffcc33"/><path d="M${x} ${y - 12.5} Q${x + bw * 0.32} ${y - 11} ${x + bw * 0.36} ${y - 2}" fill="none" stroke="#ffcc33" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M${x + bw * 0.36 - 2} ${y - 2} L${x + bw * 0.36 + 2} ${y - 2} L${x + bw * 0.36 + 1.4} ${y + 4} L${x + bw * 0.36 - 1.4} ${y + 4}Z" fill="#ffcc33"/></g>`;
+    }
+    // ab Level 20: schwebender Heiligenschein
+    if (acc === 'halo') {
+      const rw = w * 0.42;
+      return `<g class="pa-halo"><ellipse cx="${x}" cy="${y - 12}" rx="${rw}" ry="5.5" fill="none" stroke="#ffd23f" stroke-width="3.4"/>
+        <ellipse cx="${x}" cy="${y - 12}" rx="${rw}" ry="5.5" fill="none" stroke="#fff6c2" stroke-width="1.2" opacity=".9"/></g>`;
+    }
+    // ab Level 25: Zauberhut mit Sternen
+    if (acc === 'wizard') {
+      const bw = w * 0.82, cw = w * 0.5;
+      return `<g stroke-linejoin="round"><path d="M${x - cw / 2} ${y - 2} Q${x - cw * 0.1} ${y - 16} ${x + cw * 0.15} ${y - 34} Q${x + cw * 0.25} ${y - 18} ${x + cw / 2} ${y - 2} Z" fill="#6a4bd8"/>
+        <ellipse cx="${x}" cy="${y - 1}" rx="${bw / 2}" ry="4.5" fill="#5537c2"/>
+        <path d="M${x - 3} ${y - 15} l1.2 2.6 2.8 .3 -2.1 1.9 .6 2.8 -2.5 -1.4 -2.5 1.4 .6 -2.8 -2.1 -1.9 2.8 -.3Z" fill="#ffd23f"/>
+        <circle cx="${x + cw * 0.12}" cy="${y - 25}" r="1.4" fill="#ffd23f"/><circle cx="${x + cw * 0.28}" cy="${y - 8}" r="1.1" fill="#fff"/></g>`;
+    }
+    // ab Level 30: Sternenkrone
+    if (acc === 'starcrown') {
+      const cw = w * 0.6, l = x - cw / 2, h = 19;
+      const star = (cx, cy, r) => `<path d="M${cx} ${cy - r} L${cx + r * 0.3} ${cy - r * 0.3} L${cx + r} ${cy - r * 0.25} L${cx + r * 0.45} ${cy + r * 0.2} L${cx + r * 0.62} ${cy + r} L${cx} ${cy + r * 0.55} L${cx - r * 0.62} ${cy + r} L${cx - r * 0.45} ${cy + r * 0.2} L${cx - r} ${cy - r * 0.25} L${cx - r * 0.3} ${cy - r * 0.3}Z" fill="#ffe680" stroke="#e0a800" stroke-width="1"/>`;
+      return `<g class="pa-starcrown"><path d="M${l} ${y} L${l} ${y - h * 0.5} L${l + cw * 0.25} ${y - h * 0.2} L${x} ${y - h * 0.72} L${l + cw * 0.75} ${y - h * 0.2} L${l + cw} ${y - h * 0.5} L${l + cw} ${y} Z" fill="#8a5cf6" stroke="#5b34c9" stroke-width="1.4" stroke-linejoin="round"/>
+        ${star(x, y - h * 0.95, 5.5)}${star(l + 1, y - h * 0.62, 3.4)}${star(l + cw - 1, y - h * 0.62, 3.4)}<circle cx="${x}" cy="${y - h * 0.25}" r="2.2" fill="#ff7ad9"/></g>`;
     }
     return '';
   }
