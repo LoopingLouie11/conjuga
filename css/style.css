@@ -557,3 +557,5 @@ html[data-size="xlarge"] { --fs: 1.25; }
 .vt-actions .btn { flex: 1; }
 .vt-actions .btn.primary { flex: 2; }
 .vcard.typed:not(.flipped) .vc-speak { visibility: hidden; } /* Vorlesen würde die Lösung verraten */
+.vinfo-btns { display: flex; gap: 6px; }
+.vtype-tog.on { background: var(--accent); color: var(--on-accent, #fff); }

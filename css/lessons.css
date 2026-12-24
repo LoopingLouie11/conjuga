@@ -79,3 +79,24 @@
 .les-from { font-size: calc(12px * var(--fs, 1)); color: var(--muted); font-weight: 600; margin-bottom: 8px; }
 .les-report { border: 0; background: none; padding: 8px 0 0; color: var(--muted); font-size: calc(13px * var(--fs, 1)); }
 #lesReportBox textarea { margin: 6px 0; }
+/* Neue Übungstypen: Satz umformen, Wörter ordnen, Fehler finden */
+.ex-task { font-size: calc(13px * var(--fs, 1)); font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+.ex-mean { font-size: calc(19px * var(--fs, 1)); font-weight: 600; }
+.ex-src { font-size: calc(20px * var(--fs, 1)); }
+.tf-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.tf-start { font-size: calc(18px * var(--fs, 1)); font-weight: 600; }
+.tf-row .ex-input { flex: 1; min-width: 10ch; margin: 0; }
+.ord-built { min-height: 52px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 8px; border-radius: 12px; border: 2px dashed var(--line); margin: 10px 0; }
+.ord-built.ok { border-color: var(--ok); border-style: solid; }
+.ord-built.bad { border-color: var(--bad); border-style: solid; }
+.ord-ph { color: var(--muted); font-size: calc(14px * var(--fs, 1)); }
+.ord-pool { display: flex; flex-wrap: wrap; gap: 6px; }
+.ord-tile { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px; padding: 8px 12px; font-size: calc(17px * var(--fs, 1)); font-weight: 600; }
+.ord-tile.used { visibility: hidden; }
+.ord-tile.on { background: var(--surface-2); }
+.err-sent { line-height: 2.1; }
+.err-tok { border: 0; background: none; color: var(--text); font: inherit; padding: 2px 3px; border-radius: 6px; border-bottom: 2px dotted var(--line); }
+.err-tok:active:not(:disabled) { background: var(--surface-2); }
+.err-tok.wrongword { background: var(--bad-bg); color: var(--bad); text-decoration: line-through; }
+.err-tok.bad { outline: 2px solid var(--line); }
+.les-fixed { font-weight: 600; color: var(--ok); margin-bottom: 6px; }

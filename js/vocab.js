@@ -553,7 +553,8 @@
       return;
     }
     h += `<div class="vinfo"><span>${esc(dueCount === 1 ? t('vocab.reviews1') : t('vocab.reviews', { n: dueCount }))} · ${esc(t('vocab.nNew', { n: newCount }))}</span>
-      <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="${esc(t('vocab.undo'))}">↶</button></div>
+      <span class="vinfo-btns"><button class="vundo vtype-tog ${typeMode() ? 'on' : ''}" id="vTypeTog" aria-pressed="${typeMode()}" title="${esc(t('vocab.answer.type'))}" aria-label="${esc(t('vocab.answer.type'))}">⌨️</button>
+      <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="${esc(t('vocab.undo'))}">↶</button></span></div>
       <div class="vstage" id="vstage">${deck[1] ? cardHtml(deck[1], false) : ''}${cardHtml(deck[0], true)}</div>
       ${isTyped(deck[0]) ? typeBoxHtml() : `<div class="vactions">
         <button class="va va-left" data-rate="again"><b>←</b>${esc(t('vocab.again'))}</button>
@@ -564,6 +565,15 @@
     root.innerHTML = h;
     wireFilterBar();
     on('vUndo', undo);
+    // Tipp-Modus direkt hier umschalten (gleiche Einstellung wie im Vokabel-Menü)
+    on('vTypeTog', () => {
+      const f = VS(); // einmal holen: VS() legt das Einstellungs-Objekt bei jedem Aufruf neu an
+      f.answer = f.answer === 'type' ? 'swipe' : 'type';
+      A.save();
+      built = false;
+      toast(t(typeMode() ? 'vocab.typeOn' : 'vocab.typeOff'));
+      renderLearn();
+    });
     root.querySelectorAll('[data-rate]').forEach((b) => b.addEventListener('click', () => fling({ again: 'left', know: 'right', master: 'up', delete: 'down' }[b.dataset.rate])));
     const el = $('#vcard');
     fitCard();

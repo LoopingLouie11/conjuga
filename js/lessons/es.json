@@ -1317,6 +1317,91 @@
        "en": "bonito is masculine."
       }
      ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "My Spanish friends (female) are very nice."
+     },
+     "words": [
+      "Mis",
+      "amigas",
+      "españolas",
+      "son",
+      "muy",
+      "simpáticas"
+     ],
+     "extra": [
+      "española"
+     ],
+     "answer": [
+      "Mis amigas españolas son muy simpáticas",
+      "Son muy simpáticas mis amigas españolas"
+     ],
+     "tr": {
+      "en": "My Spanish friends are very nice."
+     },
+     "explain": {
+      "en": "Nationality adjectives go after the noun and agree with it: amigas españolas (feminine plural), not *española."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Mi hermana tiene los ojos azul.",
+     "wrong": "azul",
+     "fix": [
+      "azules"
+     ],
+     "tr": {
+      "en": "My sister has blue eyes."
+     },
+     "explain": {
+      "en": "ojos is plural, so the adjective must be plural too: adjectives ending in a consonant add -es (azul → azules)."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "El chico alemán es muy alto.",
+     "task": {
+      "en": "Make the whole sentence plural."
+     },
+     "start": "Los chicos",
+     "answer": [
+      "alemanes son muy altos"
+     ],
+     "mistakes": [
+      {
+       "a": [
+        "alemán son muy altos",
+        "alemanes son muy alto"
+       ],
+       "why": {
+        "en": "Every adjective must be plural: alemanes, altos."
+       }
+      },
+      {
+       "a": [
+        "alemánes son muy altos"
+       ],
+       "why": {
+        "en": "In the plural alemán loses its accent: alemanes."
+       }
+      },
+      {
+       "a": [
+        "alemanas son muy altas"
+       ],
+       "why": {
+        "en": "chicos is masculine: alemanes, altos."
+       }
+      }
+     ],
+     "tr": {
+      "en": "The German boys are very tall."
+     },
+     "explain": {
+      "en": "Adjectives agree in number: alemán → alemanes (consonant + -es, accent disappears), alto → altos; es → son."
+     }
     }
    ]
   },
@@ -1764,6 +1849,60 @@
       },
       null
      ]
+    },
+    {
+     "type": "error",
+     "q": "Hoy mi hermana es muy cansada porque ha dormido poco.",
+     "wrong": "es",
+     "fix": [
+      "está"
+     ],
+     "tr": {
+      "en": "My sister is very tired today because she slept badly."
+     },
+     "explain": {
+      "en": "Being tired is a temporary state → estar: está cansada."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "My house is near the centre."
+     },
+     "words": [
+      "Mi",
+      "casa",
+      "está",
+      "cerca",
+      "del",
+      "centro"
+     ],
+     "extra": [
+      "es"
+     ],
+     "answer": [
+      "Mi casa está cerca del centro"
+     ],
+     "tr": {
+      "en": "My house is near the centre."
+     },
+     "explain": {
+      "en": "The location of a thing or place always takes estar: está cerca."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Nosotros estamos de Alemania, pero vivimos en Valencia.",
+     "wrong": "estamos",
+     "fix": [
+      "somos"
+     ],
+     "tr": {
+      "en": "We are from Germany, but we live in Valencia."
+     },
+     "explain": {
+      "en": "Origin (ser de + country) takes ser: somos de Alemania."
+     }
     }
    ]
   },
@@ -4119,6 +4258,91 @@
        "en": "verse would be \"see each other\" for él/ellos."
       }
      ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "We never get up before eight."
+     },
+     "words": [
+      "Nunca",
+      "nos",
+      "levantamos",
+      "antes",
+      "de",
+      "las",
+      "ocho"
+     ],
+     "extra": [
+      "se"
+     ],
+     "answer": [
+      "Nunca nos levantamos antes de las ocho",
+      "Antes de las ocho nunca nos levantamos"
+     ],
+     "tr": {
+      "en": "We never get up before eight."
+     },
+     "explain": {
+      "en": "nosotros → nos, placed directly before the conjugated verb: nos levantamos."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Los sábados yo se levanto a las diez.",
+     "wrong": "se",
+     "fix": [
+      "me"
+     ],
+     "tr": {
+      "en": "On Saturdays I get up at ten."
+     },
+     "explain": {
+      "en": "The reflexive pronoun matches the subject: yo → me levanto. se is only for él/ella/usted/ellos."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Nos tenemos que levantar temprano.",
+     "task": {
+      "en": "Rewrite it with the pronoun attached to the infinitive."
+     },
+     "start": "Tenemos que",
+     "answer": [
+      "levantarnos temprano"
+     ],
+     "mistakes": [
+      {
+       "a": [
+        "levantar temprano"
+       ],
+       "why": {
+        "en": "The reflexive pronoun nos must not disappear: levantarnos."
+       }
+      },
+      {
+       "a": [
+        "nos levantar temprano"
+       ],
+       "why": {
+        "en": "The pronoun can't stand between tenemos que and the infinitive; attach it: levantarnos."
+       }
+      },
+      {
+       "a": [
+        "levantarse temprano"
+       ],
+       "why": {
+        "en": "The subject is nosotros, so the pronoun is nos: levantarnos."
+       }
+      }
+     ],
+     "tr": {
+      "en": "We have to get up early."
+     },
+     "explain": {
+      "en": "With an infinitive the pronoun goes before the conjugated verb or attaches to the infinitive: nos tenemos que levantar = tenemos que levantarnos."
+     }
     }
    ]
   },
@@ -4589,6 +4813,79 @@
        }
       }
      ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "I don't know anybody here."
+     },
+     "words": [
+      "No",
+      "conozco",
+      "a",
+      "nadie",
+      "aquí"
+     ],
+     "answer": [
+      "No conozco a nadie aquí",
+      "Aquí no conozco a nadie",
+      "No conozco aquí a nadie"
+     ],
+     "tr": {
+      "en": "I don't know anybody here."
+     },
+     "explain": {
+      "en": "nadie after the verb needs no before the verb (double negative); personal a before nadie."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Nadie no sabe la respuesta.",
+     "wrong": "no",
+     "fix": [
+      ""
+     ],
+     "tr": {
+      "en": "Nobody knows the answer."
+     },
+     "explain": {
+      "en": "When nadie comes before the verb, no extra no is used: Nadie sabe la respuesta (or: No sabe nadie la respuesta)."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Siempre como algo antes de dormir.",
+     "task": {
+      "en": "Make it negative: always → never, something → nothing."
+     },
+     "start": "Nunca",
+     "answer": [
+      "como nada antes de dormir"
+     ],
+     "mistakes": [
+      {
+       "a": [
+        "no como nada antes de dormir"
+       ],
+       "why": {
+        "en": "nunca before the verb already negates it; no extra no."
+       }
+      },
+      {
+       "a": [
+        "como algo antes de dormir"
+       ],
+       "why": {
+        "en": "In a negative sentence algo becomes nada."
+       }
+      }
+     ],
+     "tr": {
+      "en": "I never eat anything before going to sleep."
+     },
+     "explain": {
+      "en": "Negative word before the verb → no no: Nunca como nada. After the verb, nada keeps the sentence negative."
+     }
     }
    ]
   },
@@ -5537,6 +5834,101 @@
        }
       }
      ]
+    },
+    {
+     "type": "error",
+     "q": "A mis hijos les gusta mucho los videojuegos.",
+     "wrong": "gusta",
+     "fix": [
+      "gustan"
+     ],
+     "tr": {
+      "en": "My children really like video games."
+     },
+     "explain": {
+      "en": "The verb agrees with the thing liked: los videojuegos is plural → gustan."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "They don't like flying."
+     },
+     "words": [
+      "A",
+      "ellos",
+      "no",
+      "les",
+      "gusta",
+      "volar"
+     ],
+     "extra": [
+      "gustan"
+     ],
+     "answer": [
+      "A ellos no les gusta volar",
+      "No les gusta volar a ellos",
+      "No les gusta a ellos volar"
+     ],
+     "tr": {
+      "en": "They don't like flying."
+     },
+     "explain": {
+      "en": "no comes before the pronoun les; an infinitive counts as singular → gusta."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Mi hermano adora el cine.",
+     "task": {
+      "en": "Say the same with encantar."
+     },
+     "start": "A mi hermano",
+     "answer": [
+      "le encanta el cine"
+     ],
+     "mistakes": [
+      {
+       "a": [
+        "encanta el cine"
+       ],
+       "why": {
+        "en": "encantar needs the indirect pronoun le, even with a mi hermano."
+       }
+      },
+      {
+       "a": [
+        "lo encanta el cine",
+        "se encanta el cine"
+       ],
+       "why": {
+        "en": "The person is an indirect object: le."
+       }
+      },
+      {
+       "a": [
+        "le encantan el cine"
+       ],
+       "why": {
+        "en": "el cine is singular → encanta."
+       }
+      },
+      {
+       "a": [
+        "le encanto el cine",
+        "encanta al cine"
+       ],
+       "why": {
+        "en": "el cine is the subject; the brother is the indirect object: le encanta el cine."
+       }
+      }
+     ],
+     "tr": {
+      "en": "My brother loves the cinema."
+     },
+     "explain": {
+      "en": "encantar works like gustar: the thing loved is the subject (el cine → encanta), the person is the indirect object (le)."
+     }
     }
    ]
   },
@@ -5998,6 +6390,60 @@
        }
       }
      ]
+    },
+    {
+     "type": "error",
+     "q": "Esta pizza es más mejor que la de ayer.",
+     "wrong": "más mejor",
+     "fix": [
+      "mejor"
+     ],
+     "tr": {
+      "en": "This pizza is better than yesterday's."
+     },
+     "explain": {
+      "en": "mejor already means \"better\"; never add más: es mejor que."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "Madrid is bigger than Barcelona."
+     },
+     "words": [
+      "Madrid",
+      "es",
+      "más",
+      "grande",
+      "que",
+      "Barcelona"
+     ],
+     "extra": [
+      "como"
+     ],
+     "answer": [
+      "Madrid es más grande que Barcelona"
+     ],
+     "tr": {
+      "en": "Madrid is bigger than Barcelona."
+     },
+     "explain": {
+      "en": "más + adjective + que; como belongs to tan … como."
+     }
+    },
+    {
+     "type": "error",
+     "q": "En la reunión había más que cincuenta personas.",
+     "wrong": "que",
+     "fix": [
+      "de"
+     ],
+     "tr": {
+      "en": "There were more than fifty people at the meeting."
+     },
+     "explain": {
+      "en": "Before a number, \"more than\" is más de: más de cincuenta."
+     }
     }
    ]
   },
@@ -6925,6 +7371,90 @@
        }
       }
      ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "The tickets (las entradas)? I haven't bought them yet."
+     },
+     "words": [
+      "Todavía",
+      "no",
+      "las",
+      "he",
+      "comprado"
+     ],
+     "extra": [
+      "les"
+     ],
+     "answer": [
+      "Todavía no las he comprado",
+      "No las he comprado todavía"
+     ],
+     "tr": {
+      "en": "I haven't bought them yet."
+     },
+     "explain": {
+      "en": "entradas is feminine plural → las, placed before the whole verb form (he comprado), after no."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Esta chaqueta es muy bonita. ¿Dónde le compraste?",
+     "wrong": "le",
+     "fix": [
+      "la"
+     ],
+     "tr": {
+      "en": "This jacket is very pretty. Where did you buy it?"
+     },
+     "explain": {
+      "en": "la chaqueta is a feminine thing and the direct object → la. le is not used for things."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Pedro invita a sus amigas a cenar.",
+     "task": {
+      "en": "Replace a sus amigas with a pronoun."
+     },
+     "start": "Pedro",
+     "answer": [
+      "las invita a cenar"
+     ],
+     "mistakes": [
+      {
+       "a": [
+        "les invita a cenar"
+       ],
+       "why": {
+        "en": "invitar takes a direct object; amigas is feminine plural → las."
+       }
+      },
+      {
+       "a": [
+        "los invita a cenar"
+       ],
+       "why": {
+        "en": "amigas is feminine → las."
+       }
+      },
+      {
+       "a": [
+        "invita las a cenar",
+        "invitalas a cenar"
+       ],
+       "why": {
+        "en": "The pronoun goes before the conjugated verb: las invita."
+       }
+      }
+     ],
+     "tr": {
+      "en": "Pedro invites them to dinner."
+     },
+     "explain": {
+      "en": "a sus amigas is the direct object (feminine plural) → las, before the conjugated verb."
+     }
     }
    ]
   },
@@ -7402,6 +7932,95 @@
        }
       }
      ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "Tomorrow I'm writing to my grandmother."
+     },
+     "words": [
+      "Mañana",
+      "le",
+      "escribo",
+      "a",
+      "mi",
+      "abuela"
+     ],
+     "extra": [
+      "la"
+     ],
+     "answer": [
+      "Mañana le escribo a mi abuela",
+      "Le escribo a mi abuela mañana",
+      "Le escribo mañana a mi abuela",
+      "A mi abuela le escribo mañana",
+      "Mañana a mi abuela le escribo",
+      "A mi abuela mañana le escribo"
+     ],
+     "tr": {
+      "en": "Tomorrow I'm writing to my grandmother."
+     },
+     "explain": {
+      "en": "a mi abuela is the indirect object (to whom), so the doubled pronoun is le, not la."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Ayer les escribí un mensaje a mi jefe.",
+     "wrong": "les",
+     "fix": [
+      "le"
+     ],
+     "tr": {
+      "en": "Yesterday I wrote a message to my boss."
+     },
+     "explain": {
+      "en": "a mi jefe is one person → le. les is only for several people."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Hoy compro flores para mi madre.",
+     "task": {
+      "en": "Replace para mi madre with a pronoun."
+     },
+     "start": "Hoy",
+     "answer": [
+      "le compro flores"
+     ],
+     "mistakes": [
+      {
+       "a": [
+        "la compro flores"
+       ],
+       "why": {
+        "en": "The mother receives the flowers (indirect object) → le; la is a direct object pronoun."
+       }
+      },
+      {
+       "a": [
+        "les compro flores"
+       ],
+       "why": {
+        "en": "mi madre is one person → le."
+       }
+      },
+      {
+       "a": [
+        "compro le flores",
+        "compro flores le"
+       ],
+       "why": {
+        "en": "The pronoun goes before the conjugated verb: le compro."
+       }
+      }
+     ],
+     "tr": {
+      "en": "Today I'm buying her flowers."
+     },
+     "explain": {
+      "en": "para / a + person = indirect object → le, before the conjugated verb: Hoy le compro flores."
+     }
     }
    ]
   },
@@ -7922,6 +8541,73 @@
        }
       }
      ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "(The keys?) I'll leave them with the neighbours."
+     },
+     "words": [
+      "Se",
+      "las",
+      "dejo",
+      "a",
+      "los",
+      "vecinos"
+     ],
+     "extra": [
+      "les"
+     ],
+     "answer": [
+      "Se las dejo a los vecinos",
+      "A los vecinos se las dejo"
+     ],
+     "tr": {
+      "en": "(The keys?) I'll leave them with the neighbours."
+     },
+     "explain": {
+      "en": "les + las becomes se las (never *les las). a los vecinos makes clear who se refers to."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "(The secret?) Don't tell it to anyone."
+     },
+     "words": [
+      "No",
+      "se",
+      "lo",
+      "digas",
+      "a",
+      "nadie"
+     ],
+     "extra": [
+      "le"
+     ],
+     "answer": [
+      "No se lo digas a nadie"
+     ],
+     "tr": {
+      "en": "(The secret?) Don't tell it to anyone."
+     },
+     "explain": {
+      "en": "Negative command: both pronouns go before the verb, indirect first. le + lo → se lo (not *le lo)."
+     }
+    },
+    {
+     "type": "error",
+     "q": "¿El paquete? Le lo envié a Carlos ayer.",
+     "wrong": "Le",
+     "fix": [
+      "Se"
+     ],
+     "tr": {
+      "en": "The parcel? I sent it to Carlos yesterday."
+     },
+     "explain": {
+      "en": "le/les before lo, la, los, las always turns into se: se lo envié."
+     }
     }
    ]
   },
@@ -8379,6 +9065,49 @@
        }
       }
      ]
+    },
+    {
+     "type": "error",
+     "q": "Estoy ahorrando por comprarme una moto.",
+     "wrong": "por",
+     "fix": [
+      "para"
+     ],
+     "tr": {
+      "en": "I'm saving up to buy myself a motorbike."
+     },
+     "explain": {
+      "en": "Purpose or goal (in order to) → para + infinitive."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Te cambio mi bocadillo para tu manzana.",
+     "wrong": "para",
+     "fix": [
+      "por"
+     ],
+     "tr": {
+      "en": "I'll swap my sandwich for your apple."
+     },
+     "explain": {
+      "en": "Exchange (one thing for another) → por, like pagar 20 euros por algo."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Mi hermana trabaja por una empresa alemana desde 2020.",
+     "wrong": "por",
+     "fix": [
+      "para",
+      "en"
+     ],
+     "tr": {
+      "en": "My sister has been working for a German company since 2020."
+     },
+     "explain": {
+      "en": "Working for an employer → trabajar para (trabajar en una empresa is also fine). trabajar por means \"on behalf of / instead of\" (Trabajo por ti hoy = I'm covering for you today)."
+     }
     }
    ]
   },
@@ -8862,6 +9591,61 @@
        ],
        "why": {
         "en": "After haber use the participle: leído."
+       }
+      }
+     ]
+    },
+    {
+     "type": "error",
+     "q": "Anoche he cenado con mis padres en un restaurante nuevo.",
+     "wrong": "he cenado",
+     "fix": [
+      "cené"
+     ],
+     "tr": {
+      "en": "Last night I had dinner with my parents at a new restaurant."
+     },
+     "explain": {
+      "en": "anoche (last night) is a finished time period → pretérito indefinido: cené. This is wrong in Spain and in Latin America alike; the perfecto is only used for time periods that are not over yet (hoy, esta semana)."
+     }
+    },
+    {
+     "type": "error",
+     "q": "En 2015 he vivido seis meses en Lisboa.",
+     "wrong": "he vivido",
+     "fix": [
+      "viví"
+     ],
+     "tr": {
+      "en": "In 2015 I lived in Lisbon for six months."
+     },
+     "explain": {
+      "en": "A closed period in the past (en 2015) → indefinido: viví."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Esta semana he hecho mucho deporte.",
+     "task": {
+      "en": "Change the time to \"last week\"."
+     },
+     "start": "La semana pasada",
+     "answer": [
+      "hice mucho deporte"
+     ],
+     "tr": {
+      "en": "Last week I did a lot of sport."
+     },
+     "explain": {
+      "en": "esta semana (not over yet) → perfecto; la semana pasada (finished) → indefinido. hacer is irregular: hice."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "he hecho mucho deporte"
+       ],
+       "why": {
+        "en": "la semana pasada is a finished period → indefinido: hice."
        }
       }
      ]
@@ -10244,6 +11028,90 @@
        }
       }
      ]
+    },
+    {
+     "type": "transform",
+     "q": "Dáselo a tu hermano.",
+     "task": {
+      "en": "Make the command negative."
+     },
+     "start": "No",
+     "answer": [
+      "se lo des a tu hermano"
+     ],
+     "tr": {
+      "en": "Don't give it to your brother."
+     },
+     "explain": {
+      "en": "Negative tú command = present subjunctive (des); the pronouns move in front of the verb and the accent disappears: dáselo → no se lo des."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "des selo a tu hermano",
+        "dáselo a tu hermano",
+        "daselo a tu hermano",
+        "dalo a tu hermano"
+       ],
+       "why": {
+        "en": "Negative commands use the present subjunctive (des) with the pronouns before the verb: no se lo des."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Siéntate aquí y espera un momento.",
+     "task": {
+      "en": "Say it politely to a stranger (usted)."
+     },
+     "answer": [
+      "Siéntese aquí y espere un momento",
+      "Siéntese usted aquí y espere un momento"
+     ],
+     "tr": {
+      "en": "Sit down here and wait a moment."
+     },
+     "explain": {
+      "en": "usted commands use the present subjunctive: siéntese, espere. The reflexive pronoun changes from te to se and stays attached."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "Siéntase aquí y espere un momento",
+        "Siéntese aquí y espera un momento"
+       ],
+       "why": {
+        "en": "usted form: sentarse → siéntese, esperar → espere (-ar verbs take -e)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "Put on your coat, it's cold."
+     },
+     "words": [
+      "Ponte",
+      "el",
+      "abrigo,",
+      "que",
+      "hace",
+      "frío"
+     ],
+     "extra": [
+      "te"
+     ],
+     "answer": [
+      "Ponte el abrigo, que hace frío"
+     ],
+     "tr": {
+      "en": "Put on your coat, it's cold."
+     },
+     "explain": {
+      "en": "Positive command: the pronoun is attached to the verb (ponte, from ponerse; pon is irregular). que here means \"because\"."
+     }
     }
    ]
   },
@@ -10709,6 +11577,65 @@
        "en": "salir is the infinitive; the subject changes, so que + conjugated verb."
       }
      ]
+    },
+    {
+     "type": "error",
+     "q": "Mi jefe quiere que trabajo el sábado.",
+     "wrong": "trabajo",
+     "fix": [
+      "trabaje"
+     ],
+     "tr": {
+      "en": "My boss wants me to work on Saturday."
+     },
+     "explain": {
+      "en": "querer que + a different subject → subjunctive: quiere que (yo) trabaje."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Es mejor que llamas antes de ir al médico.",
+     "wrong": "llamas",
+     "fix": [
+      "llames"
+     ],
+     "tr": {
+      "en": "It's better for you to call before going to the doctor."
+     },
+     "explain": {
+      "en": "Impersonal expressions like es mejor que, es importante que trigger the subjunctive: llames."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Quiero ir al concierto.",
+     "task": {
+      "en": "Now you want your friend (tú) to go instead of you."
+     },
+     "start": "Quiero que",
+     "answer": [
+      "vayas al concierto",
+      "tú vayas al concierto",
+      "vayas tú al concierto"
+     ],
+     "tr": {
+      "en": "I want you to go to the concert."
+     },
+     "explain": {
+      "en": "Same subject → infinitive (quiero ir); different subject → que + subjunctive. ir → vaya, vayas …"
+     },
+     "mistakes": [
+      {
+       "a": [
+        "vas al concierto",
+        "ir al concierto",
+        "tú vas al concierto"
+       ],
+       "why": {
+        "en": "After quiero que with a new subject you need the subjunctive: vayas."
+       }
+      }
+     ]
     }
    ]
   },
@@ -11166,6 +12093,91 @@
        ],
        "why": {
         "en": "present subjunctive isn't used after si."
+       }
+      }
+     ]
+    },
+    {
+     "type": "error",
+     "q": "Si sabría cocinar, invitaría a mis amigos a cenar.",
+     "wrong": "sabría",
+     "fix": [
+      "supiera",
+      "supiese"
+     ],
+     "tr": {
+      "en": "If I knew how to cook, I would invite my friends to dinner."
+     },
+     "explain": {
+      "en": "Never the conditional after si: unreal condition = imperfect subjunctive (supieron → supiera)."
+     }
+    },
+    {
+     "type": "transform",
+     "q": "Si tengo tiempo, te ayudo con la mudanza.",
+     "task": {
+      "en": "Make it hypothetical: you probably won't have time."
+     },
+     "start": "Si",
+     "answer": [
+      "tuviera tiempo, te ayudaría con la mudanza",
+      "tuviera tiempo te ayudaría con la mudanza",
+      "tuviese tiempo, te ayudaría con la mudanza",
+      "tuviese tiempo te ayudaría con la mudanza"
+     ],
+     "tr": {
+      "en": "If I had time, I would help you with the move."
+     },
+     "explain": {
+      "en": "Unreal present: si + imperfect subjunctive (tuviera), result in the conditional (ayudaría)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "tendría tiempo, te ayudaría con la mudanza",
+        "tendría tiempo te ayudaría con la mudanza"
+       ],
+       "why": {
+        "en": "No conditional after si: si tuviera."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Si salieras antes, no perderías el tren.",
+     "task": {
+      "en": "Move it to the past: it's too late, you already missed it."
+     },
+     "start": "Si",
+     "answer": [
+      "hubieras salido antes, no habrías perdido el tren",
+      "hubieras salido antes no habrías perdido el tren",
+      "hubieras salido antes, no hubieras perdido el tren",
+      "hubieras salido antes no hubieras perdido el tren",
+      "hubieras salido antes, no hubieses perdido el tren",
+      "hubieras salido antes no hubieses perdido el tren",
+      "hubieses salido antes, no habrías perdido el tren",
+      "hubieses salido antes no habrías perdido el tren",
+      "hubieses salido antes, no hubieras perdido el tren",
+      "hubieses salido antes no hubieras perdido el tren",
+      "hubieses salido antes, no hubieses perdido el tren",
+      "hubieses salido antes no hubieses perdido el tren"
+     ],
+     "tr": {
+      "en": "If you had left earlier, you wouldn't have missed the train."
+     },
+     "explain": {
+      "en": "Impossible past: si + pluperfect subjunctive (hubieras salido), result in the conditional perfect (habría perdido; hubiera perdido is also correct)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "habrías salido antes, no habrías perdido el tren",
+        "habrías salido antes no habrías perdido el tren"
+       ],
+       "why": {
+        "en": "No conditional after si: si hubieras salido."
        }
       }
      ]
@@ -15359,6 +16371,78 @@
        }
       }
      ]
+    },
+    {
+     "type": "transform",
+     "q": "Construyeron un hospital nuevo en el barrio.",
+     "task": {
+      "en": "Rewrite it with passive se (same tense)."
+     },
+     "start": "Se",
+     "answer": [
+      "construyó un hospital nuevo en el barrio",
+      "construyó en el barrio un hospital nuevo",
+      "construyó un nuevo hospital en el barrio",
+      "construyó en el barrio un nuevo hospital"
+     ],
+     "tr": {
+      "en": "A new hospital was built in the neighbourhood."
+     },
+     "explain": {
+      "en": "Passive se: the verb agrees with the thing (un hospital → singular construyó), keeping the tense."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "construyeron un hospital nuevo en el barrio",
+        "construyeron en el barrio un hospital nuevo"
+       ],
+       "why": {
+        "en": "un hospital is singular, so the verb is singular: se construyó."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Las reservas son confirmadas por correo electrónico.",
+     "task": {
+      "en": "Say it the usual spoken way, with se."
+     },
+     "start": "Las reservas",
+     "answer": [
+      "se confirman por correo electrónico"
+     ],
+     "tr": {
+      "en": "Bookings are confirmed by email."
+     },
+     "explain": {
+      "en": "ser + participle is formal/written; with se the verb agrees with las reservas (plural): se confirman. por correo electrónico is the means, not an agent."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "se confirma por correo electrónico"
+       ],
+       "why": {
+        "en": "las reservas is plural → se confirman."
+       }
+      }
+     ]
+    },
+    {
+     "type": "error",
+     "q": "En esta tienda se repara bicicletas y patinetes.",
+     "wrong": "repara",
+     "fix": [
+      "reparan"
+     ],
+     "tr": {
+      "en": "Bikes and scooters are repaired in this shop."
+     },
+     "explain": {
+      "en": "Passive se: the verb agrees with the plural thing (bicicletas y patinetes) → se reparan. The singular is heard colloquially but is not standard."
+     }
     }
    ]
   },
@@ -16283,6 +17367,2275 @@
        }
       }
      ]
+    },
+    {
+     "type": "transform",
+     "q": "«Nunca he estado aquí», dijo Lucía en el museo.",
+     "task": {
+      "en": "Report it later, from somewhere else."
+     },
+     "start": "Lucía dijo que",
+     "answer": [
+      "nunca había estado allí",
+      "no había estado nunca allí",
+      "nunca había estado allá",
+      "no había estado nunca allá",
+      "nunca había estado en el museo",
+      "no había estado nunca en el museo"
+     ],
+     "tr": {
+      "en": "Lucía said she had never been there."
+     },
+     "explain": {
+      "en": "Perfecto → pluscuamperfecto (he estado → había estado); aquí → allí."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "nunca había estado aquí",
+        "nunca ha estado allí",
+        "nunca he estado allí"
+       ],
+       "why": {
+        "en": "Shift both the tense (había estado) and the place word (aquí → allí)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "«¿Has visto mis gafas?», me preguntó mi abuelo.",
+     "task": {
+      "en": "Report the question."
+     },
+     "start": "Mi abuelo me preguntó",
+     "answer": [
+      "si había visto sus gafas",
+      "si yo había visto sus gafas",
+      "que si había visto sus gafas",
+      "que si yo había visto sus gafas"
+     ],
+     "tr": {
+      "en": "My grandfather asked me if I had seen his glasses."
+     },
+     "explain": {
+      "en": "Yes/no question → si; has visto → había visto; mis gafas (his) → sus gafas. (Colloquially also preguntó que si …, which is accepted.)"
+     },
+     "mistakes": [
+      {
+       "a": [
+        "si había visto mis gafas",
+        "si he visto sus gafas",
+        "si has visto sus gafas"
+       ],
+       "why": {
+        "en": "Use si + pluperfect, and change mis to sus (the glasses are his)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "«Llámame esta noche», me pidió Sara.",
+     "task": {
+      "en": "Report the request a few days later."
+     },
+     "start": "Sara me pidió que",
+     "answer": [
+      "la llamara esa noche",
+      "la llamase esa noche",
+      "la llamara aquella noche",
+      "la llamase aquella noche",
+      "la llamara esa misma noche",
+      "la llamase esa misma noche",
+      "la llamara aquella misma noche",
+      "la llamase aquella misma noche"
+     ],
+     "tr": {
+      "en": "Sara asked me to call her that night."
+     },
+     "explain": {
+      "en": "Command after a past reporting verb → imperfect subjunctive (llamara); me (Sara) → la; esta noche → esa noche."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "la llamaba esa noche",
+        "la llame esa noche",
+        "me llamara esa noche",
+        "la llamara esta noche"
+       ],
+       "why": {
+        "en": "pedir que (past) + imperfect subjunctive: la llamara; and esta → esa."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbal-periphrases",
+   "icon": "🔁",
+   "level": "B2",
+   "title": {
+    "en": "Verbal periphrases"
+   },
+   "intro": {
+    "en": "<p>A <b>perífrasis verbal</b> is a conjugated helper verb + an infinitive or a gerund. The helper adds a nuance that German expresses with words like <i>seit</i>, <i>gerade</i>, <i>wieder</i> or <i>aufhören</i>. Only the helper is conjugated, and its preposition is fixed.</p><table><tr><th>structure</th><th>meaning</th><th>example</th></tr><tr><td><b>llevar</b> + time + gerund</td><td>have been doing (for)</td><td>Llevo dos años estudiando.</td></tr><tr><td><b>llevar</b> + time + <b>sin</b> + inf.</td><td>haven't done (for)</td><td>Llevo tres días sin dormir.</td></tr><tr><td><b>acabar de</b> + inf.</td><td>have just done</td><td>Acabo de llegar.</td></tr><tr><td><b>volver a</b> + inf.</td><td>do again</td><td>Ha vuelto a llover.</td></tr><tr><td><b>dejar de</b> + inf.</td><td>stop / quit doing</td><td>Dejé de fumar.</td></tr><tr><td><b>seguir / continuar</b> + gerund</td><td>keep doing, still do</td><td>Sigue lloviendo.</td></tr><tr><td><b>ponerse a</b> + inf.</td><td>start (suddenly)</td><td>Se puso a llorar.</td></tr><tr><td><b>estar a punto de</b> + inf.</td><td>be about to</td><td>Está a punto de salir.</td></tr><tr><td><b>soler</b> + inf.</td><td>usually do / used to</td><td>Suelo cenar a las nueve.</td></tr></table><p><b>llevar</b> needs a stated duration; the same idea: <b>Hace dos años que estudio</b> = <b>Estudio desde hace dos años</b>. In the past, <b>acababa de</b> = had just: <b>Acababa de salir cuando llamaste</b>. <b>soler</b> is used mainly in the present (<b>suelo</b>) and imperfect (<b>solía</b> = used to), also in the present subjunctive (<b>suela</b>), but never in the future or conditional; <b>nosotros solemos</b> has no diphthong. <b>seguir sin</b> + inf. = still not: <b>Sigue sin llamar</b>.</p><ul><li><b>Llevamos</b> media hora <b>esperando</b> el autobús. <i>We've been waiting for the bus for half an hour.</i></li><li><b>Acabo de hablar</b> con tu madre. <i>I've just spoken to your mother.</i></li><li>No <b>vuelvas a hacerlo</b>. <i>Don't do it again.</i></li><li>De pequeño <b>solía pasar</b> los veranos en el pueblo. <i>As a child I used to spend the summers in the village.</i></li><li>Al oír la noticia, <b>se puso a reír</b>. <i>When she heard the news, she started laughing.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: German <i>seit</i> + duration is not <i>*desde dos años</i> and not the perfect: <i>*He estudiado español desde dos años</i> → <b>Llevo dos años estudiando español</b> / <b>Estudio español desde hace dos años</b>. <i>Ich habe gerade gegessen</i> is <b>Acabo de comer</b>, not <i>*He justo comido</i>. Don't drop the preposition: <i>*Dejé fumar</i> means \"I let (someone) smoke\"; <i>aufhören</i> = <b>dejar de</b>. <i>wieder</i> = <b>volver a</b> + inf. (or <b>otra vez</b>), never <i>*volver</i> + inf. without <b>a</b>. <b>soler</b> has no future: <i>*soleré</i>.</div><div class=\"tip\">💡 Tip: learn each helper with its link word as one block: acabar <b>de</b>, dejar <b>de</b>, estar a punto <b>de</b>, volver <b>a</b>, ponerse <b>a</b> + infinitive; llevar and seguir take a gerund with no preposition (or <b>sin</b> + infinitive for the negative: llevo tres días sin dormir, sigue sin llamar).</div>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "___ tres horas estudiando para el examen y ya no puedo más.",
+     "options": [
+      "Hace",
+      "Llevo",
+      "Sigo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "I've been studying for the exam for three hours and I can't take any more."
+     },
+     "explain": {
+      "en": "llevar + duration + gerund = have been doing for (German seit)."
+     },
+     "why": [
+      {
+       "en": "hace + time needs que + a conjugated verb: Hace tres horas que estudio."
+      },
+      null,
+      {
+       "en": "seguir + gerund means 'keep / still doing' and doesn't take a duration like this."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "—¿Está Marta? —No, ya no está: ___ salir. Si corres, todavía la alcanzas en la parada.",
+     "options": [
+      "está a punto de",
+      "acaba de",
+      "deja de"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "\"Is Marta there?\" \"No, she's not here any more: she's just left. If you run, you'll still catch her at the stop.\""
+     },
+     "explain": {
+      "en": "acabar de + inf. = have just done: she has just gone out."
+     },
+     "why": [
+      {
+       "en": "está a punto de salir = she is about to leave, so she would still be here; but ya no está says she has already gone."
+      },
+      null,
+      {
+       "en": "dejar de salir = to stop going out (a habit); it doesn't explain why she isn't here now."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Cuando vivía en Sevilla, ___ ir a la playa los domingos.",
+     "options": [
+      "solía",
+      "solí",
+      "suelo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "When I lived in Seville, I used to go to the beach on Sundays."
+     },
+     "explain": {
+      "en": "A past habit: soler in the imperfect, solía = used to."
+     },
+     "why": [
+      null,
+      {
+       "en": "soler is practically never used in the indefinido; a habit in the past needs the imperfect."
+      },
+      {
+       "en": "suelo is present, but the habit belongs to the past (cuando vivía)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Estábamos cenando tranquilamente cuando, de repente, el bebé ___ llorar.",
+     "options": [
+      "se ponía a",
+      "se puso a",
+      "puso a"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "We were having dinner quietly when suddenly the baby started crying."
+     },
+     "explain": {
+      "en": "ponerse a + inf. = to start (suddenly); one event in the story → indefinido."
+     },
+     "why": [
+      {
+       "en": "the imperfect would describe a habit or background; de repente marks a single event."
+      },
+      null,
+      {
+       "en": "the periphrasis is reflexive: ponerse a; without se, poner a needs an object (puso a llorar a su madre)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Mi abuela nunca se ha mudado: ___ en la casa donde nació.",
+     "options": [
+      "vuelve a vivir",
+      "sigue viviendo",
+      "lleva viviendo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My grandmother has never moved: she still lives in the house where she was born."
+     },
+     "explain": {
+      "en": "seguir + gerund = still doing, without interruption."
+     },
+     "why": [
+      {
+       "en": "volver a vivir implies she left and came back, but she has never moved."
+      },
+      null,
+      {
+       "en": "llevar + gerund needs a stated duration: lleva ochenta años viviendo allí."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Mis padres ___ fumar el año pasado, después de treinta años. (dejar)",
+     "answer": [
+      "dejaron de"
+     ],
+     "tr": {
+      "en": "My parents quit smoking last year, after thirty years."
+     },
+     "explain": {
+      "en": "dejar de + inf. = stop / quit; el año pasado → indefinido: dejaron de."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "dejaron"
+       ],
+       "why": {
+        "en": "without de, dejar + inf. means 'to let / allow' (German lassen); 'quit' is dejar de."
+       }
+      },
+      {
+       "a": [
+        "han dejado de"
+       ],
+       "why": {
+        "en": "el año pasado is a finished period, so the indefinido is needed: dejaron de."
+       }
+      },
+      {
+       "a": [
+        "dejan de",
+        "dejaban de"
+       ],
+       "why": {
+        "en": "el año pasado marks a single completed event in the past → indefinido: dejaron de."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Cuando llegaste, yo ___ salir de la ducha; por eso tardé en abrir. (acabar)",
+     "answer": [
+      "acababa de"
+     ],
+     "tr": {
+      "en": "When you arrived, I had just got out of the shower; that's why I took a while to open."
+     },
+     "explain": {
+      "en": "In the past, 'had just done' is acabar de in the imperfect: acababa de."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "acabé de"
+       ],
+       "why": {
+        "en": "acabé de salir means 'I finished getting out'; 'had just' is acababa de."
+       }
+      },
+      {
+       "a": [
+        "acabo de"
+       ],
+       "why": {
+        "en": "acabo de is present; the story is in the past."
+       }
+      },
+      {
+       "a": [
+        "acababa"
+       ],
+       "why": {
+        "en": "acabar needs de before the infinitive."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Es la tercera vez que olvido la contraseña; si no la apunto, tendré que ___ cambiarla. (volver)",
+     "answer": [
+      "volver a"
+     ],
+     "tr": {
+      "en": "It's the third time I've forgotten my password; if I don't write it down, I'll have to change it again."
+     },
+     "explain": {
+      "en": "volver a + inf. = do again (German wieder)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "volver"
+       ],
+       "why": {
+        "en": "volver needs a before the infinitive: volver a cambiarla."
+       }
+      },
+      {
+       "a": [
+        "volver de"
+       ],
+       "why": {
+        "en": "the preposition is a, not de: volver a + inf."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "¡Date prisa! El tren está ___ salir y todavía no tenemos los billetes. (about to)",
+     "answer": [
+      "a punto de"
+     ],
+     "tr": {
+      "en": "Hurry up! The train is about to leave and we still don't have the tickets."
+     },
+     "explain": {
+      "en": "estar a punto de + inf. = be about to."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "punto de"
+       ],
+       "why": {
+        "en": "the fixed expression starts with a: a punto de."
+       }
+      },
+      {
+       "a": [
+        "a punto"
+       ],
+       "why": {
+        "en": "the expression needs de before the infinitive: a punto de salir."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Estudio alemán desde hace tres años.",
+     "task": {
+      "en": "Rewrite it with llevar + gerund."
+     },
+     "start": "Llevo",
+     "answer": [
+      "tres años estudiando alemán",
+      "estudiando alemán tres años"
+     ],
+     "tr": {
+      "en": "I've been studying German for three years."
+     },
+     "explain": {
+      "en": "desde hace + time + present = llevar + time + gerund."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "tres años estudiar alemán"
+       ],
+       "why": {
+        "en": "llevar takes the gerund (estudiando), not the infinitive."
+       }
+      },
+      {
+       "a": [
+        "desde hace tres años estudiando alemán",
+        "desde tres años estudiando alemán"
+       ],
+       "why": {
+        "en": "with llevar the duration stands alone, without desde (hace)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Por lo general, los domingos comemos con mis suegros.",
+     "task": {
+      "en": "Express the habit with soler."
+     },
+     "start": "Los domingos",
+     "answer": [
+      "solemos comer con mis suegros",
+      "nosotros solemos comer con mis suegros"
+     ],
+     "tr": {
+      "en": "On Sundays we usually have lunch with my in-laws."
+     },
+     "explain": {
+      "en": "soler + inf. expresses a habit; nosotros: solemos (no diphthong, like volvemos)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "suelemos comer con mis suegros"
+       ],
+       "why": {
+        "en": "o → ue only in the stressed forms (suelo, sueles); nosotros is solemos."
+       }
+      },
+      {
+       "a": [
+        "solemos a comer con mis suegros",
+        "solemos de comer con mis suegros"
+       ],
+       "why": {
+        "en": "soler takes the infinitive directly, with no preposition."
+       }
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "I haven't slept for three days."
+     },
+     "words": [
+      "Llevo",
+      "tres",
+      "días",
+      "sin",
+      "dormir"
+     ],
+     "extra": [
+      "durmiendo"
+     ],
+     "answer": [
+      "Llevo tres días sin dormir",
+      "Llevo sin dormir tres días"
+     ],
+     "explain": {
+      "en": "llevar + time + sin + infinitive = haven't done for; after sin always the infinitive."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "My brother has stopped going to the gym."
+     },
+     "words": [
+      "Mi",
+      "hermano",
+      "ha",
+      "dejado",
+      "de",
+      "ir",
+      "al",
+      "gimnasio"
+     ],
+     "extra": [
+      "a"
+     ],
+     "answer": [
+      "Mi hermano ha dejado de ir al gimnasio"
+     ],
+     "explain": {
+      "en": "dejar de + inf. = stop doing; the a belongs to al gimnasio, not to dejar."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Estudio español desde dos años y todavía me cuesta el subjuntivo.",
+     "wrong": "desde",
+     "fix": [
+      "desde hace"
+     ],
+     "tr": {
+      "en": "I've been studying Spanish for two years and I still find the subjunctive hard."
+     },
+     "explain": {
+      "en": "With a duration, German seit = desde hace (or: Llevo dos años estudiando español). desde alone goes with a point in time: desde 2024."
+     }
+    },
+    {
+     "type": "error",
+     "q": "No tengo hambre, gracias: he justo comido.",
+     "wrong": "he justo comido",
+     "fix": [
+      "acabo de comer",
+      "ya he comido"
+     ],
+     "tr": {
+      "en": "I'm not hungry, thanks: I've just eaten."
+     },
+     "explain": {
+      "en": "German gerade gegessen = acabar de + inf.: acabo de comer (ya he comido = I've already eaten also works here). justo can't be inserted into the perfect like gerade."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Al ver la foto de su boda, se puso llorar de emoción.",
+     "wrong": "llorar",
+     "fix": [
+      "a llorar"
+     ],
+     "tr": {
+      "en": "When she saw the photo of her wedding, she started crying with emotion."
+     },
+     "explain": {
+      "en": "ponerse needs a before the infinitive: se puso a llorar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "connectors",
+   "icon": "🔗",
+   "level": "B2",
+   "title": {
+    "en": "Connectors"
+   },
+   "intro": {
+    "en": "<p>Connectors show the logic between two ideas: <b>contrast</b>, <b>cause</b>, <b>consequence</b>, <b>addition</b>, <b>reformulation</b> or <b>order</b>. First choose by logic, then check register and position.</p><table><tr><th>function</th><th>connectors</th><th>notes</th></tr><tr><td>contrast</td><td><b>pero, sin embargo, no obstante</b> (formal), <b>en cambio</b></td><td>sin embargo / no obstante: usually after a full stop or semicolon and followed by a comma (mid-sentence: between commas); <b>en cambio</b> = whereas (contrasts two people or things)</td></tr><tr><td>concession</td><td><b>aunque</b>, <b>a pesar de (que)</b></td><td>+ indicative for a fact you present as new, + subjunctive for a hypothesis (even if) or a known fact you treat as irrelevant; <b>a pesar de</b> + noun / inf.</td></tr><tr><td>cause</td><td><b>porque, ya que, puesto que</b> (formal), <b>como</b>, <b>debido a (que)</b> (formal)</td><td><b>como</b> only at the start; <b>porque</b> normally after the main clause; <b>debido a</b> + noun, <b>debido a que</b> + clause</td></tr><tr><td>consequence</td><td><b>por eso, así que, por lo tanto</b> (formal)</td><td><b>así que</b> joins two clauses after a comma</td></tr><tr><td>addition / reformulation</td><td><b>además</b>; <b>es decir, o sea</b> (colloquial)</td><td>es decir = that is</td></tr><tr><td>structuring</td><td><b>en primer lugar … por último</b>; <b>por un lado … por otro (lado)</b></td><td>for lists and pros and cons</td></tr></table><ul><li><b>Como</b> no tenía dinero, no fui al concierto. <i>As I had no money, I didn't go to the concert.</i></li><li>El piso es bonito; <b>sin embargo</b>, es muy caro. <i>The flat is nice; however, it's very expensive.</i></li><li>Yo prefiero la playa; mi hermana, <b>en cambio</b>, prefiere la montaña. <i>I prefer the beach; my sister, on the other hand, prefers the mountains.</i></li><li>Ha estudiado poco, <b>así que</b> no creo que apruebe. <i>He has studied little, so I don't think he'll pass.</i></li><li><b>A pesar de que</b> estaba cansado, terminó el informe. <i>Although he was tired, he finished the report.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: causal <b>como</b> only at the start: <i>*No salí como llovía</i> → <b>No salí porque llovía</b> / <b>Como llovía, no salí</b>. German <i>trotz</i> = <b>a pesar de</b> + noun (<i>*a pesar el ruido</i> → <b>a pesar del ruido</i>), <i>obwohl</i> = <b>aunque</b> / <b>a pesar de que</b>, never <i>*a pesar que</i> or <i>*aunque el ruido</i>. <b>debido a</b> can't introduce a clause: <i>*debido a llovía</i> → <b>debido a que llovía</b>. <b>sin embargo</b> is set off by commas: <b>Es caro; sin embargo, lo compro.</b></div><div class=\"tip\">💡 Tip: before choosing, ask what the second idea does: goes against expectations (contrast), explains why (cause) or follows from the first (consequence). Only then pick the connector and its register.</div>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "El hotel era precioso y el personal muy amable; ___, la comida dejaba mucho que desear.",
+     "options": [
+      "por lo tanto",
+      "sin embargo",
+      "es decir"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "The hotel was beautiful and the staff very friendly; however, the food left a lot to be desired."
+     },
+     "explain": {
+      "en": "Positive, then negative: contrast → sin embargo."
+     },
+     "why": [
+      {
+       "en": "por lo tanto introduces a consequence, but friendly staff doesn't cause bad food."
+      },
+      null,
+      {
+       "en": "es decir restates the same idea in other words; the bad food is a new, opposite point."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "___ el museo cerraba a las dos, decidimos ir por la mañana.",
+     "options": [
+      "Como",
+      "Aunque",
+      "Así que"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "As the museum closed at two, we decided to go in the morning."
+     },
+     "explain": {
+      "en": "A cause placed at the start of the sentence → como."
+     },
+     "why": [
+      null,
+      {
+       "en": "aunque introduces an obstacle, but the early closing time is the reason for going in the morning, not something against it."
+      },
+      {
+       "en": "así que introduces a consequence and can't open the sentence before the cause."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "El vuelo se canceló por la niebla, ___ tuvimos que pasar la noche en el aeropuerto.",
+     "options": [
+      "aunque",
+      "ya que",
+      "así que"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "The flight was cancelled because of the fog, so we had to spend the night at the airport."
+     },
+     "explain": {
+      "en": "The night at the airport is the result of the cancellation → consequence: así que."
+     },
+     "why": [
+      {
+       "en": "aunque marks a contrast, but the second part isn't unexpected; it follows logically."
+      },
+      {
+       "en": "ya que introduces a cause: it would mean the flight was cancelled because we had to stay at the airport."
+      },
+      null
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Salimos a correr ___ la lluvia.",
+     "options": [
+      "a pesar de que",
+      "aunque",
+      "a pesar de"
+     ],
+     "answer": 2,
+     "tr": {
+      "en": "We went out running despite the rain."
+     },
+     "explain": {
+      "en": "Before a noun: a pesar de (+ la lluvia)."
+     },
+     "why": [
+      {
+       "en": "a pesar de que needs a clause with a verb: a pesar de que llovía."
+      },
+      {
+       "en": "aunque needs a verb, like German obwohl: aunque llovía."
+      },
+      null
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Aunque ___ mucho dinero algún día, nunca me compraré un yate.",
+     "options": [
+      "gano",
+      "gane",
+      "ganara"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Even if I earn a lot of money one day, I'll never buy a yacht."
+     },
+     "explain": {
+      "en": "aunque + subjunctive = even if (a hypothesis, not a fact)."
+     },
+     "why": [
+      {
+       "en": "aunque + indicative presents it as a fact (although I earn…), but algún día makes it hypothetical."
+      },
+      null,
+      {
+       "en": "aunque + imperfect subjunctive (ganara) is an unlikely hypothesis and goes with the conditional: nunca me compraría; with the future compraré use the present subjunctive."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Debido ___ mal tiempo, el partido se aplazó una semana.",
+     "answer": [
+      "al"
+     ],
+     "tr": {
+      "en": "Due to the bad weather, the match was postponed for a week."
+     },
+     "explain": {
+      "en": "debido a + noun; a + el = al."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "a el"
+       ],
+       "why": {
+        "en": "a + el always contracts to al."
+       }
+      },
+      {
+       "a": [
+        "del",
+        "de"
+       ],
+       "why": {
+        "en": "the preposition is a: debido a."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Este año hemos ahorrado muy poco; por ___ tanto, no podremos irnos de vacaciones.",
+     "answer": [
+      "lo"
+     ],
+     "tr": {
+      "en": "This year we've saved very little; therefore, we won't be able to go on holiday."
+     },
+     "explain": {
+      "en": "por lo tanto = therefore (formal consequence)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "el",
+        "la"
+       ],
+       "why": {
+        "en": "the fixed expression is por lo tanto, with the neuter lo."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Por un lado, el trabajo está bien pagado; por ___, tengo que viajar muchísimo.",
+     "answer": [
+      "otro",
+      "otro lado",
+      "otra parte"
+     ],
+     "tr": {
+      "en": "On the one hand, the job is well paid; on the other hand, I have to travel a lot."
+     },
+     "explain": {
+      "en": "por un lado … por otro (lado) presents two sides of an issue."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "el otro",
+        "el otro lado"
+       ],
+       "why": {
+        "en": "no article: por otro (lado)."
+       }
+      },
+      {
+       "a": [
+        "otra mano",
+        "la otra mano"
+       ],
+       "why": {
+        "en": "a calque of 'on the other hand'; Spanish says por otro lado."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Ha entrenado todos los días durante meses, ___ que seguro que termina el maratón.",
+     "answer": [
+      "así",
+      "de modo",
+      "de manera",
+      "de forma"
+     ],
+     "tr": {
+      "en": "He has trained every day for months, so he's sure to finish the marathon."
+     },
+     "explain": {
+      "en": "The training leads to the result → consequence: así que."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "ya",
+        "puesto"
+       ],
+       "why": {
+        "en": "ya que / puesto que introduce a cause, but finishing the marathon is the result of the training."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "No fui a la fiesta porque estaba muy cansado.",
+     "task": {
+      "en": "Start the sentence with the cause, using como."
+     },
+     "start": "Como",
+     "answer": [
+      "estaba muy cansado, no fui a la fiesta",
+      "estaba muy cansado no fui a la fiesta"
+     ],
+     "tr": {
+      "en": "As I was very tired, I didn't go to the party."
+     },
+     "explain": {
+      "en": "como goes at the start, followed by the cause, a comma and the main clause."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "no fui a la fiesta, estaba muy cansado",
+        "no fui a la fiesta estaba muy cansado"
+       ],
+       "why": {
+        "en": "after como comes the cause (estaba muy cansado), then the result."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Hacía mucho frío, pero salimos a pasear.",
+     "task": {
+      "en": "Rewrite it with a pesar de que."
+     },
+     "start": "A pesar de que",
+     "answer": [
+      "hacía mucho frío, salimos a pasear",
+      "hiciera mucho frío, salimos a pasear",
+      "hiciese mucho frío, salimos a pasear",
+      "hacía mucho frío salimos a pasear",
+      "hiciera mucho frío salimos a pasear",
+      "hiciese mucho frío salimos a pasear"
+     ],
+     "tr": {
+      "en": "Although it was very cold, we went for a walk."
+     },
+     "explain": {
+      "en": "a pesar de que + the fact (indicative: hacía), then the main clause. The subjunctive (hiciera / hiciese) is also possible when the fact is presented as known and irrelevant."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "salimos a pasear, hacía mucho frío",
+        "salimos a pasear hacía mucho frío"
+       ],
+       "why": {
+        "en": "a pesar de que introduces the obstacle (the cold), not the result."
+       }
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "It's small; however, it's very bright."
+     },
+     "words": [
+      "Es",
+      "pequeño;",
+      "sin",
+      "embargo,",
+      "es",
+      "muy",
+      "luminoso"
+     ],
+     "answer": [
+      "Es pequeño; sin embargo, es muy luminoso"
+     ],
+     "explain": {
+      "en": "sin embargo opens the second clause after a semicolon and is followed by a comma."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "As I didn't have the keys, I waited outside."
+     },
+     "words": [
+      "Como",
+      "no",
+      "tenía",
+      "las",
+      "llaves,",
+      "esperé",
+      "fuera"
+     ],
+     "extra": [
+      "porque"
+     ],
+     "answer": [
+      "Como no tenía las llaves, esperé fuera"
+     ],
+     "explain": {
+      "en": "The cause comes first, so it starts with como; porque can't open the sentence here."
+     }
+    },
+    {
+     "type": "error",
+     "q": "No salimos de casa en todo el día como llovía muchísimo.",
+     "wrong": "como",
+     "fix": [
+      "porque",
+      "ya que",
+      "puesto que",
+      "dado que",
+      "pues"
+     ],
+     "tr": {
+      "en": "We didn't leave the house all day because it was raining very hard."
+     },
+     "explain": {
+      "en": "Causal como only works at the start of the sentence (Como llovía muchísimo, no salimos…). After the main clause use porque, ya que or puesto que."
+     }
+    },
+    {
+     "type": "error",
+     "q": "A pesar que estaba agotada, se quedó en la fiesta hasta el final.",
+     "wrong": "A pesar que",
+     "fix": [
+      "a pesar de que",
+      "aunque",
+      "pese a que"
+     ],
+     "tr": {
+      "en": "Although she was exhausted, she stayed at the party until the end."
+     },
+     "explain": {
+      "en": "The connector keeps its de: a pesar de que (a pesar que is a colloquial error to avoid). aunque or pese a que also work."
+     }
+    },
+    {
+     "type": "error",
+     "q": "El concierto se suspendió debido a llovía demasiado.",
+     "wrong": "debido a",
+     "fix": [
+      "debido a que",
+      "porque",
+      "ya que",
+      "puesto que",
+      "dado que"
+     ],
+     "tr": {
+      "en": "The concert was called off because it was raining too much."
+     },
+     "explain": {
+      "en": "debido a + noun (debido a la lluvia); before a clause with a verb: debido a que."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ser-estar-adjectives",
+   "icon": "🎭",
+   "level": "B2",
+   "title": {
+    "en": "Ser & estar: meaning changes"
+   },
+   "intro": {
+    "en": "<p>The basic rule (ser = what something <i>is</i>, estar = how it <i>is at the moment</i>) has a B2 twist: with many adjectives the verb changes the <b>meaning</b> itself. <b>Ser</b> + adjective describes a character trait or an inherent quality; <b>estar</b> + adjective describes a state, a result, or how something tastes, looks or feels right now.</p><table><tr><th>adjective</th><th>ser</th><th>estar</th></tr><tr><td>listo</td><td>clever, smart</td><td>ready</td></tr><tr><td>malo</td><td>bad, nasty; of poor quality</td><td>ill (Spain); gone off (food)</td></tr><tr><td>bueno</td><td>good, kind</td><td>tasty (food); (colloquial) attractive, hot</td></tr><tr><td>aburrido</td><td>boring</td><td>bored</td></tr><tr><td>rico</td><td>rich</td><td>delicious</td></tr><tr><td>vivo</td><td>lively, quick-witted</td><td>alive</td></tr><tr><td>despierto</td><td>sharp, bright</td><td>awake</td></tr><tr><td>orgulloso</td><td>arrogant, too proud</td><td>proud (de = of)</td></tr><tr><td>atento</td><td>considerate, polite (con = to)</td><td>paying attention (a = to)</td></tr><tr><td>verde</td><td>green (colour); dirty, rude (joke)</td><td>unripe; inexperienced</td></tr><tr><td>interesado</td><td>self-serving, only out for himself</td><td>interested (en = in)</td></tr><tr><td>delicado</td><td>delicate, fragile; sensitive</td><td>in poor health</td></tr><tr><td>seguro</td><td>safe; reliable</td><td>sure, certain (de = of)</td></tr></table><p><b>Estar muerto</b> and <b>estar vivo</b> always take estar, even though death is permanent. Note the prepositions: <b>estar orgulloso de</b>, <b>estar interesado en</b>, <b>estar atento a</b>, <b>ser atento con</b>, <b>estar seguro de que</b>.</p><ul><li>Este barrio <b>es</b> muy seguro. <i>This neighbourhood is very safe.</i></li><li><b>Estoy</b> segura de que vendrá. <i>I'm sure he'll come.</i></li><li>Las manzanas todavía <b>están</b> verdes. <i>The apples are still unripe.</i></li><li>Mi abuelo <b>está</b> muy delicado. <i>My grandfather is in poor health.</i></li><li>No me fío de Luis: <b>es</b> muy interesado. <i>I don't trust Luis: he's only out for himself.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: German uses <i>sein</i> for everything, so the meaning is in the Spanish verb. “Er ist reich” = <i>es rico</i>, but “Das Essen ist lecker” = <i>está rico</i>. “Ich bin fertig” (ready) = <i>estoy listo</i>; <i>*soy listo</i> means “ich bin schlau”. “Er ist tot” = <i>está muerto</i>, never <i>*es muerto</i>. “Mir ist langweilig” = <i>estoy aburrido</i>; <i>soy aburrido</i> means “I am a boring person”. Careful: <i>está bueno</i> about a person means “he is hot”, not “he is good”.</div><div class=\"tip\">💡 Tip: ask “trait or state?”. If you could add “by nature”, use ser; if you could add “right now”, “it tastes …” or “it looks …”, use estar. With food: <i>está rico, está bueno, está malo</i> = how it tastes now.</div>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "No le prestes dinero a Jorge: ___ muy interesado y solo te llama cuando necesita algo.",
+     "options": [
+      "está",
+      "es",
+      "estaba"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Don't lend Jorge money: he's only out for himself and only calls you when he needs something."
+     },
+     "explain": {
+      "en": "ser interesado = self-serving (a character trait)."
+     },
+     "why": [
+      {
+       "en": "está interesado means “he is interested (in something)”, which doesn't fit “only calls when he needs something”."
+      },
+      null,
+      {
+       "en": "estaba interesado = he was interested (in something) back then; the sentence describes his character now."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "No comas esas fresas todavía, ___ verdes.",
+     "options": [
+      "son",
+      "están",
+      "estén"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Don't eat those strawberries yet, they're unripe."
+     },
+     "explain": {
+      "en": "estar verde = unripe (a state that will change)."
+     },
+     "why": [
+      {
+       "en": "son verdes would describe their colour, like green apples; strawberries are not green by nature."
+      },
+      null,
+      {
+       "en": "estén is subjunctive; nothing here triggers it."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Mi abuela ___ muy delicada desde la operación; no puede subir escaleras.",
+     "options": [
+      "es",
+      "está",
+      "ha sido"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "My grandmother has been in poor health since the operation; she can't climb stairs."
+     },
+     "explain": {
+      "en": "estar delicado = in poor health; “desde la operación” marks a state."
+     },
+     "why": [
+      {
+       "en": "es delicada would mean she is fragile or sensitive by nature, not weak after an operation."
+      },
+      null,
+      {
+       "en": "ha sido delicada uses ser, the trait meaning (sensitive, fussy), not her state of health."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Lucía ___ muy despierta: con cinco años ya hace preguntas de adulto.",
+     "options": [
+      "está",
+      "es",
+      "estuvo"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Lucía is very bright: at five she already asks grown-up questions."
+     },
+     "explain": {
+      "en": "ser despierto = sharp, bright (a trait)."
+     },
+     "why": [
+      {
+       "en": "está despierta means “she is awake” (not asleep)."
+      },
+      null,
+      {
+       "en": "estuvo despierta = she was awake (at some point in the past)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Hoy los alumnos ___ muy atentos a la explicación del profesor.",
+     "options": [
+      "son",
+      "están",
+      "eran"
+     ],
+     "answer": 1,
+     "tr": {
+      "en": "Today the students are paying close attention to the teacher's explanation."
+     },
+     "explain": {
+      "en": "estar atento a algo = to pay attention to something (today, right now)."
+     },
+     "why": [
+      {
+       "en": "ser atento means considerate or polite (con alguien), and it doesn't combine with “a la explicación”."
+      },
+      null,
+      {
+       "en": "eran atentos uses ser (polite by nature) and the past; the sentence is about today."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Hoy no voy a trabajar: ___ malo y tengo fiebre. (ser o estar, yo)",
+     "answer": [
+      "estoy"
+     ],
+     "tr": {
+      "en": "I'm not going to work today: I'm ill and have a temperature."
+     },
+     "explain": {
+      "en": "estar malo = to be ill (very common in Spain; in Latin America usually estar enfermo)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "soy"
+       ],
+       "why": {
+        "en": "soy malo means “I am a bad person”."
+       }
+      },
+      {
+       "a": [
+        "estar"
+       ],
+       "why": {
+        "en": "conjugate it: yo → estoy."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Me encanta hablar con Ana: ___ muy viva y siempre tiene una respuesta rápida. (ser o estar)",
+     "answer": [
+      "es"
+     ],
+     "tr": {
+      "en": "I love talking to Ana: she's very quick-witted and always has a quick answer."
+     },
+     "explain": {
+      "en": "ser vivo = lively, quick-witted (a trait)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "está"
+       ],
+       "why": {
+        "en": "está viva means “she is alive”."
+       }
+      },
+      {
+       "a": [
+        "era"
+       ],
+       "why": {
+        "en": "the rest of the sentence is in the present."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Tu hermano ___ muy bueno: siempre ayuda a todo el mundo. (ser o estar)",
+     "answer": [
+      "es"
+     ],
+     "tr": {
+      "en": "Your brother is very kind: he always helps everybody."
+     },
+     "explain": {
+      "en": "ser bueno = good, kind (character)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "está"
+       ],
+       "why": {
+        "en": "está bueno about a person means “he is attractive / hot” (colloquial), not “kind”."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Son las doce de la noche y el niño todavía ___ despierto. (ser o estar)",
+     "answer": [
+      "está"
+     ],
+     "tr": {
+      "en": "It's midnight and the child is still awake."
+     },
+     "explain": {
+      "en": "estar despierto = awake (a state)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "es"
+       ],
+       "why": {
+        "en": "es despierto means “he is bright, sharp”, not “awake”."
+       }
+      },
+      {
+       "a": [
+        "esté"
+       ],
+       "why": {
+        "en": "no subjunctive trigger here."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Los tomates todavía no han madurado.",
+     "task": {
+      "en": "Say the same thing with the adjective verde."
+     },
+     "start": "Los tomates todavía",
+     "answer": [
+      "están verdes"
+     ],
+     "tr": {
+      "en": "The tomatoes are still unripe."
+     },
+     "explain": {
+      "en": "estar verde = unripe."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "son verdes"
+       ],
+       "why": {
+        "en": "son verdes describes their colour, not that they are unripe."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "¡Qué sabor tan bueno tiene esta sopa!",
+     "task": {
+      "en": "Say the same thing with the adjective rico."
+     },
+     "start": "¡Esta sopa",
+     "answer": [
+      "está muy rica",
+      "está riquísima",
+      "está rica"
+     ],
+     "tr": {
+      "en": "This soup is delicious!"
+     },
+     "explain": {
+      "en": "estar rico = delicious (how it tastes now)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "es muy rica",
+        "es riquísima",
+        "es rica"
+       ],
+       "why": {
+        "en": "ser rico means “rich”; for taste use estar."
+       }
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "We are very proud of our daughter."
+     },
+     "words": [
+      "Estamos",
+      "muy",
+      "orgullosos",
+      "de",
+      "nuestra",
+      "hija"
+     ],
+     "extra": [
+      "somos"
+     ],
+     "answer": [
+      "Estamos muy orgullosos de nuestra hija",
+      "De nuestra hija estamos muy orgullosos"
+     ],
+     "explain": {
+      "en": "estar orgulloso de = proud of; ser orgulloso = arrogant, too proud."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "This road isn't safe at night."
+     },
+     "words": [
+      "Esta",
+      "carretera",
+      "no",
+      "es",
+      "segura",
+      "de",
+      "noche"
+     ],
+     "extra": [
+      "seguro"
+     ],
+     "answer": [
+      "Esta carretera no es segura de noche",
+      "De noche esta carretera no es segura",
+      "Esta carretera de noche no es segura"
+     ],
+     "explain": {
+      "en": "ser seguro = safe (a quality of the road); estar seguro = sure, certain."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Mi abuelo tiene noventa años y todavía es vivo.",
+     "wrong": "es",
+     "fix": [
+      "está"
+     ],
+     "tr": {
+      "en": "My grandfather is ninety and still alive."
+     },
+     "explain": {
+      "en": "“Alive” is always estar vivo (and “dead” estar muerto); ser vivo means quick-witted."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Ese chiste está muy verde; no lo cuentes delante de los niños.",
+     "wrong": "está",
+     "fix": [
+      "es"
+     ],
+     "tr": {
+      "en": "That joke is very dirty; don't tell it in front of the children."
+     },
+     "explain": {
+      "en": "ser verde (about jokes) = dirty, rude; estar verde = unripe or inexperienced."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Carlos está muy rico: tiene tres casas y un barco.",
+     "wrong": "está",
+     "fix": [
+      "es"
+     ],
+     "tr": {
+      "en": "Carlos is very rich: he has three houses and a boat."
+     },
+     "explain": {
+      "en": "Rich (having money) is ser rico; estar rico means delicious (food)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pluperfect-subjunctive",
+   "icon": "🔙",
+   "level": "B2",
+   "title": {
+    "en": "Pluperfect subjunctive"
+   },
+   "intro": {
+    "en": "<p>The <b>pluperfect subjunctive</b> (pluscuamperfecto de subjuntivo) is <b>hubiera</b> (or <b>hubiese</b>) + participle. It refers to something that happened, or didn't, <b>before</b> another past moment, wherever the subjunctive is needed. The -ra and -se forms mean the same; -ra is more common in speech.</p><table><tr><th></th><th>haber</th><th>+ participle</th></tr><tr><td>yo</td><td>hubiera / hubiese</td><td rowspan=\"6\">hablado, comido, vivido, hecho, dicho, visto …</td></tr><tr><td>tú</td><td>hubieras / hubieses</td></tr><tr><td>él / ella / usted</td><td>hubiera / hubiese</td></tr><tr><td>nosotros</td><td>hubiéramos / hubiésemos</td></tr><tr><td>vosotros</td><td>hubierais / hubieseis</td></tr><tr><td>ellos / ustedes</td><td>hubieran / hubiesen</td></tr></table><p>Irregular participles: <b>hecho, dicho, visto, puesto, vuelto, escrito, abierto, roto, muerto, resuelto, cubierto</b>.</p><p><b>Main uses</b>: 1) <b>ojalá + hubiera</b>: a wish about the past that can no longer come true (<b>Ojalá hubiera venido</b> = I wish he had come). Compare <b>ojalá haya venido</b> = I hope he has come (we don't know yet). 2) <b>como si + hubiera</b>: “as if … had …”. 3) A <b>past main clause</b> of emotion, doubt or wish + an <b>earlier</b> action: <b>Me alegré de que hubieras aprobado</b> (you had passed before I was glad). For something at the same time or later, use the imperfect subjunctive: <b>Me alegré de que vinieras</b>. 4) <b>Unreal past conditions</b>: <b>Si hubiera sabido …, habría venido</b> (see also the lesson “Conditionals”).</p><p><b>Sequence of tenses</b>: present main clause → present or perfect subjunctive (<b>Me alegro de que hayas venido</b>); past or conditional main clause → imperfect or pluperfect subjunctive (<b>Me alegré de que hubieras venido</b>, <b>Me habría gustado que hubieras venido</b>).</p><ul><li>Ojalá te <b>hubiera hecho</b> caso. <i>I wish I had listened to you.</i></li><li>Habla como si lo <b>hubiera visto</b> todo. <i>He talks as if he had seen everything.</i></li><li>Me molestó que no me <b>hubieras llamado</b>. <i>It annoyed me that you hadn't called me.</i></li><li>Si <b>hubiéramos salido</b> antes, no habríamos perdido el tren. <i>If we had left earlier, we wouldn't have missed the train.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: German “Wenn ich das gewusst hätte, hätte ich …” tempts you to use the conditional in both halves: <i>*Si lo habría sabido</i> → <i>Si lo hubiera sabido</i>. The conditional never follows <i>si</i>, <i>ojalá</i> or <i>como si</i>. “als ob er es gesehen hätte” = <i>como si lo hubiera visto</i>, not <i>*como si lo había visto</i>. After a past main clause don't keep the present-tense form: <i>*Me alegré de que hayas venido</i> → <i>vinieras</i> / <i>hubieras venido</i>. Don't regularise participles: <i>*decido, *rompido, *resolvido</i> → <i>dicho, roto, resuelto</i>.</div><div class=\"tip\">💡 Tip: in the result half of a past if-sentence, <b>hubiera + participle</b> may replace <b>habría + participle</b> (<i>Si lo hubiera sabido, te hubiera llamado</i>), but after <i>si</i> only the subjunctive is possible. In writing you can also use <b>de + haber + participle</b>: <i>De haberlo sabido, te habría llamado.</i></div>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ojalá ___ a la boda; fue una fiesta preciosa y te echamos mucho de menos.",
+     "options": [
+      "hubieras venido",
+      "hayas venido",
+      "habrías venido",
+      "vinieras"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I wish you had come to the wedding; it was a lovely party and we missed you a lot."
+     },
+     "explain": {
+      "en": "The wedding is over and you didn't come: a wish about the past → ojalá + pluperfect subjunctive."
+     },
+     "why": [
+      null,
+      {
+       "en": "ojalá hayas venido = I hope you have come; we know you didn't, so the wish is unreal."
+      },
+      {
+       "en": "The conditional never follows ojalá."
+      },
+      {
+       "en": "ojalá vinieras = I wish you would come (now or in the future), but the wedding is over."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Me miró como si ___ un fantasma.",
+     "options": [
+      "hubiera visto",
+      "había visto",
+      "habría visto"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "He looked at me as if he had seen a ghost."
+     },
+     "explain": {
+      "en": "como si + pluperfect subjunctive = as if … had …"
+     },
+     "why": [
+      null,
+      {
+       "en": "como si is always followed by the subjunctive, never the indicative."
+      },
+      {
+       "en": "The conditional is never used after como si."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "No sé si Marta ya ha llegado a casa. Ojalá ___ sin problemas.",
+     "options": [
+      "haya llegado",
+      "hubiera llegado",
+      "habría llegado"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "I don't know if Marta has got home yet. I hope she has arrived without any problems."
+     },
+     "explain": {
+      "en": "We don't know yet, so it's still possible → ojalá + perfect subjunctive."
+     },
+     "why": [
+      null,
+      {
+       "en": "ojalá hubiera llegado means “I wish she had arrived” – it implies she didn't, which contradicts “no sé si”."
+      },
+      {
+       "en": "The conditional never follows ojalá."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Si me ___ antes, te habría ayudado con la mudanza.",
+     "options": [
+      "hubieras avisado",
+      "habrías avisado",
+      "avisaras",
+      "hayas avisado"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "If you had told me earlier, I would have helped you with the move."
+     },
+     "explain": {
+      "en": "Unreal past condition: si + pluperfect subjunctive, result habría + participle."
+     },
+     "why": [
+      null,
+      {
+       "en": "Never the conditional after si."
+      },
+      {
+       "en": "si avisaras is an unreal present condition; the move is in the past (te habría ayudado)."
+      },
+      {
+       "en": "The present perfect subjunctive is never used after si."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Mis padres murieron hace muchos años. Me habría encantado que los ___.",
+     "options": [
+      "hubieras conocido",
+      "habrías conocido",
+      "hayas conocido"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "My parents died many years ago. I would have loved you to meet them."
+     },
+     "explain": {
+      "en": "Conditional main clause (me habría encantado) → past subjunctive in the que-clause."
+     },
+     "why": [
+      null,
+      {
+       "en": "The que-clause after an expression of wish needs the subjunctive, not the conditional."
+      },
+      {
+       "en": "After a conditional main clause, the sequence of tenses needs hubiera, not haya."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Ojalá no le ___ nada a mi madre; ahora está preocupadísima. (decir, yo)",
+     "answer": [
+      "hubiera dicho",
+      "hubiese dicho"
+     ],
+     "tr": {
+      "en": "I wish I hadn't told my mother anything; now she's extremely worried."
+     },
+     "explain": {
+      "en": "I did tell her: an unreal wish about the past → ojalá + hubiera + dicho."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "hubiera decido",
+        "hubiese decido"
+       ],
+       "why": {
+        "en": "the participle of decir is irregular: dicho."
+       }
+      },
+      {
+       "a": [
+        "haya dicho"
+       ],
+       "why": {
+        "en": "ojalá haya dicho means “I hope I have said” – but you know you told her."
+       }
+      },
+      {
+       "a": [
+        "habría dicho"
+       ],
+       "why": {
+        "en": "the conditional never follows ojalá."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Habla de Japón como si ___ allí muchas veces, pero nunca ha salido de su pueblo. (estar, él)",
+     "answer": [
+      "hubiera estado",
+      "hubiese estado"
+     ],
+     "tr": {
+      "en": "He talks about Japan as if he had been there many times, but he has never left his village."
+     },
+     "explain": {
+      "en": "como si + pluperfect subjunctive: “as if he had been” (muchas veces = repeated visits before now, which never happened)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "había estado"
+       ],
+       "why": {
+        "en": "after como si you need the subjunctive."
+       }
+      },
+      {
+       "a": [
+        "habría estado"
+       ],
+       "why": {
+        "en": "never the conditional after como si."
+       }
+      },
+      {
+       "a": [
+        "estuviera",
+        "estuviese"
+       ],
+       "why": {
+        "en": "como si estuviera = as if he were there (now); “muchas veces” refers to earlier visits → hubiera estado."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Si ___ el tren de las ocho, habríamos llegado a tiempo. (tomar, nosotros)",
+     "answer": [
+      "hubiéramos tomado",
+      "hubiésemos tomado"
+     ],
+     "tr": {
+      "en": "If we had taken the eight o'clock train, we would have arrived on time."
+     },
+     "explain": {
+      "en": "si + pluperfect subjunctive (in Spain also coger el tren)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "habríamos tomado"
+       ],
+       "why": {
+        "en": "never the conditional after si."
+       }
+      },
+      {
+       "a": [
+        "tomáramos",
+        "tomásemos"
+       ],
+       "why": {
+        "en": "the condition is about the past (habríamos llegado), so hubiéramos tomado."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Me molestó que, para cuando llegamos, ya se ___ toda la tarta. (comer, ellos)",
+     "answer": [
+      "hubieran comido",
+      "hubiesen comido"
+     ],
+     "tr": {
+      "en": "It annoyed me that by the time we arrived they had already eaten the whole cake."
+     },
+     "explain": {
+      "en": "Past emotion (me molestó que) + an action completed before another past moment (para cuando llegamos … ya) → pluperfect subjunctive."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "habían comido"
+       ],
+       "why": {
+        "en": "after an expression of emotion (me molestó que) you need the subjunctive."
+       }
+      },
+      {
+       "a": [
+        "hayan comido"
+       ],
+       "why": {
+        "en": "the main clause is in the past, so the sequence of tenses requires hubieran."
+       }
+      },
+      {
+       "a": [
+        "comieran",
+        "comiesen"
+       ],
+       "why": {
+        "en": "“para cuando llegamos … ya” means the eating was finished before we arrived (indicative: ya se habían comido) → hubieran comido."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "No viniste a la cena. ¡Qué pena!",
+     "task": {
+      "en": "Express the regret as a wish with ojalá."
+     },
+     "start": "Ojalá",
+     "answer": [
+      "hubieras venido a la cena",
+      "hubieses venido a la cena",
+      "hubieras venido",
+      "hubieses venido",
+      "que hubieras venido a la cena",
+      "que hubieses venido a la cena",
+      "que hubieras venido",
+      "que hubieses venido"
+     ],
+     "tr": {
+      "en": "I wish you had come to the dinner."
+     },
+     "explain": {
+      "en": "A wish about the past that can't come true: ojalá + hubieras + participle."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "hayas venido a la cena",
+        "hayas venido",
+        "que hayas venido a la cena",
+        "que hayas venido"
+       ],
+       "why": {
+        "en": "hayas venido = I hope you have come; but we know you didn't."
+       }
+      },
+      {
+       "a": [
+        "vinieras a la cena",
+        "vinieras",
+        "que vinieras a la cena",
+        "que vinieras"
+       ],
+       "why": {
+        "en": "vinieras refers to now or the future; the dinner is over."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "No lo sabía, por eso no te llamé.",
+     "task": {
+      "en": "Turn it into an if-sentence about the past."
+     },
+     "start": "Si lo hubiera sabido,",
+     "answer": [
+      "te habría llamado",
+      "te hubiera llamado",
+      "te hubiese llamado"
+     ],
+     "tr": {
+      "en": "If I had known, I would have called you."
+     },
+     "explain": {
+      "en": "Result of an unreal past condition: habría + participle (or hubiera + participle)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "te llamaría"
+       ],
+       "why": {
+        "en": "te llamaría is about the present or the future; here the call didn't happen in the past."
+       }
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "She acted as if nothing had happened."
+     },
+     "words": [
+      "Actuó",
+      "como",
+      "si",
+      "no",
+      "hubiera",
+      "pasado",
+      "nada"
+     ],
+     "extra": [
+      "había"
+     ],
+     "answer": [
+      "Actuó como si no hubiera pasado nada"
+     ],
+     "explain": {
+      "en": "como si + hubiera + participle; never the indicative (había) after como si."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "I wish I had studied medicine when I was young."
+     },
+     "words": [
+      "Ojalá",
+      "hubiera",
+      "estudiado",
+      "medicina",
+      "de",
+      "joven"
+     ],
+     "extra": [
+      "habría"
+     ],
+     "answer": [
+      "Ojalá hubiera estudiado medicina de joven",
+      "Ojalá de joven hubiera estudiado medicina"
+     ],
+     "explain": {
+      "en": "ojalá + hubiera + participle for a past wish; the conditional (habría) is impossible after ojalá."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Si habría sabido que estabas enfermo, te habría visitado.",
+     "wrong": "habría sabido",
+     "fix": [
+      "hubiera sabido",
+      "hubiese sabido"
+     ],
+     "tr": {
+      "en": "If I had known you were ill, I would have visited you."
+     },
+     "explain": {
+      "en": "After si: pluperfect subjunctive, never the conditional (German “hätte” is hubiera here)."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Me dio mucha pena que no habías podido venir a mi cumpleaños.",
+     "wrong": "habías",
+     "fix": [
+      "hubieras",
+      "hubieses"
+     ],
+     "tr": {
+      "en": "I was very sorry that you hadn't been able to come to my birthday party."
+     },
+     "explain": {
+      "en": "An expression of emotion (me dio pena que) requires the subjunctive: hubieras podido (que no pudieras venir is also correct)."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Me alegré de que por fin hubieras resolvido el problema.",
+     "wrong": "resolvido",
+     "fix": [
+      "resuelto"
+     ],
+     "tr": {
+      "en": "I was glad that you had finally solved the problem."
+     },
+     "explain": {
+      "en": "resolver has an irregular participle: resuelto (like volver → vuelto)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "uses-of-se",
+   "icon": "🔍",
+   "level": "B2",
+   "title": {
+    "en": "The uses of se"
+   },
+   "intro": {
+    "en": "<p>The small word <b>se</b> has several different jobs. At B2 you need to recognise which one you are looking at.</p><table><tr><th>function</th><th>example</th><th>how to recognise it</th></tr><tr><td>reflexive</td><td>Marta <b>se</b> maquilla.</td><td>the subject does it to itself; with yo → <i>me maquillo</i></td></tr><tr><td>reciprocal</td><td>Ana y Juan <b>se</b> escriben.</td><td>plural subject, “each other”; you can add <i>el uno al otro</i></td></tr><tr><td>pronominal verb</td><td>Luis <b>se</b> fue. Me di cuenta.</td><td>no “self” meaning: the verb needs the pronoun or changes meaning (ir → irse, quedar → quedarse, dormir → dormirse, darse cuenta, acordarse de, quejarse)</td></tr><tr><td>se instead of le/les</td><td><b>Se</b> lo doy (a ella).</td><td>right before lo/la/los/las; it stands for le/les</td></tr><tr><td>impersonal se</td><td>Aquí <b>se</b> vive bien.</td><td>no subject, verb always 3rd person singular: “one, people, you”</td></tr><tr><td>passive se</td><td><b>Se</b> venden pisos.</td><td>verb agrees with the thing (see the lesson “Passive se”)</td></tr><tr><td>accidental se</td><td><b>Se me</b> olvidó la cita.</td><td>se + me/te/le/nos/os/les; the verb agrees with the thing</td></tr></table><p><b>Accidental se</b> presents something as unplanned: the thing is the subject, the person is the indirect object. <b>Se me cayó el vaso</b> / <b>Se me cayeron los vasos</b>; <b>A Luis se le rompió el móvil</b>. The order is always <b>se + me/te/le …</b> (<i>*me se</i> is non-standard). Typical verbs: olvidar, caer, romper, perder, acabar, ocurrir, quemar, escapar.</p><p>Impersonal se cannot be combined with a verb that already has se (<i>*se se levanta</i>): use <b>uno</b> or <b>la gente</b> instead: <b>Aquí uno se levanta temprano.</b></p><ul><li>Los niños <b>se</b> lavan los dientes. <i>The children brush their teeth.</i></li><li>Mis padres <b>se</b> conocieron en Bilbao. <i>My parents met in Bilbao.</i></li><li>¿Las fotos? Ya <b>se las</b> mandé a tu madre. <i>The photos? I've already sent them to your mother.</i></li><li><b>Se</b> come muy bien en este bar. <i>You eat very well in this bar.</i></li><li><b>Se nos</b> acabó el café. <i>We ran out of coffee.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: “Ich habe die Schlüssel vergessen” often becomes <i>Se me olvidaron las llaves</i>; the verb agrees with the keys, so <i>*Se me olvidé</i> is wrong. “Er ist gegangen” (left) = <i>se fue</i>; without se, <i>ir</i> needs a destination. <i>*Le lo doy</i> → <i>se lo doy</i>. German “sich” and Spanish se don't always match: <i>sich erinnern</i> = <i>acordarse</i> (but <i>recordar</i> has no se), <i>merken</i> = <i>darse cuenta</i>, <i>sich treffen</i> = <i>quedar</i> (Spain) or <i>verse</i>.</div><div class=\"tip\">💡 Tip: quick test – change the subject to nosotros. If se becomes nos, it is reflexive, reciprocal or pronominal. If lo/la/los/las follows, it replaces le/les. If there is no subject and the verb stays singular, it is impersonal. If me/te/le comes right after se, it is accidental.</div>"
+   },
+   "exercises": [
+    {
+     "type": "choice",
+     "q": "Ana y yo ___ conocimos en la universidad hace diez años.",
+     "options": [
+      "nos",
+      "se",
+      "os"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Ana and I met at university ten years ago."
+     },
+     "explain": {
+      "en": "Reciprocal (“each other”): the pronoun agrees with the subject; Ana y yo = nosotros → nos conocimos."
+     },
+     "why": [
+      null,
+      {
+       "en": "se is for ellos/ellas/ustedes; with Ana y yo (= nosotros) reciprocal se becomes nos."
+      },
+      {
+       "en": "os is for vosotros; Ana y yo = nosotros → nos."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "En este pueblo ___ muy bien: es tranquilo y hay de todo. (people in general)",
+     "options": [
+      "se vive",
+      "se viven",
+      "vive"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Life is good in this village: it's quiet and there's everything you need."
+     },
+     "explain": {
+      "en": "Impersonal se: no subject, verb always in the 3rd person singular (“one lives, people live”)."
+     },
+     "why": [
+      null,
+      {
+       "en": "Impersonal se always takes a singular verb; there is no plural subject the verb could agree with."
+      },
+      {
+       "en": "Without se, vive needs a subject (“he/she lives”); for people in general you need se vive."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Perdona, ___ olvidó tu cumpleaños.",
+     "options": [
+      "se me",
+      "me se",
+      "me"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Sorry, I forgot your birthday."
+     },
+     "explain": {
+      "en": "Accidental se: se + me + verb agreeing with the thing (tu cumpleaños → olvidó)."
+     },
+     "why": [
+      null,
+      {
+       "en": "The order is always se first: se me, se te, se le (me se is non-standard)."
+      },
+      {
+       "en": "Without se, olvidar needs yo as subject: olvidé. “Me olvidó” would mean “it forgot me”."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A Pedro ___ cayeron las gafas al agua.",
+     "options": [
+      "se le",
+      "se lo",
+      "se"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Pedro dropped his glasses in the water."
+     },
+     "explain": {
+      "en": "Accidental se: se + le (= a Pedro) + verb agreeing with las gafas."
+     },
+     "why": [
+      null,
+      {
+       "en": "lo is a direct object pronoun; the person affected is an indirect object (le)."
+      },
+      {
+       "en": "Without le, “A Pedro” has nothing to refer to; you need se le."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "¿___ de lo que te dije ayer sobre el viaje?",
+     "options": [
+      "Te acuerdas",
+      "Acuerdas",
+      "Te recuerdas"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Do you remember what I told you yesterday about the trip?"
+     },
+     "explain": {
+      "en": "acordarse de = to remember (pronominal verb)."
+     },
+     "why": [
+      null,
+      {
+       "en": "acordar without se means “to agree on” (acordar un precio)."
+      },
+      {
+       "en": "recordar is used without se and without de: ¿Recuerdas lo que te dije?"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "Cuando ___ cuenta del error, ya era demasiado tarde. (darse, yo)",
+     "answer": [
+      "me di"
+     ],
+     "tr": {
+      "en": "When I realised the mistake, it was already too late."
+     },
+     "explain": {
+      "en": "darse cuenta de = to realise (pronominal); yo → me di."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "di"
+       ],
+       "why": {
+        "en": "darse cuenta always needs the pronoun: me di cuenta."
+       }
+      },
+      {
+       "a": [
+        "se di",
+        "se dio"
+       ],
+       "why": {
+        "en": "with yo the pronoun is me, and the verb di."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "¿Las llaves? Ya ___ he devuelto a la vecina.",
+     "answer": [
+      "se las"
+     ],
+     "tr": {
+      "en": "The keys? I've already given them back to the neighbour."
+     },
+     "explain": {
+      "en": "le (a la vecina) + las (las llaves) → se las."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "le las",
+        "les las"
+       ],
+       "why": {
+        "en": "le/les before lo/la/los/las always becomes se."
+       }
+      },
+      {
+       "a": [
+        "se los",
+        "se lo",
+        "se la"
+       ],
+       "why": {
+        "en": "las llaves is feminine plural → las."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "¡Vaya! Se nos ___ las pilas de la linterna en mitad del bosque. (acabar, indefinido)",
+     "answer": [
+      "acabaron"
+     ],
+     "tr": {
+      "en": "Oh no! The torch batteries ran out on us in the middle of the forest."
+     },
+     "explain": {
+      "en": "Accidental se: the verb agrees with the thing (las pilas → acabaron), not with nosotros."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "acabamos"
+       ],
+       "why": {
+        "en": "the verb agrees with las pilas, not with the people (nos)."
+       }
+      },
+      {
+       "a": [
+        "acabó"
+       ],
+       "why": {
+        "en": "las pilas is plural → acabaron."
+       }
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "q": "La película era tan aburrida que mi hermano ___ en el cine. (dormirse, indefinido)",
+     "answer": [
+      "se durmió"
+     ],
+     "tr": {
+      "en": "The film was so boring that my brother fell asleep in the cinema."
+     },
+     "explain": {
+      "en": "dormir = to sleep; dormirse = to fall asleep. Indefinido: o → u (durmió)."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "durmió"
+       ],
+       "why": {
+        "en": "dormir means “to sleep”; “fall asleep” is dormirse."
+       }
+      },
+      {
+       "a": [
+        "se dormió"
+       ],
+       "why": {
+        "en": "dormir changes o → u in the 3rd person of the indefinido: durmió."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Juan quiere a Laura y Laura quiere a Juan.",
+     "task": {
+      "en": "Say it in one sentence: they love each other."
+     },
+     "start": "Juan y Laura",
+     "answer": [
+      "se quieren",
+      "se quieren mutuamente",
+      "se quieren el uno al otro"
+     ],
+     "tr": {
+      "en": "Juan and Laura love each other."
+     },
+     "explain": {
+      "en": "Reciprocal se with a plural subject."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "les quieren",
+        "los quieren"
+       ],
+       "why": {
+        "en": "each other = reciprocal se, not les/los."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "Olvidé las llaves en casa.",
+     "task": {
+      "en": "Rephrase it as an accident (the keys slipped my mind)."
+     },
+     "start": "Se me",
+     "answer": [
+      "olvidaron las llaves en casa",
+      "olvidaron en casa las llaves"
+     ],
+     "tr": {
+      "en": "I left my keys at home. (They slipped my mind.)"
+     },
+     "explain": {
+      "en": "Accidental se: the keys are the subject → plural verb olvidaron."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "olvidé las llaves en casa"
+       ],
+       "why": {
+        "en": "the verb agrees with las llaves, not with yo."
+       }
+      },
+      {
+       "a": [
+        "olvidó las llaves en casa"
+       ],
+       "why": {
+        "en": "las llaves is plural → olvidaron."
+       }
+      }
+     ]
+    },
+    {
+     "type": "transform",
+     "q": "En España la gente cena muy tarde.",
+     "task": {
+      "en": "Rephrase it with impersonal se (people in general, no subject)."
+     },
+     "start": "En España",
+     "answer": [
+      "se cena muy tarde"
+     ],
+     "tr": {
+      "en": "In Spain people have dinner very late."
+     },
+     "explain": {
+      "en": "Impersonal se + 3rd person singular."
+     },
+     "mistakes": [
+      {
+       "a": [
+        "se cenan muy tarde"
+       ],
+       "why": {
+        "en": "impersonal se always takes a singular verb."
+       }
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "We realised too late."
+     },
+     "words": [
+      "Nos",
+      "dimos",
+      "cuenta",
+      "demasiado",
+      "tarde"
+     ],
+     "extra": [
+      "se"
+     ],
+     "answer": [
+      "Nos dimos cuenta demasiado tarde",
+      "Demasiado tarde nos dimos cuenta"
+     ],
+     "explain": {
+      "en": "darse cuenta is pronominal: the pronoun agrees with the subject (nosotros → nos), not always se."
+     }
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "en": "You get used to anything."
+     },
+     "words": [
+      "Uno",
+      "se",
+      "acostumbra",
+      "a",
+      "todo"
+     ],
+     "answer": [
+      "Uno se acostumbra a todo",
+      "A todo se acostumbra uno",
+      "Se acostumbra uno a todo"
+     ],
+     "explain": {
+      "en": "acostumbrarse already has se, so impersonal se is impossible (*se se acostumbra): use uno."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Al bajar del autobús se me caí el móvil.",
+     "wrong": "caí",
+     "fix": [
+      "cayó"
+     ],
+     "tr": {
+      "en": "I dropped my phone getting off the bus."
+     },
+     "explain": {
+      "en": "Accidental se: the thing is the subject, so the verb agrees with el móvil (cayó), not with the person (me)."
+     }
+    },
+    {
+     "type": "error",
+     "q": "Anoche mi hermano fue de la fiesta sin despedirse de nadie.",
+     "wrong": "fue",
+     "fix": [
+      "se fue",
+      "se marchó"
+     ],
+     "tr": {
+      "en": "Last night my brother left the party without saying goodbye to anybody."
+     },
+     "explain": {
+      "en": "“To leave (a place)” is irse de: se fue de la fiesta. Without se, ir means “to go (to)” and needs a destination: fue a la fiesta."
+     }
     }
    ]
   }

@@ -31,7 +31,9 @@
   // falsch → in 10 Minuten wieder fällig; danach richtig → 1 Tag, dann jeweils ×2,5 (max. 180 Tage)
   const MIN = 60e3, EX_AGAIN = 10 * MIN, REVIEW_N = 10;
   function hashEx(e) {
-    const s = JSON.stringify([e.q, e.options || null, e.answer]);
+    // neue Übungstypen hängen ihre Felder an; für choice/gap bleibt die Prüfsumme wie bisher
+    const extra = [e.words, e.extra, e.start, e.wrong, e.fix].filter((x) => x != null);
+    const s = JSON.stringify([e.q, e.options || null, e.answer].concat(extra.length ? [extra] : []));
     let h = 5381;
     for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
     return h.toString(36);
@@ -227,27 +229,70 @@
     return 'bad';
   }
 
+  // Satzzeichen am Ende ignorieren (bei transform/order sind ganze Sätze die Antwort)
+  const normS = (x) => norm(x).replace(/\s+([,.;:!?…])/g, '$1').replace(/[.!?…]+$/, '').trim();
+  const shuffleArr = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // error: Wörter des Satzes (mit Satzzeichen) und Lage des Fehlers (kann aus mehreren Wörtern bestehen)
+  const bareTok = (w) => norm(w).replace(/^[¿¡«"(]+|[,.;:!?…»")]+$/g, '');
+  function errorSpan(ex) {
+    const toks = String(ex.q || '').split(/\s+/), wr = String(ex.wrong || '').split(/\s+/).map(bareTok);
+    for (let i = 0; i + wr.length <= toks.length; i++) if (wr.every((w, k) => bareTok(toks[i + k]) === w)) return { toks, from: i, to: i + wr.length - 1 };
+    return { toks, from: -1, to: -1 };
+  }
+  // Lösungstext je Typ (für die Anzeige nach der Antwort)
+  function solutionOf(ex) {
+    const ans = Array.isArray(ex.answer) ? ex.answer : [ex.answer];
+    if (ex.type === 'choice') return ex.options[ex.answer];
+    if (ex.type === 'transform') return (ex.start ? ex.start + ' ' : '') + ans[0];
+    if (ex.type === 'error') return `${ex.wrong} → ${(ex.fix || [''])[0] || '–'}`;
+    return ans[0];
+  }
+
+  // Kärtchen fürs Ordnen: das erste Wort klein, damit die Großschreibung nicht verrät, was vorne steht
+  // (Eigennamen bleiben groß: steht das Wort in einer anderen Lösung groß, aber nicht am Anfang)
+  function orderTiles(ex) {
+    const words = (ex.words || []).slice(), first = words[0] || '';
+    const elsewhereCap = (ex.answer || []).some((a) => String(a).split(/\s+/).slice(1).includes(first));
+    if (!elsewhereCap) words[0] = first.replace(/^([¿¡«"]*)(\p{Lu})(?=\p{Ll}|$|[,.;:!?…»"])/u, (m, pre, c) => pre + c.toLowerCase());
+    return words.concat(ex.extra || []);
+  }
+
   function renderEx() {
     const ex = exs[idx];
     const q = String(ex.q || '');
     const parts = q.split('___');
-    const sentence = parts.length > 1
-      ? esc(parts[0]) + '<span class="ex-gap" id="lesGap" style="min-width:4ch">&nbsp;</span>' + esc(parts.slice(1).join('___'))
-      : esc(q);
-    let body;
-    if (ex.type === 'choice') {
-      body = `<div class="les-opts">${ex.options.map((o, i) => `<button type="button" class="les-opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>`;
+    const typed = ex.type === 'gap' || ex.type === 'transform';
+    const accents = `<div class="accentbar ex-accents">${Conj.ACCENT_KEYS.map((k) => `<button type="button">${esc(k)}</button>`).join('')}</div>`;
+    const inputHtml = `<input class="answer ex-input" id="lesInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(t('les.placeholder'))}">`;
+    let sentence, body = '';
+    if (ex.type === 'order') {
+      // Aufgabe: die Bedeutung, Kärtchen in richtige Reihenfolge bringen (ggf. mit einem überzähligen Wort)
+      sentence = `<div class="ex-task">${esc(t('les.orderHint'))}</div><div class="ex-mean">${esc(L(ex.prompt) || L(ex.tr))}</div>`;
+      const tiles = orderTiles(ex);
+      let order = shuffleArr(tiles.map((w, i) => i));
+      for (let k = 0; k < 5 && order.every((v, n) => v === n); k++) order = shuffleArr(order);
+      body = `<div class="ord-built" id="ordBuilt"></div><div class="ord-pool" id="ordPool">${order.map((i) => `<button type="button" class="ord-tile" data-i="${i}">${esc(tiles[i])}</button>`).join('')}</div>`;
+    } else if (ex.type === 'error') {
+      const { toks } = errorSpan(ex);
+      sentence = `<div class="ex-task">${esc(t('les.errorHint'))}</div><div class="err-sent">${toks.map((w, i) => `<button type="button" class="err-tok" data-i="${i}">${esc(w)}</button>`).join(' ')}</div>`;
+    } else if (ex.type === 'transform') {
+      sentence = `<div class="ex-task">${esc(L(ex.task))}</div><div class="ex-src">${esc(q)}</div>`;
+      body = `<div class="tf-row">${ex.start ? `<span class="tf-start">${esc(ex.start)}</span>` : ''}${inputHtml}</div>${accents}`;
     } else {
-      body = `<input class="answer ex-input" id="lesInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(t('les.placeholder'))}">
-        <div class="accentbar ex-accents">${Conj.ACCENT_KEYS.map((k) => `<button type="button">${esc(k)}</button>`).join('')}</div>`;
+      sentence = parts.length > 1
+        ? esc(parts[0]) + '<span class="ex-gap" id="lesGap" style="min-width:4ch">&nbsp;</span>' + esc(parts.slice(1).join('___'))
+        : esc(q);
+      if (ex.type === 'choice') body = `<div class="les-opts">${ex.options.map((o, i) => `<button type="button" class="les-opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>`;
+      else body = inputHtml + accents;
     }
     const from = reviewing && exMeta[idx] ? data.find((l) => l.id === exMeta[idx].lid) : null;
+    const needsCheck = typed || ex.type === 'order';
     el().innerHTML = `${dotsHtml()}<div class="card les-ex">${from ? `<div class="les-from">${esc((from.icon ? from.icon + ' ' : '') + L(from.title))}</div>` : ''}
       <div class="ex-sentence" id="lesSent">${sentence}</div>
       ${body}
       <div class="feedback ex-feedback" id="lesFb" aria-live="polite"></div>
       <div class="les-after hidden" id="lesAfter"></div>
-      <div class="quiz-actions">${ex.type === 'gap' ? `<button class="btn primary" id="lesCheck">${esc(t('les.check'))}</button>` : ''}<button class="btn primary hidden" id="lesNext"></button></div></div>`;
+      <div class="quiz-actions">${needsCheck ? `<button class="btn primary" id="lesCheck">${esc(t('les.check'))}</button>` : ''}<button class="btn primary hidden" id="lesNext"></button></div></div>`;
     answered = false;
     const next = el().querySelector('#lesNext');
     next.addEventListener('click', advance);
@@ -260,10 +305,54 @@
         el().querySelectorAll('.les-opt').forEach((o) => { o.disabled = true; });
         el().querySelector(`.les-opt[data-i="${ex.answer}"]`).classList.add('ok');
         if (!ok) b.classList.add('bad');
-        const sol = ex.options[ex.answer];
         // why[i]: Erklärung, warum genau diese falsche Option nicht passt
-        reveal(ex, ok ? 'ok' : 'bad', sol, ok ? '' : L((ex.why || [])[i]));
+        reveal(ex, ok ? 'ok' : 'bad', solutionOf(ex), ok ? '' : L((ex.why || [])[i]));
       }));
+    } else if (ex.type === 'error') {
+      const sp = errorSpan(ex);
+      el().querySelectorAll('.err-tok').forEach((b) => b.addEventListener('click', () => {
+        if (answered) return;
+        const i = +b.dataset.i, ok = i >= sp.from && i <= sp.to;
+        el().querySelectorAll('.err-tok').forEach((o) => {
+          o.disabled = true;
+          const k = +o.dataset.i;
+          if (k >= sp.from && k <= sp.to) o.classList.add('wrongword');
+        });
+        if (!ok) b.classList.add('bad');
+        // korrigierter Satz zum Vergleich
+        const fixed = sp.toks.slice(0, sp.from).concat(((ex.fix || [''])[0] || '').split(/\s+/).filter(Boolean), sp.toks.slice(sp.to + 1));
+        const last = sp.toks[sp.to] || '', punct = (last.match(/[,.;:!?…»")]+$/) || [''])[0];
+        reveal(ex, ok ? 'ok' : 'bad', solutionOf(ex), ok ? '' : t('les.errorWas', { w: ex.wrong }), fixed.join(' ').replace(/\s*$/, '') + (fixed.length && !/[,.;:!?…»")]$/.test(fixed[fixed.length - 1]) ? punct : ''));
+      }));
+    } else if (ex.type === 'order') {
+      const built = [], pool = el().querySelector('#ordPool'), box = el().querySelector('#ordBuilt');
+      const tiles = orderTiles(ex);
+      const draw = () => {
+        // erstes Wort im gebauten Satz groß (nach ¿ ¡)
+        const cap = (w) => w.replace(/^([¿¡«"]*)(\p{Ll})/u, (m, pre, c) => pre + c.toUpperCase());
+        box.innerHTML = built.map((i, n) => `<button type="button" class="ord-tile on" data-n="${n}">${esc(n === 0 ? cap(tiles[i]) : tiles[i])}</button>`).join('') || `<span class="ord-ph">${esc(t('les.orderPh'))}</span>`;
+        pool.querySelectorAll('.ord-tile').forEach((b) => b.classList.toggle('used', built.includes(+b.dataset.i)));
+      };
+      pool.addEventListener('click', (e) => {
+        const b = e.target.closest('.ord-tile');
+        if (!b || answered || built.includes(+b.dataset.i)) return;
+        built.push(+b.dataset.i); draw();
+      });
+      box.addEventListener('click', (e) => {
+        const b = e.target.closest('.ord-tile');
+        if (!b || answered) return;
+        built.splice(+b.dataset.n, 1); draw();
+      });
+      draw();
+      el().querySelector('#lesCheck').addEventListener('click', () => {
+        if (answered) { advance(); return; }
+        if (!built.length) return;
+        const got = normS(built.map((i) => tiles[i]).join(' '));
+        const ok = (ex.answer || []).some((a) => normS(a) === got);
+        box.classList.add(ok ? 'ok' : 'bad');
+        pool.querySelectorAll('.ord-tile').forEach((b) => { b.disabled = true; });
+        reveal(ex, ok ? 'ok' : 'bad', solutionOf(ex), '');
+      });
     } else {
       const inp = el().querySelector('#lesInput');
       el().querySelector('.ex-accents').addEventListener('pointerdown', (e) => {
@@ -279,18 +368,30 @@
       const check = () => {
         if (answered) { advance(); return; }
         const answers = Array.isArray(ex.answer) ? ex.answer : [ex.answer];
-        const res = judgeGap(inp.value, answers);
+        let val = inp.value;
+        let res;
+        if (ex.type === 'transform') {
+          // vorgegebenen Satzanfang darf man mittippen; Satzzeichen am Ende egal
+          // Kommas spielen beim Umformen keine Rolle („Si tuviera tiempo(,) te ayudaría“)
+          const nc = (x) => normS(x).replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
+          const st = nc(ex.start || '');
+          let v = nc(val);
+          if (st && (v.startsWith(st + ' ') || A.stripAccents(v).startsWith(A.stripAccents(st) + ' '))) v = v.slice(st.length + 1);
+          val = v;
+          res = judgeGap(v, answers.map(nc));
+        } else res = judgeGap(val, answers);
         if (!res) return;
         inp.readOnly = true;
         inp.classList.add(res === 'bad' ? 'bad' : 'ok');
         // mistakes: [{ a: [typische falsche Antworten], why: {…} }] → gezielte Erklärung
         let why = '';
         if (res === 'bad' && Array.isArray(ex.mistakes)) {
-          const a = norm(inp.value), sa = A.stripAccents(a);
-          const m = ex.mistakes.find((x) => (x.a || []).some((w) => norm(w) === a || A.stripAccents(norm(w)) === sa));
+          const nm = (x) => (ex.type === 'transform' ? normS(x).replace(/,/g, ' ').replace(/\s+/g, ' ').trim() : norm(x));
+          const a = nm(val), sa = A.stripAccents(a);
+          const m = ex.mistakes.find((x) => (x.a || []).some((w) => { const nw = nm(w); return nw === a || A.stripAccents(nw) === sa; }));
           if (m) why = L(m.why);
         }
-        reveal(ex, res, answers[0], why);
+        reveal(ex, res, solutionOf(ex), why);
       };
       el().querySelector('#lesCheck').addEventListener('click', check);
       inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
@@ -298,7 +399,7 @@
     }
   }
 
-  function reveal(ex, res, sol, why) {
+  function reveal(ex, res, sol, why, fixed) {
     answered = true;
     const ok = res !== 'bad';
     results.push(ok);
@@ -318,9 +419,9 @@
     // Fehler in der Übung melden (nur mit Server-Anmeldung) – landet bei den Meldungen im Admin-Bereich
     const canReport = !!(window.Sync && window.Sync.load && window.Sync.load() && exMeta[idx]);
     const report = canReport ? `<button type="button" class="les-report" id="lesReport">${esc(t('vocab.report'))}</button><div id="lesReportBox"></div>` : '';
-    if (tr || ex2 || why || rule || report) {
+    if (tr || ex2 || why || rule || report || fixed) {
       after.classList.remove('hidden');
-      after.innerHTML = (why ? `<div class="les-why">✗ ${esc(why)}</div>` : '') + (tr ? `<div class="les-tr">${esc(tr)}</div>` : '')
+      after.innerHTML = (fixed ? `<div class="les-fixed">✓ ${esc(fixed)}</div>` : '') + (why ? `<div class="les-why">✗ ${esc(why)}</div>` : '') + (tr ? `<div class="les-tr">${esc(tr)}</div>` : '')
         + (ex2 ? `<div class="les-explain">${ok ? '' : '💡 '}${esc(ex2)}</div>` : '') + rule + report;
       if (canReport) wireReport(ex, exMeta[idx], sol);
     }
@@ -352,7 +453,7 @@
         const opts = Array.isArray(ex.options) ? ' [' + ex.options.join(' / ') + ']' : '';
         try {
           await window.Sync.request('feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ course: window.COURSE.id, id: 'les:' + meta.lid + '#' + meta.i, word: String(ex.q || '') + opts, tr: sol, text }) });
+            body: JSON.stringify({ course: window.COURSE.id, id: 'les:' + meta.lid + '#' + meta.i, word: String(ex.q || (ex.words || []).join(' / ')) + opts, tr: sol, text }) });
           box.innerHTML = `<p class="hint ok">${esc(t('vocab.reportThanks'))}</p>`;
         } catch (err) {
           e.currentTarget.disabled = false;
