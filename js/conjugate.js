@@ -340,9 +340,15 @@
   const sameForms = (a, b) =>
     a.participio === b.participio && a.gerundio === b.gerundio &&
     Object.keys(a.tenses).every((k) => a.tenses[k].every((f, i) => f === b.tenses[k][i]));
+  // Rechtschreib-Grundmuster eines Verbs; Akzent im Stamm (envío, continúo) gehört nach RAE dazu – diese Verben sind regelmäßig
+  function orthoOf(inf, db) {
+    const { grammar, base } = resolveDef(inf, db || {});
+    const g = grammar.like ? (db[grammar.like] || {}) : grammar;
+    return conjugate(inf, g.acc ? { [base]: { acc: true } } : {}, { ortho: true });
+  }
   function classify(inf, db, real) {
     real = real || conjugate(inf, db);
-    const ortho = conjugate(inf, {}, { ortho: true });
+    const ortho = orthoOf(inf, db);
     if (!real || !ortho) return { irregular: false, spelling: false };
     if (!sameForms(real, ortho)) return { irregular: true, spelling: false };
     return { irregular: false, spelling: !sameForms(ortho, conjugate(inf, {}, { naive: true })) };
@@ -391,6 +397,8 @@
       alternatives: {},
     };
     const finish = () => {
+      // defektive Verben (soler): nicht existierende Zeitformen leeren
+      for (const tn of grammar.defective || []) if (out.tenses[tn]) out.tenses[tn] = out.tenses[tn].map(() => null);
       if (!opts) Object.assign(out, classify(inf, db, out));
       return out;
     };
@@ -447,7 +455,7 @@
   const api = {
     ...META,
     PERSONS, PERSONS_SHORT, IMP_PERSONS, TENSES, REFL,
-    conjugate, isInfinitive, isIrregular, hasSpellingChange, endingOf, stripAccents, addEnclitic, grammarOf,
+    conjugate, isInfinitive, isIrregular, hasSpellingChange, endingOf, orthoOf, stripAccents, addEnclitic, grammarOf,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Conj = api;

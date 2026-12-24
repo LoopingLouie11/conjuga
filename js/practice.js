@@ -12,6 +12,8 @@
   let lastKey = '';
 
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+  // Gibt es die Form? (defektive Verben wie soler haben z. B. kein Futur)
+  const hasForm = (v, t, p) => { const c = conj(v); return !!(c && c.tenses[t] && c.tenses[t][p] != null); };
 
   function allowedPersons(tense) {
     let ps = S().persons.slice();
@@ -44,7 +46,7 @@
     for (const [k, it] of Object.entries(items)) {
       if ((it.f || 0) >= today) newToday++;
       const [v, t, p] = k.split('|');
-      if (!vset.has(v) || !tenses.includes(t) || !allowedPersons(t).includes(+p) || !TENSE[t]) continue;
+      if (!vset.has(v) || !tenses.includes(t) || !allowedPersons(t).includes(+p) || !TENSE[t] || !hasForm(v, t, +p)) continue;
       const s = srsOf(it);
       if (s.due <= now) due.push({ k, due: s.due, iv: s.iv });
       else {
@@ -60,7 +62,7 @@
     for (let i = 0; i < 300; i++) {
       const v = pick(verbs), t = pick(tenses), p = pick(allowedPersons(t));
       const k = `${v}|${t}|${p}`;
-      if (!items[k] && conj(v)) return k;
+      if (!items[k] && hasForm(v, t, p)) return k;
     }
     return null;
   }
@@ -182,19 +184,34 @@
     const weak = single && Math.random() < 0.3
       ? Object.entries(allStats().items).filter(([k, it]) => {
           const [v, t, p] = k.split('|');
-          return it.last === false && verbs.includes(v) && tenses.includes(t) && allowedPersons(t).includes(+p) && k !== lastKey;
+          return it.last === false && verbs.includes(v) && tenses.includes(t) && allowedPersons(t).includes(+p) && k !== lastKey && hasForm(v, t, +p);
         })
       : [];
     if (weak.length) {
       [verb, tense, person] = pick(weak)[0].split('|');
       person = +person;
     } else {
-      for (let i = 0; i < 10; i++) {
-        verb = pick(verbs); tense = pick(tenses); person = pick(allowedPersons(tense));
-        if (`${verb}|${tense}|${person}` !== lastKey && (verbs.length === 1 || verb !== current?.verb)) break;
+      // zufällig ziehen; Formen, die es nicht gibt (soler im Futur), überspringen – begrenzt, damit nichts hängen bleibt
+      let found = false, fallback = null;
+      for (let i = 0; i < 200 && !found; i++) {
+        const v = pick(verbs), tn = pick(tenses), pp = pick(allowedPersons(tn));
+        if (!hasForm(v, tn, pp)) continue;
+        if (!fallback) fallback = [v, tn, pp];
+        if (`${v}|${tn}|${pp}` !== lastKey && (verbs.length === 1 || v !== current?.verb)) { [verb, tense, person] = [v, tn, pp]; found = true; }
+      }
+      if (!found && fallback) [verb, tense, person] = fallback;
+      if (!found && !fallback) {
+        // Auswahl ergibt keine einzige Form (z. B. nur „soler“ + nur Futur)
+        current = null;
+        $('#qTense').textContent = '';
+        $('#qVerb').textContent = t('practice.noVerbs');
+        $('#qDe').textContent = t('practice.noFormsHint');
+        $('#qBody').innerHTML = '';
+        $('#checkBtn').disabled = true;
+        return;
       }
     }
-    current = { verb, tense, persons: single ? [person] : allowedPersons(tense), answered: false, single };
+    current = { verb, tense, persons: single ? [person] : allowedPersons(tense).filter((p) => hasForm(verb, tense, p)), answered: false, single };
     lastKey = `${verb}|${tense}|${person}`;
     renderQuestion();
   }
@@ -389,7 +406,7 @@
     return h + esc(tail);
   }
   function conjTableHtmlEs(verb, tense, person) {
-    const c = conj(verb), reg = conjugate(verb, {}, { naive: true }), orth = conjugate(verb, {}, { ortho: true });
+    const c = conj(verb), reg = conjugate(verb, {}, { naive: true }), orth = Conj.orthoOf(verb, window.VERBS);
     const forms = c.tenses[tense], naive = reg.tenses[tense], ortho = orth.tenses[tense];
     const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
     const compound = COMPOUND_TENSES.has(tense);

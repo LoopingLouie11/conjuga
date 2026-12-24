@@ -106,15 +106,17 @@ for (const [k, exp] of Object.entries(extra)) {
 for (const inf of Object.keys(V)) {
   const r = C.conjugate(inf, V);
   total++;
-  if (!r || Object.values(r.tenses).some((a) => a.length !== 6 || a.slice(1).some((f) => !f || /undefined|null/.test(f)))) {
+  // defektive Verben (soler): die ausgelassenen Zeitformen sind absichtlich leer
+  const skip = new Set(V[inf].defective || []);
+  if (!r || Object.entries(r.tenses).some(([k, a]) => a.length !== 6 || (!skip.has(k) && a.slice(1).some((f) => !f || /undefined|null/.test(f))))) {
     fail++; console.log('✗ Datenbank-Verb fehlerhaft:', inf);
   }
 }
 // Einstufung: reine Rechtschreibänderungen sind regelmäßig, echte Abweichungen unregelmäßig
 const kinds = {
   regular: 'hablar comer vivir levantarse',
-  spelling: 'buscar llegar cruzar coger dirigir vencer distinguir leer creer equivocarse',
-  irregular: 'ser ir tener pensar empezar conocer conducir construir enviar escribir seguir elegir sentarse',
+  spelling: 'buscar llegar cruzar coger dirigir vencer distinguir leer creer equivocarse enviar continuar actuar',
+  irregular: 'ser ir tener pensar empezar conocer conducir construir escribir seguir elegir sentarse reír soler',
 };
 for (const [kind, list] of Object.entries(kinds)) {
   for (const v of list.split(' ')) {
@@ -123,6 +125,16 @@ for (const [kind, list] of Object.entries(kinds)) {
     total++;
     if (got !== kind) { fail++; console.log(`✗ Einstufung ${v}: erwartet ${kind}, erhalten ${got}`); }
   }
+}
+// Einzelfälle aus der Prüfung: riais ohne Akzent (Ortografía 2010), soler ohne Futur/Konditional/Imperativ
+{
+  const chk = (got, exp, what) => { total++; if (JSON.stringify(got) !== JSON.stringify(exp)) { fail++; console.log(`✗ ${what}: erwartet ${exp}, erhalten ${got}`); } };
+  chk(C.conjugate('reír', V).tenses.subjuntivo[4], 'riais', 'reír subjuntivo vosotros');
+  chk(C.conjugate('reírse', V).tenses.imperativoNegativo[4], 'no os riais', 'reírse imperativo negativo vosotros');
+  chk(C.conjugate('sonreír', V).tenses.subjuntivo[4], 'sonriáis', 'sonreír subjuntivo vosotros');
+  const so = C.conjugate('soler', V);
+  chk(so.tenses.futuro.every((f) => f == null) && so.tenses.imperativo.every((f) => f == null), true, 'soler ohne Futur/Imperativ');
+  chk(so.tenses.presente.join(' '), 'suelo sueles suele solemos soléis suelen', 'soler presente');
 }
 // Endungen für die Markierung
 const endings = { 'comer.imperfecto': 'ía ías ía íamos íais ían', 'hablar.condicional': 'ía ías ía íamos íais ían', 'vivir.imperativo': '- e a amos id an' };

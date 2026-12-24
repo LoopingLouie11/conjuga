@@ -62,7 +62,7 @@
     if (!c) return;
     const reg = conjugate(inf, {}, { naive: true }); // reines Grundmuster zum Vergleich
     // Spanisch: rot nur echte Unregelmäßigkeiten, reine Rechtschreibänderungen (busqué, cojo) unterstrichen
-    const orth = ES ? conjugate(inf, {}, { ortho: true }) : reg;
+    const orth = ES ? Conj.orthoOf(inf, DB) : reg;
     const mk = (f, o, n) => (f !== o ? 'irr' : f !== n ? 'spell' : '');
     K.show('detail');
     $('#dInf').textContent = inf;
@@ -85,6 +85,8 @@
       }
       const labels = isImp(tn.id) ? IMP_PERSONS : PERSONS;
       html += `<div class="tense-card"><h4>${esc(tn.name)}</h4><div class="sub">${esc(tn.en)}</div><table>`;
+      // defektive Verben (soler): Zeitform gibt es nicht
+      if (c.tenses[tn.id].every((f) => f == null)) html += `<tr><td class="p">${esc(t('detail.defective'))}</td></tr>`;
       c.tenses[tn.id].forEach((f, i) => {
         if (f == null) return;
         html += `<tr><td class="p">${esc(labels[i])}</td><td class="${mk(f, orth.tenses[tn.id][i], reg.tenses[tn.id][i])}">${esc(f)}</td></tr>`;
@@ -164,7 +166,7 @@
   function exampleCard(verb, tid) {
     const c = conj(verb);
     const reg = conjugate(verb, {}, { naive: true });
-    const orth = ES ? conjugate(verb, {}, { ortho: true }) : reg;
+    const orth = ES ? Conj.orthoOf(verb, DB) : reg;
     const labels = isImp(tid) ? SHORT_IMP : SHORT_P;
     let h = `<div class="ex-card" data-verb="${esc(verb)}"><h5>${esc(verb)} <span>· ${esc(TENSE[tid].name.replace('Pretérito ', '').replace(/^./, (m) => m.toUpperCase()))}</span></h5><table>`;
     c.tenses[tid].forEach((f, i) => {

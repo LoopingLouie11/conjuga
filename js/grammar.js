@@ -33,7 +33,7 @@
     },
     perfecto: {
       form: 'Present of <i>haber</i> (he, has, ha, hemos, habéis, han) + past participle. Participle: <span class="nw">-ar → -ado</span>, <span class="nw">-er/-ir → -ido</span>. It never changes its ending.',
-      use: 'Past actions connected to the present: within a time period that is still going on, life experiences (“ever”, “have you …?”).',
+      use: 'Past actions connected to the present: within a time period that is still going on, life experiences (“ever”, “have you …?”). This is the usage of Spain; in most of Latin America (and parts of northern Spain and the Canary Islands) the preterite is often used instead: <i>Hoy trabajé mucho.</i>',
       signal: 'hoy, esta mañana, esta semana, este año, ya, todavía no, nunca, alguna vez',
       examples: ['Hoy <b>he trabajado</b> mucho.', '¿<b>Has estado</b> alguna vez en México?'],
       notes: ['Nothing may come between haber and the participle. Pronouns go in front: <i>me he levantado</i>.'],
@@ -79,7 +79,7 @@
       use: 'After wishes, requests, feelings, doubt and value judgements with <i>que</i>; after <i>cuando</i> referring to the future; after <i>para que, ojalá, antes de que</i>.',
       signal: 'quiero que, espero que, ojalá, es importante que, me alegra que, no creo que, cuando, para que',
       examples: ['Espero que <b>tengas</b> suerte.', 'Cuando <b>llegues</b>, llámame.'],
-      notes: ['Stem-changing -ir verbs also change in nosotros/vosotros: <i>sintamos, durmamos, pidamos</i>.'],
+      notes: ['Stem changes (e → ie, o → ue) follow the boot pattern: -ar/-er verbs go back to the infinitive stem in nosotros/vosotros (<i>pensemos, podáis</i>), not the yo stem. Stem-changing -ir verbs change to i/u there instead: <i>sintamos, durmamos, pidamos</i>.'],
       groups: ['yo-go', 'yo-zco', 'car-gar-zar', 'ger-gir', 'st-ie', 'st-ue', 'st-i', 'full'],
     },
     subjuntivoImperfecto: {
@@ -144,12 +144,12 @@
     // ——— Irregular yo form ———
     {
       id: 'yo-go', cat: 'Irregular yo form', name: 'yo ending in -go', short: 'tener → tengo',
-      desc: 'The 1st person present ends in <b>-go</b>. Since the present subjunctive is built from the yo form, the <b>g</b> also appears throughout the subjunctive and in the imperative forms for usted/nosotros/ustedes (tenga, hagamos, digan).',
+      desc: 'The 1st person present ends in <b>-go</b>. Since the present subjunctive is built from the yo form, the <b>g</b> also appears throughout the present subjunctive and in the imperative forms for usted/nosotros/ustedes (tenga, hagamos, digan).',
       test: (g) => !!(g.yo && g.yo.endsWith('go')), examples: [['hacer', 'presente'], ['tener', 'subjuntivo']], show: pres0,
     },
     {
       id: 'yo-zco', cat: 'Irregular yo form', name: 'yo ending in -zco', short: 'conocer → conozco',
-      desc: 'Verbs ending in <b>vowel + -cer/-cir</b> form yo with <b>-zco</b> and the present subjunctive with <b>-zca</b>. Verbs ending in <b>-ducir</b> also have an irregular (strong) preterite: conduje, tradujo, produjeron.',
+      desc: 'Most verbs ending in <b>vowel + -cer/-cir</b> form yo with <b>-zco</b> and the present subjunctive with <b>-zca</b> (exceptions: hacer → hago, decir → digo, cocer → cuezo, mecer → mezo). Verbs ending in <b>-ducir</b> also have an irregular (strong) preterite: conduje, tradujo, produjeron.',
       test: (g, b) => RX.zco.test(b) && !g.yo, examples: [['conocer', 'presente'], ['conducir', 'indefinido']], show: pres0,
     },
     // ——— Rechtschreibung ———
@@ -160,7 +160,7 @@
     },
     {
       id: 'ger-gir', cat: 'Spelling changes', name: '-ger / -gir', short: 'coger → cojo',
-      desc: 'Before <b>a</b> and <b>o</b>, <b>g → j</b> so that the sound stays soft: yo in the present (cojo, elijo) and the whole present subjunctive (coja, elijamos).',
+      desc: 'Before <b>a</b> and <b>o</b>, <b>g → j</b> so that the sound stays the same (the Spanish “j” sound, like German “ach”): yo in the present (cojo, elijo) and the whole present subjunctive (coja, elijamos). Note: in much of Latin America <i>coger</i> is vulgar – use <i>tomar</i> or <i>agarrar</i> there.',
       test: (g, b) => RX.gj.test(b), examples: [['coger', 'presente'], ['escoger', 'subjuntivo']], show: pres0,
     },
     {
@@ -175,17 +175,17 @@
     },
     {
       id: 'uir', cat: 'Spelling changes', name: '-uir → y', short: 'construir → construyo',
-      desc: 'Verbs ending in <b>-uir</b> insert a <b>y</b> before a, e, o (construyo, construyes, construya) and form the 3rd person preterite with <b>y</b> (construyó, construyeron). nosotros and vosotros stay regular. Because the y is also heard, these verbs count as <b>irregular</b>.',
+      desc: 'Verbs ending in <b>-uir</b> insert a <b>y</b> before a, e, o (construyo, construyes, construya) and form the 3rd person preterite and the gerund with <b>y</b> (construyó, construyeron, construyendo). In the present indicative, nosotros and vosotros stay regular (construimos, construís), but the present subjunctive has the y in all persons (construyamos, construyáis). Because the y is also heard, these verbs count as <b>irregular</b>.',
       test: (g, b) => RX.uir.test(b), examples: [['construir', 'presente'], ['construir', 'indefinido']], show: pres0,
     },
     {
       id: 'vowel-stem', cat: 'Spelling changes', name: 'Vowel stem (leer, caer)', short: 'leer → leyó',
-      desc: 'If the stem ends in a vowel, an unstressed <b>i</b> between vowels becomes <b>y</b> (leyó, leyeron, leyendo, leyera). In the other forms the <b>i</b> takes an accent (leí, leíste, leímos, leído). Verbs with only spelling changes count as <b>regular</b>.',
-      test: (g, b) => RX.vowel.test(b), examples: [['leer', 'indefinido']], show: (c) => c.tenses.indefinido[2],
+      desc: 'If the stem ends in a vowel, an unstressed <b>i</b> between vowels becomes <b>y</b> (leyó, leyeron, leyendo, leyera). In the other forms the <b>i</b> takes an accent (leí, leíste, leímos, leído). Not <i>reír/freír/sonreír</i>: they are e → i verbs (rio, rieron, riendo). Verbs with only spelling changes count as <b>regular</b>.',
+      test: (g, b) => RX.vowel.test(b) && !/eír$/.test(b), examples: [['leer', 'indefinido']], show: (c) => c.tenses.indefinido[2],
     },
     {
       id: 'acc', cat: 'Spelling changes', name: 'Accent on í / ú', short: 'enviar → envío',
-      desc: 'In some verbs ending in <b>-iar/-uar</b>, the i or u is stressed and takes an accent in the stem-stressed forms: envío, envías … but enviamos. This also applies in the present subjunctive (envíe). Because the stress shifts, these verbs count as <b>irregular</b>.',
+      desc: 'In some verbs ending in <b>-iar/-uar</b>, the i or u is stressed and takes an accent in the stem-stressed forms: envío, envías … but enviamos. This also applies in the present subjunctive (envíe). They are regular verbs – only the written accent changes.',
       test: (g) => !!g.acc, examples: [['enviar', 'presente'], ['continuar', 'presente']], show: pres0,
     },
     // ——— Irregular stems ———
@@ -206,7 +206,7 @@
     },
     {
       id: 'impT', cat: 'Irregular stems', name: 'Short imperative (tú)', short: 'hacer → haz',
-      desc: 'Eight verbs (and their derivatives) have their own short tú imperative. Memory aid: <b>di, haz, ve, pon, sal, sé, ten, ven</b>. With an attached pronoun: dime, hazlo, ponte, vete.',
+      desc: 'Eight verbs have their own short tú imperative. Memory aid: <b>di, haz, ve, pon, sal, sé, ten, ven</b>. Derivatives of tener, poner, venir, hacer take an accent: <i>detén, propón, prevén, deshaz</i> (but decir derivatives are regular: <i>predice, bendice</i>). With an attached pronoun: dime, hazlo, ponte, vete.',
       test: (g) => !!g.impT, examples: [['hacer', 'imperativo']], show: (c) => c.tenses.imperativo[1],
     },
     {
@@ -217,7 +217,7 @@
     // ——— Weitere ———
     {
       id: 'reflexive', cat: 'Other', name: 'Reflexive verbs', short: 'levantarse → me levanto',
-      desc: 'The pronoun <b>me, te, se, nos, os, se</b> goes before the conjugated verb (me levanto, nos hemos levantado). In the affirmative imperative, the infinitive and the gerund it is attached to the end, often with an accent: levántate, levantándose. The nosotros imperative drops the -s (levantémonos), vosotros drops the -d (levantaos).',
+      desc: 'The pronoun <b>me, te, se, nos, os, se</b> goes before the conjugated verb (me levanto, nos hemos levantado). In the affirmative imperative it is attached to the end, and with the infinitive and the gerund it can be (voy a levantarme = me voy a levantar), often with an accent: levántate, levantándose. The nosotros imperative drops the -s (levantémonos), vosotros drops the -d (levantaos).',
       test: (g, b, r) => r, examples: [['levantarse', 'presente'], ['levantarse', 'imperativo']], show: pres0,
     },
     {

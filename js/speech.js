@@ -112,7 +112,7 @@
       if (voice) u.voice = voice;
       u.rate = opts.rate || 0.92;
       u.onstart = () => { started = true; if (opts.onstart) opts.onstart(); };
-      u.onend = () => { if (opts.onend) opts.onend(); };
+      u.onend = () => { started = true; if (opts.onend) opts.onend(); }; // Safari meldet onstart nicht immer – Ende zählt auch
       u.onerror = (e) => {
         if (opts.onend) opts.onend();
         if (e.error !== 'interrupted' && e.error !== 'canceled') diag('error:' + e.error);
@@ -128,7 +128,8 @@
     // iOS verschluckt manchmal das erste speak() nach cancel(): einmal wiederholen
     setTimeout(() => { if (!started && !synth.speaking) { synth.cancel(); synth.speak(make()); } }, 350);
     setTimeout(() => {
-      if (started) return;
+      // Safari (Mac) spricht oft, ohne onstart auszulösen: läuft die Ausgabe, ist alles gut
+      if (started || synth.speaking) return;
       diag('timeout');
       if (opts.onfail) opts.onfail('timeout');
     }, 2500);

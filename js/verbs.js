@@ -10,6 +10,7 @@
  * acc: Akzent im Stamm (envío, continúo)
  * like: Präfixverb, wird wie das angegebene Verb konjugiert
  * o: Einzelformen überschreiben (Array mit 6 Personen, null = regulär)
+ * defective: Zeitformen, die es bei diesem Verb nicht gibt (soler) → Formen null, werden nicht abgefragt
  */
 (function (root) {
   'use strict';
@@ -105,7 +106,7 @@
       o: {
         presente: ['río', 'ríes', 'ríe', 'reímos', 'reís', 'ríen'],
         indefinido: ['reí', 'reíste', 'rio', 'reímos', 'reísteis', 'rieron'],
-        subjuntivo: ['ría', 'rías', 'ría', 'riamos', 'riáis', 'rían'],
+        subjuntivo: ['ría', 'rías', 'ría', 'riamos', 'riais', 'rían'], // riais ohne Akzent (einsilbig, Ortografía 2010) – wie rio
       },
     },
     sonreír: { en: 'to smile', like: 'reír' },
@@ -174,7 +175,8 @@
     mover: { en: 'to move', st: 'ue' },
     llover: { en: 'to rain', st: 'ue' },
     doler: { en: 'to hurt', st: 'ue' },
-    soler: { en: 'to usually (do sth.)', st: 'ue' },
+    // defektiv (RAE): kein Futur, kein Konditional, kein Imperativ – diese Formen werden nicht angezeigt und nicht abgefragt
+    soler: { en: 'to usually (do sth.)', st: 'ue', defective: ['futuro', 'futuroPerfecto', 'condicional', 'condicionalPerfecto', 'imperativo', 'imperativoNegativo'] },
     dormir: { en: 'to sleep', st: 'ue' },
     morir: { en: 'to die', st: 'ue', part: 'muerto' },
 
