@@ -32,7 +32,7 @@
       stBackupFail: 'Failed {when}: {msg}', stBackupNone: 'No backup recorded yet', stDisk: 'SD card', stDiskVal: '{free} free of {total}',
       stMem: 'Memory', stMemVal: '{free} MB free of {total} MB', stData: 'User data', stTemp: 'Temperature', stUp: 'Pi running for',
       stServer: 'App server restarted', stVersion: 'App version', stLoadErr: 'Status unavailable.',
-      reports: 'Reported words ({n})', noReports: 'No words reported.', clearReportsConfirm: 'Clear all reported words?',
+      reports: 'Reported mistakes ({n})', noReports: 'Nothing reported.', clearReportsConfirm: 'Clear all reported mistakes?', resolve: '✓ Done', copyJson: 'Copy as JSON', copied: 'Copied – paste it into a file and run node tools/feedback.mjs <file>.', kindWord: 'Word', kindEx: 'Exercise',
       photoHint: 'Friends see your photo and name in the ranking.', share2: 'Share', raceBest: 'Race best',
       practisedToday: '{names} practised today', practisedToday1: '{names} practised today', andMore: '+{n}', badgesN: '{n} badges – show all', badgesWord: 'badges', badgesWord1: 'badge',
       simpleMode: 'Simple mode', simpleHint: 'Only the essentials: the review quiz, vocabulary cards, lessons, your pet and the ranking. Everything else is just hidden – your progress is kept. Switch it off to see everything again.',
@@ -59,7 +59,7 @@
       stBackupFail: 'Falló {when}: {msg}', stBackupNone: 'Todavía no hay copias registradas', stDisk: 'Tarjeta SD', stDiskVal: '{free} libres de {total}',
       stMem: 'Memoria', stMemVal: '{free} MB libres de {total} MB', stData: 'Datos de usuarios', stTemp: 'Temperatura', stUp: 'Pi encendido desde hace',
       stServer: 'Servidor reiniciado', stVersion: 'Versión de la app', stLoadErr: 'Estado no disponible.',
-      reports: 'Palabras reportadas ({n})', noReports: 'No hay palabras reportadas.', clearReportsConfirm: '¿Borrar todas las palabras reportadas?',
+      reports: 'Errores reportados ({n})', noReports: 'No hay nada reportado.', clearReportsConfirm: '¿Borrar todos los errores reportados?', resolve: '✓ Hecho', copyJson: 'Copiar como JSON', copied: 'Copiado: pégalo en un archivo y ejecuta node tools/feedback.mjs <archivo>.', kindWord: 'Palabra', kindEx: 'Ejercicio',
       photoHint: 'Tus amigos ven tu foto y tu nombre en la clasificación.', share2: 'Compartir', raceBest: 'Mejor carrera',
       practisedToday: '{names} han practicado hoy', practisedToday1: '{names} ha practicado hoy', andMore: '+{n}', badgesN: '{n} insignias – ver todas', badgesWord: 'insignias', badgesWord1: 'insignia',
       simpleMode: 'Modo simple', simpleHint: 'Solo lo esencial: el cuestionario de repaso, las tarjetas de vocabulario, las lecciones, tu mascota y la clasificación. Lo demás solo se oculta – tu progreso se conserva. Desactívalo para verlo todo de nuevo.',
@@ -374,9 +374,22 @@
     if (!box) return;
     const list = await Sync.request('admin/feedback');
     const when = (t) => new Date(t * 1000).toLocaleString(I18N.lang === 'es' ? I18N.locale : [], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-    box.innerHTML = `<div class="err-head"><b>${esc(tt('reports', { n: list.length }))}</b>${list.length ? `<button class="btn ghost small danger-text" id="fbClear">${esc(tt('clear'))}</button>` : ''}</div>
-      ${list.length ? `<ul class="err-list">${list.map((e) => `<li><small>${esc(when(e.t))} · ${esc(e.user)} · ${esc(COURSE.ALL[e.course]?.flag || e.course || '')}</small>
-        <div class="fb-word"><b>${esc(e.word)}</b> – ${esc(e.tr)}</div><div class="fb-text">💬 ${esc(e.text)}</div></li>`).join('')}</ul>` : `<p class="hint">${esc(tt('noReports'))}</p>`}`;
+    // Art der Meldung: Grammatik-Übung („les:<lektion>#<nr>“) oder Wort
+    const kind = (e) => (String(e.id || '').startsWith('les:') ? `${tt('kindEx')} ${String(e.id).slice(4)}` : tt('kindWord'));
+    box.innerHTML = `<div class="err-head"><b>${esc(tt('reports', { n: list.length }))}</b>${list.length ? `<span><button class="btn ghost small" id="fbCopy">${esc(tt('copyJson'))}</button> <button class="btn ghost small danger-text" id="fbClear">${esc(tt('clear'))}</button></span>` : ''}</div>
+      ${list.length ? `<ul class="err-list">${list.map((e, i) => `<li><small>${esc(when(e.t))} · ${esc(e.user)} · ${esc(COURSE.ALL[e.course]?.flag || e.course || '')} · ${esc(kind(e))}</small>
+        <div class="fb-word"><b>${esc(e.word)}</b> – ${esc(e.tr)}</div><div class="fb-text">💬 ${esc(e.text)}</div>
+        <button class="btn ghost small" data-resolve="${i}">${esc(tt('resolve'))}</button></li>`).join('')}</ul>` : `<p class="hint">${esc(tt('noReports'))}</p>`}`;
+    box.querySelectorAll('[data-resolve]').forEach((b) => b.addEventListener('click', async () => {
+      const e = list[+b.dataset.resolve];
+      b.disabled = true;
+      try { await Sync.request('admin/feedback/resolve', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ t: e.t, user: e.user, id: e.id || '' }) }); }
+      catch (err) { b.disabled = false; return; }
+      renderReports();
+    }));
+    $('#fbCopy')?.addEventListener('click', async (ev) => {
+      try { await navigator.clipboard.writeText(JSON.stringify(list, null, 1)); ev.currentTarget.textContent = '✓'; alert(tt('copied')); } catch (err) { /* kein Zugriff auf die Zwischenablage */ }
+    });
     $('#fbClear')?.addEventListener('click', async () => {
       if (!confirm(tt('clearReportsConfirm'))) return;
       await Sync.request('admin/feedback', { method: 'DELETE' });

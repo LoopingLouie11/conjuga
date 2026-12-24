@@ -234,6 +234,30 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(self.req('DELETE', '/api/admin/feedback', 'admin').status, 200)
         self.assertEqual(self.req('GET', '/api/admin/feedback', 'admin').json(), [])
 
+    def test_feedback_resolve_and_cli(self):
+        for i in ('a.noun', 'les:ser-estar#3'):
+            self.assertEqual(self.req('POST', '/api/feedback', 'anna', {'course': 'es', 'id': i, 'word': 'w', 'tr': 't', 'text': 'falsch'}).status, 200)
+        lst = self.req('GET', '/api/admin/feedback', 'admin').json()
+        self.assertEqual(len(lst), 2)
+        e = next(x for x in lst if x['id'] == 'les:ser-estar#3')
+        self.assertEqual(self.req('POST', '/api/admin/feedback/resolve', 'anna', {'t': e['t'], 'user': 'anna', 'id': e['id']}).status, 403)
+        self.assertEqual(self.req('POST', '/api/admin/feedback/resolve', 'admin', {'t': 'x'}).status, 400)
+        r = self.req('POST', '/api/admin/feedback/resolve', 'admin', {'t': e['t'], 'user': 'anna', 'id': e['id']})
+        self.assertEqual(r.json()['removed'], 1)
+        self.assertEqual([x['id'] for x in self.req('GET', '/api/admin/feedback', 'admin').json()], ['a.noun'])
+        # Kommandozeile: feedback --json --clear
+        import io, contextlib
+        out = io.StringIO()
+        argv = sys.argv
+        try:
+            sys.argv = ['conjuga_server.py', '--data', self.tmp.name, 'feedback', '--json', '--clear']
+            with contextlib.redirect_stdout(out):
+                cs.main()
+        finally:
+            sys.argv = argv
+        self.assertEqual([x['id'] for x in json.loads(out.getvalue())], ['a.noun'])
+        self.assertEqual(self.req('GET', '/api/admin/feedback', 'admin').json(), [])
+
     # ——— Fehlerberichte ———
     def test_errors(self):
         self.assertEqual(self.req('POST', '/api/errors', body={'message': 'x'}).status, 401)

@@ -40,7 +40,7 @@
   }
   function VS() {
     const s = A.S();
-    s.vocab = Object.assign({ dir: 'es-de', newPerDay: 15, pos: [], lvl: [], topics: [], autoSpeak: false, focusCat: null }, s.vocab || {});
+    s.vocab = Object.assign({ dir: 'es-de', newPerDay: 15, pos: [], lvl: [], topics: [], autoSpeak: false, focusCat: null, answer: 'swipe' }, s.vocab || {});
     return s.vocab;
   }
 
@@ -237,7 +237,11 @@
   let built = false;
   let sessionCount = 0;
 
-  function cardDir() {
+  // Tipp-Modus: bekannte Wörter werden abgefragt (Muttersprache → Spanisch eintippen); neue Wörter zuerst als Karte zeigen
+  const typeMode = () => VS().answer === 'type';
+  const isTyped = (card) => !!card && typeMode() && card.kind !== 'new' && card.dir === 'de-es';
+  function cardDir(kind) {
+    if (typeMode()) return kind === 'new' ? 'es-de' : 'de-es';
     const d = VS().dir;
     return d === 'mixed' ? (Math.random() < 0.5 ? 'es-de' : 'de-es') : d;
   }
@@ -258,9 +262,9 @@
     neu.sort((a, b) => li(a) - li(b) || a.rank - b.rank);
     newLeft = Math.max(0, f.newPerDay + extraNew - newToday);
     newPool = neu;
-    deck = due.map((d) => ({ id: d.w.id, kind: d.iv === 0 ? 'again' : 'due', dir: cardDir() }));
+    deck = due.map((d) => ({ id: d.w.id, kind: d.iv === 0 ? 'again' : 'due', dir: cardDir('due') }));
     // neue Wörter nach und nach unter die Wiederholungen mischen
-    const fresh = newPool.splice(0, newLeft).map((w) => ({ id: w.id, kind: 'new', dir: cardDir() }));
+    const fresh = newPool.splice(0, newLeft).map((w) => ({ id: w.id, kind: 'new', dir: cardDir('new') }));
     fresh.forEach((c, i) => deck.splice(Math.min(deck.length, (i + 1) * 3), 0, c));
     flipped = false;
     built = true;
@@ -271,7 +275,7 @@
     const items = allItems();
     while (newPool.length) {
       const w = newPool.shift();
-      if (!items[w.id] && !deck.some((c) => c.id === w.id)) { deck.push({ id: w.id, kind: 'new', dir: cardDir() }); return; }
+      if (!items[w.id] && !deck.some((c) => c.id === w.id)) { deck.push({ id: w.id, kind: 'new', dir: cardDir('new') }); return; }
     }
   }
 
@@ -317,7 +321,7 @@
     A.state.statsUpdated = now;
     mergedItems = null;
     deck.shift();
-    if (action === 'again') deck.splice(Math.min(deck.length, 3), 0, { id: card.id, kind: 'again', dir: card.dir });
+    if (action === 'again') deck.splice(Math.min(deck.length, 3), 0, { id: card.id, kind: 'again', dir: typeMode() ? 'de-es' : card.dir });
     if (card.kind === 'new' && (action === 'master' || action === 'delete')) topUpNew();
     const counted = action !== 'delete';
     if (counted) { A.addActivity(1); sessionCount++; }
@@ -373,7 +377,7 @@
     const pos = f.pos.length ? f.pos.map((p) => POS_GROUPS.find((g) => g[0] === p)[1]).join(', ') : t('vocab.allPos');
     const lvl = f.lvl.length ? f.lvl.join(', ') : 'A1–B1';
     const tp = f.topics.length ? (f.topics.length === 1 ? topicName(f.topics[0]) : t('vocab.nTopics', { n: f.topics.length })) : t('vocab.allTopics');
-    const dir = { 'es-de': t('vocab.dir.esde'), 'de-es': t('vocab.dir.dees'), mixed: t('vocab.dir.mixed') }[f.dir];
+    const dir = typeMode() ? '⌨️ ' + t('vocab.answer.type') : { 'es-de': t('vocab.dir.esde'), 'de-es': t('vocab.dir.dees'), mixed: t('vocab.dir.mixed') }[f.dir];
     return `${pos} · ${lvl} · ${tp} · ${dir}`;
   }
 
@@ -388,7 +392,8 @@
     const tags = [POS[w.pos] || '', w.g ? { m: 'm', f: 'f', mf: 'm/f' }[w.g] : '', w.lvl && !w.custom ? w.lvl : '', wc ? catName(wc) : topicName(w.topic)].filter(Boolean);
     const badge = t('vocab.badge.' + card.kind);
     const isVerb = w.pos === 'verb' && A.hasVerb(w.es);
-    return `<div class="vcard ${isTop ? 'top' : 'under'} ${isTop && flipped ? 'flipped' : ''} ${esFirst ? '' : 'dir-native'}" ${isTop ? 'id="vcard"' : ''}>
+    const typed = isTop && isTyped(card);
+    return `<div class="vcard ${isTop ? 'top' : 'under'} ${isTop && flipped ? 'flipped' : ''} ${esFirst ? '' : 'dir-native'} ${typed ? 'typed' : ''}" ${isTop ? 'id="vcard"' : ''}>
       <div class="ov ov-left">${esc(t('vocab.ov.again'))}</div><div class="ov ov-right">${esc(t('vocab.ov.know'))}</div>
       <div class="ov ov-up">${esc(t('vocab.ov.master'))}</div><div class="ov ov-down">${esc(t('vocab.ov.delete'))}</div>
       <div class="vc-head"><span class="vc-tags">${tags.map(esc).join(' · ')}</span><span class="qbadge ${card.kind === 'due' ? 'review' : card.kind}">${badge}</span></div>
@@ -407,7 +412,7 @@
       </div>
       <div class="vc-foot">
         <button class="vc-speak" data-act="speak" aria-label="${esc(t('vocab.speak'))}">🔊</button>
-        <span class="vc-hint">${isTop && !flipped ? esc(t('vocab.tapToReveal')) : ''}</span>
+        <span class="vc-hint">${isTop && !flipped && !typed ? esc(t('vocab.tapToReveal')) : ''}</span>
       </div>
     </div>`;
   }
@@ -416,6 +421,108 @@
   function tapEx(rootEl) {
     if (!window.Lookup || !rootEl) return;
     rootEl.querySelectorAll('.vc-ex > div:first-child').forEach((d) => window.Lookup.attach(d, {}));
+  }
+
+  // ——— Tipp-Modus: Eingabe prüfen ———
+  // Akzeptiert jede Form des Eintrags („el médico, el doctor“, „rico/a“, „el/la estudiante“), mit oder ohne Artikel.
+  // Ergebnis: ok | noart (richtig, aber ohne Artikel) | accent | article (falscher Artikel) | bad
+  const ART_RE = /^(el|la|los|las|un|una)\s+(.+)$/;
+  const normT = (s) => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/[¿?¡!.,;:«»"]/g, '').replace(/\s+/g, ' ').trim();
+  function typedForms(es) {
+    const out = [];
+    const base = String(es || '').replace(/\s*\([^)]*\)/g, '');
+    for (let part of base.split(/,\s+|\s+\/\s+|;\s+/)) {
+      part = normT(part);
+      if (!part) continue;
+      let arts = [null], rest = part;
+      const m = /^(el\/la|los\/las)\s+(.+)$/.exec(part) || ART_RE.exec(part);
+      if (m) { arts = m[1].split('/'); rest = m[2]; }
+      // Adjektiv-/Nomenpaare im Wort: rico/a → rico, rica; trabajador/a → trabajador, trabajadora
+      let rests = [rest];
+      // ganze Wortpaare: inglés/inglesa, aquel/aquella → beide Formen
+      const g = /^(.*?)(\S+?)\/(\S+)$/.exec(rest);
+      if (g) {
+        const w = g[2], suf = g[3];
+        const whole = suf.length >= 3 && suf.slice(0, 2) === w.slice(0, 2);
+        const fem = whole ? suf
+          : /os$/.test(w) && suf === 'as' ? w.slice(0, -2) + suf      // vosotros/as
+          : /[oe]$/.test(w) && /^a/.test(suf) ? w.slice(0, -1) + suf  // rico/a
+          : w + suf;                                                   // trabajador/a
+        rests = [g[1] + w, g[1] + fem];
+      }
+      for (const r of rests) for (const a of arts) out.push({ art: a, rest: r });
+    }
+    return out;
+  }
+  function judgeTyped(es, input) {
+    const forms = typedForms(es), strip = A.strip;
+    const a = normT(input), m = ART_RE.exec(a), art = m ? m[1] : null, rest = m ? m[2] : a;
+    const full = (f) => (f.art ? f.art + ' ' : '') + f.rest;
+    if (forms.some((f) => full(f) === a)) return 'ok';
+    if (!art && forms.some((f) => f.rest === rest)) return forms.some((f) => f.art) ? 'noart' : 'ok';
+    if (forms.some((f) => strip(full(f)) === strip(a) || (!art && strip(f.rest) === strip(rest)))) return 'accent';
+    if (art && forms.some((f) => f.art && strip(f.rest) === strip(rest))) return 'article';
+    return 'bad';
+  }
+  function typeBoxHtml() {
+    const keys = (window.Conj && window.Conj.ACCENT_KEYS) || [];
+    return `<div class="vtype" id="vtype">
+      <input class="answer" id="vtIn" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" lang="${esc((window.COURSE && window.COURSE.id) || 'es')}" enterkeyhint="done" placeholder="${esc(t('vocab.typePh'))}">
+      ${keys.length ? `<div class="accentbar vt-acc">${keys.map((k) => `<button type="button">${esc(k)}</button>`).join('')}</div>` : ''}
+      <div class="vt-fb" id="vtFb" aria-live="polite"></div>
+      <div class="vt-actions" id="vtAct"><button class="btn ghost" id="vtShow">${esc(t('vocab.typeShow'))}</button><button class="btn primary" id="vtCheck">${esc(t('vocab.typeCheck'))}</button></div>
+    </div>`;
+  }
+  function wireType() {
+    const inp = $('#vtIn'), fb = $('#vtFb'), act = $('#vtAct');
+    const w = byId(deck[0].id);
+    let done = false;
+    const acc = $('#vtype .vt-acc');
+    if (acc) acc.addEventListener('pointerdown', (e) => {
+      const b = e.target.closest('button');
+      if (!b || done) return;
+      e.preventDefault();
+      const s = inp.selectionStart ?? inp.value.length, en = inp.selectionEnd ?? inp.value.length;
+      inp.value = inp.value.slice(0, s) + b.textContent + inp.value.slice(en);
+      inp.focus();
+      inp.setSelectionRange(s + 1, s + 1);
+    });
+    const finish = (res) => {
+      done = true;
+      inp.readOnly = true;
+      const lenient = A.S().accents !== 'strict';
+      const good = res === 'ok' || res === 'noart' || (res === 'accent' && lenient);
+      inp.classList.add(good ? (res === 'accent' ? 'warn' : 'ok') : 'bad');
+      if (acc) acc.classList.add('hidden');
+      if (!flipped) flip();
+      const sol = `<span class="sol">${articleHtml(w.es)}</span>`;
+      const msg = {
+        ok: `<span class="ok">${esc(t('vocab.typeOk'))}</span>`,
+        noart: `<span class="ok">${esc(t('vocab.typeOk'))}</span> ${esc(t('vocab.typeNoArt'))} ${sol}`,
+        accent: `<span class="warn">${esc(t(lenient ? 'vocab.typeAlmost' : 'vocab.typeAccentWrong'))}</span> ${sol}`,
+        article: `<span class="bad">${esc(t('vocab.typeArticle'))}</span> ${sol}`,
+        bad: `<span class="bad">${esc(t('vocab.typeWrong'))}</span> ${sol}`,
+        shown: `<span class="bad">${esc(t('vocab.typeSolution'))}</span> ${sol}`,
+      }[res];
+      fb.innerHTML = msg;
+      act.innerHTML = good
+        ? `<button class="btn primary" id="vtNext">${esc(t('vocab.typeNext'))} →</button>`
+        : `${res === 'shown' ? '' : `<button class="btn ghost" id="vtRight">${esc(t('vocab.typeWasRight'))}</button>`}<button class="btn primary" id="vtNext">${esc(t('vocab.typeNext'))} →</button>`;
+      // richtig → „gewusst“ (Abstand wächst), falsch → „nochmal“ (kommt gleich wieder)
+      $('#vtNext').onclick = () => fling(good ? 'right' : 'left');
+      const r = $('#vtRight');
+      if (r) r.onclick = () => fling('right');
+      $('#vtNext').focus({ preventScroll: true });
+    };
+    const check = () => {
+      if (done) return;
+      if (!inp.value.trim()) { inp.focus(); return; }
+      finish(judgeTyped(w.es, inp.value));
+    };
+    $('#vtCheck').onclick = check;
+    $('#vtShow').onclick = () => { if (!done) finish('shown'); };
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+    inp.focus({ preventScroll: true });
   }
 
   function renderLearn() {
@@ -448,19 +555,19 @@
     h += `<div class="vinfo"><span>${esc(dueCount === 1 ? t('vocab.reviews1') : t('vocab.reviews', { n: dueCount }))} · ${esc(t('vocab.nNew', { n: newCount }))}</span>
       <button class="vundo" id="vUndo" ${history.length ? '' : 'disabled'} aria-label="${esc(t('vocab.undo'))}">↶</button></div>
       <div class="vstage" id="vstage">${deck[1] ? cardHtml(deck[1], false) : ''}${cardHtml(deck[0], true)}</div>
-      <div class="vactions">
+      ${isTyped(deck[0]) ? typeBoxHtml() : `<div class="vactions">
         <button class="va va-left" data-rate="again"><b>←</b>${esc(t('vocab.again'))}</button>
         <button class="va va-down" data-rate="delete"><b>↓</b>${esc(t('vocab.delete'))}</button>
         <button class="va va-up" data-rate="master"><b>↑</b>${esc(t('vocab.master'))}</button>
         <button class="va va-right" data-rate="know"><b>→</b>${esc(t('vocab.know'))}</button>
-      </div>`;
+      </div>`}`;
     root.innerHTML = h;
     wireFilterBar();
     on('vUndo', undo);
     root.querySelectorAll('[data-rate]').forEach((b) => b.addEventListener('click', () => fling({ again: 'left', know: 'right', master: 'up', delete: 'down' }[b.dataset.rate])));
     const el = $('#vcard');
     fitCard();
-    attachSwipe(el);
+    if (isTyped(deck[0])) wireType(); else attachSwipe(el);
     tapEx(el);
     el.addEventListener('click', (e) => {
       const act = e.target.closest('[data-act]');
@@ -572,6 +679,7 @@
   document.addEventListener('keydown', (e) => {
     if (A.currentTab() !== 'vocab' || mode !== 'learn' || $('#vsheet') && !$('#vsheet').classList.contains('hidden')) return;
     if (e.target.matches('input, textarea, select')) return;
+    if (isTyped(deck[0])) return;
     const k = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down' }[e.key];
     if (k) { e.preventDefault(); fling(k); }
     else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); }
@@ -679,6 +787,9 @@
       sh.querySelector('.sheet-body').innerHTML = `
         <h3>${esc(t('vocab.direction'))}</h3>
         <div class="segmented">${seg([['es-de', t('vocab.dir.esde')], ['de-es', t('vocab.dir.dees')], ['mixed', t('vocab.dir.mixedSeg')]], f.dir, 'dir')}</div>
+        <h3>${esc(t('vocab.answerMode'))}</h3>
+        <div class="segmented">${seg([['swipe', t('vocab.answer.swipe')], ['type', t('vocab.answer.type')]], f.answer || 'swipe', 'answer')}</div>
+        ${f.answer === 'type' ? `<p class="hint">${esc(t('vocab.answer.typeHint'))}</p>` : ''}
         <h3>${esc(t('vocab.pos'))} <span class="quick"><button data-clear="pos">${esc(t('common.all'))}</button></span></h3>
         <div class="chips wrap">${chips(POS_GROUPS.map(([v, l]) => [v, l]), f.pos, 'pos')}</div>
         <h3>${esc(t('vocab.level'))} <span class="quick"><button data-clear="lvl">${esc(t('common.all'))}</button></span></h3>
@@ -693,6 +804,7 @@
       const body = sh.querySelector('.sheet-body');
       const tog = (arr, v) => { const i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); };
       body.querySelectorAll('[data-dir]').forEach((b) => b.onclick = () => { f.dir = b.dataset.dir; draw(sh); });
+      body.querySelectorAll('[data-answer]').forEach((b) => b.onclick = () => { f.answer = b.dataset.answer; draw(sh); });
       body.querySelectorAll('[data-pos],[data-lvl],[data-topic],[data-clear]').forEach((b) => b.addEventListener('click', () => { f.focusCat = null; }, true));
       body.querySelectorAll('[data-pos]').forEach((b) => b.onclick = () => { tog(f.pos, b.dataset.pos); draw(sh); });
       body.querySelectorAll('[data-lvl]').forEach((b) => b.onclick = () => { tog(f.lvl, b.dataset.lvl); draw(sh); });

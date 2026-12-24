@@ -7,3 +7,4 @@ __pycache__/
 *.gz
 *.br
 BETRIEB.md
+meldungen.json

@@ -2,6 +2,8 @@
  * Tab „Lektionen“: Grammatik-Lektionen mit Übungen (Format: docs/lessons.md).
  * Daten: js/lessons/<kurs>.json, wird erst beim ersten Öffnen geladen.
  * Fortschritt: state.stats.lessons[id] = { best, done, t, rv, ri } (rv = nächste Auffrischung, ri = Abstand in Tagen) (über Geräte abgeglichen, siehe App.allStats).
+ * Falsch beantwortete Übungen: state.stats.lessonEx['<lektion>#<nr>'] = { h, iv, due, t, w } – werden einzeln wiederholt
+ * (h = Prüfsumme der Übung: ändert sich der Inhalt, gilt der Eintrag nicht mehr).
  * Schnittstelle zu app.js: Lessons.render(), Lessons.back().
  */
 (function () {
@@ -19,9 +21,45 @@
   let failed = false;
   let screen = 'list';   // list | intro | ex | end
   let lesson = null, idx = 0, results = [], answered = false;
-  let exs = [];          // Übungen der laufenden Runde (Lektion oder Auffrischung)
+  let exs = [];          // Übungen der laufenden Runde (Lektion, Auffrischung oder Fehler-Wiederholung)
+  let exMeta = [];       // je Übung: { lid, i } = Lektion und Nummer (für die Einzel-Wiederholung)
+  let reviewing = false; // Runde „Fehler wiederholen“
   let refreshing = false, refreshInfo = null;
   const DAY = 864e5, STEPS = [7, 21, 60, 150, 365], MAX_DUE = 3, REFRESH_N = 5;
+
+  // ——— Einzel-Wiederholung falsch beantworteter Übungen (wie bei Vokabeln/Formen) ———
+  // falsch → in 10 Minuten wieder fällig; danach richtig → 1 Tag, dann jeweils ×2,5 (max. 180 Tage)
+  const MIN = 60e3, EX_AGAIN = 10 * MIN, REVIEW_N = 10;
+  function hashEx(e) {
+    const s = JSON.stringify([e.q, e.options || null, e.answer]);
+    let h = 5381;
+    for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  const exStore = () => A.allStats().lessonEx || {};
+  // gültige Einträge (Lektion/Übung gibt es noch, Inhalt unverändert)
+  function exItems() {
+    const out = [];
+    for (const [k, it] of Object.entries(exStore())) {
+      const [lid, n] = k.split('#');
+      const l = data && data.find((x) => x.id === lid), ex = l && (l.exercises || [])[+n];
+      if (ex && it && it.h === hashEx(ex)) out.push({ k, lid, i: +n, ex, it });
+    }
+    return out;
+  }
+  const dueEx = () => { const now = Date.now(); return exItems().filter((x) => x.it.due <= now).sort((a, b) => a.it.due - b.it.due); };
+  function trackEx(meta, ex, ok) {
+    if (!meta) return;
+    const st = A.state.stats;
+    st.lessonEx = st.lessonEx || {};
+    const k = meta.lid + '#' + meta.i, h = hashEx(ex), now = Date.now();
+    const prev = exStore()[k], valid = prev && prev.h === h ? prev : null;
+    if (!ok) { st.lessonEx[k] = { h, iv: 0, due: now + EX_AGAIN, t: now, w: ((valid && valid.w) || 0) + 1 }; return; }
+    if (!valid) return;                                   // richtig und nie falsch gewesen: nichts zu planen
+    if (valid.iv > 0 && valid.due > now + MIN) return;    // richtig, aber noch nicht fällig: Plan bleibt
+    const iv = valid.iv === 0 ? 1 : Math.min(180, Math.round(valid.iv * 2.5));
+    st.lessonEx[k] = { h, iv, due: A.startOfDay(now + iv * DAY) + 4 * 3600e3, t: now, w: valid.w || 0 };
+  }
 
   const norm = (s) => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim();
   const L = window.I18N.tx;
@@ -85,6 +123,13 @@
     const levels = [];
     data.forEach((l) => { const lv = l.level || ''; if (!levels.includes(lv)) levels.push(lv); });
     levels.sort();
+    const exDue = dueEx().length;
+    if (exDue) {
+      h += `<div class="section-title">${esc(t('les.reviewSec'))}</div><ul class="les-list les-refresh">
+        <li><button type="button" class="les-row" id="lesReview"><span class="les-ic">🔁</span>
+        <span class="les-tt"><b>${esc(t('les.reviewRow'))}</b><small>${esc(t('les.exercises', { n: Math.min(REVIEW_N, exDue) }))}</small></span>
+        <span class="les-due">${esc(t('les.reviewDue', { n: exDue }))}</span></button></li></ul>`;
+    }
     const due = data.filter((l) => isDue(p[l.id])).sort((a, b) => p[a.id].rv - p[b.id].rv).slice(0, MAX_DUE);
     if (due.length) {
       h += `<div class="section-title">${esc(t('les.refresh'))}</div><ul class="les-list les-refresh">`;
@@ -111,15 +156,31 @@
     el().innerHTML = h;
     el().querySelectorAll('.les-row[data-id]').forEach((b) => b.addEventListener('click', () => open(b.dataset.id)));
     el().querySelectorAll('.les-row[data-refresh]').forEach((b) => b.addEventListener('click', () => startRefresh(b.dataset.refresh)));
+    const rv = el().querySelector('#lesReview');
+    if (rv) rv.addEventListener('click', startReview);
+  }
+
+  // Runde aus fälligen, früher falsch beantworteten Übungen (gemischt aus allen Lektionen)
+  function startReview() {
+    const due = dueEx().slice(0, REVIEW_N);
+    if (!due.length) return;
+    exs = due.map((d) => d.ex);
+    exMeta = due.map((d) => ({ lid: d.lid, i: d.i }));
+    lesson = { id: '__review', icon: '🔁', title: { en: t('les.reviewSec'), es: t('les.reviewSec') } };
+    reviewing = true; refreshing = false;
+    idx = 0; results = []; answered = false; screen = 'ex';
+    render();
   }
 
   function startRefresh(id) {
     lesson = data.find((l) => l.id === id);
     if (!lesson) return;
-    const all = (lesson.exercises || []).slice();
+    const all = (lesson.exercises || []).map((e, i) => i);
     for (let i = all.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [all[i], all[j]] = [all[j], all[i]]; }
-    exs = all.slice(0, REFRESH_N);
-    refreshing = true; refreshInfo = null;
+    const pickI = all.slice(0, REFRESH_N);
+    exs = pickI.map((i) => lesson.exercises[i]);
+    exMeta = pickI.map((i) => ({ lid: lesson.id, i }));
+    refreshing = true; refreshInfo = null; reviewing = false;
     idx = 0; results = []; answered = false; screen = 'ex';
     render();
   }
@@ -127,7 +188,7 @@
   function open(id) {
     lesson = data.find((l) => l.id === id);
     if (!lesson) return;
-    refreshing = false;
+    refreshing = false; reviewing = false;
     screen = 'intro';
     render();
   }
@@ -140,7 +201,8 @@
   }
 
   function start() {
-    exs = lesson.exercises; refreshing = false;
+    exs = lesson.exercises; refreshing = false; reviewing = false;
+    exMeta = exs.map((e, i) => ({ lid: lesson.id, i }));
     idx = 0; results = []; answered = false; screen = 'ex';
     render();
   }
@@ -179,7 +241,8 @@
       body = `<input class="answer ex-input" id="lesInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(t('les.placeholder'))}">
         <div class="accentbar ex-accents">${Conj.ACCENT_KEYS.map((k) => `<button type="button">${esc(k)}</button>`).join('')}</div>`;
     }
-    el().innerHTML = `${dotsHtml()}<div class="card les-ex">
+    const from = reviewing && exMeta[idx] ? data.find((l) => l.id === exMeta[idx].lid) : null;
+    el().innerHTML = `${dotsHtml()}<div class="card les-ex">${from ? `<div class="les-from">${esc((from.icon ? from.icon + ' ' : '') + L(from.title))}</div>` : ''}
       <div class="ex-sentence" id="lesSent">${sentence}</div>
       ${body}
       <div class="feedback ex-feedback" id="lesFb" aria-live="polite"></div>
@@ -239,6 +302,7 @@
     answered = true;
     const ok = res !== 'bad';
     results.push(ok);
+    trackEx(exMeta[idx], ex, ok);
     A.addActivity(1);
     A.save();
     const gap = el().querySelector('#lesGap');
@@ -249,11 +313,16 @@
     const tr = L(ex.tr), ex2 = L(ex.explain);
     const after = el().querySelector('#lesAfter');
     // Bei Fehlern: gezielte Erklärung zur gewählten Antwort + Regel der Lektion zum Nachlesen
-    const rule = !ok && lesson && L(lesson.intro) ? `<details class="les-rule"><summary>📖 ${esc(t('les.rule'))}</summary><div class="les-rule-body">${L(lesson.intro)}</div></details>` : '';
-    if (tr || ex2 || why || rule) {
+    const src = reviewing && exMeta[idx] ? data.find((l) => l.id === exMeta[idx].lid) : lesson;
+    const rule = !ok && src && L(src.intro) ? `<details class="les-rule"><summary>📖 ${esc(t('les.rule'))}</summary><div class="les-rule-body">${L(src.intro)}</div></details>` : '';
+    // Fehler in der Übung melden (nur mit Server-Anmeldung) – landet bei den Meldungen im Admin-Bereich
+    const canReport = !!(window.Sync && window.Sync.load && window.Sync.load() && exMeta[idx]);
+    const report = canReport ? `<button type="button" class="les-report" id="lesReport">${esc(t('vocab.report'))}</button><div id="lesReportBox"></div>` : '';
+    if (tr || ex2 || why || rule || report) {
       after.classList.remove('hidden');
       after.innerHTML = (why ? `<div class="les-why">✗ ${esc(why)}</div>` : '') + (tr ? `<div class="les-tr">${esc(tr)}</div>` : '')
-        + (ex2 ? `<div class="les-explain">${ok ? '' : '💡 '}${esc(ex2)}</div>` : '') + rule;
+        + (ex2 ? `<div class="les-explain">${ok ? '' : '💡 '}${esc(ex2)}</div>` : '') + rule + report;
+      if (canReport) wireReport(ex, exMeta[idx], sol);
     }
     const acc = el().querySelector('.ex-accents');
     if (acc) acc.classList.add('hidden');
@@ -267,6 +336,32 @@
     n.focus({ preventScroll: true });
   }
 
+  function wireReport(ex, meta, sol) {
+    const btn = el().querySelector('#lesReport'), box = el().querySelector('#lesReportBox');
+    btn.addEventListener('click', () => {
+      btn.classList.add('hidden');
+      box.innerHTML = `<p class="hint">${esc(t('les.reportHint'))}</p>
+        <textarea class="search" id="lesRText" rows="3" maxlength="1000" placeholder="${esc(t('vocab.reportPh'))}"></textarea>
+        <button class="btn small primary" id="lesRSend">${esc(t('vocab.reportSend'))}</button><p class="sync-err" id="lesRErr"></p>`;
+      const ta = box.querySelector('#lesRText');
+      ta.focus();
+      box.querySelector('#lesRSend').addEventListener('click', async (e) => {
+        const text = ta.value.trim();
+        if (!text) { ta.focus(); return; }
+        e.currentTarget.disabled = true;
+        const opts = Array.isArray(ex.options) ? ' [' + ex.options.join(' / ') + ']' : '';
+        try {
+          await window.Sync.request('feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ course: window.COURSE.id, id: 'les:' + meta.lid + '#' + meta.i, word: String(ex.q || '') + opts, tr: sol, text }) });
+          box.innerHTML = `<p class="hint ok">${esc(t('vocab.reportThanks'))}</p>`;
+        } catch (err) {
+          e.currentTarget.disabled = false;
+          box.querySelector('#lesRErr').textContent = t('vocab.reportFail');
+        }
+      });
+    });
+  }
+
   function advance() {
     if (!answered) return;
     if (idx + 1 >= exs.length) { finishLesson(); return; }
@@ -276,6 +371,7 @@
 
   let lastPct = 0, prevBest = 0;
   function finishLesson() {
+    if (reviewing) { A.save(); screen = 'end'; render(); return; }
     const n = exs.length;
     const okN = results.filter(Boolean).length;
     lastPct = Math.round((okN / n) * 100);
@@ -306,6 +402,7 @@
   }
 
   function renderEnd() {
+    if (reviewing) { renderReviewEnd(); return; }
     if (refreshing) { renderRefreshEnd(); return; }
     const n = exs.length, okN = results.filter(Boolean).length;
     const passed = lastPct >= PASS;
@@ -338,7 +435,20 @@
     el().querySelector('#lesList').addEventListener('click', toList);
   }
 
-  function toList() { screen = 'list'; lesson = null; refreshing = false; render(); }
+  function renderReviewEnd() {
+    const n = exs.length, okN = results.filter(Boolean).length, left = dueEx().length;
+    el().innerHTML = `<div class="card les-end">
+      <div class="les-end-ic">${okN === n ? '🎉' : '💪'}</div>
+      <div class="les-end-pct ${okN === n ? 'ok' : 'bad'}">${okN}/${n}</div>
+      <div class="les-end-msg">${esc(t('les.reviewEnd'))}</div></div>
+      ${left ? `<button class="btn primary block" id="lesReviewMore">${esc(t('les.reviewMore', { n: left }))}</button>` : ''}
+      <button class="btn ${left ? '' : 'primary '}block" id="lesList">${esc(t('les.list'))}</button>`;
+    el().querySelector('#lesList').addEventListener('click', toList);
+    const more = el().querySelector('#lesReviewMore');
+    if (more) more.addEventListener('click', startReview);
+  }
+
+  function toList() { screen = 'list'; lesson = null; refreshing = false; reviewing = false; render(); }
 
   // Zurück-Taste der Kopfzeile: true = behandelt
   function back() {

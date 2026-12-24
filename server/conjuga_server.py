@@ -28,7 +28,8 @@ API:
   POST /api/errors {message, source, line, col, stack, …} → Fehlerbericht der App (≤ 8 KB) → <data>/errors.jsonl (letzte 500)
   GET/DELETE /api/admin/errors → (nur Admin) Fehlerliste, neueste zuerst (max. 200) / leeren
   POST /api/feedback {course, id, word, tr, text} → Meldung „Vokabel fehlerhaft“ → <data>/feedback.jsonl (letzte 500)
-  GET/DELETE /api/admin/feedback → (nur Admin) gemeldete Vokabeln, neueste zuerst / leeren
+  GET/DELETE /api/admin/feedback → (nur Admin) gemeldete Vokabeln/Übungen, neueste zuerst / leeren
+  POST /api/admin/feedback/resolve {t, user, id} → (nur Admin) eine Meldung als erledigt entfernen
   GET  /api/admin/status → (nur Admin) Zustand des Pi: Backup, Speicher, Arbeitsspeicher, Laufzeit, App-Version
 """
 import argparse
@@ -291,6 +292,24 @@ class ErrorLog:
                 os.remove(self.path)
             except FileNotFoundError:
                 pass
+
+    def remove(self, t, user, item_id=''):
+        """Einen Eintrag entfernen (erkannt an Zeit, Nutzer und ggf. id) → Anzahl entfernter Zeilen."""
+        with self.lock:
+            keep, n = [], 0
+            for ln in self._lines():
+                try:
+                    e = json.loads(ln)
+                except ValueError:
+                    keep.append(ln)
+                    continue
+                if e.get('t') == t and e.get('user') == user and str(e.get('id') or '') == str(item_id or ''):
+                    n += 1
+                    continue
+                keep.append(ln)
+            if n:
+                atomic_write(self.path, (b'\n'.join(keep) + b'\n') if keep else b'')
+            return n
 
 
 # ——— Zustand des Servers für den Admin-Bereich (alles optional: fehlt etwas, steht null) ———
@@ -680,6 +699,15 @@ class Handler(BaseHTTPRequestHandler):
         if parts == ['feedback'] and self.command == 'DELETE':
             self.store.feedback.clear()
             return self.send(HTTPStatus.OK, {'ok': True}, headers=headers)
+        if parts == ['feedback', 'resolve'] and self.command == 'POST':
+            body = self.read_json()
+            if body is None:
+                return
+            t = body.get('t')
+            if not isinstance(t, int) or isinstance(t, bool):
+                return self.error(HTTPStatus.BAD_REQUEST, 't')
+            n = self.store.feedback.remove(t, str(body.get('user') or ''), str(body.get('id') or ''))
+            return self.send(HTTPStatus.OK, {'ok': True, 'removed': n}, headers=headers)
         if parts == ['users'] and self.command == 'POST':
             body = self.read_json()
             if body is None:
@@ -757,6 +785,9 @@ def main():
     sub.add_parser('deluser').add_argument('name')
     sub.add_parser('admin', help='Benutzer zum Admin machen (Einladen in der App)').add_argument('name')
     sub.add_parser('users')
+    fb = sub.add_parser('feedback', help='gemeldete Fehler (Vokabeln, Grammatik-Übungen) anzeigen')
+    fb.add_argument('--json', action='store_true', help='als JSON ausgeben (zum Auswerten mit tools/feedback.mjs)')
+    fb.add_argument('--clear', action='store_true', help='nach der Ausgabe alle Meldungen löschen')
     args = p.parse_args()
     store = Store(args.data)
     cmd = args.cmd or 'serve'
@@ -771,6 +802,20 @@ def main():
             httpd.serve_forever()
         except KeyboardInterrupt:
             pass
+        return
+
+    if cmd == 'feedback':
+        items = store.feedback.recent(MAX_ERRORS)
+        if args.json:
+            print(json.dumps(items, ensure_ascii=False, indent=1))
+        else:
+            if not items:
+                print('Keine Meldungen.')
+            for e in items:
+                when = time.strftime('%Y-%m-%d %H:%M', time.localtime(e.get('t') or 0))
+                print(f"{when}  {e.get('user')}  [{e.get('course')}] {e.get('id')}\n  {e.get('word')} – {e.get('tr')}\n  💬 {e.get('text')}\n")
+        if args.clear:
+            store.feedback.clear()
         return
 
     users = dict(store.users())
