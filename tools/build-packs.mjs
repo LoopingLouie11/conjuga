@@ -30,7 +30,7 @@ function baseWords(course) {
 for (const course of ['es', 'pt', 'fr', 'it', 'en']) {
   const src = `data/packs/${course}`;
   if (!fs.existsSync(src)) continue;
-  const base = baseWords(course), index = [], problems = [];
+  const base = baseWords(course), index = [], problems = [], bundle = {};
   fs.mkdirSync(`js/packs/${course}`, { recursive: true });
   for (const p of packs) {
     const file = path.join(src, p.id + '.json');
@@ -62,9 +62,12 @@ for (const course of ['es', 'pt', 'fr', 'it', 'en']) {
       out.push(e);
     }
     fs.writeFileSync(`js/packs/${course}/${p.id}.json`, JSON.stringify(out));
+    bundle[p.id] = out;
     index.push({ ...p, ...(course === 'en' ? { en: NAMES_ES[p.id] || p.en } : {}), count: out.length });
   }
   fs.writeFileSync(`js/packs/${course}/index.json`, JSON.stringify({ packs: index }));
+  // Alle Pakete in einer Datei: die App lädt sie, wenn mehrere Pakete aktiv sind (Spanisch: alle automatisch) – 1 statt 24 Anfragen
+  fs.writeFileSync(`js/packs/${course}/all.json`, JSON.stringify({ packs: bundle }));
   console.log(`${course}: ${index.map((p) => `${p.id} ${p.count}`).join(' · ')}`);
   if (problems.length) console.log('  - ' + problems.join('\n  - '));
 }

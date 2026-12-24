@@ -116,7 +116,12 @@
       if (!packIndex) packIndex = (await (await fetch(PACK_DIR + 'index.json')).json()).packs || [];
       const want = packIndex.filter((p) => packOn(p.id) && !packWords[p.id]);
       if (!want.length) return false;
-      await Promise.all(want.map(async (p) => { packWords[p.id] = await (await fetch(PACK_DIR + p.id + '.json')).json(); }));
+      if (want.length > 3) {
+        // viele Pakete auf einmal (Spanisch: alle automatisch aktiv) → eine Sammeldatei statt einzelner Anfragen
+        const all = (await (await fetch(PACK_DIR + 'all.json')).json()).packs || {};
+        for (const p of want) if (all[p.id]) packWords[p.id] = all[p.id];
+      }
+      await Promise.all(want.filter((p) => !packWords[p.id]).map(async (p) => { packWords[p.id] = await (await fetch(PACK_DIR + p.id + '.json')).json(); }));
       invalidate();
       return true;
     } catch (e) { return false; }

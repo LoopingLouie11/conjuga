@@ -27,23 +27,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Me llamo Pedro.",
+       "text": "Pongo un café con leche, por favor.",
        "ok": false,
        "tr": {
-        "en": "My name is Pedro."
+        "en": "I put a white coffee, please."
        },
        "why": {
-        "en": "He asked what you want, not your name."
+        "en": "'Pongo' means 'I put'. The waiter's '¿Qué le pongo?' is answered with 'Un café con leche, por favor' or '¿Me pone un café con leche?'."
        }
       },
       {
-       "text": "Estoy cansado.",
+       "text": "Bien, gracias, ¿y usted?",
        "ok": false,
        "tr": {
-        "en": "I'm tired."
+        "en": "Fine, thanks, and you?"
        },
        "why": {
-        "en": "Doesn't answer the question."
+        "en": "He didn't ask how you are: '¿Qué le pongo?' means 'What can I get you?'."
        }
       },
       {
@@ -66,30 +66,30 @@
      "who": "B",
      "choices": [
       {
-       "text": "No, gracias, adiós.",
+       "text": "Sí, como a las dos.",
        "ok": false,
        "tr": {
-        "en": "No thanks, goodbye."
+        "en": "Yes, I have lunch at two."
        },
        "why": {
-        "en": "You are not leaving yet; the coffee is still to come."
+        "en": "He is offering you something to eat now, not asking when you eat."
        }
       },
       {
-       "text": "Sí, una tostada con tomate.",
+       "text": "Sí, una tostada con tomate, por favor.",
        "ok": true,
        "tr": {
-        "en": "Yes, a toast with tomato."
+        "en": "Yes, toast with tomato, please."
        }
       },
       {
-       "text": "Sí, el café está frío.",
+       "text": "Sí, quiero algo.",
        "ok": false,
        "tr": {
-        "en": "Yes, the coffee is cold."
+        "en": "Yes, I want something."
        },
        "why": {
-        "en": "The coffee hasn't arrived yet."
+        "en": "You echo his words but don't say what you want. Name the food: 'una tostada', 'un cruasán'…"
        }
       }
      ]
@@ -98,7 +98,7 @@
      "who": "A",
      "text": "Aquí tiene. Son tres euros con veinte.",
      "tr": {
-      "en": "Here you are. That's 3.20 euros."
+      "en": "Here you are. That's three euros twenty."
      }
     },
     {
@@ -112,23 +112,23 @@
        }
       },
       {
-       "text": "Tengo veinte años.",
+       "text": "¿Cuánto es?",
        "ok": false,
        "tr": {
-        "en": "I'm twenty years old."
+        "en": "How much is it?"
        },
        "why": {
-        "en": "Confuses \"veinte\" in the price with your age."
+        "en": "He has just told you the price: 'tres euros con veinte' (3.20)."
        }
       },
       {
-       "text": "¿Dónde está el baño? No tengo dinero.",
+       "text": "De nada, ¡hasta luego!",
        "ok": false,
        "tr": {
-        "en": "Where is the toilet? I have no money."
+        "en": "You're welcome, see you later!"
        },
        "why": {
-        "en": "You must pay; saying you have no money is out of place."
+        "en": "'De nada' answers a 'thank you'. He hasn't thanked you; you pay and thank him."
        }
       }
      ]
@@ -168,24 +168,24 @@
         "en": "Thank you very much, good night."
        },
        "why": {
-        "en": "You are only just starting; that is a goodbye."
+        "en": "That is a goodbye (and it's afternoon, not night); you're just starting to order."
        }
       },
       {
-       "text": "Yo soy de Alemania.",
+       "text": "Un bar de pan, por favor.",
        "ok": false,
        "tr": {
-        "en": "I'm from Germany."
+        "en": "A bar of bread, please."
        },
        "why": {
-        "en": "Not an answer to what you want to buy."
+        "en": "'Bar' is a café/bar. A loaf of bread is 'una barra de pan'."
        }
       },
       {
        "text": "Una barra de pan, por favor.",
        "ok": true,
        "tr": {
-        "en": "A loaf of bread, please."
+        "en": "A baguette, please."
        }
       }
      ]
@@ -201,13 +201,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Me gusta el fútbol.",
+       "text": "No, prefiero los frescos.",
        "ok": false,
        "tr": {
-        "en": "I like football."
+        "en": "No, I prefer fresh ones."
        },
        "why": {
-        "en": "Out of context in a bakery."
+        "en": "'Recién hechos' means freshly baked, so they are fresh. Misunderstood offer."
        }
       },
       {
@@ -218,13 +218,13 @@
        }
       },
       {
-       "text": "Sí, mucho calor.",
+       "text": "Sí, tenemos dos.",
        "ok": false,
        "tr": {
-        "en": "Yes, very hot."
+        "en": "Yes, we have two."
        },
        "why": {
-        "en": "Nothing to do with the offer."
+        "en": "You repeat her verb 'tenemos' (we have). To order, say 'Sí, dos croissants, por favor'."
        }
       }
      ]
@@ -247,23 +247,23 @@
        }
       },
       {
-       "text": "No entiendo, soy de Madrid.",
+       "text": "¿Doce euros? Es muy caro.",
        "ok": false,
        "tr": {
-        "en": "I don't understand, I'm from Madrid."
+        "en": "Twelve euros? That's very expensive."
        },
        "why": {
-        "en": "Contradictory and doesn't help."
+        "en": "She said 'dos con cincuenta' (2.50), not 'doce' (12)."
        }
       },
       {
-       "text": "Quiero una casa grande.",
+       "text": "Tome. ¿Me presta una bolsa?",
        "ok": false,
        "tr": {
-        "en": "I want a big house."
+        "en": "Here. Could you lend me a bag?"
        },
        "why": {
-        "en": "Nothing to do with paying."
+        "en": "'Prestar' means to lend; you won't give the bag back. Say '¿Me da una bolsa?'."
        }
       }
      ]
@@ -329,13 +329,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Perdone, ¿qué hora es?",
+       "text": "Perdone, ¿dónde es la estación de tren?",
        "ok": false,
        "tr": {
-        "en": "Excuse me, what time is it?"
+        "en": "Excuse me, where is the train station?"
        },
        "why": {
-        "en": "Asks for the time, not the way."
+        "en": "To ask where a place is, use 'estar': '¿Dónde está…?'."
        }
       },
       {
@@ -375,23 +375,23 @@
        }
       },
       {
-       "text": "Sí, me llamo Marta.",
+       "text": "Vale, a la izquierda en el semáforo.",
        "ok": false,
        "tr": {
-        "en": "Yes, my name is Marta."
+        "en": "OK, left at the traffic light."
        },
        "why": {
-        "en": "Doesn't answer the question; your name is irrelevant here."
+        "en": "She said 'a la derecha' (right), not left."
        }
       },
       {
-       "text": "Tengo hambre.",
+       "text": "¿Está largo de aquí?",
        "ok": false,
        "tr": {
-        "en": "I'm hungry."
+        "en": "Is it long from here?"
        },
        "why": {
-        "en": "Not related to the directions."
+        "en": "'Largo' means long. For distance use 'lejos': '¿Está lejos?'."
        }
       }
      ]
@@ -407,23 +407,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Qué mal, no me gusta caminar.",
+       "text": "De nada, ¡adiós!",
        "ok": false,
        "tr": {
-        "en": "How bad, I don't like walking."
+        "en": "You're welcome, bye!"
        },
        "why": {
-        "en": "Rude and ungrateful after the help."
+        "en": "She helped you, so you thank her; 'de nada' is her reply, not yours."
        }
       },
       {
-       "text": "Un café, por favor.",
+       "text": "Muchas gracias, eres muy amable.",
        "ok": false,
        "tr": {
-        "en": "A coffee, please."
+        "en": "Thank you very much, you're very kind."
        },
        "why": {
-        "en": "We are on the street, not in a café."
+        "en": "The passer-by addresses you with 'usted' (mire, siga); answer politely with 'es muy amable'."
        }
       },
       {
@@ -471,13 +471,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "No, gracias, ya he comido.",
+       "text": "No, gracias.",
        "ok": false,
        "tr": {
-        "en": "No, thanks, I have already eaten."
+        "en": "No, thank you."
        },
        "why": {
-        "en": "Misunderstands the question."
+        "en": "He isn't offering you anything; he's asking whether you have a booking."
        }
       },
       {
@@ -488,13 +488,13 @@
        }
       },
       {
-       "text": "Sí, quiero una pizza.",
+       "text": "Sí, a nombre de García, un cuarto de baño doble.",
        "ok": false,
        "tr": {
-        "en": "Yes, I want a pizza."
+        "en": "Yes, under García, a double bathroom."
        },
        "why": {
-        "en": "This is a hotel, not a restaurant."
+        "en": "'Cuarto de baño' is a bathroom. A double room is 'una habitación doble'."
        }
       }
      ]
@@ -517,23 +517,23 @@
        }
       },
       {
-       "text": "No, tengo tres hermanos.",
+       "text": "Sí, tres noches. Aquí tienes mi pasaporte.",
        "ok": false,
        "tr": {
-        "en": "No, I have three brothers."
+        "en": "Yes, three nights. Here's my passport."
        },
        "why": {
-        "en": "Confuses \"tres noches\" with family."
+        "en": "The receptionist uses 'usted'; say 'Aquí tiene', not 'Aquí tienes'."
        }
       },
       {
-       "text": "Lo siento, no tengo hora.",
+       "text": "Sí, tres noches. Aquí tiene mi pasaje.",
        "ok": false,
        "tr": {
-        "en": "Sorry, I don't have the time."
+        "en": "Yes, three nights. Here is my ticket."
        },
        "why": {
-        "en": "Misunderstands \"pasaporte\"."
+        "en": "'Pasaje' is a travel ticket; he asked for your 'pasaporte'."
        }
       }
      ]
@@ -549,23 +549,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "¿Cuántos años tiene usted?",
+       "text": "¿El desayuno es de siete a diez euros?",
        "ok": false,
        "tr": {
-        "en": "How old are you?"
+        "en": "Breakfast costs seven to ten euros?"
        },
        "why": {
-        "en": "Impolite and unrelated."
+        "en": "'De siete a diez' gives the opening times, not a price."
        }
       },
       {
-       "text": "¿Qué tiempo hace en el hotel?",
+       "text": "¿La habitación 503? ¿En el quinto piso?",
        "ok": false,
        "tr": {
-        "en": "What's the weather like in the hotel?"
+        "en": "Room 503? On the fifth floor?"
        },
        "why": {
-        "en": "Doesn't make sense."
+        "en": "He said 305 (trescientos cinco), on the third floor."
        }
       },
       {
@@ -588,13 +588,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Hasta nunca.",
+       "text": "Igualmente.",
        "ok": false,
        "tr": {
-        "en": "Never again."
+        "en": "Likewise."
        },
        "why": {
-        "en": "Rude and wrong; you are just arriving."
+        "en": "'Igualmente' doesn't fit: the receptionist isn't staying at the hotel. Just thank him."
        }
       },
       {
@@ -652,23 +652,23 @@
        }
       },
       {
-       "text": "Quería un billete para ayer.",
+       "text": "Quería dos entradas para Sevilla, para mañana por la mañana.",
        "ok": false,
        "tr": {
-        "en": "I'd like a ticket for yesterday."
+        "en": "I'd like two admission tickets for Seville, for tomorrow morning."
        },
        "why": {
-        "en": "You cannot travel in the past."
+        "en": "'Entradas' are tickets for shows, museums or matches; train tickets are 'billetes'."
        }
       },
       {
-       "text": "Quiero dos habitaciones en Sevilla.",
+       "text": "Dame dos billetes para Sevilla.",
        "ok": false,
        "tr": {
-        "en": "I want two rooms in Seville."
+        "en": "Give me two tickets to Seville."
        },
        "why": {
-        "en": "That is for a hotel, not a train station."
+        "en": "Too abrupt and informal: the clerk uses 'usted'. Use 'Quería…' or '¿Me da…?'."
        }
       }
      ]
@@ -684,23 +684,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Prefiero el coche rojo.",
+       "text": "El de las nueve y cincuenta, por favor.",
        "ok": false,
        "tr": {
-        "en": "I prefer the red car."
+        "en": "The 9:50 one, please."
        },
        "why": {
-        "en": "You choose a train, not a car."
+        "en": "9:15 is 'las nueve y quince/cuarto'; there's no train at 9:50 ('quince' vs 'cincuenta')."
        }
       },
       {
-       "text": "A las nueve y media.",
+       "text": "Prefiero el AVE.",
        "ok": false,
        "tr": {
-        "en": "At nine thirty."
+        "en": "I prefer the AVE."
        },
        "why": {
-        "en": "Neither of the two times offered."
+        "en": "Both trains are AVEs; he's asking which one (which departure time)."
        }
       },
       {
@@ -723,13 +723,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Vuelvo ayer.",
+       "text": "Ida y vuelta. Volvimos el domingo.",
        "ok": false,
        "tr": {
-        "en": "I come back yesterday."
+        "en": "Return. We came back on Sunday."
        },
        "why": {
-        "en": "Wrong tense and illogical."
+        "en": "'Volvimos' is past tense. For a future return use 'volvemos' or 'vamos a volver'."
        }
       },
       {
@@ -769,23 +769,23 @@
        }
       },
       {
-       "text": "En el andén cuatro.",
+       "text": "Con carta, por favor.",
        "ok": false,
        "tr": {
-        "en": "On platform four."
+        "en": "By letter, please."
        },
        "why": {
-        "en": "He asked about payment, not the platform."
+        "en": "False friend: 'carta' is a letter (or a menu). A bank card is 'tarjeta'."
        }
       },
       {
-       "text": "No me gusta pagar.",
+       "text": "Con tarjeta. ¿Cuánto es?",
        "ok": false,
        "tr": {
-        "en": "I don't like paying."
+        "en": "By card. How much is it?"
        },
        "why": {
-        "en": "Doesn't answer, and you have to pay."
+        "en": "He has just told you the price: 'ciento veinte euros'."
        }
       }
      ]
@@ -819,23 +819,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "No, estoy buscando el supermercado.",
+       "text": "Sí, estoy buscando los probadores.",
        "ok": false,
        "tr": {
-        "en": "No, I'm looking for the supermarket."
+        "en": "Yes, I'm looking for the fitting rooms."
        },
        "why": {
-        "en": "You are in a clothes shop; contradicts your purpose."
+        "en": "You haven't chosen anything to try on yet; first say what you're looking for."
        }
       },
       {
-       "text": "Sí, tengo mucho frío en los pies.",
+       "text": "Sí, busco una chaqueta de cuero, tamaño M.",
        "ok": false,
        "tr": {
-        "en": "Yes, my feet are very cold."
+        "en": "Yes, I'm looking for a leather jacket, size M."
        },
        "why": {
-        "en": "Does not say what you want to buy."
+        "en": "For clothes, size is 'talla'; 'tamaño' is the size of objects."
        }
       },
       {
@@ -858,13 +858,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Sí, el marrón es mi hermano.",
+       "text": "Sí, el negro, por favor.",
        "ok": false,
        "tr": {
-        "en": "Yes, the brown is my brother."
+        "en": "Yes, the black one, please."
        },
        "why": {
-        "en": "Makes no sense."
+        "en": "'Chaqueta' is feminine, so 'la negra'."
        }
       },
       {
@@ -875,13 +875,13 @@
        }
       },
       {
-       "text": "No, la como luego.",
+       "text": "No, gracias, ya he comido.",
        "ok": false,
        "tr": {
-        "en": "No, I'll eat it later."
+        "en": "No thanks, I've already eaten."
        },
        "why": {
-        "en": "Mixes up \"probar\" (try on) with eating."
+        "en": "'Probarse' here means to try on, not to taste."
        }
       }
      ]
@@ -904,13 +904,13 @@
        }
       },
       {
-       "text": "Me queda en casa.",
+       "text": "Me queda un poco grande. ¿Tiene una talla más grande?",
        "ok": false,
        "tr": {
-        "en": "It stays at home for me."
+        "en": "It's a bit big on me. Do you have a bigger size?"
        },
        "why": {
-        "en": "Misuses \"quedar\"."
+        "en": "If it's too big, you need a smaller size ('más pequeña')."
        }
       },
       {
@@ -920,7 +920,7 @@
         "en": "It's very expensive, goodbye."
        },
        "why": {
-        "en": "Price was not mentioned; the question was about fit."
+        "en": "She asked how it fits, not about the price; leaving like this is also abrupt."
        }
       }
      ]
@@ -936,23 +936,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Perfecto, me la como.",
+       "text": "Perfecto, me la llevo. ¿Puedo pagar con tu tarjeta?",
        "ok": false,
        "tr": {
-        "en": "Perfect, I'll eat it."
+        "en": "Perfect, I'll take it. Can I pay with your card?"
        },
        "why": {
-        "en": "\"Llevarse\" means to take, not to eat."
+        "en": "'Con tu tarjeta' means with the assistant's card. Say 'con tarjeta'."
        }
       },
       {
-       "text": "No, gracias, me voy a la cama.",
+       "text": "¿En S? No, gracias, la quiero en M.",
        "ok": false,
        "tr": {
-        "en": "No thanks, I'm going to bed."
+        "en": "In S? No thanks, I want it in M."
        },
        "why": {
-        "en": "Illogical when buying a jacket."
+        "en": "You've just said M is too big and asked for a smaller size."
        }
       },
       {
@@ -993,13 +993,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Me duele el coche.",
+       "text": "Soy enfermo desde ayer.",
        "ok": false,
        "tr": {
-        "en": "My car hurts."
+        "en": "I am ill since yesterday."
        },
        "why": {
-        "en": "Nonsense; \"doler\" is for body parts."
+        "en": "A temporary state uses 'estar': 'estoy enfermo/a'. And say what's wrong."
        }
       },
       {
@@ -1010,13 +1010,13 @@
        }
       },
       {
-       "text": "Tengo mucha hambre y quiero pan.",
+       "text": "Tengo dolor de cabeza y un poco de fiebre desde mañana.",
        "ok": false,
        "tr": {
-        "en": "I'm very hungry and want bread."
+        "en": "I've had a headache and a slight fever from tomorrow."
        },
        "why": {
-        "en": "A pharmacy does not sell bread."
+        "en": "'Desde mañana' means from tomorrow; you mean 'desde ayer'."
        }
       }
      ]
@@ -1035,27 +1035,27 @@
        "text": "No, que yo sepa, no.",
        "ok": true,
        "tr": {
+        "en": "No, not as far as I know."
+       }
+      },
+      {
+       "text": "No, gracias, no quiero medicamentos.",
+       "ok": false,
+       "tr": {
+        "en": "No thanks, I don't want medicine."
+       },
+       "why": {
+        "en": "She isn't offering medicine yet; she's asking whether you're allergic to any."
+       }
+      },
+      {
+       "text": "No, que yo sé, no.",
+       "ok": false,
+       "tr": {
         "en": "No, as far as I know."
-       }
-      },
-      {
-       "text": "Sí, soy de Alemania.",
-       "ok": false,
-       "tr": {
-        "en": "Yes, I'm from Germany."
        },
        "why": {
-        "en": "Unrelated to allergies."
-       }
-      },
-      {
-       "text": "Sí, me llamo Luis.",
-       "ok": false,
-       "tr": {
-        "en": "Yes, my name is Luis."
-       },
-       "why": {
-        "en": "Unrelated; it asks about allergies."
+        "en": "The fixed phrase uses the subjunctive: 'que yo sepa'."
        }
       }
      ]
@@ -1071,23 +1071,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Vale. ¿Qué hora es en Madrid?",
+       "text": "Vale. ¿Antes de comer?",
        "ok": false,
        "tr": {
-        "en": "OK. What time is it in Madrid?"
+        "en": "OK. Before meals?"
        },
        "why": {
-        "en": "Irrelevant question."
+        "en": "She said 'después de comer' (after meals)."
        }
       },
       {
-       "text": "Vale. Quiero ocho pastillas cada hora.",
+       "text": "Vale. Entonces tomo ocho pastillas al día.",
        "ok": false,
        "tr": {
-        "en": "OK. I want eight pills every hour."
+        "en": "OK. So I take eight pills a day."
        },
        "why": {
-        "en": "Dangerous and contradicts the instructions."
+        "en": "One every eight hours is three a day, not eight."
        }
       },
       {
@@ -1110,13 +1110,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Hasta ayer.",
+       "text": "¿Dieciséis euros? Aquí tiene.",
        "ok": false,
        "tr": {
-        "en": "Until yesterday."
+        "en": "Sixteen euros? Here you are."
        },
        "why": {
-        "en": "A nonsensical farewell."
+        "en": "She said 'seis' (6), not 'dieciséis' (16)."
        }
       },
       {
@@ -1127,13 +1127,13 @@
        }
       },
       {
-       "text": "Lo siento, no me gusta el médico.",
+       "text": "Muy bien, gracias. Aquí tienes.",
        "ok": false,
        "tr": {
-        "en": "Sorry, I don't like the doctor."
+        "en": "Very well, thanks. Here you are."
        },
        "why": {
-        "en": "Doesn't respond to the price and advice."
+        "en": "The pharmacist uses 'usted' with you; say 'Aquí tiene'."
        }
       }
      ]
@@ -1158,9 +1158,9 @@
    "lines": [
     {
      "who": "A",
-     "text": "¿Dígame? ¡Hola! ¿Qué tal?",
+     "text": "¿Sí? ¡Ah, hola! ¿Qué tal?",
      "tr": {
-      "en": "Hello? Hi! How are you?"
+      "en": "Hello? Oh, hi! How are you?"
      }
     },
     {
@@ -1174,62 +1174,62 @@
        }
       },
       {
-       "text": "Buenos días, señora. Tengo una reserva.",
+       "text": "¡Hola, Marta! Bien, ¿y usted? ¿Está libre este sábado?",
        "ok": false,
        "tr": {
-        "en": "Good morning, madam. I have a reservation."
+        "en": "Hi, Marta! Fine, and you? Are you free this Saturday?"
        },
        "why": {
-        "en": "You are speaking to a friend, not at a hotel."
+        "en": "Marta is a friend: use 'tú' (¿y tú? ¿Estás…?), not 'usted'."
        }
       },
       {
-       "text": "No te oigo. Adiós.",
+       "text": "¡Hola, Marta! Bien, ¿y tú? ¿Eres libre este sábado?",
        "ok": false,
        "tr": {
-        "en": "I can't hear you. Bye."
+        "en": "Hi, Marta! Fine, and you? Are you free this Saturday?"
        },
        "why": {
-        "en": "She can be heard fine and you haven't said why you called."
+        "en": "Being free (available) is a state: '¿Estás libre?'. '¿Eres libre?' means 'are you a free person?'."
        }
       }
      ]
     },
     {
      "who": "A",
-     "text": "Creo que sí. ¿Qué tienes en mente?",
+     "text": "Creo que sí. ¿Por qué? ¿Qué propones?",
      "tr": {
-      "en": "I think so. What do you have in mind?"
+      "en": "I think so. Why? What do you suggest?"
      }
     },
     {
      "who": "B",
      "choices": [
       {
-       "text": "Ayer fui al cine con mi madre.",
+       "text": "Fuimos al cine y luego cenamos algo.",
        "ok": false,
        "tr": {
-        "en": "Yesterday I went to the cinema with my mother."
+        "en": "We went to the cinema and then had dinner."
        },
        "why": {
-        "en": "Talks about the past, not a plan."
+        "en": "That's the past tense. To suggest a plan use 'podemos ir' or 'vamos'."
        }
       },
       {
-       "text": "Tengo un perro grande.",
+       "text": "Puedo ir al cine y luego cenar algo.",
        "ok": false,
        "tr": {
-        "en": "I have a big dog."
+        "en": "I can go to the cinema and then have dinner."
        },
        "why": {
-        "en": "Unrelated to the plan."
+        "en": "'Puedo' = I can. You're inviting her, so 'podemos' (we can)."
        }
       },
       {
        "text": "Podemos ir al cine y luego cenar algo. ¿Te apetece?",
        "ok": true,
        "tr": {
-        "en": "We could go to the cinema and then have dinner. Do you fancy it?"
+        "en": "We could go to the cinema and then have dinner. Do you feel like it?"
        }
       }
      ]
@@ -1245,13 +1245,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Quedamos en ayer.",
+       "text": "Nos quedamos en casa a las ocho.",
        "ok": false,
        "tr": {
-        "en": "We meet yesterday."
+        "en": "We'll stay at home at eight."
        },
        "why": {
-        "en": "Illogical."
+        "en": "'Quedarse' means to stay; 'quedar' (without -se) means to arrange to meet."
        }
       },
       {
@@ -1287,7 +1287,7 @@
        "text": "¡Hasta el sábado! Un beso.",
        "ok": true,
        "tr": {
-        "en": "See you Saturday! Hugs."
+        "en": "See you Saturday! Lots of love."
        }
       },
       {
@@ -1301,13 +1301,13 @@
        }
       },
       {
-       "text": "Hasta nunca.",
+       "text": "¡Hasta el sábado pasado!",
        "ok": false,
        "tr": {
-        "en": "Never again."
+        "en": "See you last Saturday!"
        },
        "why": {
-        "en": "Wrong tone for a friend you are meeting."
+        "en": "'El sábado pasado' is last Saturday; you're meeting this Saturday."
        }
       }
      ]
@@ -1341,23 +1341,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Mañana tengo una cita con el dentista.",
+       "text": "Desde tres días tengo tos y me duele la garganta.",
        "ok": false,
        "tr": {
-        "en": "Tomorrow I have an appointment with the dentist."
+        "en": "Since three days I've had a cough and a sore throat."
        },
        "why": {
-        "en": "Doesn't describe your symptoms."
+        "en": "With a length of time use 'desde hace': 'desde hace tres días'. 'Desde' alone needs a point in time."
        }
       },
       {
-       "text": "No me pasa nada, solo quería saludarle.",
+       "text": "Tengo tos desde hace tres días y me duele el cuello al tragar.",
        "ok": false,
        "tr": {
-        "en": "Nothing is wrong, I just wanted to greet you."
+        "en": "I've had a cough for three days and my neck hurts when I swallow."
        },
        "why": {
-        "en": "You came for a consultation."
+        "en": "German 'Hals' is both: 'el cuello' is the neck (outside), 'la garganta' is the throat."
        }
       },
       {
@@ -1380,13 +1380,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Mi madre tiene fiebre desde 1998.",
+       "text": "Sí, he tenido un poco de fiebre ayer por la noche.",
        "ok": false,
        "tr": {
-        "en": "My mother has had a fever since 1998."
+        "en": "Yes, I had a slight fever last night."
        },
        "why": {
-        "en": "Implausible and about someone else."
+        "en": "In Spain 'ayer' takes the preterite: 'tuve un poco de fiebre ayer'."
        }
       },
       {
@@ -1397,13 +1397,13 @@
        }
       },
       {
-       "text": "Sí, ayer cené pescado.",
+       "text": "Sí, estoy caliente desde ayer.",
        "ok": false,
        "tr": {
-        "en": "Yes, yesterday I had fish for dinner."
+        "en": "Yes, I've been hot since yesterday."
        },
        "why": {
-        "en": "Doesn't answer the question."
+        "en": "'Estar caliente' is used for things; for a person it means sexually aroused. Say 'tengo fiebre'."
        }
       }
      ]
@@ -1426,23 +1426,23 @@
        }
       },
       {
-       "text": "Sí, trabajo en una panadería.",
+       "text": "No, gracias, prefiero no tomar nada.",
        "ok": false,
        "tr": {
-        "en": "Yes, I work in a bakery."
+        "en": "No thanks, I'd rather not take anything."
        },
        "why": {
-        "en": "Mismatch with the question."
+        "en": "He's asking about an allergy, not offering you something yet."
        }
       },
       {
-       "text": "Sí, mucho, pero tómelo usted.",
+       "text": "No, que yo sepa. ¿Y qué tengo en la garganta?",
        "ok": false,
        "tr": {
-        "en": "Yes, a lot, but you take it."
+        "en": "Not that I know of. And what's wrong with my throat?"
        },
        "why": {
-        "en": "Contradictory and impolite."
+        "en": "He has just told you: it's inflamed, a mild infection."
        }
       }
      ]
@@ -1458,23 +1458,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "De acuerdo. Lo tomaré un día y lo dejaré.",
+       "text": "De acuerdo. Lo tomaré hasta que me encuentre mejor.",
        "ok": false,
        "tr": {
-        "en": "All right. I'll take it one day and stop."
+        "en": "All right. I'll take it until I feel better."
        },
        "why": {
-        "en": "Ignores the doctor's instructions."
+        "en": "He said seven days; take the whole course even if you feel better sooner."
        }
       },
       {
-       "text": "De acuerdo. ¿Cuánto cuesta un coche nuevo?",
+       "text": "De acuerdo. ¿Lo tomo durante setenta días?",
        "ok": false,
        "tr": {
-        "en": "All right. How much is a new car?"
+        "en": "All right. Do I take it for seventy days?"
        },
        "why": {
-        "en": "Completely off-topic."
+        "en": "He said 'siete' (7), not 'setenta' (70)."
        }
       },
       {
@@ -1515,13 +1515,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "No, soy el vecino de abajo.",
+       "text": "Sí, soy yo. Muchas gracias por recogerme.",
        "ok": false,
        "tr": {
-        "en": "No, I'm the neighbour downstairs."
+        "en": "Yes, that's me. Thank you for picking me up."
        },
        "why": {
-        "en": "Contradicts the purpose of your visit."
+        "en": "'Recoger' means to pick up. 'Gracias por recibirme' = thank you for seeing me."
        }
       },
       {
@@ -1532,13 +1532,13 @@
        }
       },
       {
-       "text": "No, vengo a reparar la lavadora.",
+       "text": "Sí, estoy yo. Muchas gracias por recibirme.",
        "ok": false,
        "tr": {
-        "en": "No, I've come to repair the washing machine."
+        "en": "Yes, I am here. Thank you for seeing me."
        },
        "why": {
-        "en": "Contradicts what the landlady said."
+        "en": "Identifying yourself uses 'ser': 'Sí, soy yo'."
        }
       }
      ]
@@ -1561,23 +1561,23 @@
        }
       },
       {
-       "text": "Me gusta. ¿Cuántos metros mide su perro?",
+       "text": "Me gusta mucho. ¿Cuánto es la renta y están incluidos los gastos?",
        "ok": false,
        "tr": {
-        "en": "I like it. How many metres is your dog?"
+        "en": "I like it a lot. How much is the income and are bills included?"
        },
        "why": {
-        "en": "Nonsense."
+        "en": "In Spain 'la renta' means income (as in income tax); the rent is 'el alquiler'."
        }
       },
       {
-       "text": "Es muy pequeño, solo vivo yo y mis diez gatos.",
+       "text": "Me gusta mucho. ¿Cuántos metros tiene?",
        "ok": false,
        "tr": {
-        "en": "It's very small, only me and my ten cats."
+        "en": "I like it a lot. How many square metres is it?"
        },
        "why": {
-        "en": "Contradicts \"ninety square metres\" and is odd."
+        "en": "She has just told you: ninety square metres."
        }
       }
      ]
@@ -1593,23 +1593,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Entiendo. Pero no pienso pagar nada, ni la fianza.",
+       "text": "Entiendo. ¿Y cuánto es la fianza?",
        "ok": false,
        "tr": {
-        "en": "I see. But I won't pay anything, not even the deposit."
+        "en": "I see. And how much is the deposit?"
        },
        "why": {
-        "en": "Unrealistic when renting."
+        "en": "She has just said: two months' rent."
        }
       },
       {
-       "text": "Entiendo. Prefiero un hotel de lujo.",
+       "text": "Entiendo. ¿Se admiten mascotas? Tuve un gato pequeño.",
        "ok": false,
        "tr": {
-        "en": "I see. I prefer a luxury hotel."
+        "en": "I see. Are pets allowed? I had a small cat."
        },
        "why": {
-        "en": "Odd for a flat viewing."
+        "en": "'Tuve' is past ('I had'); you mean 'tengo' (I have)."
        }
       },
       {
@@ -1632,13 +1632,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "Nunca; solo quería ver el balcón.",
+       "text": "A principios del mes pasado, si es posible.",
        "ok": false,
        "tr": {
-        "en": "Never; I only wanted to see the balcony."
+        "en": "At the start of last month, if possible."
        },
        "why": {
-        "en": "Rude and wastes her time."
+        "en": "'El mes pasado' is last month; you mean 'el mes que viene'."
        }
       },
       {
@@ -1649,13 +1649,13 @@
        }
       },
       {
-       "text": "Ayer, por favor.",
+       "text": "Me gustaría cambiarme a principios del mes que viene.",
        "ok": false,
        "tr": {
-        "en": "Yesterday, please."
+        "en": "I'd like to change clothes at the start of next month."
        },
        "why": {
-        "en": "Impossible."
+        "en": "German 'umziehen' is both: 'cambiarse' = change clothes, 'mudarse' = move house."
        }
       }
      ]
@@ -1696,13 +1696,13 @@
        }
       },
       {
-       "text": "Delicioso, la carne está perfecta, como pedí.",
+       "text": "Perdone, he pedido el pez y me han traído carne.",
        "ok": false,
        "tr": {
-        "en": "Delicious, the meat is perfect, as I ordered."
+        "en": "Excuse me, I ordered the (live) fish and you've brought me meat."
        },
        "why": {
-        "en": "He did order fish, so it is false."
+        "en": "'Pez' is a live fish; fish as food is 'pescado'."
        }
       },
       {
@@ -1712,7 +1712,7 @@
         "en": "All fine, I just want the bill."
        },
        "why": {
-        "en": "You haven't said the problem; you haven't eaten."
+        "en": "You do have a problem (the wrong dish), and you haven't eaten yet."
        }
       }
      ]
@@ -1728,23 +1728,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "No, nada. ¡Es un restaurante horrible, me voy!",
+       "text": "Sí, la sopa era fría. ¿Podría traerla caliente?",
        "ok": false,
        "tr": {
-        "en": "No, nothing. It's a horrible restaurant, I'm leaving!"
+        "en": "Yes, the soup was cold. Could you bring it hot?"
        },
        "why": {
-        "en": "Contradictory and disproportionate."
+        "en": "Temperature is a state: 'la sopa estaba fría'."
        }
       },
       {
-       "text": "Sí, la mesa es redonda.",
+       "text": "Sí, la sopa estaba fría. ¿Podría calentarme?",
        "ok": false,
        "tr": {
-        "en": "Yes, the table is round."
+        "en": "Yes, the soup was cold. Could you warm me up?"
        },
        "why": {
-        "en": "Not a real complaint."
+        "en": "'Calentarme' means 'warm me up'. Say '¿Podría calentármela?' or 'traerla caliente'."
        }
       },
       {
@@ -1758,22 +1758,22 @@
     },
     {
      "who": "A",
-     "text": "Perfecto. Y como disculpa, le invitamos al postre.",
+     "text": "Por supuesto, ahora mismo. Y como disculpa, le invitamos al postre.",
      "tr": {
-      "en": "Perfect. And as an apology, the dessert is on us."
+      "en": "Of course, right away. And to apologise, dessert is on us."
      }
     },
     {
      "who": "B",
      "choices": [
       {
-       "text": "¿Postre? Ya he pagado la comida.",
+       "text": "De nada, es usted muy amable.",
        "ok": false,
        "tr": {
-        "en": "Dessert? I have already paid for the meal."
+        "en": "You're welcome, you're very kind."
        },
        "why": {
-        "en": "You haven't paid yet."
+        "en": "'De nada' answers a thank-you; here you are the one who should say thanks."
        }
       },
       {
@@ -1784,13 +1784,13 @@
        }
       },
       {
-       "text": "No quiero postre, quiero que despidan al cocinero.",
+       "text": "Gracias, pero no puedo pagar el postre.",
        "ok": false,
        "tr": {
-        "en": "I don't want dessert, I want the cook fired."
+        "en": "Thanks, but I can't pay for dessert."
        },
        "why": {
-        "en": "Exaggerated reaction."
+        "en": "'Le invitamos al postre' means the dessert is free."
        }
       }
      ]
@@ -1813,23 +1813,23 @@
        }
       },
       {
-       "text": "No pienso pagar nada.",
+       "text": "Gracias. ¿Me trae la cuenta, por favor?",
        "ok": false,
        "tr": {
-        "en": "I won't pay anything."
+        "en": "Thanks. Could you bring me the bill, please?"
        },
        "why": {
-        "en": "The problem was solved and he compensated you."
+        "en": "He has just brought it: 'Aquí tiene la cuenta'."
        }
       },
       {
-       "text": "¿Me trae otra sopa fría?",
+       "text": "Gracias, pero prefiero comer el postre en casa.",
        "ok": false,
        "tr": {
-        "en": "Would you bring me another cold soup?"
+        "en": "Thanks, but I'd rather eat dessert at home."
        },
        "why": {
-        "en": "That was your complaint."
+        "en": "'Va por la casa' means the restaurant pays (on the house), not about your home."
        }
       }
      ]
@@ -1863,23 +1863,23 @@
      "who": "B",
      "choices": [
       {
-       "text": "Sí, me perdí tres horas y llego tarde porque quise.",
+       "text": "Absolutamente, el trayecto fue muy fácil.",
        "ok": false,
        "tr": {
-        "en": "Yes, I got lost for three hours and I'm late because I wanted to."
+        "en": "Absolutely, the journey was very easy."
        },
        "why": {
-        "en": "Unprofessional and illogical."
+        "en": "'Absolutamente' means yes, absolutely, which contradicts 'easy'. 'Not at all' is 'en absoluto'."
        }
       },
       {
-       "text": "No sé, no me gusta hablar con desconocidos.",
+       "text": "¡Qué va, tío! Ha sido facilísimo.",
        "ok": false,
        "tr": {
-        "en": "I don't know, I don't like talking to strangers."
+        "en": "No way, mate! It was dead easy."
        },
        "why": {
-        "en": "Poor impression in an interview."
+        "en": "'Tío' and this casual tone are far too informal for an interview where you're addressed as 'usted'."
        }
       },
       {
@@ -1902,13 +1902,13 @@
      "who": "B",
      "choices": [
       {
-       "text": "No me acuerdo, fue hace mucho.",
+       "text": "Así es. Trabajo allí desde hace cuatro años.",
        "ok": false,
        "tr": {
-        "en": "I don't remember, it was long ago."
+        "en": "That's right. I've been working there for four years."
        },
        "why": {
-        "en": "Evasive; shows no interest."
+        "en": "He said you worked there (past); 'trabajo allí desde hace…' means you still do. And it doesn't describe what you did."
        }
       },
       {
@@ -1958,13 +1958,13 @@
        }
       },
       {
-       "text": "No tengo ni idea, me mandaron mis padres.",
+       "text": "Admiro su apuesta por el turismo sostenible, y creo que mi experiencia encajaría bien con tu equipo.",
        "ok": false,
        "tr": {
-        "en": "I have no idea, my parents sent me."
+        "en": "I admire your commitment to sustainable tourism, and I think my experience would fit your team."
        },
        "why": {
-        "en": "Unprofessional."
+        "en": "Mixing 'su' and 'tu': the interviewer is 'usted', so 'su equipo'."
        }
       }
      ]
@@ -1990,13 +1990,13 @@
        }
       },
       {
-       "text": "No, ya tengo otro trabajo mejor.",
+       "text": "No, ninguna, gracias.",
        "ok": false,
        "tr": {
-        "en": "No, I already have a better job."
+        "en": "No, none, thanks."
        },
        "why": {
-        "en": "Disrespectful."
+        "en": "Having no questions suggests little interest, and 'Buena pregunta' couldn't follow."
        }
       },
       {
