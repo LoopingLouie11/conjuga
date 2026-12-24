@@ -21,7 +21,7 @@
       'les.start': 'Start', 'les.loading': 'Loading lessons …', 'les.error': 'Could not load the lessons.', 'les.retryLoad': 'Try again',
       'les.empty': 'There are no lessons for this course yet.', 'les.check': 'Check', 'les.next': 'Next', 'les.finish': 'Results',
       'les.ok': 'Correct!', 'les.accent': 'Correct – watch the accents.', 'les.wrong': 'Not quite.', 'les.solution': 'Solution:', 'les.rule': 'Review the rule',
-      'les.placeholder': 'Answer', 'les.score': '{ok} of {total} correct', 'les.passed': 'Lesson completed!', 'les.failed': 'You need at least 80% to complete it.',
+      'les.placeholder': 'Answer', 'les.score': '{ok} of {total} correct', 'les.passed': 'Lesson completed!', 'les.failed': 'You need at least 80% to complete it.', 'les.failedAll': 'All answers must be right to complete it – have another go!',
       'les.best': 'Best score: {pct}%', 'les.retry': 'Retry', 'les.list': 'Back to list', 'les.nextLesson': 'Next lesson', 'les.step': 'Exercise {i} of {n}',
       'nav.back': 'Back',
       'nav.course': 'Course',

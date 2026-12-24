@@ -26,4 +26,4 @@ Prüfen: `node tools/check-lessons.mjs`.
 - `choice`: 3–4 Optionen, `answer` = Index der richtigen.
 - `gap`: genau eine Lücke `___` in `q`; `answer` = Liste akzeptierter Antworten (Akzente tolerant, Groß/klein egal).
 - `tr` und `explain` optional, aber erwünscht. Ein Kurs hat 20–25 Lektionen à 10–12 Übungen.
-- Abgeschlossen = mindestens 80 % richtig. Fortschritt: `state.stats.lessons[id] = { best, done, t }` (über Geräte abgeglichen).
+- Abgeschlossen = mindestens 80 % richtig (Spanisch: 100 %, siehe `lessonDone` in js/core/state.js). Fortschritt: `state.stats.lessons[id] = { best, done, t }` (über Geräte abgeglichen).

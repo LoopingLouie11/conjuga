@@ -11,7 +11,8 @@
   const I = window.I18N;
   const t = (k, v) => I.t(k, v);
   const el = () => document.getElementById('learnLessons') || document.getElementById('view-lessons');
-  const PASS = 80;
+  const PASS = A.LESSON_PASS || 80; // Spanisch 100 %, sonst 80 % (js/core/state.js)
+  const isDone = (x) => (A.lessonDone ? A.lessonDone(x) : !!(x && x.done));
 
   let data = null;       // Array der Lektionen
   let loading = null;    // Promise
@@ -66,11 +67,11 @@
     window.scrollTo(0, 0);
   }
 
-  const isDue = (x) => !!(x && x.done && x.rv && x.rv <= Date.now());
+  const isDue = (x) => !!(isDone(x) && x.rv && x.rv <= Date.now());
 
   function status(l, p) {
     const x = p[l.id];
-    if (x && x.done) return (isDue(x) ? `<span class="les-due">${esc(t('les.due'))}</span>` : '') + `<span class="les-st done">✓</span>`;
+    if (isDone(x)) return (isDue(x) ? `<span class="les-due">${esc(t('les.due'))}</span>` : '') + `<span class="les-st done">✓</span>`;
     if (x && x.best) return `<span class="les-st">${x.best}%</span>`;
     return `<span class="les-st new">${esc(t('les.new'))}</span>`;
   }
@@ -78,7 +79,7 @@
   function renderList() {
     if (!data.length) { el().innerHTML = `<div class="les-msg">${esc(t('les.empty'))}</div>`; return; }
     const p = progress();
-    const done = data.filter((l) => p[l.id] && p[l.id].done).length;
+    const done = data.filter((l) => isDone(p[l.id])).length;
     let h = `<div class="card les-overall"><div class="les-ov-text">${esc(t('les.progress', { done, total: data.length }))}</div>
       <div class="bar"><i style="width:${Math.round((done / data.length) * 100)}%"></i></div></div>`;
     const levels = [];
@@ -288,13 +289,13 @@
       let ri, rv, ok = lastPct >= PASS;
       if (ok) { ri = STEPS.find((d) => d > (old.ri || 0)) || STEPS[STEPS.length - 1]; rv = now + ri * DAY; }
       else { ri = STEPS[0]; rv = now + 2 * DAY; }
-      st.lessons[lesson.id] = { best: old.best || 0, done: true, t: now, rv, ri };
+      st.lessons[lesson.id] = { best: Math.max(old.best || 0, lastPct), done: true, t: now, rv, ri };
       refreshInfo = { ok, days: ok ? ri : 2 };
     } else {
       const best = Math.max(prevBest, lastPct);
-      const done = !!old.done || best >= PASS;
+      const done = best >= PASS || (PASS < 100 && !!old.done);
       const e = { best, done, t: now };
-      if (old.rv) { e.rv = old.rv; e.ri = old.ri; }
+      if (old.rv && isDone(old)) { e.rv = old.rv; e.ri = old.ri; }
       else if (done) { e.rv = now + STEPS[0] * DAY; e.ri = STEPS[0]; } // erstmals abgeschlossen
       st.lessons[lesson.id] = e;
     }
@@ -315,7 +316,7 @@
       <div class="les-end-ic">${passed ? '🎉' : '💪'}</div>
       <div class="les-end-pct ${passed ? 'ok' : 'bad'}">${lastPct}%</div>
       <div class="les-end-sc">${esc(t('les.score', { ok: okN, total: n }))}</div>
-      <div class="les-end-msg">${esc(passed ? t('les.passed') : t('les.failed'))}</div>
+      <div class="les-end-msg">${esc(passed ? t('les.passed') : t(PASS >= 100 ? 'les.failedAll' : 'les.failed'))}</div>
       <div class="les-end-best">${esc(t('les.best', { pct: best }))}</div></div>
       ${nextL ? `<button class="btn primary block" id="lesNextL">${esc(t('les.nextLesson'))}</button>` : ''}
       <button class="btn block" id="lesRetry">${esc(t('les.retry'))}</button>

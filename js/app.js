@@ -50,7 +50,7 @@
     get state() { return state; },
     S, $, esc: K.esc, save, t, conj, stripAccents, strip: stripAccents,
     addActivity: K.addActivity, goalHtml: K.goalHtml, startOfDay: K.startOfDay, inTime: K.inTime, dayKey: K.dayKey, dayStreak: K.dayStreak,
-    allStats: K.allStats, renderScore: K.renderScore, nextQuestion: K.nextQuestion, renderStats: K.renderStats, syncNow: K.syncNow,
+    allStats: K.allStats, lessonDone: K.lessonDone, LESSON_PASS: K.LESSON_PASS, renderScore: K.renderScore, nextQuestion: K.nextQuestion, renderStats: K.renderStats, syncNow: K.syncNow,
     renderPracticeSeg: K.renderPracticeSeg, openProfile: K.openProfile, openSheet: K.openSheet, motivWrap: K.motivWrap, motivClose: K.motivClose,
     setTitle: (txt) => { $('#title').textContent = txt; },
     setBack: (on) => $('#backBtn').classList.toggle('hidden', !on),

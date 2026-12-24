@@ -74,7 +74,7 @@
 
   function measures() {
     const st = A.allStats(), goal = A.S().dailyGoal || 30, days = st.days || {};
-    const lessons = st.lessons || {}, doneIds = Object.keys(lessons).filter((id) => lessons[id].done);
+    const lessons = st.lessons || {}, doneIds = Object.keys(lessons).filter((id) => (A.lessonDone ? A.lessonDone(lessons[id]) : lessons[id].done));
     const m = {
       streak: Math.max(A.dayStreak(days, goal), longestStreak(days, goal)),
       answers: (st.total.r || 0) + (st.total.w || 0),
@@ -83,7 +83,7 @@
       duels: window.Duels ? Duels.wins() : 0,
       reading: count(st.reading), dialogues: count(st.dialogues), speaking: (st.speaking && st.speaking.good) || 0,
     };
-    m.a1 = a1Ids && a1Ids.length && a1Ids.every((id) => lessons[id] && lessons[id].done) ? 1 : 0;
+    m.a1 = a1Ids && a1Ids.length && a1Ids.every((id) => (A.lessonDone ? A.lessonDone(lessons[id]) : lessons[id] && lessons[id].done)) ? 1 : 0;
     return m;
   }
   function visible(d, st) {

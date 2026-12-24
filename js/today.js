@@ -38,7 +38,7 @@
     list.push({ id: 'forms', icon: '🔁', label: tt('forms'), text: String(due), done: due === 0, go: due > 0 });
     if (window.Vocab && Vocab.stats) { const v = Vocab.stats().due; list.push({ id: 'vocab', icon: '📚', label: tt('vocab'), text: String(v), done: v === 0, go: v > 0 }); }
     const ls = A.allStats().lessons || {}, now = Date.now();
-    const l = Object.values(ls).filter((x) => x && x.done && x.rv && x.rv <= now).length;
+    const l = Object.values(ls).filter((x) => (A.lessonDone ? A.lessonDone(x) : x && x.done) && x.rv && x.rv <= now).length;
     if (Object.keys(ls).length || window.Lessons) list.push({ id: 'lessons', icon: '🎓', label: tt('lessons'), text: String(l), done: l === 0, go: l > 0 });
     return list;
   }

@@ -113,15 +113,15 @@
     },
     {
      "type": "gap",
-     "q": "___ día es muy largo.",
+     "q": "___ día de la boda llovió mucho.",
      "answer": [
       "El"
      ],
      "tr": {
-      "en": "The day is very long."
+      "en": "On the day of the wedding it rained a lot."
      },
      "explain": {
-      "en": "día is an exception: masculine despite its -a ending."
+      "en": "día is an exception: masculine despite its -a ending. The day is specified (de la boda), so the definite article el."
      },
      "mistakes": [
       {
@@ -137,7 +137,7 @@
         "Un"
        ],
        "why": {
-        "en": "un means \"a\"; the English sentence says \"the\", so you need the definite article."
+        "en": "the day is a specific one (the wedding day), so you need the definite article."
        }
       }
      ]
@@ -171,18 +171,20 @@
      "type": "gap",
      "q": "Necesito ___ foto de carnet.",
      "answer": [
-      "una"
+      "una",
+      "la"
      ],
      "tr": {
       "en": "I need a passport photo."
      },
      "explain": {
-      "en": "foto is short for fotografía, so it is feminine: una foto."
+      "en": "foto is short for fotografía, so it is feminine: una foto (or la foto)."
      },
      "mistakes": [
       {
        "a": [
-        "un"
+        "un",
+        "el"
        ],
        "why": {
         "en": "foto (fotografía) is feminine."
@@ -190,10 +192,11 @@
       },
       {
        "a": [
-        "unos"
+        "unos",
+        "unas"
        ],
        "why": {
-        "en": "unos is plural; foto here is singular."
+        "en": "foto here is singular."
        }
       }
      ]
@@ -273,7 +276,7 @@
     },
     {
      "type": "gap",
-     "q": "Hay ___ problemas en la oficina.",
+     "q": "Hay ___ problemas en la oficina. (some)",
      "answer": [
       "unos"
      ],
@@ -281,7 +284,7 @@
       "en": "There are some problems in the office."
      },
      "explain": {
-      "en": "Plural indefinite article: unos (masc.)."
+      "en": "Plural indefinite article: unos (problema is masculine)."
      },
      "mistakes": [
       {
@@ -329,9 +332,9 @@
     },
     {
      "type": "gap",
-     "q": "La ___ de este problema es muy simple. (solucionar)",
+     "q": "___ solución de este problema es muy simple.",
      "answer": [
-      "solución"
+      "La"
      ],
      "tr": {
       "en": "The solution to this problem is very simple."
@@ -342,47 +345,55 @@
      "mistakes": [
       {
        "a": [
-        "soluciona"
+        "El"
        ],
        "why": {
-        "en": "that is a verb form; you need the noun."
+        "en": "nouns in -ción are feminine."
+       }
+      },
+      {
+       "a": [
+        "Las"
+       ],
+       "why": {
+        "en": "solución is singular."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "¿Qué ___ idioma hablas en casa?",
+     "q": "___ idioma oficial de Brasil es el portugués.",
      "options": [
-      "el",
-      "un",
-      "—"
+      "La",
+      "El",
+      "Un"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": {
-      "en": "Which language do you speak at home?"
+      "en": "The official language of Brazil is Portuguese."
      },
      "explain": {
-      "en": "After qué in a question, no article is used: ¿Qué idioma...?"
+      "en": "idioma ends in -a but is masculine (Greek -ma word): el idioma. There is one specific official language, so the definite article."
      },
      "why": [
       {
-       "en": "Qué already points to the noun; adding el is ungrammatical here."
+       "en": "idioma is masculine despite its -a ending."
       },
+      null,
       {
-       "en": "un is not used after qué in this question."
-      },
-      null
+       "en": "un would mean \"an official language\"; Brazil has one specific one, so el."
+      }
      ]
     },
     {
      "type": "gap",
-     "q": "Compré pan y ___ leche.",
+     "q": "___ leche está en la nevera.",
      "answer": [
-      "la"
+      "La"
      ],
      "tr": {
-      "en": "I bought bread and the milk."
+      "en": "The milk is in the fridge."
      },
      "explain": {
       "en": "leche is feminine: la leche."
@@ -390,7 +401,7 @@
      "mistakes": [
       {
        "a": [
-        "el"
+        "El"
        ],
        "why": {
         "en": "leche is feminine."
@@ -398,7 +409,7 @@
       },
       {
        "a": [
-        "las"
+        "Las"
        ],
        "why": {
         "en": "leche is singular."
@@ -408,7 +419,7 @@
     },
     {
      "type": "gap",
-     "q": "Tengo ___ amigas en Madrid.",
+     "q": "Tengo ___ amigas en Madrid. (some)",
      "answer": [
       "unas"
      ],
@@ -447,7 +458,7 @@
     "en": "Plural"
    },
    "intro": {
-    "en": "<p>Spanish plurals depend on how the singular ends. The article changes too (<b>el → los</b>, <b>la → las</b>).</p><table><tr><th>Ending</th><th>Rule</th><th>Example</th></tr><tr><td>vowel (a, e, i, o, u)</td><td>+ <b>-s</b></td><td>casa → casas</td></tr><tr><td>consonant</td><td>+ <b>-es</b></td><td>ciudad → ciudades</td></tr><tr><td>-z</td><td>z → <b>c</b> + -es</td><td>lápiz → lápices</td></tr><tr><td>-s (unstressed last syllable)</td><td>no change</td><td>el lunes → los lunes</td></tr><tr><td>-ión / -ón</td><td>accent disappears</td><td>canción → canciones</td></tr></table><p>Accents shift: <b>joven → jóvenes</b>, <b>examen → exámenes</b>, <b>carácter → caracteres</b>. A mixed group takes the masculine plural: <b>los hijos</b> can mean \"sons\" or \"children\".</p><ul><li>Dos <b>lápices</b> y tres <b>libros</b>. <i>Two pencils and three books.</i></li><li>Las <b>canciones</b> son bonitas. <i>The songs are pretty.</i></li><li>Tengo dos <b>hermanos</b>. <i>I have two brothers (or siblings).</i></li><li>Los <b>jóvenes</b> salen los <b>sábados</b>. <i>Young people go out on Saturdays.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English adds -s to everything, so learners write <i>*lápizes</i> or <i>*canciones</i> without checking the accent rule. Do not forget that article, noun and adjective must all be plural: <i>las casas blancas</i>, not <i>las casas blanca</i>.</div><div class=\"tip\">💡 Tip: vowel → -s, consonant → -es. For -z, picture the \"z\" swapping into \"c\" in front of \"e\".</div>"
+    "en": "<p>Spanish plurals depend on how the singular ends. The article changes too (<b>el → los</b>, <b>la → las</b>).</p><table><tr><th>Ending</th><th>Rule</th><th>Example</th></tr><tr><td>vowel (a, e, i, o, u)</td><td>+ <b>-s</b></td><td>casa → casas</td></tr><tr><td>consonant</td><td>+ <b>-es</b></td><td>ciudad → ciudades</td></tr><tr><td>-z</td><td>z → <b>c</b> + -es</td><td>lápiz → lápices</td></tr><tr><td>-s (unstressed last syllable)</td><td>no change</td><td>el lunes → los lunes</td></tr><tr><td>-ión / -ón</td><td>accent disappears</td><td>canción → canciones</td></tr></table><p>Accents shift: <b>joven → jóvenes</b>, <b>examen → exámenes</b>, <b>carácter → caracteres</b>. A mixed group takes the masculine plural: <b>los hijos</b> can mean \"sons\" or \"children\".</p><ul><li>Dos <b>lápices</b> y tres <b>libros</b>. <i>Two pencils and three books.</i></li><li>Las <b>canciones</b> son bonitas. <i>The songs are pretty.</i></li><li>Tengo dos <b>hermanos</b>. <i>I have two brothers (or siblings).</i></li><li>Los <b>jóvenes</b> salen los <b>sábados</b>. <i>Young people go out on Saturdays.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English adds -s to everything, so learners write <i>*lápizes</i> or <i>*canciónes</i> without checking the accent rule. Do not forget that article, noun and adjective must all be plural: <i>las casas blancas</i>, not <i>las casas blanca</i>.</div><div class=\"tip\">💡 Tip: vowel → -s, consonant → -es. For -z, picture the \"z\" swapping into \"c\" in front of \"e\".</div>"
    },
    "exercises": [
     {
@@ -573,18 +584,18 @@
     },
     {
      "type": "choice",
-     "q": "Los ___ no tengo clase.",
+     "q": "___ no tengo clase.",
      "options": [
-      "lunes",
-      "luneses",
-      "lunez"
+      "Los lunes",
+      "Los luneses",
+      "Las lunes"
      ],
      "answer": 0,
      "tr": {
       "en": "I don't have class on Mondays."
      },
      "explain": {
-      "en": "Words ending in an unstressed -s do not change in the plural: el lunes, los lunes."
+      "en": "Words ending in an unstressed -s do not change in the plural: el lunes, los lunes. Days of the week are masculine."
      },
      "why": [
       null,
@@ -592,7 +603,7 @@
        "en": "Words in unstressed -s stay the same; no extra -es."
       },
       {
-       "en": "There is no -z in this word; the plural of lunes is lunes."
+       "en": "Days of the week are masculine: los lunes."
       }
      ]
     },
@@ -677,26 +688,26 @@
     },
     {
      "type": "choice",
-     "q": "Compré tres ___ en el mercado.",
+     "q": "Compré unas ___ para mi madre.",
      "options": [
-      "lápices",
-      "lápizes",
-      "lápiz"
+      "flor",
+      "flores",
+      "flors"
      ],
-     "answer": 0,
+     "answer": 1,
      "tr": {
-      "en": "I bought three pencils at the market."
+      "en": "I bought some flowers for my mother."
      },
      "explain": {
-      "en": "Nouns in -z change to -ces: lápices."
+      "en": "Consonant ending → add -es: flor → flores."
      },
      "why": [
+      {
+       "en": "After unas the noun must be plural."
+      },
       null,
       {
-       "en": "z must become c before e."
-      },
-      {
-       "en": "After tres the noun must be plural."
+       "en": "After a consonant we add -es, not just -s."
       }
      ]
     },
@@ -789,27 +800,27 @@
     },
     {
      "type": "choice",
-     "q": "Los ___ de la familia viven en Cádiz.",
+     "q": "Tengo un hijo y una hija: tengo dos ___.",
      "options": [
-      "padre",
-      "padreses",
-      "padres"
+      "hijas",
+      "hijos",
+      "hijo"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": {
-      "en": "The parents of the family live in Cádiz."
+      "en": "I have a son and a daughter: I have two children."
      },
      "explain": {
-      "en": "los padres can mean \"parents\" (mother and father)."
+      "en": "A mixed group takes the masculine plural: hijos = sons or children."
      },
      "why": [
       {
-       "en": "Los is plural, so the noun is too."
+       "en": "hijas would mean two daughters; a mixed group takes the masculine."
       },
+      null,
       {
-       "en": "padre + -es is wrong; padre ends in a vowel."
-      },
-      null
+       "en": "After dos the noun must be plural."
+      }
      ]
     },
     {
@@ -876,7 +887,7 @@
     "en": "Adjective agreement"
    },
    "intro": {
-    "en": "<p>Spanish adjectives <b>agree</b> in gender and number with the noun, and they usually come <b>after</b> the noun.</p><table><tr><th>Type</th><th>masc. sg.</th><th>fem. sg.</th><th>plural</th></tr><tr><td>-o / -a</td><td>alto</td><td>alta</td><td>altos / altas</td></tr><tr><td>-e</td><td>grande</td><td>grande</td><td>grandes</td></tr><tr><td>consonant</td><td>fácil</td><td>fácil</td><td>fáciles</td></tr><tr><td>nationality in consonant</td><td>español</td><td>española</td><td>españoles / españolas</td></tr></table><p>Adjectives of description and nationality go after the noun: <b>un coche rojo</b>, <b>una chica alemana</b>. Quantity and some common adjectives go before: <b>muchos amigos</b>, <b>mi primer día</b>. <b>Bueno, malo, primero, tercero, grande</b> shorten before a masculine singular noun: <b>un buen libro</b>, <b>un gran hombre</b> (but <b>una gran mujer</b>). Some adjectives change meaning: <b>un hombre pobre</b> (poor, no money) vs. <b>pobre hombre</b> (poor guy, pitiable).</p><ul><li>Una casa <b>pequeña</b>. <i>A small house.</i></li><li>Los libros son <b>caros</b>. <i>The books are expensive.</i></li><li>Es un <b>buen</b> médico. <i>He is a good doctor.</i></li><li>Mis amigas son <b>españolas</b>. <i>My friends are Spanish.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English puts adjectives first (<i>*una roja casa</i>) and never changes them. Don't forget the plural: <i>las chicas altas</i>. Nationalities are not capitalized and take feminine -a: <i>una profesora inglesa</i>.</div><div class=\"tip\">💡 Tip: think of the adjective as a \"tag\" that copies the noun's gender and number. Describing words go behind the noun.</div>"
+    "en": "<p>Spanish adjectives <b>agree</b> in gender and number with the noun, and they usually come <b>after</b> the noun.</p><table><tr><th>Type</th><th>masc. sg.</th><th>fem. sg.</th><th>plural</th></tr><tr><td>-o / -a</td><td>alto</td><td>alta</td><td>altos / altas</td></tr><tr><td>-e</td><td>grande</td><td>grande</td><td>grandes</td></tr><tr><td>consonant</td><td>fácil</td><td>fácil</td><td>fáciles</td></tr><tr><td>nationality in consonant</td><td>español</td><td>española</td><td>españoles / españolas</td></tr></table><p>Adjectives of description and nationality go after the noun: <b>un coche rojo</b>, <b>una chica alemana</b>. Quantity and some common adjectives go before: <b>muchos amigos</b>, <b>mi primer día</b>. <b>Bueno, malo, primero, tercero</b> shorten before a masculine singular noun: <b>un buen libro</b>, <b>el primer día</b>. <b>Grande</b> becomes <b>gran</b> before any singular noun: <b>un gran hombre</b>, <b>una gran mujer</b>. Some adjectives change meaning: <b>un hombre pobre</b> (poor, no money) vs. <b>pobre hombre</b> (poor guy, pitiable).</p><ul><li>Una casa <b>pequeña</b>. <i>A small house.</i></li><li>Los libros son <b>caros</b>. <i>The books are expensive.</i></li><li>Es un <b>buen</b> médico. <i>He is a good doctor.</i></li><li>Mis amigas son <b>españolas</b>. <i>My friends are Spanish.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English puts adjectives first (<i>*una roja casa</i>) and never changes them. Don't forget the plural: <i>las chicas altas</i>. Nationalities are not capitalized and take feminine -a: <i>una profesora inglesa</i>.</div><div class=\"tip\">💡 Tip: think of the adjective as a \"tag\" that copies the noun's gender and number. Describing words go behind the noun.</div>"
    },
    "exercises": [
     {
@@ -1084,7 +1095,7 @@
         "facil"
        ],
        "why": {
-        "en": "classes is plural, so the adjective needs -es."
+        "en": "clases is plural, so the adjective needs -es."
        }
       }
      ]
@@ -1326,7 +1337,7 @@
      "options": [
       "está",
       "es",
-      "hay"
+      "son"
      ],
      "answer": 1,
      "tr": {
@@ -1341,7 +1352,7 @@
       },
       null,
       {
-       "en": "hay means \"there is\" and doesn't describe a person."
+       "en": "son is plural; mi padre is singular."
       }
      ]
     },
@@ -1372,7 +1383,7 @@
     },
     {
      "type": "gap",
-     "q": "La reunión ___ a las tres. (ser)",
+     "q": "La reunión ___ a las tres.",
      "answer": [
       "es"
      ],
@@ -1388,7 +1399,7 @@
         "está"
        ],
        "why": {
-        "en": "time uses ser, not estar."
+        "en": "the time of an event uses ser, not estar."
        }
       },
       {
@@ -1396,7 +1407,7 @@
         "son"
        ],
        "why": {
-        "en": "\"la reunión\" is singular; son is only used for hours 2–12 as \"son las tres\"."
+        "en": "the subject la reunión is singular, so es (son las tres is only used for telling the time)."
        }
       }
      ]
@@ -1428,7 +1439,7 @@
     },
     {
      "type": "gap",
-     "q": "Mis padres ___ de Sevilla. (ser)",
+     "q": "Mis padres ___ de Sevilla.",
      "answer": [
       "son"
      ],
@@ -1463,7 +1474,7 @@
      "options": [
       "está",
       "es",
-      "hay"
+      "están"
      ],
      "answer": 0,
      "tr": {
@@ -1478,13 +1489,13 @@
        "en": "es would describe a permanent characteristic of the soup."
       },
       {
-       "en": "hay is not used with a subject like this."
+       "en": "están is plural; la sopa is singular."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Esta mesa ___ de madera. (ser)",
+     "q": "Esta mesa ___ de madera.",
      "answer": [
       "es"
      ],
@@ -1517,30 +1528,30 @@
      "type": "choice",
      "q": "Ese chico ___ muy aburrido; nadie quiere hablar con él.",
      "options": [
-      "tiene",
+      "está",
       "es",
-      "está"
+      "son"
      ],
      "answer": 1,
      "tr": {
-      "en": "That boy is very boring."
+      "en": "That boy is very boring; nobody wants to talk to him."
      },
      "explain": {
       "en": "ser aburrido = boring (a trait)."
      },
      "why": [
       {
-       "en": "tiene aburrido is not a possible phrase; \"tener\" does not combine with this adjective."
+       "en": "está aburrido would mean \"he is bored\"."
       },
       null,
       {
-       "en": "está aburrido would mean \"he is bored\"."
+       "en": "son is plural; ese chico is singular."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Ya ___ lista para salir. (estar, yo)",
+     "q": "Ya ___ lista para salir. (yo)",
      "answer": [
       "estoy"
      ],
@@ -1596,7 +1607,7 @@
     },
     {
      "type": "gap",
-     "q": "¿Qué hora ___? (ser)",
+     "q": "¿Qué hora ___?",
      "answer": [
       "es"
      ],
@@ -1631,7 +1642,7 @@
      "options": [
       "es",
       "está",
-      "hay"
+      "están"
      ],
      "answer": 1,
      "tr": {
@@ -1646,13 +1657,13 @@
       },
       null,
       {
-       "en": "hay doesn't take a subject like mi hermano."
+       "en": "están is plural; mi hermano is singular."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Los niños ___ en el parque. (estar)",
+     "q": "Los niños ___ en el parque.",
      "answer": [
       "están"
      ],
@@ -1685,11 +1696,11 @@
      "type": "choice",
      "q": "La fiesta ___ en mi casa.",
      "options": [
-      "es",
       "está",
-      "hay"
+      "es",
+      "son"
      ],
-     "answer": 0,
+     "answer": 1,
      "tr": {
       "en": "The party is at my house."
      },
@@ -1697,23 +1708,23 @@
       "en": "The location of an event takes ser."
      },
      "why": [
+      {
+       "en": "está is for the location of things and people, not events."
+      },
       null,
       {
-       "en": "está is for things and people, not events."
-      },
-      {
-       "en": "hay would mean \"there is a party\", which needs another sentence structure."
+       "en": "son is plural; la fiesta is singular."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "¿Cómo ___ tu madre? Hoy se la ve muy bien. (estar)",
+     "q": "¿Cómo ___ tu madre? ¿Ya se encuentra mejor?",
      "answer": [
       "está"
      ],
      "tr": {
-      "en": "How is your mother?"
+      "en": "How is your mother? Is she feeling better yet?"
      },
      "explain": {
       "en": "Asking about someone's health/state → estar."
@@ -1734,7 +1745,7 @@
      "q": "Mi profesora ___ muy simpática; siempre ayuda a todos.",
      "options": [
       "está",
-      "hay",
+      "son",
       "es"
      ],
      "answer": 2,
@@ -1749,7 +1760,7 @@
        "en": "está would mean she is being nice right now, not that she is a nice person."
       },
       {
-       "en": "hay does not work with a subject like this."
+       "en": "son is plural; mi profesora is singular."
       },
       null
      ]
@@ -2074,37 +2085,37 @@
     },
     {
      "type": "choice",
-     "q": "Ayer ___ una fiesta en mi barrio.",
+     "q": "Ayer ___ dos fiestas en mi barrio.",
      "options": [
-      "había",
-      "hay",
-      "hubo"
+      "hubieron",
+      "hubo",
+      "estuvieron"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": {
-      "en": "There was a party in my neighbourhood yesterday."
+      "en": "There were two parties in my neighbourhood yesterday."
      },
      "explain": {
-      "en": "Single completed event in the past: hubo."
+      "en": "hubo (past of hay) stays singular even with a plural noun, and dos fiestas is indefinite → haber, not estar."
      },
      "why": [
       {
-       "en": "había would be a description of a background state, not a one-time event."
+       "en": "haber meaning \"there is/are\" never goes plural: hubo, not hubieron."
       },
+      null,
       {
-       "en": "hay is present."
-      },
-      null
+       "en": "estuvieron needs a definite subject (las fiestas estuvieron...); dos fiestas is indefinite."
+      }
      ]
     },
     {
      "type": "gap",
-     "q": "Mis primos ___ en la sala. (estar)",
+     "q": "Mis primos ___ en la sala.",
      "answer": [
       "están"
      ],
      "tr": {
-      "en": "My cousins are in the room."
+      "en": "My cousins are in the living room."
      },
      "explain": {
       "en": "Definite plural subject → estar."
@@ -2305,7 +2316,7 @@
     },
     {
      "type": "gap",
-     "q": "___ casa es muy grande. (our, fem.)",
+     "q": "___ casa es muy grande. (our)",
      "answer": [
       "Nuestra"
      ],
@@ -2331,12 +2342,20 @@
        "why": {
         "en": "casa is singular."
        }
+      },
+      {
+       "a": [
+        "Nuestros"
+       ],
+       "why": {
+        "en": "casa is feminine singular."
+       }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "___ libro (here, near me) es muy interesante.",
+     "q": "___ libro que tengo aquí en la mano es muy interesante.",
      "options": [
       "Aquel",
       "Ese",
@@ -2344,17 +2363,17 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "This book is very interesting."
+      "en": "This book I have here in my hand is very interesting."
      },
      "explain": {
-      "en": "este = near the speaker."
+      "en": "The book is in the speaker's hand (aquí): este."
      },
      "why": [
       {
-       "en": "aquel = far from both."
+       "en": "aquel = far from both speakers."
       },
       {
-       "en": "ese = near the listener."
+       "en": "ese = near the listener, not in the speaker's hand."
       },
       null
      ]
@@ -2448,26 +2467,26 @@
     },
     {
      "type": "choice",
-     "q": "Ellos venden ___ casa.",
+     "q": "Ellos venden ___ coches.",
      "options": [
-      "sus",
       "su",
-      "suya"
+      "sus",
+      "suyos"
      ],
      "answer": 1,
      "tr": {
-      "en": "They are selling their house."
+      "en": "They are selling their cars."
      },
      "explain": {
-      "en": "su refers to one thing owned: casa."
+      "en": "The things owned (coches) are plural: sus. The number of owners doesn't matter."
      },
      "why": [
       {
-       "en": "sus is plural."
+       "en": "su is singular; coches is plural (the owners being several doesn't count)."
       },
       null,
       {
-       "en": "suya can't stand before the noun."
+       "en": "suyos is the stressed form and cannot stand before the noun."
       }
      ]
     },
@@ -2498,7 +2517,7 @@
     },
     {
      "type": "gap",
-     "q": "Quiero ___ camisa. (this, fem.)",
+     "q": "Quiero ___ camisa. (this)",
      "answer": [
       "esta"
      ],
@@ -2523,6 +2542,14 @@
        ],
        "why": {
         "en": "camisa is singular."
+       }
+      },
+      {
+       "a": [
+        "esto"
+       ],
+       "why": {
+        "en": "esto is neutral and is never used before a noun."
        }
       }
      ]
@@ -2585,7 +2612,7 @@
     },
     {
      "type": "choice",
-     "q": "___ es mi hermano Pablo, que está a mi lado.",
+     "q": "___ es mi hermano Pablo, que está aquí a mi lado.",
      "options": [
       "Este",
       "Ese",
@@ -2593,32 +2620,32 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "This is my brother."
+      "en": "This is my brother Pablo, who is here next to me."
      },
      "explain": {
-      "en": "Introducing a person near you: este es mi hermano."
+      "en": "Introducing a person next to the speaker: este es mi hermano."
      },
      "why": [
       null,
       {
-       "en": "ese is for someone near the listener."
+       "en": "ese is for someone near the listener, not next to the speaker."
       },
       {
-       "en": "esto is neutral and used for objects or ideas, not for naming a person."
+       "en": "esto is neutral and used for objects or ideas, not for introducing a person."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Nuestros amigos viven lejos. ___ amigos viven lejos. (your, vosotros)",
+     "q": "Chicos, ¿___ amigos también viven en Madrid? (your, vosotros)",
      "answer": [
       "Vuestros"
      ],
      "tr": {
-      "en": "Your friends live far away."
+      "en": "Guys, do your friends live in Madrid too?"
      },
      "explain": {
-      "en": "vuestros agrees with amigos."
+      "en": "vosotros → vuestro; it agrees with amigos (masculine plural): vuestros."
      },
      "mistakes": [
       {
@@ -2626,7 +2653,7 @@
         "Nuestros"
        ],
        "why": {
-        "en": "that means \"our\"."
+        "en": "nuestros means \"our\"."
        }
       },
       {
@@ -2635,6 +2662,22 @@
        ],
        "why": {
         "en": "amigos is masculine."
+       }
+      },
+      {
+       "a": [
+        "Vuestro"
+       ],
+       "why": {
+        "en": "amigos is plural."
+       }
+      },
+      {
+       "a": [
+        "Sus"
+       ],
+       "why": {
+        "en": "sus is for ustedes/ellos; the hint asks for the vosotros form."
        }
       }
      ]
@@ -2645,14 +2688,14 @@
      "options": [
       "aquel",
       "este",
-      "esa"
+      "aquella"
      ],
      "answer": 0,
      "tr": {
       "en": "Look at that building in the distance, the tallest in the city."
      },
      "explain": {
-      "en": "del fondo = far away from both speakers: aquel."
+      "en": "del fondo = far away from both speakers: aquel (masculine, agrees with edificio)."
      },
      "why": [
       null,
@@ -2660,7 +2703,7 @@
        "en": "este is for something near the speaker."
       },
       {
-       "en": "esa is feminine; edificio is masculine."
+       "en": "aquella is feminine; edificio is masculine."
       }
      ]
     }
@@ -2903,7 +2946,7 @@
     },
     {
      "type": "choice",
-     "q": "La tienda abre a las ocho de la ___.",
+     "q": "La panadería abre muy temprano, a las seis de la ___.",
      "options": [
       "mañana",
       "noche",
@@ -2911,32 +2954,32 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "The shop opens at eight in the morning."
+      "en": "The bakery opens very early, at six in the morning."
      },
      "explain": {
-      "en": "Opening hour 8 a.m. → de la mañana."
+      "en": "Very early → 6 a.m. → de la mañana."
      },
      "why": [
       null,
       {
-       "en": "Eight at night would be \"de la noche\"."
+       "en": "de la noche is for late-evening and night hours, not early morning."
       },
       {
-       "en": "Eight in the afternoon would be \"de la tarde\"."
+       "en": "las seis de la tarde is 6 p.m., not \"very early\"."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Hay ___ mil habitantes en el pueblo. (2)",
+     "q": "Hay ___ habitantes en el pueblo. (2,000)",
      "answer": [
-      "dos"
+      "dos mil"
      ],
      "tr": {
       "en": "There are two thousand inhabitants in the town."
      },
      "explain": {
-      "en": "mil does not take -s: dos mil."
+      "en": "mil never takes -s and is written as a separate word: dos mil."
      },
      "mistakes": [
       {
@@ -2944,15 +2987,23 @@
         "dos miles"
        ],
        "why": {
-        "en": "mil never pluralizes."
+        "en": "mil never pluralizes: dos mil."
        }
       },
       {
        "a": [
-        "doscientos mil"
+        "dosmil"
        ],
        "why": {
-        "en": "that is 200,000."
+        "en": "write it as two words: dos mil."
+       }
+      },
+      {
+       "a": [
+        "doscientos"
+       ],
+       "why": {
+        "en": "doscientos is 200."
        }
       }
      ]
@@ -2975,15 +3026,15 @@
         "séptimo"
        ],
        "why": {
-        "en": "dates use cardinal, not ordinal numbers (except sometimes \"primero\")."
+        "en": "dates use cardinal, not ordinal numbers (only the 1st can be \"primero\")."
        }
       },
       {
        "a": [
-        "sieto"
+        "setenta"
        ],
        "why": {
-        "en": "spelling: siete."
+        "en": "setenta is 70."
        }
       }
      ]
@@ -2993,7 +3044,7 @@
      "q": "Son las ___ de la noche. (11:00 p.m.)",
      "options": [
       "once",
-      "uno",
+      "veintitrés",
       "doce"
      ],
      "answer": 0,
@@ -3001,12 +3052,12 @@
       "en": "It's eleven at night."
      },
      "explain": {
-      "en": "23:00 → las once de la noche."
+      "en": "With de la noche use the 12-hour clock: las once de la noche."
      },
      "why": [
       null,
       {
-       "en": "uno is not an hour here; it would be la una."
+       "en": "The 24-hour clock isn't combined with de la noche: say las once de la noche (or las veintitrés)."
       },
       {
        "en": "doce would be midnight."
@@ -3071,58 +3122,67 @@
     },
     {
      "type": "gap",
-     "q": "Mi habitación es la número ___. (13)",
+     "q": "Mi habitación es la número ___. (16)",
      "answer": [
-      "trece"
+      "dieciséis"
      ],
      "tr": {
-      "en": "My room is number thirteen."
+      "en": "My room is number sixteen."
      },
      "explain": {
-      "en": "13 = trece."
+      "en": "16 to 19 are written as one word: dieciséis."
      },
      "mistakes": [
       {
        "a": [
-        "tredece"
+        "diez y seis",
+        "diezyseis"
        ],
        "why": {
-        "en": "13 is trece."
+        "en": "16 is written as one word: dieciséis."
        }
       },
       {
        "a": [
-        "diez y tres"
+        "sesenta"
        ],
        "why": {
-        "en": "from 16 to 29 it's one word, but 13 is trece."
+        "en": "sesenta is 60."
+       }
+      },
+      {
+       "a": [
+        "seis"
+       ],
+       "why": {
+        "en": "seis is 6."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "La película termina ___ las once y veinte.",
+     "q": "La entrada cuesta ___ euros. (110)",
      "options": [
-      "en",
-      "de",
-      "a"
+      "ciento diez",
+      "cien diez",
+      "cientos diez"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "The film ends at 11:20."
+      "en": "The ticket costs 110 euros."
      },
      "explain": {
-      "en": "A + la hora = at what time."
+      "en": "100 + another number = ciento: ciento diez."
      },
      "why": [
+      null,
       {
-       "en": "en is not used before times."
+       "en": "cien is only for exactly 100 (or before a noun); with another number use ciento."
       },
       {
-       "en": "de means \"from/of\"."
-      },
-      null
+       "en": "cientos is plural (\"hundreds\"); 110 is ciento diez."
+      }
      ]
     }
    ]
@@ -3224,12 +3284,12 @@
      "q": "¿___ vienes a la fiesta? Con mi hermana.",
      "options": [
       "Con quién",
-      "Qué con",
-      "Quién con"
+      "Quién",
+      "Con qué"
      ],
      "answer": 0,
      "tr": {
-      "en": "Who are you coming to the party with?"
+      "en": "Who are you coming to the party with? With my sister."
      },
      "explain": {
       "en": "The preposition goes in front: con quién."
@@ -3237,16 +3297,16 @@
      "why": [
       null,
       {
-       "en": "qué asks about things, not people."
+       "en": "The preposition con is missing; it must come before quién."
       },
       {
-       "en": "In Spanish the preposition cannot come after the question word."
+       "en": "qué asks about things; the answer is a person."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "¿___ es tu teléfono? (which number is it)",
+     "q": "¿___ es tu número de teléfono?",
      "answer": [
       "Cuál"
      ],
@@ -3254,7 +3314,7 @@
       "en": "What is your phone number?"
      },
      "explain": {
-      "en": "Cuál + ser asks for one item from a set (a number)."
+      "en": "Cuál + ser asks for one specific item from a set (a number)."
      },
      "mistakes": [
       {
@@ -3262,7 +3322,7 @@
         "Qué"
        ],
        "why": {
-        "en": "¿Qué es tu teléfono? asks for a definition."
+        "en": "¿Qué es...? asks for a definition; to ask for the number use cuál."
        }
       },
       {
@@ -3270,7 +3330,7 @@
         "Cuáles"
        ],
        "why": {
-        "en": "teléfono is singular."
+        "en": "número is singular."
        }
       }
      ]
@@ -3310,15 +3370,15 @@
       "en": "When are you arriving, tomorrow or on Friday?"
      },
      "explain": {
-      "en": "Time → cuándo."
+      "en": "The options are times → cuándo."
      },
      "mistakes": [
       {
        "a": [
-        "Cuanto"
+        "Cuánto"
        ],
        "why": {
-        "en": "question words need an accent and the right form."
+        "en": "cuánto means \"how much\"."
        }
       },
       {
@@ -3327,6 +3387,14 @@
        ],
        "why": {
         "en": "that asks about place."
+       }
+      },
+      {
+       "a": [
+        "Cuál"
+       ],
+       "why": {
+        "en": "the answer is a time, so cuándo."
        }
       }
      ]
@@ -3392,7 +3460,7 @@
       "en": "Where are you going? I'm going to the cinema."
      },
      "explain": {
-      "en": "Verbs of motion take adónde (where to)."
+      "en": "With a verb of motion standard Spanish asks adónde (where to)."
      },
      "why": [
       {
@@ -3400,7 +3468,7 @@
       },
       null,
       {
-       "en": "dónde asks about location, not destination (though a donde is common in speech)."
+       "en": "dónde asks where something is; for a destination use adónde (¿Dónde vas? is only colloquial)."
       }
      ]
     },
@@ -3422,15 +3490,15 @@
         "Porque"
        ],
        "why": {
-        "en": "porque is the answer word."
+        "en": "porque (one word) is the answer word \"because\"."
        }
       },
       {
        "a": [
-        "Porqué"
+        "Para qué"
        ],
        "why": {
-        "en": "porqué (noun) means \"the reason\"."
+        "en": "para qué asks \"what for\"; the answer porque asks for a reason: por qué."
        }
       }
      ]
@@ -3462,7 +3530,7 @@
     },
     {
      "type": "gap",
-     "q": "¿___ personas vienen a la cena? (how many, fem.)",
+     "q": "¿___ personas vienen a la cena? (how many)",
      "answer": [
       "Cuántas"
      ],
@@ -3484,6 +3552,14 @@
       {
        "a": [
         "Cuánto"
+       ],
+       "why": {
+        "en": "personas is plural."
+       }
+      },
+      {
+       "a": [
+        "Cuánta"
        ],
        "why": {
         "en": "personas is plural."
@@ -3518,31 +3594,40 @@
     },
     {
      "type": "gap",
-     "q": "¿___ vive tu abuela? Con mi tía. (with whom)",
+     "q": "¿___ es este regalo? Para mi madre. (for whom)",
      "answer": [
-      "Con quién"
+      "Para quién"
      ],
      "tr": {
-      "en": "Who does your grandmother live with? With my aunt."
+      "en": "Who is this present for? For my mother."
      },
      "explain": {
-      "en": "The preposition comes first: con quién."
+      "en": "The preposition comes first: para quién."
      },
      "mistakes": [
       {
        "a": [
-        "Quién con"
+        "Quién para",
+        "Quién"
        ],
        "why": {
-        "en": "the preposition goes in front."
+        "en": "the preposition goes in front of quién."
        }
       },
       {
        "a": [
-        "Con qué"
+        "Para qué"
        ],
        "why": {
-        "en": "qué asks about things, not people."
+        "en": "qué asks about things; the answer is a person."
+       }
+      },
+      {
+       "a": [
+        "Por quién"
+       ],
+       "why": {
+        "en": "the answer is para mi madre (recipient), so para quién."
        }
       }
      ]
@@ -3726,24 +3811,24 @@
      "type": "choice",
      "q": "Voy a ___ ahora mismo.",
      "options": [
-      "ducho",
       "ducharme",
-      "me ducho a"
+      "duchar",
+      "me duchar"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
       "en": "I'm going to take a shower right now."
      },
      "explain": {
-      "en": "After ir a the infinitive takes the pronoun: ducharme (or me voy a duchar)."
+      "en": "After ir a the pronoun attaches to the infinitive: ducharme (or: me voy a duchar)."
      },
      "why": [
-      {
-       "en": "ducho is a conjugated verb; ir a needs an infinitive."
-      },
       null,
       {
-       "en": "me ducho a is not grammatical after voy."
+       "en": "The reflexive pronoun is missing: ducharse → ducharme."
+      },
+      {
+       "en": "The pronoun can't stand between voy a and the infinitive: ducharme or me voy a duchar."
       }
      ]
     },
@@ -3805,57 +3890,65 @@
     },
     {
      "type": "gap",
-     "q": "¿A qué hora ___ despiertas? (tú)",
+     "q": "¿A qué hora ___ por la mañana? (despertarse, tú)",
      "answer": [
-      "te"
+      "te despiertas"
      ],
      "tr": {
-      "en": "What time do you wake up?"
+      "en": "What time do you wake up in the morning?"
      },
      "explain": {
-      "en": "tú → te."
+      "en": "despertarse: tú → te + stem change e→ie: te despiertas."
      },
      "mistakes": [
       {
        "a": [
-        "se"
+        "despiertas"
        ],
        "why": {
-        "en": "se is for third person."
+        "en": "the reflexive pronoun te is missing."
        }
       },
       {
        "a": [
-        "me"
+        "te despertas"
        ],
        "why": {
-        "en": "me is for yo."
+        "en": "despertar changes e→ie: despiertas."
+       }
+      },
+      {
+       "a": [
+        "se despierta"
+       ],
+       "why": {
+        "en": "that is the él/ella form."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Los niños ___ duermen enseguida.",
+     "q": "Los niños están muy cansados y ___ enseguida en el coche. (fall asleep)",
      "options": [
-      "se",
-      "os",
-      "te"
+      "se duermen",
+      "duermen",
+      "se dormen"
      ],
      "answer": 0,
      "tr": {
-      "en": "The children fall asleep right away."
+      "en": "The children are very tired and fall asleep right away in the car."
      },
      "explain": {
-      "en": "dormirse = fall asleep; ellos → se."
+      "en": "dormirse = fall asleep (dormir = sleep); o→ue: se duermen."
      },
      "why": [
       null,
       {
-       "en": "os is for vosotros."
+       "en": "duermen means \"they sleep\"; \"fall asleep\" is dormirse."
       },
       {
-       "en": "te is for tú."
+       "en": "dormir changes o→ue: duermen."
       }
      ]
     },
@@ -3892,26 +3985,26 @@
     },
     {
      "type": "choice",
-     "q": "Ayer ___ dormí a las once.",
+     "q": "Es muy tarde: yo ___ ya. (leave)",
      "options": [
-      "te",
-      "me",
-      "se"
+      "me voy",
+      "voy",
+      "se va"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
-      "en": "Yesterday I fell asleep at eleven."
+      "en": "It's very late: I'm leaving now."
      },
      "explain": {
-      "en": "The verb form dormí is yo, so me."
+      "en": "irse = to leave: yo me voy."
      },
      "why": [
-      {
-       "en": "te goes with tú."
-      },
       null,
       {
-       "en": "se goes with él/ella."
+       "en": "voy alone means \"I go\" and needs a destination; \"to leave\" is irse."
+      },
+      {
+       "en": "se va is the él/ella form."
       }
      ]
     },
@@ -3948,26 +4041,26 @@
     },
     {
      "type": "choice",
-     "q": "¿Por qué no ___ quedas en casa? (tú)",
+     "q": "Mañana ___ a mi abuela por teléfono.",
      "options": [
-      "te",
-      "me",
-      "se"
+      "llamo",
+      "me llamo",
+      "se llama"
      ],
      "answer": 0,
      "tr": {
-      "en": "Why don't you stay at home?"
+      "en": "Tomorrow I'm calling my grandmother on the phone."
      },
      "explain": {
-      "en": "tú → te."
+      "en": "Calling someone is llamar (not reflexive); llamarse means \"to be called\"."
      },
      "why": [
       null,
       {
-       "en": "me is for yo."
+       "en": "me llamo means \"my name is\"; calling someone is llamar a."
       },
       {
-       "en": "se is for third person."
+       "en": "se llama means \"his/her name is\" and isn't the yo form."
       }
      ]
     },
@@ -4042,26 +4135,26 @@
    "exercises": [
     {
      "type": "choice",
-     "q": "Yo ___ hablo francés.",
+     "q": "Yo ___ francés. (I don't speak)",
      "options": [
-      "nada",
-      "no",
-      "nunca no"
+      "no hablo",
+      "hablo no",
+      "no hablo no"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
       "en": "I don't speak French."
      },
      "explain": {
-      "en": "No goes before the verb."
+      "en": "no goes directly before the verb."
      },
      "why": [
-      {
-       "en": "nada means \"nothing\", not a verb negation."
-      },
       null,
       {
-       "en": "nunca no is a double mistake here."
+       "en": "no goes before the verb, not after it like German \"nicht\"."
+      },
+      {
+       "en": "A second no is not used here."
       }
      ]
     },
@@ -4100,25 +4193,25 @@
      "type": "choice",
      "q": "___ viene a la fiesta.",
      "options": [
+      "Nadie",
       "No nadie",
-      "Alguien no",
-      "Nadie"
+      "Nadie no"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
       "en": "Nobody is coming to the party."
      },
      "explain": {
-      "en": "A negative word before the verb needs no \"no\": Nadie viene."
+      "en": "A negative word before the verb needs no \"no\": Nadie viene (or: No viene nadie)."
      },
      "why": [
+      null,
       {
-       "en": "When nadie comes first, no extra no is used."
+       "en": "no can't stand before nadie: Nadie viene or No viene nadie."
       },
       {
-       "en": "Alguien no means \"someone does not\"."
-      },
-      null
+       "en": "When nadie comes before the verb, no extra no is used."
+      }
      ]
     },
     {
@@ -4157,7 +4250,7 @@
      "q": "A mí no me gusta el té y a ella ___.",
      "options": [
       "también",
-      "nunca",
+      "también no",
       "tampoco"
      ],
      "answer": 2,
@@ -4165,14 +4258,14 @@
       "en": "I don't like tea and neither does she."
      },
      "explain": {
-      "en": "tampoco = neither/also not."
+      "en": "After a negative statement, \"neither\" = tampoco."
      },
      "why": [
       {
-       "en": "también is positive (\"also\")."
+       "en": "también is positive (\"also\") and agrees with a positive statement."
       },
       {
-       "en": "nunca means \"never\"."
+       "en": "también no doesn't exist: use tampoco."
       },
       null
      ]
@@ -4292,31 +4385,31 @@
     },
     {
      "type": "gap",
-     "q": "No sé ___ de política. (nothing)",
+     "q": "Antes fumaba, pero ___ fumo. (not anymore)",
      "answer": [
-      "nada"
+      "ya no"
      ],
      "tr": {
-      "en": "I know nothing about politics."
+      "en": "I used to smoke, but I don't smoke anymore."
      },
      "explain": {
-      "en": "no + verb + nada."
+      "en": "ya no = not anymore."
      },
      "mistakes": [
       {
        "a": [
-        "algo"
+        "todavía no"
        ],
        "why": {
-        "en": "algo is positive."
+        "en": "todavía no means \"not yet\"."
        }
       },
       {
        "a": [
-        "nadie"
+        "no más"
        ],
        "why": {
-        "en": "nadie refers to people."
+        "en": "use ya no for \"not anymore\"."
        }
       }
      ]
@@ -4379,26 +4472,26 @@
     },
     {
      "type": "choice",
-     "q": "Ella nunca llega tarde, ___.",
+     "q": "No tengo ___ idea.",
      "options": [
-      "y yo tampoco",
-      "y yo también",
-      "y yo siempre"
+      "ninguna",
+      "ningún",
+      "nada"
      ],
      "answer": 0,
      "tr": {
-      "en": "She is never late, and neither am I."
+      "en": "I have no idea."
      },
      "explain": {
-      "en": "tampoco = neither."
+      "en": "idea is feminine: ninguna idea."
      },
      "why": [
       null,
       {
-       "en": "también would make it positive: \"I am also (never) late\" mixes meanings."
+       "en": "ningún is only used before masculine nouns; idea is feminine."
       },
       {
-       "en": "siempre contradicts the negative idea."
+       "en": "nada cannot modify a noun."
       }
      ]
     },
@@ -4406,14 +4499,13 @@
      "type": "gap",
      "q": "Nunca hago ___. (anything bad)",
      "answer": [
-      "nada malo",
-      "nada"
+      "nada malo"
      ],
      "tr": {
       "en": "I never do anything bad."
      },
      "explain": {
-      "en": "After a verb with nunca, use nada: nada malo (double negative allowed)."
+      "en": "After a negative word like nunca, \"anything\" is nada: nada malo."
      },
      "mistakes": [
       {
@@ -4421,7 +4513,7 @@
         "algo malo"
        ],
        "why": {
-        "en": "after nunca (a negative word) we use nada, not algo."
+        "en": "after nunca (a negative word) use nada, not algo."
        }
       },
       {
@@ -4431,31 +4523,39 @@
        "why": {
         "en": "nadie is for people."
        }
+      },
+      {
+       "a": [
+        "nada"
+       ],
+       "why": {
+        "en": "the hint asks for \"anything bad\": nada malo."
+       }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "___ me gusta el pescado.",
+     "q": "A mí ___ gusta el pescado. (I don't like)",
      "options": [
-      "No a mí",
-      "A mí no",
-      "A mí nada"
+      "no me",
+      "me no",
+      "no"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
       "en": "I don't like fish."
      },
      "explain": {
-      "en": "A mí no me gusta... (no before the verb group)."
+      "en": "no comes before the object pronoun: no me gusta."
      },
      "why": [
-      {
-       "en": "The word order is wrong: no goes before the pronoun me."
-      },
       null,
       {
-       "en": "nada alone cannot replace the verb negation."
+       "en": "no must come before the pronoun me."
+      },
+      {
+       "en": "gustar always needs the pronoun me, even with a mí."
       }
      ]
     },
@@ -4594,7 +4694,7 @@
       "en": "We go to Barcelona by train."
      },
      "explain": {
-      "en": "Means of transport takes en."
+      "en": "Means of transport takes en: en tren, en coche, en avión."
      },
      "mistakes": [
       {
@@ -4602,7 +4702,7 @@
         "por"
        ],
        "why": {
-        "en": "por tren is possible in some contexts but en tren is the standard."
+        "en": "Spanish says en tren for travelling by train; por is not used for your means of transport."
        }
       },
       {
@@ -4611,6 +4711,14 @@
        ],
        "why": {
         "en": "con would mean \"accompanied by\"."
+       }
+      },
+      {
+       "a": [
+        "a"
+       ],
+       "why": {
+        "en": "a is only used in a pie / a caballo; vehicles take en."
        }
       }
      ]
@@ -4642,7 +4750,7 @@
     },
     {
      "type": "gap",
-     "q": "Ella viene ___ trabajo ahora. (del)",
+     "q": "Ella viene ___ trabajo ahora.",
      "answer": [
       "del"
      ],
@@ -4650,7 +4758,7 @@
       "en": "She is coming from work now."
      },
      "explain": {
-      "en": "de + el → del."
+      "en": "Origin → de; de + el contracts to del."
      },
      "mistakes": [
       {
@@ -4658,15 +4766,16 @@
         "de el"
        ],
        "why": {
-        "en": "this contraction is obligatory."
+        "en": "de + el must contract to del."
        }
       },
       {
        "a": [
-        "al"
+        "al",
+        "a el"
        ],
        "why": {
-        "en": "al = a + el; here we need origin."
+        "en": "al = a + el (to the); here we need origin (from the)."
        }
       }
      ]
@@ -4684,14 +4793,14 @@
       "en": "I see your brother on the street."
      },
      "explain": {
-      "en": "A specific person as direct object needs personal a."
+      "en": "A specific person as direct object needs the personal a."
      },
      "why": [
       {
-       "en": "Without personal a the sentence is incorrect."
+       "en": "Without the personal a the sentence is incorrect: a specific person as direct object needs a."
       },
       {
-       "en": "en is not used here."
+       "en": "en marks a place; your brother is not a place but the person you see."
       },
       null
      ]
@@ -4740,15 +4849,15 @@
       "en": "Ana's book is very interesting."
      },
      "explain": {
-      "en": "Possession: el libro de Ana."
+      "en": "Possession: el libro de Ana (Spanish has no 's)."
      },
      "why": [
       null,
       {
-       "en": "a doesn't express possession."
+       "en": "en marks a place, not possession."
       },
       {
-       "en": "Spanish has no 's; it needs de."
+       "en": "a doesn't express possession; Spanish uses de instead of 's."
       }
      ]
     },
@@ -4796,11 +4905,11 @@
       "en": "We are in March."
      },
      "explain": {
-      "en": "Months take en."
+      "en": "Months and years take en: en marzo, en 2020."
      },
      "why": [
       {
-       "en": "a marks direction or time."
+       "en": "a is used for clock times (a las tres), not for months."
       },
       null,
       {
@@ -4866,7 +4975,7 @@
     },
     {
      "type": "gap",
-     "q": "Llegamos ___ aeropuerto a las diez. (al)",
+     "q": "Llegamos ___ aeropuerto a las diez.",
      "answer": [
       "al"
      ],
@@ -4879,10 +4988,19 @@
      "mistakes": [
       {
        "a": [
-        "en el"
+        "en el",
+        "en"
        ],
        "why": {
-        "en": "llegar takes a, not en."
+        "en": "llegar takes a (destination), not en."
+       }
+      },
+      {
+       "a": [
+        "a el"
+       ],
+       "why": {
+        "en": "a + el must contract to al."
        }
       },
       {
@@ -4897,15 +5015,15 @@
     },
     {
      "type": "choice",
-     "q": "Hablamos ___ el examen.",
+     "q": "Hablamos ___ examen de mañana.",
      "options": [
       "del",
-      "en el",
+      "de el",
       "al"
      ],
      "answer": 0,
      "tr": {
-      "en": "We talk about the exam."
+      "en": "We are talking about tomorrow's exam."
      },
      "explain": {
       "en": "hablar de = talk about; de + el = del."
@@ -4913,24 +5031,24 @@
      "why": [
       null,
       {
-       "en": "hablar en el suggests \"speak in the exam\"."
+       "en": "de + el must contract to del."
       },
       {
-       "en": "hablar a is \"speak to someone\"."
+       "en": "al = a + el; hablar a is \"speak to someone\", not \"about\"."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Esta carta es ___ mi madre.",
+     "q": "Esta carta es ___ mi madre; me la escribió desde Chile.",
      "answer": [
       "de"
      ],
      "tr": {
-      "en": "This letter is from my mother."
+      "en": "This letter is from my mother; she wrote it to me from Chile."
      },
      "explain": {
-      "en": "de = from / of."
+      "en": "de = from (the sender/origin)."
      },
      "mistakes": [
       {
@@ -4938,7 +5056,15 @@
         "a"
        ],
        "why": {
-        "en": "a would mean \"to my mother\"."
+        "en": "a doesn't express origin; and the recipient would be para mi madre."
+       }
+      },
+      {
+       "a": [
+        "para"
+       ],
+       "why": {
+        "en": "para would mean the letter is for her, but she wrote it."
        }
       },
       {
@@ -4946,7 +5072,7 @@
         "desde"
        ],
        "why": {
-        "en": "desde needs a time or place of origin."
+        "en": "desde marks a starting point in space or time, not the sender."
        }
       }
      ]
@@ -5159,7 +5285,7 @@
     },
     {
      "type": "gap",
-     "q": "A mí me ___ el café. (encantar, 3rd sg.)",
+     "q": "A mí me ___ el café. (encantar)",
      "answer": [
       "encanta"
      ],
@@ -5167,7 +5293,7 @@
       "en": "I love coffee."
      },
      "explain": {
-      "en": "encantar works like gustar: encanta (singular subject)."
+      "en": "encantar works like gustar: encanta (singular subject el café)."
      },
      "mistakes": [
       {
@@ -5183,7 +5309,7 @@
         "encanto"
        ],
        "why": {
-        "en": "I am not the subject."
+        "en": "I am not the subject; the coffee is."
        }
       }
      ]
@@ -5231,7 +5357,7 @@
         "mi"
        ],
        "why": {
-        "en": "possessive isn't used with doler."
+        "en": "me already shows whose head it is; Spanish uses the article, not a possessive."
        }
       },
       {
@@ -5239,7 +5365,7 @@
         "una"
        ],
        "why": {
-        "en": "unas would be \"some\"."
+        "en": "una cabeza sounds as if you had several heads; body parts take the definite article."
        }
       }
      ]
@@ -5327,15 +5453,15 @@
     },
     {
      "type": "gap",
-     "q": "Me ___ los zapatos nuevos. (quedar bien, 3rd pl.)",
+     "q": "Me ___ bien los zapatos nuevos. (quedar)",
      "answer": [
       "quedan"
      ],
      "tr": {
-      "en": "The new shoes fit me."
+      "en": "The new shoes fit me well."
      },
      "explain": {
-      "en": "quedar follows the gustar pattern, plural subject: quedan."
+      "en": "quedar bien (to fit/suit) follows the gustar pattern; plural subject los zapatos: quedan."
      },
      "mistakes": [
       {
@@ -5351,7 +5477,7 @@
         "quedo"
        ],
        "why": {
-        "en": "I am not the subject."
+        "en": "I am not the subject; the shoes are."
        }
       }
      ]
@@ -5485,7 +5611,7 @@
      "type": "choice",
      "q": "Este restaurante es ___ que el otro.",
      "options": [
-      "más bueno",
+      "tan bueno",
       "más mejor",
       "mejor"
      ],
@@ -5498,33 +5624,41 @@
      },
      "why": [
       {
-       "en": "más bueno is not used for quality; use mejor."
+       "en": "tan bueno needs como (as good as), not que."
       },
       {
-       "en": "más mejor is a double comparative."
+       "en": "más mejor is a double comparative; mejor already means \"better\"."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "Tengo ___ de diez euros. (more)",
+     "q": "Tengo más ___ diez euros.",
      "answer": [
-      "más"
+      "de"
      ],
      "tr": {
       "en": "I have more than ten euros."
      },
      "explain": {
-      "en": "With numbers use más de."
+      "en": "Before a number, \"than\" is de: más de diez."
      },
      "mistakes": [
       {
        "a": [
-        "menos"
+        "que"
        ],
        "why": {
-        "en": "that would mean \"less\"."
+        "en": "before a number Spanish uses más de, not más que."
+       }
+      },
+      {
+       "a": [
+        "como"
+       ],
+       "why": {
+        "en": "como belongs to tan/tanto … como."
        }
       }
      ]
@@ -5556,31 +5690,31 @@
     },
     {
      "type": "gap",
-     "q": "Ella es tan inteligente ___ su madre.",
+     "q": "Ella tiene ___ paciencia como su madre. (as much)",
      "answer": [
-      "como"
+      "tanta"
      ],
      "tr": {
-      "en": "She is as intelligent as her mother."
+      "en": "She has as much patience as her mother."
      },
      "explain": {
-      "en": "tan + adj. + como."
+      "en": "tanto agrees with the noun: paciencia is feminine singular → tanta."
      },
      "mistakes": [
       {
        "a": [
-        "que"
+        "tanto"
        ],
        "why": {
-        "en": "que is used with más/menos."
+        "en": "tanto must agree with paciencia (feminine): tanta."
        }
       },
       {
        "a": [
-        "de"
+        "tan"
        ],
        "why": {
-        "en": "de is used with numbers."
+        "en": "tan goes before adjectives/adverbs; before a noun use tanto/a."
        }
       }
      ]
@@ -5645,7 +5779,7 @@
      "type": "choice",
      "q": "Tu coche es ___ que el mío.",
      "options": [
-      "más malo",
+      "más mal",
       "peor",
       "más peor"
      ],
@@ -5658,7 +5792,7 @@
      },
      "why": [
       {
-       "en": "más malo is not standard for quality."
+       "en": "mal is an adverb; the comparative of malo is peor."
       },
       null,
       {
@@ -5668,24 +5802,31 @@
     },
     {
      "type": "gap",
-     "q": "Corro tan ___ como tú. (rápido)",
+     "q": "Corro ___ rápido como tú.",
      "answer": [
-      "rápido",
-      "rápidamente"
+      "tan"
      ],
      "tr": {
       "en": "I run as fast as you."
      },
      "explain": {
-      "en": "tan + adverb: tan rápido."
+      "en": "tan + adjective/adverb + como = as … as."
      },
      "mistakes": [
       {
        "a": [
-        "más rápido"
+        "tanto"
        ],
        "why": {
-        "en": "this changes the structure."
+        "en": "tanto goes before nouns or after verbs; before rápido use tan."
+       }
+      },
+      {
+       "a": [
+        "más"
+       ],
+       "why": {
+        "en": "más needs que, not como."
        }
       }
      ]
@@ -5717,7 +5858,7 @@
     },
     {
      "type": "gap",
-     "q": "Mi abuela es ___ de setenta años. (more)",
+     "q": "Mi abuela tiene ___ de setenta años. (over)",
      "answer": [
       "más"
      ],
@@ -5725,7 +5866,7 @@
       "en": "My grandmother is over seventy."
      },
      "explain": {
-      "en": "más de + number."
+      "en": "Age uses tener; with a number: más de setenta."
      },
      "mistakes": [
       {
@@ -5733,7 +5874,15 @@
         "mayor"
        ],
        "why": {
-        "en": "that is an adjective."
+        "en": "mayor is an adjective (older); before a number use más de."
+       }
+      },
+      {
+       "a": [
+        "tanto"
+       ],
+       "why": {
+        "en": "tanto is for \"as much as\"."
        }
       }
      ]
@@ -5744,22 +5893,22 @@
      "options": [
       "más",
       "mejor",
-      "mayor"
+      "tanto"
      ],
      "answer": 0,
      "tr": {
       "en": "It is hotter today than yesterday."
      },
      "explain": {
-      "en": "más calor que = more heat than."
+      "en": "más + noun + que: más calor que."
      },
      "why": [
       null,
       {
-       "en": "mejor means better."
+       "en": "mejor means better, not more."
       },
       {
-       "en": "mayor is used for age/size."
+       "en": "tanto needs como, not que."
       }
      ]
     },
@@ -5799,7 +5948,7 @@
      "q": "Mi hermana canta ___ que yo.",
      "options": [
       "mejor",
-      "más mejor",
+      "más bien",
       "más buena"
      ],
      "answer": 0,
@@ -5807,15 +5956,15 @@
       "en": "My sister sings better than I do."
      },
      "explain": {
-      "en": "mejor is also the comparative of the adverb bien."
+      "en": "mejor is also the comparative of the adverb bien: cantar bien → cantar mejor."
      },
      "why": [
       null,
       {
-       "en": "más mejor is a double comparative."
+       "en": "bien has the irregular comparative mejor; más bien means \"rather\"."
       },
       {
-       "en": "más buena is wrong; use the irregular form."
+       "en": "buena is an adjective; to describe how she sings you need the adverb form: mejor."
       }
      ]
     },
@@ -5869,22 +6018,22 @@
      "options": [
       "más",
       "mayor",
-      "mas"
+      "muy"
      ],
      "answer": 0,
      "tr": {
       "en": "It is the biggest city in Spain."
      },
      "explain": {
-      "en": "el/la + más + adjective + de."
+      "en": "el/la + (noun) + más + adjective + de."
      },
      "why": [
       null,
       {
-       "en": "mayor is used for age or importance."
+       "en": "mayor already means \"bigger\"; it cannot stand before grande."
       },
       {
-       "en": "mas without an accent means \"but\"."
+       "en": "muy grande means \"very big\", not \"the biggest\"; a superlative needs más."
       }
      ]
     },
@@ -5924,23 +6073,23 @@
      "q": "Este hotel es ___ de la ciudad.",
      "options": [
       "el mejor",
-      "más mejor",
-      "el más bueno"
+      "el más mejor",
+      "mejor"
      ],
      "answer": 0,
      "tr": {
       "en": "This hotel is the best in the city."
      },
      "explain": {
-      "en": "bueno has the irregular superlative el mejor."
+      "en": "bueno has the irregular superlative el mejor (article + mejor)."
      },
      "why": [
       null,
       {
-       "en": "más mejor is wrong; mejor is already a comparative."
+       "en": "el más mejor is wrong; mejor already contains \"more\"."
       },
       {
-       "en": "el más bueno is not the standard form for quality."
+       "en": "Without the article it is only a comparative; \"the best\" needs el mejor."
       }
      ]
     },
@@ -5977,27 +6126,27 @@
     },
     {
      "type": "choice",
-     "q": "La clase es ___ fácil.",
+     "q": "Los ejercicios de hoy son ___. (fácil, -ísimo)",
      "options": [
-      "el más",
-      "tanto",
-      "muy"
+      "facilísimos",
+      "fácilísimos",
+      "fácilesísimos"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "The class is very easy."
+      "en": "Today's exercises are extremely easy."
      },
      "explain": {
-      "en": "muy + adjective = very."
+      "en": "fácil → facilísimo; the accent moves to -ísimo; plural masculine: facilísimos."
      },
      "why": [
+      null,
       {
-       "en": "el más would need a noun and de."
+       "en": "A word has only one written accent; it moves to -ísimo: facilísimos."
       },
       {
-       "en": "tanto cannot modify an adjective."
-      },
-      null
+       "en": "-ísimo is added to the singular stem, not to the plural fáciles."
+      }
      ]
     },
     {
@@ -6089,26 +6238,26 @@
     },
     {
      "type": "choice",
-     "q": "Es ___ coche más caro de la tienda.",
+     "q": "Es ___ de la tienda.",
      "options": [
-      "la",
-      "el",
-      "lo"
+      "el coche más caro",
+      "el más caro coche",
+      "el coche el más caro"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
       "en": "It is the most expensive car in the shop."
      },
      "explain": {
-      "en": "coche is masculine: el coche más caro."
+      "en": "Word order: article + noun + más + adjective + de."
      },
      "why": [
-      {
-       "en": "la is feminine."
-      },
       null,
       {
-       "en": "lo is neuter."
+       "en": "In Spanish the noun comes before más + adjective (English order doesn't work)."
+      },
+      {
+       "en": "The article is not repeated before más."
       }
      ]
     },
@@ -6145,26 +6294,26 @@
     },
     {
      "type": "choice",
-     "q": "Mi hermana es la ___ de la familia.",
+     "q": "Mi hermana tiene 40 años y nosotros, 30 y 35: es la ___ de los tres.",
      "options": [
-      "más grande",
       "mayor",
+      "menor",
       "más mayor"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
-      "en": "My sister is the oldest in the family."
+      "en": "My sister is 40 and we are 30 and 35: she is the oldest of the three."
      },
      "explain": {
       "en": "mayor = older (age); la mayor = the oldest."
      },
      "why": [
-      {
-       "en": "más grande means bigger in size."
-      },
       null,
       {
-       "en": "más mayor is not standard."
+       "en": "menor means younger; she is the oldest."
+      },
+      {
+       "en": "mayor is already a comparative; la más mayor is non-standard (only colloquial in Spain)."
       }
      ]
     },
@@ -6178,23 +6327,32 @@
       "en": "These houses are extremely expensive."
      },
      "explain": {
-      "en": "caro → carísimo (c → qu before i); feminine plural: carísimas."
+      "en": "caro → drop the final vowel → car- + -ísimo; feminine plural: carísimas."
      },
      "mistakes": [
+      {
+       "a": [
+        "caroísimas",
+        "caroisimas"
+       ],
+       "why": {
+        "en": "drop the final vowel before -ísimo: car-ísimas."
+       }
+      },
+      {
+       "a": [
+        "carísimos"
+       ],
+       "why": {
+        "en": "casas is feminine: carísimas."
+       }
+      },
       {
        "a": [
         "caríssimas"
        ],
        "why": {
-        "en": "wrong spelling."
-       }
-      },
-      {
-       "a": [
-        "caricísimas"
-       ],
-       "why": {
-        "en": "the c changes to qu: carísimas."
+        "en": "Spanish has -ísimo with one s."
        }
       }
      ]
@@ -6226,7 +6384,7 @@
     },
     {
      "type": "gap",
-     "q": "Es la ___ alumna de la clase. (mejor)",
+     "q": "Es la ___ alumna de la clase. (bueno)",
      "answer": [
       "mejor"
      ],
@@ -6234,7 +6392,7 @@
       "en": "She is the best student in the class."
      },
      "explain": {
-      "en": "mejor is the irregular form; used with article la."
+      "en": "bueno has the irregular superlative la mejor (+ noun + de)."
      },
      "mistakes": [
       {
@@ -6242,15 +6400,16 @@
         "más mejor"
        ],
        "why": {
-        "en": "double comparison."
+        "en": "double comparison; mejor already means \"better/best\"."
        }
       },
       {
        "a": [
+        "más buena",
         "mas buena"
        ],
        "why": {
-        "en": "use the irregular form."
+        "en": "use the irregular form mejor."
        }
       }
      ]
@@ -6282,27 +6441,27 @@
     },
     {
      "type": "choice",
-     "q": "Este examen es ___ de todos. (the hardest)",
+     "q": "El viaje en autobús fue ___. (largo, -ísimo)",
      "options": [
-      "más el difícil",
-      "el difícil más",
-      "el más difícil"
+      "larguísimo",
+      "largísimo",
+      "larguísima"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "This exam is the hardest of all."
+      "en": "The bus journey was extremely long."
      },
      "explain": {
-      "en": "Structure: article + más + adjective."
+      "en": "largo → larguísimo: g becomes gu before i to keep the hard g sound."
      },
      "why": [
+      null,
       {
-       "en": "The article must come first."
+       "en": "g before i would sound like the Spanish j; the spelling must change to gu."
       },
       {
-       "en": "The order must be article + más + adjective."
-      },
-      null
+       "en": "viaje is masculine: larguísimo."
+      }
      ]
     }
    ]
@@ -6488,25 +6647,25 @@
     },
     {
      "type": "choice",
-     "q": "Voy a comprar ___ mañana. (el coche)",
+     "q": "¿El coche? ___ voy a comprar mañana.",
      "options": [
-      "la",
-      "le",
-      "lo"
+      "La",
+      "Le",
+      "Lo"
      ],
      "answer": 2,
      "tr": {
-      "en": "I am going to buy it tomorrow."
+      "en": "The car? I am going to buy it tomorrow."
      },
      "explain": {
-      "en": "coche masculine → lo; can also be: voy a comprarlo."
+      "en": "coche is masculine → lo; before the conjugated verb (or attached: voy a comprarlo)."
      },
      "why": [
       {
        "en": "la is feminine."
       },
       {
-       "en": "le is for a person, indirect."
+       "en": "le is an indirect object pronoun; it is not used for things."
       },
       null
      ]
@@ -6600,7 +6759,7 @@
     },
     {
      "type": "choice",
-     "q": "No ___ conozco a esa chica.",
+     "q": "¿Esa chica? No ___ conozco.",
      "options": [
       "le",
       "la",
@@ -6608,14 +6767,14 @@
      ],
      "answer": 1,
      "tr": {
-      "en": "I don't know that girl."
+      "en": "That girl? I don't know her."
      },
      "explain": {
       "en": "chica is feminine: la."
      },
      "why": [
       {
-       "en": "le is indirect."
+       "en": "le is an indirect object pronoun."
       },
       null,
       {
@@ -6656,83 +6815,84 @@
     },
     {
      "type": "choice",
-     "q": "¿Ves las fotos? Sí, ___ veo.",
+     "q": "¿Ves a tus primos a menudo? — Sí, ___ veo todos los domingos.",
      "options": [
-      "las",
       "los",
-      "le"
+      "les",
+      "las"
      ],
      "answer": 0,
      "tr": {
-      "en": "Do you see the photos? Yes, I see them."
+      "en": "Do you see your cousins often? — Yes, I see them every Sunday."
      },
      "explain": {
-      "en": "fotos is feminine plural: las."
+      "en": "primos is masculine plural, direct object → los."
      },
      "why": [
       null,
       {
-       "en": "los is masculine plural."
+       "en": "les is the indirect object pronoun; for a direct object the standard form is los."
       },
       {
-       "en": "le is an indirect object pronoun and singular."
+       "en": "las is feminine; primos is masculine."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Puedes llamar___ mañana. (to us, nos)",
+     "q": "No tengo tu número, pero tú tienes el mío: puedes llamar___ mañana.",
      "answer": [
-      "nos"
+      "me"
      ],
      "tr": {
-      "en": "You can call us tomorrow."
+      "en": "I don't have your number, but you have mine: you can call me tomorrow."
      },
      "explain": {
-      "en": "Pronoun attached to the infinitive: llamarnos."
+      "en": "Pronoun attached to the infinitive: llamarme."
      },
      "mistakes": [
       {
        "a": [
-        "os"
+        "te"
        ],
        "why": {
-        "en": "os is \"you all\"."
+        "en": "te would be \"you\"; the person to be called is the speaker."
        }
       },
       {
        "a": [
-        "me"
+        "mi",
+        "mí"
        ],
        "why": {
-        "en": "me is \"me\"."
+        "en": "mí is used after prepositions; attached to the verb you need me."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "¿Conocéis a mi hermana? Sí, ___ conocemos.",
+     "q": "¿Nos oís bien? — Sí, ___ oímos perfectamente.",
      "options": [
-      "lo",
       "os",
-      "la"
+      "nos",
+      "los"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "Do you know my sister?"
+      "en": "Can you (all) hear us well? — Yes, we hear you perfectly."
      },
      "explain": {
-      "en": "hermana is feminine: la."
+      "en": "The question uses vosotros (oís), so the answer addresses vosotros: os (Spain)."
      },
      "why": [
+      null,
       {
-       "en": "lo is masculine."
+       "en": "nos would mean \"us\"; we are answering about you (all)."
       },
       {
-       "en": "os is the pronoun for \"you all\"."
-      },
-      null
+       "en": "los would be \"them\" or ustedes; the question uses vosotros."
+      }
      ]
     },
     {
@@ -6806,15 +6966,15 @@
     },
     {
      "type": "gap",
-     "q": "¿___ prestas tu bolígrafo? (to me)",
+     "q": "¿___ prestas tu bolígrafo, por favor? Es que yo no tengo.",
      "answer": [
       "Me"
      ],
      "tr": {
-      "en": "Will you lend me your pen?"
+      "en": "Will you lend me your pen, please? I don't have one."
      },
      "explain": {
-      "en": "me = to me."
+      "en": "The speaker (yo) is the one who receives the pen → me."
      },
      "mistakes": [
       {
@@ -6822,7 +6982,7 @@
         "Te"
        ],
        "why": {
-        "en": "te would mean \"to you\"."
+        "en": "te would mean \"to you\", but the speaker needs the pen."
        }
       },
       {
@@ -6830,7 +6990,15 @@
         "Le"
        ],
        "why": {
-        "en": "le is third person."
+        "en": "le is third person (to him/her)."
+       }
+      },
+      {
+       "a": [
+        "Mi"
+       ],
+       "why": {
+        "en": "mi is a possessive (my); the pronoun is me."
        }
       }
      ]
@@ -6893,7 +7061,7 @@
     },
     {
      "type": "choice",
-     "q": "Mi madre ___ dice que estudie más. (to me)",
+     "q": "Mi madre siempre ___ dice que estudie más, pero yo no le hago caso.",
      "options": [
       "me",
       "te",
@@ -6901,18 +7069,18 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "My mother tells me to study more."
+      "en": "My mother always tells me to study more, but I don't listen to her."
      },
      "explain": {
-      "en": "to me → me."
+      "en": "The person who is told (yo, see \"yo no le hago caso\") → me."
      },
      "why": [
       null,
       {
-       "en": "te would be \"to you\"."
+       "en": "te would be \"to you\", but the sentence is about me (yo)."
       },
       {
-       "en": "le would be \"to him/her\"."
+       "en": "le would be \"to him/her\"; the one being told is yo."
       }
      ]
     },
@@ -6974,49 +7142,57 @@
     },
     {
      "type": "gap",
-     "q": "Nos ___ muchos regalos nuestros abuelos. (mandar)",
+     "q": "A mi hermana y a mí, nuestros abuelos ___ mandan muchos regalos.",
      "answer": [
-      "mandan"
+      "nos"
      ],
      "tr": {
-      "en": "Our grandparents send us many presents."
+      "en": "Our grandparents send my sister and me lots of presents."
      },
      "explain": {
-      "en": "Subject abuelos (plural) → mandan; nos = to us."
+      "en": "a mi hermana y a mí = to us → nos (doubled with the a-phrase)."
      },
      "mistakes": [
       {
        "a": [
-        "manda"
+        "les"
        ],
        "why": {
-        "en": "abuelos is plural."
+        "en": "les is for ellos/ellas; \"a mí\" is included, so it is \"to us\"."
        }
       },
       {
        "a": [
-        "mandamos"
+        "os"
        ],
        "why": {
-        "en": "we are not the subject."
+        "en": "os is for vosotros (to you all)."
+       }
+      },
+      {
+       "a": [
+        "me"
+       ],
+       "why": {
+        "en": "Two people receive the presents (my sister and I) → nos."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "¿___ explicas la lección? (a mí)",
+     "q": "A nosotros no ___ explicaron bien la lección.",
      "options": [
-      "Os",
-      "Me",
-      "Le"
+      "os",
+      "nos",
+      "les"
      ],
      "answer": 1,
      "tr": {
-      "en": "Will you explain the lesson to me?"
+      "en": "They didn't explain the lesson to us properly."
      },
      "explain": {
-      "en": "a mí → me."
+      "en": "a nosotros → nos (the a-phrase is doubled by the pronoun)."
      },
      "why": [
       {
@@ -7024,7 +7200,7 @@
       },
       null,
       {
-       "en": "le is third person."
+       "en": "les is for ellos/ellas/ustedes."
       }
      ]
     },
@@ -7061,26 +7237,26 @@
     },
     {
      "type": "choice",
-     "q": "Te quiero ___ algo.",
+     "q": "Juan, tengo que ___ algo: mañana no puedo venir.",
      "options": [
-      "decir",
-      "digo",
-      "dice"
+      "decirte",
+      "te decir",
+      "decirlo"
      ],
      "answer": 0,
      "tr": {
-      "en": "I want to tell you something."
+      "en": "Juan, I have to tell you something: I can't come tomorrow."
      },
      "explain": {
-      "en": "quiero + infinitive: decir; the pronoun te already precedes."
+      "en": "The indirect pronoun te attaches to the infinitive: decirte (or: te tengo que decir)."
      },
      "why": [
       null,
       {
-       "en": "digo can't follow quiero."
+       "en": "A pronoun cannot stand between tengo que and the infinitive; attach it (decirte) or put it before tengo."
       },
       {
-       "en": "dice is conjugated."
+       "en": "lo is a direct object pronoun, but algo is already the direct object; you need the person (te)."
       }
      ]
     },
@@ -7173,26 +7349,26 @@
     },
     {
      "type": "choice",
-     "q": "Ellos nos ___ una carta ayer.",
+     "q": "Señores, ahora mismo ___ traigo la cuenta.",
      "options": [
-      "escribió",
-      "escribieron",
-      "escribimos"
+      "les",
+      "los",
+      "os"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
-      "en": "They wrote us a letter yesterday."
+      "en": "Gentlemen, I'll bring you the bill right away."
      },
      "explain": {
-      "en": "Subject ellos → escribieron."
+      "en": "Señores are addressed as ustedes; the indirect pronoun for ustedes is les."
      },
      "why": [
-      {
-       "en": "escribió is singular."
-      },
       null,
       {
-       "en": "escribimos would mean \"we wrote\"."
+       "en": "los is a direct object pronoun; the people receive the bill (indirect object)."
+      },
+      {
+       "en": "os is for vosotros; señores are addressed formally (ustedes)."
       }
      ]
     },
@@ -7237,7 +7413,7 @@
     "en": "Double pronouns (se lo)"
    },
    "intro": {
-    "en": "<p>When a sentence has both an indirect and a direct pronoun, the order is always <b>indirect + direct</b> (<b>I-D</b>): <b>Me lo das</b>, <b>Te la envío</b>.</p><table><tr><th>IO + DO</th><th>example</th></tr><tr><td>me + lo/la/los/las</td><td>Me lo das. <i>You give it to me.</i></td></tr><tr><td>te + lo/la/…</td><td>Te la compro. <i>I buy it for you.</i></td></tr><tr><td>le/les + lo/la/… → <b>se lo/la/los/las</b></td><td>Se lo digo. <i>I tell it to him/her/them.</i></td></tr><tr><td>nos + lo/la/…</td><td>Nos las manda. <i>He sends them to us.</i></td></tr></table><p><b>Key rule</b>: <b>le/les</b> before <b>lo, la, los, las</b> becomes <b>se</b>: <b>Le doy el libro → Se lo doy</b> (not <i>*Le lo doy</i>). This se has nothing to do with reflexive se. For clarity add <b>a él / a ella / a ustedes / a ellos</b>: <b>Se lo doy a Ana.</b></p><p>Position is the same as with single pronouns. With infinitives, gerunds and positive commands, attach both and add an <b>accent</b> to keep the stress: <b>dármelo, dándoselo, dímelo, cómpramelo</b>. Negative commands keep them in front: <b>No me lo digas</b>.</p><ul><li>¿El libro? <b>Te lo</b> presto. <i>The book? I'll lend it to you.</i></li><li>Quiero explicár<b>selo</b>. <i>I want to explain it to him.</i></li><li><b>Se las</b> dimos ayer. <i>We gave them to him yesterday.</i></li><li>Dí<b>melo</b>. <i>Tell it to me.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Le lo digo</i> must be <i>Se lo digo</i>. Don't change the order: <i>*Lo me das</i> is wrong. <i>Se</i> stays singular even for plural people: <i>Se lo doy a ellos</i>. Forgetting the accent: <i>*dandolo</i> → <i>dándolo</i>.</div><div class=\"tip\">💡 Tip: two L's never meet: le lo → se lo. Remember \"I before D\" (indirect before direct), like \"RID\": Reflexive, Indirect, Direct.</div>"
+    "en": "<p>When a sentence has both an indirect and a direct pronoun, the order is always <b>indirect + direct</b> (<b>I-D</b>): <b>Me lo das</b>, <b>Te la envío</b>.</p><table><tr><th>IO + DO</th><th>example</th></tr><tr><td>me + lo/la/los/las</td><td>Me lo das. <i>You give it to me.</i></td></tr><tr><td>te + lo/la/…</td><td>Te la compro. <i>I buy it for you.</i></td></tr><tr><td>le/les + lo/la/… → <b>se lo/la/los/las</b></td><td>Se lo digo. <i>I tell it to him/her/you (usted)/them.</i></td></tr><tr><td>nos + lo/la/…</td><td>Nos las manda. <i>He sends them to us.</i></td></tr><tr><td>os + lo/la/…</td><td>Os lo explico. <i>I explain it to you all.</i> (Spain)</td></tr></table><p><b>Key rule</b>: <b>le/les</b> before <b>lo, la, los, las</b> becomes <b>se</b>: <b>Le doy el libro → Se lo doy</b> (not <i>*Le lo doy</i>). This se has nothing to do with reflexive se. For clarity add <b>a él / a ella / a usted / a ustedes / a ellos</b>: <b>Se lo doy a Ana.</b></p><p>Position is the same as with single pronouns. With infinitives, gerunds and positive commands, attach both and add an <b>accent</b> to keep the stress: <b>dármelo, dándoselo, dímelo, cómpramelo</b>. Negative commands keep them in front: <b>No me lo digas</b>.</p><ul><li>¿El libro? <b>Te lo</b> presto. <i>The book? I'll lend it to you.</i></li><li>Quiero explicár<b>selo</b>. <i>I want to explain it to him.</i></li><li><b>Se las</b> dimos ayer. <i>We gave them to him yesterday.</i></li><li>Dí<b>melo</b>. <i>Tell it to me.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Le lo digo</i> must be <i>Se lo digo</i>. Don't change the order: <i>*Lo me das</i> is wrong. <i>Se</i> stays singular even for plural people: <i>Se lo doy a ellos</i>. Forgetting the accent: <i>*dandolo</i> → <i>dándolo</i>.</div><div class=\"tip\">💡 Tip: two L's never meet: le lo → se lo. Remember \"I before D\" (indirect before direct), like \"RID\": Reflexive, Indirect, Direct.</div>"
    },
    "exercises": [
     {
@@ -7354,23 +7530,27 @@
     },
     {
      "type": "choice",
-     "q": "¿La verdad? Quiero decír___ ahora. (a ti)",
+     "q": "¿La verdad? Si quieres, puedo ___ ahora mismo.",
      "options": [
-      "tela",
-      "te la",
-      "telo"
+      "decírtela",
+      "decirtela",
+      "te la decir",
+      "decírtelo"
      ],
      "answer": 0,
      "tr": {
-      "en": "The truth? I want to tell it to you now."
+      "en": "The truth? If you want, I can tell it to you right now."
      },
      "explain": {
-      "en": "Attached to the infinitive: decir + te + la = decírtela (accent added)."
+      "en": "Both pronouns attach to the infinitive (te + la, verdad is feminine) and an accent keeps the stress: decírtela. Also possible: te la puedo decir."
      },
      "why": [
       null,
       {
-       "en": "The pronouns attach to the infinitive as one word, not separated."
+       "en": "With two attached pronouns the stress needs a written accent: decírtela."
+      },
+      {
+       "en": "The pronouns can't stand between puedo and the infinitive; attach them (decírtela) or put them before puedo (te la puedo decir)."
       },
       {
        "en": "verdad is feminine, so la, not lo."
@@ -7410,7 +7590,7 @@
     },
     {
      "type": "choice",
-     "q": "A mis padres ___ compré ayer. (el coche)",
+     "q": "¿El coche nuevo? A mis padres ___ compré el año pasado.",
      "options": [
       "lo les",
       "se lo",
@@ -7418,48 +7598,66 @@
      ],
      "answer": 1,
      "tr": {
-      "en": "I bought it for my parents yesterday."
+      "en": "The new car? I bought it for my parents last year."
      },
      "explain": {
-      "en": "les + lo → se lo."
+      "en": "les + lo → se lo (se stays the same for plural people)."
      },
      "why": [
       {
-       "en": "lo les has the wrong order."
+       "en": "lo les has the wrong order and les must become se."
       },
       null,
       {
-       "en": "les lo is not used; it becomes se lo."
+       "en": "les lo is not used; les before lo becomes se."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Si quieres el libro, ___ doy mañana. (te lo)",
+     "q": "Señores, si quieren las entradas, ___ doy mañana.",
      "answer": [
-      "te lo"
+      "se las"
      ],
      "tr": {
-      "en": "If you want the book, I'll give it to you tomorrow."
+      "en": "Gentlemen, if you want the tickets, I'll give them to you tomorrow."
      },
      "explain": {
-      "en": "te + lo."
+      "en": "Indirect object ustedes (les) + direct object las entradas (las) → les las → se las."
      },
      "mistakes": [
       {
        "a": [
-        "lo te"
+        "les las"
        ],
        "why": {
-        "en": "indirect pronoun first."
+        "en": "les before las becomes se."
        }
       },
       {
        "a": [
+        "las les",
+        "las se"
+       ],
+       "why": {
+        "en": "The indirect pronoun comes first: se las."
+       }
+      },
+      {
+       "a": [
+        "os las"
+       ],
+       "why": {
+        "en": "os is for vosotros; \"quieren\" and \"señores\" mean ustedes → se."
+       }
+      },
+      {
+       "a": [
+        "se los",
         "se lo"
        ],
        "why": {
-        "en": "that would be him/her."
+        "en": "entradas is feminine plural → las."
        }
       }
      ]
@@ -7491,7 +7689,7 @@
     },
     {
      "type": "gap",
-     "q": "¿Los regalos? Ya ___ di a mis primos. (them, to them)",
+     "q": "¿Los regalos? Ya ___ di a mis primos.",
      "answer": [
       "se los"
      ],
@@ -7499,7 +7697,7 @@
       "en": "The presents? I already gave them to my cousins."
      },
      "explain": {
-      "en": "les + los → se los."
+      "en": "les (a mis primos) + los (los regalos) → se los."
      },
      "mistakes": [
       {
@@ -7512,66 +7710,86 @@
       },
       {
        "a": [
-        "los se"
+        "los se",
+        "los les"
        ],
        "why": {
-        "en": "the indirect pronoun comes first."
+        "en": "The indirect pronoun comes first."
+       }
+      },
+      {
+       "a": [
+        "se lo",
+        "se las"
+       ],
+       "why": {
+        "en": "regalos is masculine plural → los."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "No ___ digas a nadie. (it, to anyone: el secreto)",
+     "q": "¿El secreto? Por favor, ___ a tus padres.",
      "options": [
-      "lo se",
-      "lo",
-      "le"
+      "no se lo cuentes",
+      "no cuéntaselo",
+      "no les lo cuentes"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
-      "en": "Don't tell it to anyone."
+      "en": "The secret? Please don't tell it to your parents."
      },
      "explain": {
-      "en": "With a negative command the pronoun goes before the verb: no lo digas."
+      "en": "Negative command: pronouns go before the verb, and les + lo → se lo: no se lo cuentes."
      },
      "why": [
-      {
-       "en": "The order is wrong: se would come first (se lo), and there is no indirect object here."
-      },
       null,
       {
-       "en": "le would repeat the person; the secret is the direct object."
+       "en": "Pronouns are attached only to positive commands (cuéntaselo); with no they go in front."
+      },
+      {
+       "en": "les before lo becomes se."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Cuando llegues, cuéntame___. (la historia, to me)",
+     "q": "¿La historia de tu viaje? ¡___ ahora! (contar, command tú, to me)",
      "answer": [
-      "la"
+      "Cuéntamela"
      ],
      "tr": {
-      "en": "When you arrive, tell me the story."
+      "en": "The story of your trip? Tell it to me now!"
      },
      "explain": {
-      "en": "The command already has me attached; the direct pronoun la (the story, feminine) is added: cuéntamela."
+      "en": "Positive command: attach me + la (historia is feminine) and add the accent: cuéntamela."
      },
      "mistakes": [
       {
        "a": [
-        "lo"
+        "Me la cuentas",
+        "Me la cuenta"
        ],
        "why": {
-        "en": "historia is feminine."
+        "en": "A positive command is needed: attach the pronouns to cuenta → cuéntamela."
        }
       },
       {
        "a": [
-        "las"
+        "Cuéntamelo"
        ],
        "why": {
-        "en": "historia is singular."
+        "en": "historia is feminine → la."
+       }
+      },
+      {
+       "a": [
+        "Cuéntalame",
+        "Cuéntala me"
+       ],
+       "why": {
+        "en": "Order is indirect + direct, written as one word: cuéntamela."
        }
       }
      ]
@@ -7603,31 +7821,48 @@
     },
     {
      "type": "gap",
-     "q": "¿El dinero? ___ devolveré el lunes.",
+     "q": "Don Pedro, no se preocupe: el dinero ___ devuelvo el lunes, sin falta.",
      "answer": [
-      "Te lo"
+      "se lo"
      ],
      "tr": {
-      "en": "The money? I'll give it back to you on Monday."
+      "en": "Don Pedro, don't worry: I'll give the money back to you on Monday, without fail."
      },
      "explain": {
-      "en": "te + lo."
+      "en": "Don Pedro is addressed as usted (no se preocupe): le + lo (el dinero) → se lo."
      },
      "mistakes": [
       {
        "a": [
-        "Lo te"
+        "le lo"
        ],
        "why": {
-        "en": "indirect first."
+        "en": "le before lo becomes se."
        }
       },
       {
        "a": [
-        "Se lo"
+        "te lo"
        ],
        "why": {
-        "en": "se lo is third person."
+        "en": "Don Pedro is addressed formally (usted: no se preocupe), so te doesn't fit; usted → se."
+       }
+      },
+      {
+       "a": [
+        "lo le",
+        "lo se"
+       ],
+       "why": {
+        "en": "The indirect pronoun comes first."
+       }
+      },
+      {
+       "a": [
+        "se la"
+       ],
+       "why": {
+        "en": "dinero is masculine → lo."
        }
       }
      ]
@@ -7815,7 +8050,7 @@
     },
     {
      "type": "choice",
-     "q": "Camino ___ el parque todos los días.",
+     "q": "Cuando voy al trabajo, paso ___ el parque.",
      "options": [
       "por",
       "para",
@@ -7823,18 +8058,18 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "I walk through the park every day."
+      "en": "When I go to work, I pass through the park."
      },
      "explain": {
-      "en": "Route/through → por."
+      "en": "Route / through a place → pasar por."
      },
      "why": [
       null,
       {
-       "en": "para would indicate the destination."
+       "en": "para would indicate the destination, but the park is only on the way."
       },
       {
-       "en": "en doesn't convey movement through."
+       "en": "pasar en is not used for going through a place."
       }
      ]
     },
@@ -7871,56 +8106,48 @@
     },
     {
      "type": "choice",
-     "q": "Salimos ___ Madrid mañana.",
+     "q": "Mañana salimos ___ Madrid; llegaremos allí por la noche.",
      "options": [
       "por",
       "para",
-      "a"
+      "de"
      ],
      "answer": 1,
      "tr": {
-      "en": "We leave for Madrid tomorrow."
+      "en": "Tomorrow we leave for Madrid; we'll arrive there at night."
      },
      "explain": {
-      "en": "Destination → salir para."
+      "en": "Destination → salir para (also: salir hacia)."
      },
      "why": [
       {
-       "en": "por Madrid would mean \"around Madrid\"."
+       "en": "salir por Madrid would mean going out in/around Madrid, not travelling there."
       },
       null,
       {
-       "en": "a is not used with salir for destinations in this way."
+       "en": "salir de Madrid means leaving Madrid, but we arrive there."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Trabajo ___ una empresa internacional.",
+     "q": "___ ser extranjero, habla muy bien español.",
      "answer": [
-      "para"
+      "Para"
      ],
      "tr": {
-      "en": "I work for an international company."
+      "en": "For a foreigner, he speaks Spanish very well."
      },
      "explain": {
-      "en": "Beneficiary/employer → para."
+      "en": "Comparison with what is expected (\"considering that…\") → para."
      },
      "mistakes": [
       {
        "a": [
-        "por"
+        "Por"
        ],
        "why": {
-        "en": "por would mean \"on behalf of\"."
-       }
-      },
-      {
-       "a": [
-        "en"
-       ],
-       "why": {
-        "en": "trabajar en is \"work at (a place)\"."
+        "en": "Por ser extranjero would mean \"because he is a foreigner\", which makes no sense here."
        }
       }
      ]
@@ -8040,26 +8267,26 @@
     },
     {
      "type": "choice",
-     "q": "Tomo una pastilla ___ el dolor de cabeza.",
+     "q": "¿Tienes algo ___ el dolor de cabeza?",
      "options": [
       "por",
       "para",
-      "a"
+      "de"
      ],
      "answer": 1,
      "tr": {
-      "en": "I take a pill for my headache."
+      "en": "Do you have something for a headache?"
      },
      "explain": {
-      "en": "Purpose/remedy → para."
+      "en": "Purpose / remedy → para."
      },
      "why": [
       {
-       "en": "por the headache would suggest the pill's cause."
+       "en": "por would give a cause; a remedy is for a purpose → para."
       },
       null,
       {
-       "en": "a is not used."
+       "en": "algo de means \"some of\", which doesn't fit."
       }
      ]
     },
@@ -8067,13 +8294,14 @@
      "type": "gap",
      "q": "Vamos al supermercado ___ pan.",
      "answer": [
-      "por"
+      "por",
+      "a por"
      ],
      "tr": {
-      "en": "We are going to the supermarket for bread (to get bread)."
+      "en": "We're going to the supermarket to get bread."
      },
      "explain": {
-      "en": "ir por = to go get."
+      "en": "ir por = to go and get something. In Spain, colloquially also ir a por."
      },
      "mistakes": [
       {
@@ -8081,7 +8309,7 @@
         "para"
        ],
        "why": {
-        "en": "para would mean it is for the supermarket."
+        "en": "para pan would mean \"intended for bread\"; what you go to fetch takes por."
        }
       },
       {
@@ -8089,7 +8317,7 @@
         "de"
        ],
        "why": {
-        "en": "de doesn't fit."
+        "en": "de doesn't express what you go to get."
        }
       }
      ]
@@ -8121,31 +8349,33 @@
     },
     {
      "type": "gap",
-     "q": "Estudio ___ ser médico.",
+     "q": "Voy al gimnasio tres veces ___ semana.",
      "answer": [
-      "para"
+      "por",
+      "a la"
      ],
      "tr": {
-      "en": "I study to become a doctor."
+      "en": "I go to the gym three times a week."
      },
      "explain": {
-      "en": "Goal → para + infinitive."
+      "en": "Frequency (per) → por: tres veces por semana (also: a la semana)."
      },
      "mistakes": [
       {
        "a": [
-        "por"
+        "para"
        ],
        "why": {
-        "en": "por doesn't express purpose here."
+        "en": "para doesn't mean \"per\"."
        }
       },
       {
        "a": [
+        "en",
         "de"
        ],
        "why": {
-        "en": "de is not a purpose marker."
+        "en": "Frequency is expressed with por (or a la)."
        }
       }
      ]
@@ -8160,7 +8390,7 @@
     "en": "Pretérito perfecto vs. indefinido"
    },
    "intro": {
-    "en": "<p>Spanish has two main past tenses for completed actions. <b>Pretérito perfecto</b> (<b>he comido</b>) links the past to the present; <b>pretérito indefinido</b> (<b>comí</b>) is for finished, closed periods.</p><table><tr><th>perfecto: haber + participle</th><th>indefinido: regular endings</th></tr><tr><td>he hablado</td><td>-ar: hablé, hablaste, habló, hablamos, hablasteis, hablaron</td></tr><tr><td>has comido</td><td>-er/-ir: comí, comiste, comió, comimos, comisteis, comieron</td></tr><tr><td>ha vivido</td><td>irregular: fui, hice, tuve, dije, vine, puse, estuve</td></tr></table><p>Participles: <b>-ado</b> (hablar → hablado), <b>-ido</b> (comer → comido), irregular: <b>hecho, dicho, visto, escrito, abierto, puesto, vuelto, roto</b>. In Spain, use <b>perfecto</b> with <b>hoy, esta mañana, este año, ya, todavía no, alguna vez, nunca</b>, and recent events. Use <b>indefinido</b> with <b>ayer, anoche, el lunes, en 2019, hace dos años, la semana pasada</b>. In much of Latin America, indefinido is preferred even for recent events (<b>hoy comí</b>).</p><ul><li><b>Hoy he trabajado</b> mucho. <i>I have worked a lot today.</i></li><li><b>Ayer fui</b> al cine. <i>Yesterday I went to the cinema.</i></li><li>¿<b>Has estado</b> alguna vez en Perú? <i>Have you ever been to Peru?</i></li><li>El año pasado <b>viajamos</b> a Chile. <i>Last year we traveled to Chile.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English uses simple past for \"I saw it yesterday\"; <i>*He visto ayer</i> is wrong. The participle never changes with haber: <i>he comido, hemos comido</i>, not <i>*hemos comidos</i>. Nothing goes between haber and the participle: <i>no he visto</i>, <i>ya lo he hecho</i>.</div><div class=\"tip\">💡 Tip: is the time period still open (today, this week, ever)? → perfecto. Is it closed (yesterday, last year, in 2010)? → indefinido.</div>"
+    "en": "<p>Spanish has two main past tenses for completed actions. <b>Pretérito perfecto</b> (<b>he comido</b>) links the past to the present; <b>pretérito indefinido</b> (<b>comí</b>) is for finished, closed periods.</p><table><tr><th>perfecto: haber + participle</th><th>indefinido: regular endings</th></tr><tr><td>he hablado</td><td>-ar: hablé, hablaste, habló, hablamos, hablasteis, hablaron</td></tr><tr><td>has comido</td><td>-er/-ir: comí, comiste, comió, comimos, comisteis, comieron</td></tr><tr><td>ha vivido</td><td>irregular: fui, hice, tuve, dije, vine, puse, estuve</td></tr></table><p>Participles: <b>-ado</b> (hablar → hablado), <b>-ido</b> (comer → comido), irregular: <b>hecho, dicho, visto, escrito, abierto, puesto, vuelto, roto</b>. In Spain, use <b>perfecto</b> with <b>hoy, esta mañana, este año, ya, todavía no, alguna vez, nunca</b>, and recent events. Use <b>indefinido</b> with <b>ayer, anoche, el lunes, en 2019, hace dos años, la semana pasada</b>. In much of Latin America, indefinido is preferred even for recent events (<b>hoy comí</b>). <b>The exercises in this lesson follow the usage of Spain.</b></p><ul><li><b>Hoy he trabajado</b> mucho. <i>I have worked a lot today.</i></li><li><b>Ayer fui</b> al cine. <i>Yesterday I went to the cinema.</i></li><li>¿<b>Has estado</b> alguna vez en Perú? <i>Have you ever been to Peru?</i></li><li>El año pasado <b>viajamos</b> a Chile. <i>Last year we traveled to Chile.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: English uses simple past for \"I saw it yesterday\"; <i>*He visto ayer</i> is wrong. The participle never changes with haber: <i>he comido, hemos comido</i>, not <i>*hemos comidos</i>. Nothing goes between haber and the participle: <i>no he visto</i>, <i>ya lo he hecho</i>.</div><div class=\"tip\">💡 Tip: is the time period still open (today, this week, ever)? → perfecto. Is it closed (yesterday, last year, in 2010)? → indefinido.</div>"
    },
    "exercises": [
     {
@@ -8277,7 +8507,7 @@
     },
     {
      "type": "choice",
-     "q": "Esta mañana ___ café. (yo)",
+     "q": "Esta mañana ___ dos cafés y ahora no puedo dormir. (tomar, yo)",
      "options": [
       "tomaba",
       "tomé",
@@ -8285,17 +8515,17 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "This morning I had coffee."
+      "en": "I've had two coffees this morning and now I can't sleep."
      },
      "explain": {
-      "en": "esta mañana is still in progress (open period) → perfecto in Spain."
+      "en": "esta mañana belongs to today (an open period) and the effect is felt now → perfecto (usage of Spain)."
      },
      "why": [
       {
-       "en": "tomaba is imperfect."
+       "en": "tomaba is imperfect (habit/background), not a completed action."
       },
       {
-       "en": "tomé points to a finished past period; esta mañana is not finished."
+       "en": "In Spain, tomé is used for closed periods (ayer, anoche); for today with a present effect → he tomado. (tomé is common in Latin America.)"
       },
       null
      ]
@@ -8333,26 +8563,26 @@
     },
     {
      "type": "choice",
-     "q": "¿Ya ___ la tarea?",
+     "q": "¿Ya ___ la tarea? (hacer, tú)",
      "options": [
       "has hecho",
       "hacías",
-      "harás"
+      "has hacido"
      ],
      "answer": 0,
      "tr": {
       "en": "Have you done the homework yet?"
      },
      "explain": {
-      "en": "ya + recent: perfecto; hecho is irregular."
+      "en": "ya (up to now) → perfecto; hacer has the irregular participle hecho."
      },
      "why": [
       null,
       {
-       "en": "hacías is imperfect."
+       "en": "hacías is imperfect (habit/background)."
       },
       {
-       "en": "harás is future; the question is about something that should already be done."
+       "en": "hacer has an irregular participle: hecho, not *hacido."
       }
      ]
     },
@@ -8501,40 +8731,40 @@
     },
     {
      "type": "choice",
-     "q": "Los Reyes Católicos ___ a América en 1492.",
+     "q": "Colón ___ a América en 1492.",
      "options": [
-      "llegaban",
-      "llegaron",
-      "han llegado"
+      "llegaba",
+      "llegó",
+      "ha llegado"
      ],
      "answer": 1,
      "tr": {
-      "en": "The Catholic Monarchs reached America in 1492."
+      "en": "Columbus reached America in 1492."
      },
      "explain": {
       "en": "A fixed date in the past → indefinido."
      },
      "why": [
       {
-       "en": "llegaban is imperfect."
+       "en": "llegaba is imperfect (background/habit), not a single completed event."
       },
       null,
       {
-       "en": "han llegado is wrong for a closed historical date."
+       "en": "ha llegado links to the present; a closed historical date needs the indefinido."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Mi hermano ___ la puerta. (abrir, perfecto)",
+     "q": "¡Qué frío hace aquí! Alguien ___ la ventana. (abrir)",
      "answer": [
       "ha abierto"
      ],
      "tr": {
-      "en": "My brother has opened the door."
+      "en": "It's so cold in here! Somebody has opened the window."
      },
      "explain": {
-      "en": "abrir has an irregular participle: abierto."
+      "en": "Recent action with a result visible now → perfecto; abrir has the irregular participle abierto."
      },
      "mistakes": [
       {
@@ -8547,10 +8777,26 @@
       },
       {
        "a": [
+        "abrió"
+       ],
+       "why": {
+        "en": "In Spain, a recent action whose result is felt now takes the perfecto (abrió is common in Latin America)."
+       }
+      },
+      {
+       "a": [
+        "abría"
+       ],
+       "why": {
+        "en": "abría is imperfect (habit/background), not a completed action."
+       }
+      },
+      {
+       "a": [
         "he abierto"
        ],
        "why": {
-        "en": "he is yo; the subject is mi hermano."
+        "en": "he is yo; the subject is alguien → ha."
        }
       }
      ]
@@ -8582,23 +8828,40 @@
     },
     {
      "type": "gap",
-     "q": "¿___ (tú) mi mensaje? Te lo envié esta mañana. (leer, perfecto)",
+     "q": "¿Ya ___ el mensaje que te mandé anoche? (leer, tú)",
      "answer": [
-      "Has leído"
+      "has leído"
      ],
      "tr": {
-      "en": "Have you read my message? I sent it this morning."
+      "en": "Have you read the message I sent you last night yet?"
      },
      "explain": {
-      "en": "perfecto of leer: has leído (with accent)."
+      "en": "ya asks about the time up to now → perfecto: has leído (with accent). mandé goes with anoche (closed period)."
      },
      "mistakes": [
       {
        "a": [
-        "Has leer"
+        "leíste"
        ],
        "why": {
-        "en": "use the participle after haber."
+        "en": "In Spain, ya + time up to now takes the perfecto (leíste is common in Latin America)."
+       }
+      },
+      {
+       "a": [
+        "leías"
+       ],
+       "why": {
+        "en": "leías is imperfect (habit/background)."
+       }
+      },
+      {
+       "a": [
+        "has leer",
+        "has leyendo"
+       ],
+       "why": {
+        "en": "After haber use the participle: leído."
        }
       }
      ]
@@ -8674,7 +8937,7 @@
     },
     {
      "type": "choice",
-     "q": "Cuando llegué, ___ mucho.",
+     "q": "Cuando llegué a la estación, ___ mucho y yo no tenía paraguas.",
      "options": [
       "llovía",
       "ha llovido",
@@ -8682,18 +8945,18 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "When I arrived, it was raining a lot."
+      "en": "When I arrived at the station, it was raining hard and I didn't have an umbrella."
      },
      "explain": {
-      "en": "background description → imperfecto."
+      "en": "Background situation at the moment of the event → imperfecto (like tenía)."
      },
      "why": [
       null,
       {
-       "en": "ha llovido is perfecto."
+       "en": "ha llovido is perfecto and doesn't fit a past narrative."
       },
       {
-       "en": "llovió makes it a completed event."
+       "en": "llovió would present the rain as a separate completed event after I arrived, not as the background."
       }
      ]
     },
@@ -8730,40 +8993,40 @@
     },
     {
      "type": "choice",
-     "q": "De repente ___ un ruido.",
+     "q": "Anoche, mientras leía en el sofá, de repente ___ un ruido.",
      "options": [
       "oía",
-      "oyendo",
+      "estaba oyendo",
       "oí"
      ],
      "answer": 2,
      "tr": {
-      "en": "Suddenly I heard a noise."
+      "en": "Last night, while I was reading on the sofa, I suddenly heard a noise."
      },
      "explain": {
-      "en": "de repente → indefinido (single event): oí."
+      "en": "de repente marks a single event interrupting the background (leía) → indefinido: oí."
      },
      "why": [
       {
-       "en": "oía is imperfect (habitual/ongoing)."
+       "en": "oía is imperfect (ongoing/background), but the noise is a sudden single event."
       },
       {
-       "en": "oyendo is a gerund."
+       "en": "estaba oyendo describes an ongoing action; de repente needs a completed event."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "Mi abuela ___ muy simpática. (ser, descripción)",
+     "q": "Mi abuela ___ muy simpática y siempre nos contaba cuentos. (ser)",
      "answer": [
       "era"
      ],
      "tr": {
-      "en": "My grandmother was very nice."
+      "en": "My grandmother was very nice and always told us stories."
      },
      "explain": {
-      "en": "description of a past person → imperfecto: era."
+      "en": "Description of a person in the past → imperfecto: era."
      },
      "mistakes": [
       {
@@ -8771,7 +9034,7 @@
         "fue"
        ],
        "why": {
-        "en": "fue states a closed event."
+        "en": "fue presents a closed event; a lasting description needs the imperfecto."
        }
       },
       {
@@ -8779,32 +9042,40 @@
         "estaba"
        ],
        "why": {
-        "en": "estar describes temporary states."
+        "en": "Personality is described with ser, not estar."
+       }
+      },
+      {
+       "a": [
+        "ha sido"
+       ],
+       "why": {
+        "en": "ha sido is perfecto; this describes a past situation."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Ayer ___ las nueve cuando salimos.",
+     "q": "Ayer ___ las nueve cuando salimos de casa.",
      "options": [
-      "han sido",
+      "era",
       "fueron",
       "eran"
      ],
      "answer": 2,
      "tr": {
-      "en": "Yesterday it was nine when we left."
+      "en": "Yesterday it was nine o'clock when we left home."
      },
      "explain": {
-      "en": "time of day in the past → imperfecto: eran las nueve."
+      "en": "Time of day in the past → imperfecto; plural with las nueve: eran."
      },
      "why": [
       {
-       "en": "han sido is perfecto."
+       "en": "Right tense, but las nueve is plural → eran (era only with la una)."
       },
       {
-       "en": "fueron isn't used for telling time."
+       "en": "The indefinido isn't used for telling the time as background."
       },
       null
      ]
@@ -8842,25 +9113,25 @@
     },
     {
      "type": "choice",
-     "q": "Cuando era joven, ___ en Madrid.",
+     "q": "Cuando ___ diez años, me encantaban los dinosaurios. (tener)",
      "options": [
-      "he vivido",
-      "viví",
-      "vivía"
+      "he tenido",
+      "tuve",
+      "tenía"
      ],
      "answer": 2,
      "tr": {
-      "en": "When I was young, I lived in Madrid."
+      "en": "When I was ten, I loved dinosaurs."
      },
      "explain": {
-      "en": "background period of life → imperfecto."
+      "en": "Age in the past is background description → imperfecto: tenía."
      },
      "why": [
       {
-       "en": "he vivido is perfecto."
+       "en": "he tenido is perfecto and doesn't fit a past description."
       },
       {
-       "en": "viví presents it as one closed block."
+       "en": "tuve presents an event; age is described with the imperfecto."
       },
       null
      ]
@@ -8898,7 +9169,7 @@
     },
     {
      "type": "choice",
-     "q": "Ayer ___ por qué tenía tanto dolor. (saber, descubrir)",
+     "q": "Ayer por fin ___ por qué tenía tanto dolor. (saber = to find out)",
      "options": [
       "sabía",
       "supe",
@@ -8906,18 +9177,18 @@
      ],
      "answer": 1,
      "tr": {
-      "en": "Yesterday I found out why I was in so much pain."
+      "en": "Yesterday I finally found out why I was in so much pain."
      },
      "explain": {
-      "en": "saber in the indefinido = found out."
+      "en": "saber in the indefinido = found out (a single moment)."
      },
      "why": [
       {
-       "en": "sabía means \"knew\"."
+       "en": "sabía means \"knew\" (an ongoing state), not \"found out\"."
       },
       null,
       {
-       "en": "he sabido is perfecto."
+       "en": "he sabido is perfecto; ayer is a closed period."
       }
      ]
     },
@@ -9012,7 +9283,7 @@
      "type": "choice",
      "q": "Mientras yo ___, tú dormías.",
      "options": [
-      "estudiaré",
+      "he estudiado",
       "estudié",
       "estudiaba"
      ],
@@ -9021,14 +9292,14 @@
       "en": "While I was studying, you were sleeping."
      },
      "explain": {
-      "en": "two ongoing actions in parallel → imperfecto both."
+      "en": "Two ongoing actions in parallel → imperfecto in both clauses."
      },
      "why": [
       {
-       "en": "estudiaré is future."
+       "en": "he estudiado is perfecto and doesn't fit a past narrative."
       },
       {
-       "en": "estudié presents a completed action, not a simultaneous background."
+       "en": "estudié presents a completed action, not a simultaneous ongoing one."
       },
       null
      ]
@@ -9074,31 +9345,31 @@
     "en": "Ir a + infinitive & future"
    },
    "intro": {
-    "en": "<p>Spanish has two common ways to talk about the future. <b>Ir a + infinitive</b> (periphrastic future) is the everyday way: plans, intentions and things about to happen. The <b>simple future</b> (<b>hablaré</b>) expresses promises, predictions, formal statements and probability.</p><table><tr><th>ir a + inf.</th><th>simple future (all verbs)</th></tr><tr><td>voy a comer</td><td>comer<b>é</b></td></tr><tr><td>vas a comer</td><td>comer<b>ás</b></td></tr><tr><td>va a comer</td><td>comer<b>á</b></td></tr><tr><td>vamos a comer</td><td>comer<b>emos</b></td></tr><tr><td>vais a comer</td><td>comer<b>éis</b></td></tr><tr><td>van a comer</td><td>comer<b>án</b></td></tr></table><p>The simple future is built on the <b>infinitive</b> + endings <b>é, ás, á, emos, éis, án</b>. Irregular stems: <b>tener → tendr-</b>, <b>poder → podr-</b>, <b>venir → vendr-</b>, <b>salir → saldr-</b>, <b>poner → pondr-</b>, <b>decir → dir-</b>, <b>hacer → har-</b>, <b>haber → habr-</b>, <b>querer → querr-</b>, <b>saber → sabr-</b>. Spanish also uses the present for scheduled events: <b>Mañana salgo a las ocho.</b></p><ul><li>Esta noche <b>voy a cenar</b> con Ana. <i>Tonight I'm going to have dinner with Ana.</i></li><li>Mañana <b>hará</b> sol. <i>Tomorrow it will be sunny.</i></li><li><b>Te llamaré</b> mañana. <i>I'll call you tomorrow.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Voy ir</i> misses the <b>a</b>: <i>voy a ir</i>. Learners forget irregular stems: <i>*tenerá</i> instead of <i>tendrá</i>, <i>*hacerá</i> instead of <i>hará</i>. After <i>cuando</i> use the subjunctive for the future: <i>cuando llegue</i>, not <i>*cuando llegaré</i>.</div><div class=\"tip\">💡 Tip: ir a + infinitive is \"going to\"; the simple future adds endings directly to the infinitive (no stem change except 12 irregulars).</div>"
+    "en": "<p>Spanish has two common ways to talk about the future. <b>Ir a + infinitive</b> (periphrastic future) is the everyday way: plans, intentions and things about to happen. The <b>simple future</b> (<b>hablaré</b>) expresses promises, predictions, formal statements and probability.</p><table><tr><th>ir a + inf.</th><th>simple future (all verbs)</th></tr><tr><td>voy a comer</td><td>comer<b>é</b></td></tr><tr><td>vas a comer</td><td>comer<b>ás</b></td></tr><tr><td>va a comer</td><td>comer<b>á</b></td></tr><tr><td>vamos a comer</td><td>comer<b>emos</b></td></tr><tr><td>vais a comer</td><td>comer<b>éis</b></td></tr><tr><td>van a comer</td><td>comer<b>án</b></td></tr></table><p>The simple future is built on the <b>infinitive</b> + endings <b>é, ás, á, emos, éis, án</b>. Irregular stems: <b>tener → tendr-</b>, <b>poder → podr-</b>, <b>venir → vendr-</b>, <b>salir → saldr-</b>, <b>poner → pondr-</b>, <b>decir → dir-</b>, <b>hacer → har-</b>, <b>haber → habr-</b>, <b>querer → querr-</b>, <b>saber → sabr-</b> (also <b>caber → cabr-</b>, <b>valer → valdr-</b>). Spanish also uses the present for scheduled events: <b>Mañana salgo a las ocho.</b></p><ul><li>Esta noche <b>voy a cenar</b> con Ana. <i>Tonight I'm going to have dinner with Ana.</i></li><li>Mañana <b>hará</b> sol. <i>Tomorrow it will be sunny.</i></li><li><b>Te llamaré</b> mañana. <i>I'll call you tomorrow.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Voy ir</i> misses the <b>a</b>: <i>voy a ir</i>. Learners forget irregular stems: <i>*tenerá</i> instead of <i>tendrá</i>, <i>*hacerá</i> instead of <i>hará</i>. After <i>cuando</i> use the subjunctive for the future: <i>cuando llegue</i>, not <i>*cuando llegaré</i>.</div><div class=\"tip\">💡 Tip: ir a + infinitive is \"going to\"; the simple future adds endings directly to the infinitive (no stem change except the 12 irregular verbs listed above).</div>"
    },
    "exercises": [
     {
      "type": "choice",
-     "q": "Mañana ___ a viajar a Madrid.",
+     "q": "Mañana (yo) ___ a viajar a Madrid.",
      "options": [
       "voy",
       "iré",
-      "estoy"
+      "vas"
      ],
      "answer": 0,
      "tr": {
       "en": "Tomorrow I'm going to travel to Madrid."
      },
      "explain": {
-      "en": "voy a + infinitive = going to."
+      "en": "ir a + infinitive = going to; yo → voy a viajar."
      },
      "why": [
       null,
       {
-       "en": "iré a doesn't work, because iré is already future."
+       "en": "iré a viajar would mean 'I will go (somewhere) in order to travel'; for 'going to' use the present of ir: voy a."
       },
       {
-       "en": "estoy a is not used."
+       "en": "vas is the tú form; the subject is yo."
       }
      ]
     },
@@ -9135,7 +9406,7 @@
     },
     {
      "type": "choice",
-     "q": "¿Qué ___ hacer el sábado?",
+     "q": "¿Qué ___ hacer (tú) el sábado?",
      "options": [
       "vais a",
       "vas a",
@@ -9150,11 +9421,11 @@
      },
      "why": [
       {
-       "en": "vais a is for vosotros."
+       "en": "vais a is for vosotros; the subject is tú."
       },
       null,
       {
-       "en": "Without a the infinitive can't follow."
+       "en": "Without a the infinitive can't follow: ir a + infinitive."
       }
      ]
     },
@@ -9176,7 +9447,7 @@
         "hacerá"
        ],
        "why": {
-        "en": "irregular stem har-."
+        "en": "hacer has the irregular stem har-: hará."
        }
       },
       {
@@ -9184,7 +9455,7 @@
         "hace"
        ],
        "why": {
-        "en": "present tense."
+        "en": "hace is the present; the hint asks for the simple future."
        }
       }
      ]
@@ -9194,23 +9465,23 @@
      "q": "El año que viene ___ en Madrid. (vivir, yo)",
      "options": [
       "viviré",
-      "vivía",
-      "vivo a"
+      "viviría",
+      "vivía"
      ],
      "answer": 0,
      "tr": {
       "en": "Next year I will live in Madrid."
      },
      "explain": {
-      "en": "vivir + é = viviré."
+      "en": "Simple future: vivir + é = viviré."
      },
      "why": [
       null,
       {
-       "en": "vivía is imperfect."
+       "en": "viviría is the conditional ('I would live'), not a plain statement about the future."
       },
       {
-       "en": "vivo a is not a future form."
+       "en": "vivía is the imperfect (past)."
       }
      ]
     },
@@ -9232,71 +9503,74 @@
         "tenerá"
        ],
        "why": {
-        "en": "irregular stem tendr-."
+        "en": "tener has the irregular stem tendr-."
        }
       },
       {
        "a": [
-        "teneré"
+        "teneré",
+        "tendré"
        ],
        "why": {
-        "en": "subject is él, not yo."
+        "en": "-é is the yo ending; the subject is él (mi hermano): -á. Also note the irregular stem tendr-."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Te ___ mañana por teléfono. (llamar)",
+     "q": "Te lo prometo: te ___ mañana por teléfono. (llamar, yo)",
      "options": [
-      "llamo a",
       "llamaré",
-      "llamaba"
+      "llamará",
+      "llamaría"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": {
-      "en": "I'll call you tomorrow."
+      "en": "I promise: I'll call you tomorrow."
      },
      "explain": {
-      "en": "promise or decision → simple future."
+      "en": "A promise → simple future: llamaré."
      },
      "why": [
-      {
-       "en": "llamo a would mean \"I call (the person called) at\"."
-      },
       null,
       {
-       "en": "llamaba is imperfect."
+       "en": "llamará is él/ella; the subject is yo."
+      },
+      {
+       "en": "llamaría is the conditional ('I would call'), not a firm promise."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Esta noche ___ a cenar fuera. (ir, yo)",
+     "q": "Mira esas nubes: ___ a llover. (ir)",
      "answer": [
-      "voy"
+      "va"
      ],
      "tr": {
-      "en": "Tonight I'm going to eat out."
+      "en": "Look at those clouds: it's going to rain."
      },
      "explain": {
-      "en": "yo → voy a cenar."
+      "en": "Something about to happen → ir a + infinitive; weather verbs are 3rd person singular: va a llover."
      },
      "mistakes": [
       {
        "a": [
-        "iré"
+        "irá"
        ],
        "why": {
-        "en": "iré a is not used."
+        "en": "For 'going to' use the present of ir: va a llover, not the future irá."
        }
       },
       {
        "a": [
-        "vas"
+        "van",
+        "vamos",
+        "voy"
        ],
        "why": {
-        "en": "vas is tú."
+        "en": "llover is impersonal: always 3rd person singular (va)."
        }
       }
      ]
@@ -9307,22 +9581,22 @@
      "options": [
       "estarán",
       "estará",
-      "estarían"
+      "serán"
      ],
      "answer": 0,
      "tr": {
       "en": "They will be very happy with the present."
      },
      "explain": {
-      "en": "ellos → estarán."
+      "en": "ellos → estarán (contento is a state → estar)."
      },
      "why": [
       null,
       {
-       "en": "estará is singular."
+       "en": "estará is singular; ellos needs -án."
       },
       {
-       "en": "estarían is conditional."
+       "en": "contento expresses a state, so it goes with estar, not ser."
       }
      ]
     },
@@ -9353,7 +9627,7 @@
      "type": "choice",
      "q": "Mañana ___ salir temprano. (yo, poder)",
      "options": [
-      "puedo a",
+      "podrá",
       "podré",
       "poderé"
      ],
@@ -9366,7 +9640,7 @@
      },
      "why": [
       {
-       "en": "puedo a is not used here."
+       "en": "podrá is él/ella; yo needs -é."
       },
       null,
       {
@@ -9407,10 +9681,10 @@
     },
     {
      "type": "choice",
-     "q": "Si hace buen tiempo, ___ a la playa.",
+     "q": "Si hace buen tiempo, ___ (nosotros) a la playa.",
      "options": [
       "íbamos",
-      "vamos a",
+      "iríamos",
       "iremos"
      ],
      "answer": 2,
@@ -9418,45 +9692,45 @@
       "en": "If the weather is nice, we will go to the beach."
      },
      "explain": {
-      "en": "si + present → future: iremos."
+      "en": "si + present → future in the result: iremos."
      },
      "why": [
       {
-       "en": "vamos a the beach is not formed correctly here."
+       "en": "íbamos is the imperfect (past)."
       },
       {
-       "en": "íbamos is imperfect."
+       "en": "iríamos (conditional) goes with si + imperfect subjunctive (si hiciera…), not si + present."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "Dime la verdad. ¿Lo ___ (tú) pronto? (saber, simple future)",
+     "q": "Mañana ___ (nosotros) los resultados del examen. (saber, simple future)",
      "answer": [
-      "sabrás"
+      "sabremos"
      ],
      "tr": {
-      "en": "Tell me the truth. Will you know soon?"
+      "en": "Tomorrow we will know the exam results."
      },
      "explain": {
-      "en": "saber → sabr-: sabrás."
+      "en": "saber → sabr-: sabremos."
      },
      "mistakes": [
       {
        "a": [
-        "saberás"
+        "saberemos"
        ],
        "why": {
-        "en": "irregular stem sabr-."
+        "en": "saber has the irregular stem sabr-."
        }
       },
       {
        "a": [
-        "sabes"
+        "sabemos"
        ],
        "why": {
-        "en": "present."
+        "en": "sabemos is the present; the hint asks for the simple future."
        }
       }
      ]
@@ -9478,7 +9752,7 @@
      },
      "why": [
       {
-       "en": "iré a salir is not used."
+       "en": "Don't combine the future of ir with a + infinitive: 'going to' = present of ir (voy a)."
       },
       null,
       {
@@ -9488,15 +9762,15 @@
     },
     {
      "type": "gap",
-     "q": "¿___ (vosotros) a la fiesta? (ir a)",
+     "q": "¿___ (vosotros) a venir a la fiesta? (ir)",
      "answer": [
       "Vais"
      ],
      "tr": {
-      "en": "Are you going to the party?"
+      "en": "Are you (all) going to come to the party?"
      },
      "explain": {
-      "en": "vosotros → vais."
+      "en": "vosotros (Spain) → vais a + infinitive."
      },
      "mistakes": [
       {
@@ -9504,7 +9778,7 @@
         "Van"
        ],
        "why": {
-        "en": "van is ellos."
+        "en": "van is ellos/ustedes; the subject is vosotros."
        }
       },
       {
@@ -9513,6 +9787,14 @@
        ],
        "why": {
         "en": "vas is tú."
+       }
+      },
+      {
+       "a": [
+        "Iréis"
+       ],
+       "why": {
+        "en": "For 'going to' use the present of ir: vais a venir."
        }
       }
      ]
@@ -9621,23 +9903,24 @@
       "en": "Come here right now."
      },
      "explain": {
-      "en": "irregular tú: ven."
+      "en": "Irregular tú command: ven."
      },
      "mistakes": [
       {
        "a": [
-        "Viene"
+        "Viene",
+        "Vienes"
        ],
        "why": {
-        "en": "viene is a statement."
+        "en": "that is the present indicative, a statement; the tú command is ven."
        }
       },
       {
        "a": [
-        "Vení"
+        "Venga"
        ],
        "why": {
-        "en": "vení is voseo (Argentina), not standard tú."
+        "en": "venga is the usted command."
        }
       }
      ]
@@ -9751,7 +10034,7 @@
      "q": "¡___ al cine esta noche! (nosotros, Let's go)",
      "options": [
       "Vamos",
-      "Van",
+      "Ve",
       "Vais"
      ],
      "answer": 0,
@@ -9759,15 +10042,15 @@
       "en": "Let's go to the cinema tonight!"
      },
      "explain": {
-      "en": "The nosotros command for ir is vamos (not vayamos in everyday speech)."
+      "en": "The nosotros command for ir is vamos (vayamos is only used in the negative: no vayamos)."
      },
      "why": [
       null,
       {
-       "en": "van is ellos/ustedes."
+       "en": "ve is the tú command ('go!')."
       },
       {
-       "en": "vais is vosotros."
+       "en": "vais is vosotros (present indicative)."
       }
      ]
     },
@@ -9806,7 +10089,7 @@
      "type": "choice",
      "q": "___ (tú), por favor. (sentarse)",
      "options": [
-      "Se sienta",
+      "Te sientas",
       "Siéntate",
       "Sientate"
      ],
@@ -9819,11 +10102,11 @@
      },
      "why": [
       {
-       "en": "se sienta is a statement."
+       "en": "te sientas is a statement ('you sit down'), not a command."
       },
       null,
       {
-       "en": "Sientate loses the accent that keeps the stress."
+       "en": "Sientate loses the accent that keeps the stress on sién-."
       }
      ]
     },
@@ -9912,22 +10195,22 @@
      "options": [
       "me digas",
       "me dices",
-      "dímelo"
+      "digasme"
      ],
      "answer": 0,
      "tr": {
       "en": "Don't say that to me!"
      },
      "explain": {
-      "en": "Negative command: pronoun before the verb: no me digas."
+      "en": "Negative command: pronoun before the verb + subjunctive: no me digas."
      },
      "why": [
       null,
       {
-       "en": "Negative commands use subjunctive, not indicative."
+       "en": "Negative commands use the subjunctive, not the indicative."
       },
       {
-       "en": "dímelo is positive."
+       "en": "Pronouns attach only to positive commands; in negative ones they go before the verb."
       }
      ]
     },
@@ -10114,7 +10397,7 @@
     },
     {
      "type": "gap",
-     "q": "Te llamo cuando ___ (yo) a casa. (llegar, futuro)",
+     "q": "Te llamaré cuando ___ (yo) a casa. (llegar)",
      "answer": [
       "llegue"
      ],
@@ -10122,7 +10405,7 @@
       "en": "I'll call you when I get home."
      },
      "explain": {
-      "en": "cuando + future event → subjunctive: llegue."
+      "en": "cuando + future event → subjunctive: llegue (g → gu before e)."
      },
      "mistakes": [
       {
@@ -10130,7 +10413,7 @@
         "llego"
        ],
        "why": {
-        "en": "future event with cuando needs the subjunctive."
+        "en": "the indicative after cuando is for habits; a future event needs the subjunctive."
        }
       },
       {
@@ -10139,6 +10422,14 @@
        ],
        "why": {
         "en": "don't use the future after cuando."
+       }
+      },
+      {
+       "a": [
+        "llege"
+       ],
+       "why": {
+        "en": "spelling: g → gu before e: llegue."
        }
       }
      ]
@@ -10170,31 +10461,33 @@
     },
     {
      "type": "gap",
-     "q": "Quiero ___ al cine. (ir, mismo sujeto)",
+     "q": "Estoy cansado y quiero ___ a casa. (ir – 'I want to go')",
      "answer": [
       "ir"
      ],
      "tr": {
-      "en": "I want to go to the cinema."
+      "en": "I'm tired and I want to go home."
      },
      "explain": {
-      "en": "Same subject → infinitive."
+      "en": "Same subject (I want / I go) → infinitive, no que."
      },
      "mistakes": [
       {
        "a": [
-        "que vaya"
+        "que vaya",
+        "que voy"
        ],
        "why": {
-        "en": "when the subject is the same, don't use que + subjunctive."
+        "en": "when the subject is the same, don't use que + conjugated verb."
        }
       },
       {
        "a": [
-        "vaya"
+        "vaya",
+        "voy"
        ],
        "why": {
-        "en": "you need the infinitive."
+        "en": "after quiero with the same subject you need the infinitive."
        }
       }
      ]
@@ -10338,15 +10631,15 @@
     },
     {
      "type": "gap",
-     "q": "Cuando ___ (yo) tiempo, te visito. (tener, futuro)",
+     "q": "Cuando ___ (yo) tiempo la semana que viene, te visitaré. (tener)",
      "answer": [
       "tenga"
      ],
      "tr": {
-      "en": "When I have time, I'll visit you."
+      "en": "When I have time next week, I'll visit you."
      },
      "explain": {
-      "en": "cuando + future → subjunctive: tenga."
+      "en": "cuando + future event → subjunctive: tenga (from tengo)."
      },
      "mistakes": [
       {
@@ -10354,7 +10647,7 @@
         "tengo"
        ],
        "why": {
-        "en": "indicative is for habits or facts."
+        "en": "the indicative after cuando is for habits or facts; this is a future event."
        }
       },
       {
@@ -10500,11 +10793,11 @@
       "en": "If I were rich, I would buy an island."
      },
      "explain": {
-      "en": "unreal → imperfect subjunctive: fuera."
+      "en": "unreal condition → imperfect subjunctive: fuera."
      },
      "why": [
       {
-       "en": "soy is indicative; this is an unreal wish."
+       "en": "soy (indicative) is for real conditions; compraría shows this one is imaginary."
       },
       {
        "en": "sería is conditional, which doesn't go after si."
@@ -10570,17 +10863,17 @@
     },
     {
      "type": "gap",
-     "q": "Si lo hubiera sabido, ___ ayudado. (yo, habría + participio)",
+     "q": "Si lo hubiera sabido, te ___ ayudado. (haber, yo)",
      "answer": [
       "habría",
       "hubiera",
       "hubiese"
      ],
      "tr": {
-      "en": "If I had known, I would have helped."
+      "en": "If I had known, I would have helped you."
      },
      "explain": {
-      "en": "result of impossible past → habría + participle."
+      "en": "result of an impossible past → conditional perfect: habría + participle (hubiera is also accepted here)."
      },
      "mistakes": [
       {
@@ -10588,7 +10881,7 @@
         "he"
        ],
        "why": {
-        "en": "he + participle is perfecto, not conditional perfect."
+        "en": "he + participle is the present perfect, not the conditional perfect."
        }
       },
       {
@@ -10596,32 +10889,32 @@
         "había"
        ],
        "why": {
-        "en": "había is the imperfect, not the conditional perfect."
+        "en": "había + participle is the pluperfect indicative, not the conditional perfect."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Si ___ más tiempo, iría contigo.",
+     "q": "Si ___ (yo), iría contigo, pero tengo que trabajar. (poder)",
      "options": [
-      "tendría",
-      "tengo",
-      "tuviera"
+      "podría",
+      "puedo",
+      "pudiera"
      ],
      "answer": 2,
      "tr": {
-      "en": "If I had more time, I would go with you."
+      "en": "If I could, I would go with you, but I have to work."
      },
      "explain": {
-      "en": "unreal → imperfect subjunctive."
+      "en": "unreal condition → imperfect subjunctive: pudieron → pudiera."
      },
      "why": [
       {
-       "en": "tendría after si is wrong."
+       "en": "podría is conditional; it never goes after si."
       },
       {
-       "en": "tengo is indicative."
+       "en": "puedo is indicative (real condition), but iría shows it is unreal."
       },
       null
      ]
@@ -10708,7 +11001,7 @@
     },
     {
      "type": "choice",
-     "q": "Si ___ (tú), te darían un premio.",
+     "q": "Si ___ (tú) la carrera, te darían un premio.",
      "options": [
       "ganas",
       "ganarías",
@@ -10716,17 +11009,17 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "If you won, they would give you a prize."
+      "en": "If you won the race, they would give you a prize."
      },
      "explain": {
-      "en": "imperfect subjunctive: ganaras."
+      "en": "unreal condition → imperfect subjunctive: ganaras."
      },
      "why": [
       {
-       "en": "ganas is indicative."
+       "en": "ganas is indicative (real condition); darían needs the subjunctive in the si-clause."
       },
       {
-       "en": "ganarías is conditional."
+       "en": "ganarías is conditional, which never goes after si."
       },
       null
      ]
@@ -11006,25 +11299,25 @@
      "type": "choice",
      "q": "La casa en ___ vivo es antigua.",
      "options": [
-      "la que",
+      "el que",
       "lo que",
-      "que"
+      "la que"
      ],
-     "answer": 0,
+     "answer": 2,
      "tr": {
       "en": "The house I live in is old."
      },
      "explain": {
-      "en": "preposition + article + que: en la que."
+      "en": "preposition + article + que; the article agrees with casa (feminine): en la que."
      },
      "why": [
-      null,
       {
-       "en": "lo que is neuter and can't refer to a feminine noun."
+       "en": "el que is masculine; casa is feminine."
       },
       {
-       "en": "After a preposition we need the article."
-      }
+       "en": "lo que is neuter and can't refer to a noun."
+      },
+      null
      ]
     },
     {
@@ -11087,15 +11380,15 @@
     },
     {
      "type": "gap",
-     "q": "No entiendo ___ dices.",
+     "q": "Todo ___ dices es verdad.",
      "answer": [
       "lo que"
      ],
      "tr": {
-      "en": "I don't understand what you say."
+      "en": "Everything you say is true."
      },
      "explain": {
-      "en": "lo que for \"what\" without noun."
+      "en": "todo lo que = everything (that); no noun → lo que."
      },
      "mistakes": [
       {
@@ -11103,7 +11396,7 @@
         "que"
        ],
        "why": {
-        "en": "need lo."
+        "en": "without a noun you need lo: todo lo que."
        }
       },
       {
@@ -11111,7 +11404,7 @@
         "el que"
        ],
        "why": {
-        "en": "needs a noun."
+        "en": "el que refers to a masculine noun; here there is none."
        }
       }
      ]
@@ -11186,7 +11479,7 @@
       "en": "The girls who live here are Russian."
      },
      "explain": {
-      "en": "que with plural people."
+      "en": "que as subject for people in a restrictive clause."
      },
      "why": [
       null,
@@ -11194,22 +11487,22 @@
        "en": "donde is for places."
       },
       {
-       "en": "quien is singular."
+       "en": "quien is singular, and quien/quienes isn't used as subject in a restrictive clause without commas."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "El libro de ___ hablo es nuevo. (el que)",
+     "q": "El libro sobre ___ escribo es mi primera novela.",
      "answer": [
       "el que",
       "el cual"
      ],
      "tr": {
-      "en": "The book I'm talking about is new."
+      "en": "The book I'm writing about is my first novel."
      },
      "explain": {
-      "en": "de + el que."
+      "en": "after a preposition use article + que; libro is masculine → sobre el que."
      },
      "mistakes": [
       {
@@ -11217,7 +11510,7 @@
         "que"
        ],
        "why": {
-        "en": "needs the article."
+        "en": "after the preposition sobre you need the article: el que."
        }
       },
       {
@@ -11225,7 +11518,15 @@
         "lo que"
        ],
        "why": {
-        "en": "libro is masculine, not neuter."
+        "en": "libro is masculine, not neuter: el que."
+       }
+      },
+      {
+       "a": [
+        "la que"
+       ],
+       "why": {
+        "en": "libro is masculine: el que."
        }
       }
      ]
@@ -11257,7 +11558,7 @@
     },
     {
      "type": "gap",
-     "q": "Esa es la mujer ___ marido es médico. (whose)",
+     "q": "Esa es la mujer ___ marido es médico.",
      "answer": [
       "cuyo"
      ],
@@ -11265,7 +11566,7 @@
       "en": "That is the woman whose husband is a doctor."
      },
      "explain": {
-      "en": "cuyo agrees with marido (masculine singular)."
+      "en": "whose = cuyo; it agrees with what is owned (marido, masculine singular), not with the owner."
      },
      "mistakes": [
       {
@@ -11273,7 +11574,7 @@
         "cuya"
        ],
        "why": {
-        "en": "agrees with marido."
+        "en": "cuyo agrees with marido, not with la mujer."
        }
       },
       {
@@ -11283,30 +11584,39 @@
        "why": {
         "en": "marido is singular."
        }
+      },
+      {
+       "a": [
+        "que",
+        "quien"
+       ],
+       "why": {
+        "en": "possession ('whose') needs cuyo."
+       }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Fue ___ me dijiste: \"la verdad\".",
+     "q": "___ más me gusta de Madrid es la comida.",
      "options": [
-      "el que",
-      "que",
-      "lo que"
+      "Que",
+      "Cual",
+      "Lo que"
      ],
      "answer": 2,
      "tr": {
-      "en": "It was what you told me: \"the truth\"."
+      "en": "What I like most about Madrid is the food."
      },
      "explain": {
-      "en": "lo que, no noun."
+      "en": "'what' without a noun → lo que."
      },
      "why": [
       {
-       "en": "el que needs a masculine noun."
+       "en": "que alone can't mean 'what' here; you need lo que."
       },
       {
-       "en": "que alone doesn't work without lo."
+       "en": "cual isn't used as a relative without an article; 'what' = lo que."
       },
       null
      ]
@@ -11355,7 +11665,7 @@
     "en": "Present tense: regular & irregular verbs"
    },
    "intro": {
-    "en": "<p>The present describes habits, facts and what is happening now. Remove <b>-ar / -er / -ir</b> and add the endings.</p><table><tr><th></th><th>-ar hablar</th><th>-er comer</th><th>-ir vivir</th></tr><tr><td>yo</td><td>hablo</td><td>como</td><td>vivo</td></tr><tr><td>tú</td><td>hablas</td><td>comes</td><td>vives</td></tr><tr><td>él / ella</td><td>habla</td><td>come</td><td>vive</td></tr><tr><td>nosotros</td><td>hablamos</td><td>comemos</td><td>vivimos</td></tr><tr><td>vosotros</td><td>habláis</td><td>coméis</td><td>vivís</td></tr><tr><td>ellos</td><td>hablan</td><td>comen</td><td>viven</td></tr></table><p><b>Stem-changing verbs</b> change the vowel in the stressed syllable (all forms except nosotros/vosotros): <b>e → ie</b> (querer: quiero), <b>o → ue</b> (poder: puedo), <b>e → i</b> (pedir: pido), <b>u → ue</b> (jugar: juego). <b>Irregular yo</b>: <b>hacer → hago</b>, <b>tener → tengo</b>, <b>salir → salgo</b>, <b>poner → pongo</b>, <b>conocer → conozco</b>, <b>saber → sé</b>, <b>ver → veo</b>, <b>dar → doy</b>. Very irregular: <b>ser, estar, ir</b>. Subject pronouns are usually omitted: <b>Hablo español</b>.</p><ul><li><b>Quiero</b> un café. <i>I want a coffee.</i></li><li>¿<b>Puedes</b> ayudarme? <i>Can you help me?</i></li><li>Mis padres <b>viven</b> en Cali. <i>My parents live in Cali.</i></li><li><b>Hago</b> la cena. <i>I'm making dinner.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Yo quero</i> instead of <i>quiero</i>; <i>*nosotros puedemos</i> instead of <i>podemos</i> (no stem change in nosotros). English \"I am eating\" = also <i>como</i> (or <i>estoy comiendo</i>). Don't say <i>*Yo hago</i> as <i>*hazo</i>.</div><div class=\"tip\">💡 Tip: stem-changers have a \"boot\": the change appears in yo, tú, él, ellos, but not in nosotros / vosotros.</div>"
+    "en": "<p>The present describes habits, facts and what is happening now. Remove <b>-ar / -er / -ir</b> and add the endings.</p><table><tr><th></th><th>-ar hablar</th><th>-er comer</th><th>-ir vivir</th></tr><tr><td>yo</td><td>hablo</td><td>como</td><td>vivo</td></tr><tr><td>tú</td><td>hablas</td><td>comes</td><td>vives</td></tr><tr><td>él / ella</td><td>habla</td><td>come</td><td>vive</td></tr><tr><td>nosotros</td><td>hablamos</td><td>comemos</td><td>vivimos</td></tr><tr><td>vosotros</td><td>habláis</td><td>coméis</td><td>vivís</td></tr><tr><td>ellos</td><td>hablan</td><td>comen</td><td>viven</td></tr></table><p><b>Stem-changing verbs</b> change the vowel in the stressed syllable (all forms except nosotros/vosotros): <b>e → ie</b> (querer: quiero), <b>o → ue</b> (poder: puedo), <b>e → i</b> (pedir: pido), <b>u → ue</b> (jugar: juego). <b>Irregular yo</b>: <b>hacer → hago</b>, <b>tener → tengo</b>, <b>salir → salgo</b>, <b>poner → pongo</b>, <b>conocer → conozco</b>, <b>saber → sé</b>, <b>ver → veo</b>, <b>dar → doy</b>. Very irregular: <b>ser, estar, ir</b>. Subject pronouns are usually omitted: <b>Hablo español</b>.</p><ul><li><b>Quiero</b> un café. <i>I want a coffee.</i></li><li>¿<b>Puedes</b> ayudarme? <i>Can you help me?</i></li><li>Mis padres <b>viven</b> en Cali. <i>My parents live in Cali.</i></li><li><b>Hago</b> la cena. <i>I'm making dinner.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Yo quero</i> instead of <i>quiero</i>; <i>*nosotros puedemos</i> instead of <i>podemos</i> (no stem change in nosotros). English \"I am eating\" = also <i>como</i> (or <i>estoy comiendo</i>). The yo form of hacer is <i>hago</i>, not <i>*hazo</i>.</div><div class=\"tip\">💡 Tip: stem-changers have a \"boot\": the change appears in yo, tú, él, ellos, but not in nosotros / vosotros.</div>"
    },
    "exercises": [
     {
@@ -11418,8 +11728,8 @@
      "type": "choice",
      "q": "¿Qué ___ tú? (querer)",
      "options": [
-      "quereis",
       "queres",
+      "quiere",
       "quieres"
      ],
      "answer": 2,
@@ -11427,14 +11737,14 @@
       "en": "What do you want?"
      },
      "explain": {
-      "en": "querer: e → ie, tú: quieres."
+      "en": "querer: e → ie in tú: quieres."
      },
      "why": [
       {
-       "en": "quereis is wrong in stem and ending."
+       "en": "The stem must change: querer → quieres."
       },
       {
-       "en": "The stem must change: querer → quieres."
+       "en": "quiere is él/ella/usted, but the subject is tú."
       },
       null
      ]
@@ -11553,15 +11863,15 @@
     },
     {
      "type": "gap",
-     "q": "¿___ (tú) pedir la cuenta? (poder)",
+     "q": "¿___ pedir la cuenta, por favor? (poder, tú)",
      "answer": [
       "Puedes"
      ],
      "tr": {
-      "en": "Can you ask for the bill?"
+      "en": "Can you ask for the bill, please?"
      },
      "explain": {
-      "en": "tú → puedes."
+      "en": "poder: o → ue; tú → puedes."
      },
      "mistakes": [
       {
@@ -11569,7 +11879,7 @@
         "Podes"
        ],
        "why": {
-        "en": "stem change o → ue."
+        "en": "In standard tú-Spanish the stem changes o → ue: puedes."
        }
       },
       {
@@ -11577,7 +11887,7 @@
         "Puede"
        ],
        "why": {
-        "en": "puede is él/ella."
+        "en": "puede is él/ella/usted; the subject is tú."
        }
       }
      ]
@@ -11821,18 +12131,18 @@
    "exercises": [
     {
      "type": "choice",
-     "q": "Ahora ___ comiendo.",
+     "q": "Yo ahora ___ comiendo; te llamo luego.",
      "options": [
       "estoy",
       "soy",
-      "hay"
+      "está"
      ],
      "answer": 0,
      "tr": {
-      "en": "I'm eating now."
+      "en": "I'm eating now; I'll call you later."
      },
      "explain": {
-      "en": "estar + gerund = progressive."
+      "en": "The progressive is estar + gerund; yo → estoy."
      },
      "why": [
       null,
@@ -11840,7 +12150,7 @@
        "en": "ser doesn't form the progressive."
       },
       {
-       "en": "hay isn't used with gerunds."
+       "en": "está is él/ella/usted; the subject is yo."
       }
      ]
     },
@@ -11877,26 +12187,26 @@
     },
     {
      "type": "choice",
-     "q": "¿Qué ___ haciendo ahora?",
+     "q": "¿Qué ___ haciendo tú ahora?",
      "options": [
-      "vas",
+      "eres",
       "estás",
-      "eres"
+      "haces"
      ],
      "answer": 1,
      "tr": {
       "en": "What are you doing now?"
      },
      "explain": {
-      "en": "tú + estar: estás."
+      "en": "Progressive = estar + gerund; tú → estás."
      },
      "why": [
       {
-       "en": "vas is ir."
+       "en": "ser doesn't form the progressive."
       },
       null,
       {
-       "en": "eres is ser."
+       "en": "haces is already a conjugated verb; it can't be followed by another gerund here. Use estás haciendo (or simply ¿Qué haces?)."
       }
      ]
     },
@@ -12101,26 +12411,26 @@
     },
     {
      "type": "choice",
-     "q": "Mi hermano ___ trabajando en el mismo banco.",
+     "q": "Mi hermano ___ trabajando en el mismo banco; nunca ha cambiado de empleo. (still)",
      "options": [
+      "sige",
       "sigue",
-      "hay",
       "es"
      ],
-     "answer": 0,
+     "answer": 1,
      "tr": {
-      "en": "My brother is still working at the same bank."
+      "en": "My brother is still working at the same bank; he has never changed jobs."
      },
      "explain": {
-      "en": "seguir + gerund = keep doing."
+      "en": "seguir + gerund = to still be / keep doing. seguir is e → i: sigue (with -gu- to keep the hard g)."
      },
      "why": [
+      {
+       "en": "Before e you need gu to keep the hard g sound: sigue."
+      },
       null,
       {
-       "en": "hay is not combined with a gerund."
-      },
-      {
-       "en": "es is not combined with a gerund."
+       "en": "ser doesn't combine with a gerund."
       }
      ]
     },
@@ -12157,27 +12467,27 @@
     },
     {
      "type": "choice",
-     "q": "___ vistiéndome ahora mismo.",
+     "q": "Espera, estoy ___ ahora mismo. (vestirse)",
      "options": [
-      "Hay",
-      "Soy",
-      "Estoy"
+      "vestiéndome",
+      "vistiéndome",
+      "vistiendome"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": {
-      "en": "I'm getting dressed right now."
+      "en": "Wait, I'm getting dressed right now."
      },
      "explain": {
-      "en": "The pronoun can attach to the gerund (with an accent): estoy vistiéndome."
+      "en": "vestir changes e → i in the gerund (vistiendo); with an attached pronoun it needs a written accent: vistiéndome."
      },
      "why": [
       {
-       "en": "hay can't be used with a gerund."
+       "en": "vestir changes e → i in the gerund: vistiendo."
       },
+      null,
       {
-       "en": "ser can't be used with a gerund."
-      },
-      null
+       "en": "With the pronoun attached, the stress falls on the third-to-last syllable, so it needs an accent: vistiéndome."
+      }
      ]
     },
     {
@@ -12213,7 +12523,7 @@
     },
     {
      "type": "choice",
-     "q": "Mañana ___ a Madrid. (not a progressive: future plan)",
+     "q": "Mañana ___ a Madrid; ya tengo el billete.",
      "options": [
       "viajo",
       "viajando",
@@ -12221,18 +12531,18 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "I travel to Madrid tomorrow."
+      "en": "I'm travelling to Madrid tomorrow; I already have the ticket."
      },
      "explain": {
-      "en": "For a scheduled future event Spanish uses the present: viajo."
+      "en": "For a planned future event Spanish uses the simple present (or ir a + inf.), not the progressive: viajo."
      },
      "why": [
       null,
       {
-       "en": "A gerund alone is not a finite verb."
+       "en": "A gerund alone is not a conjugated verb."
       },
       {
-       "en": "The progressive is for what is happening right now, not scheduled future plans."
+       "en": "Unlike English, the Spanish progressive is not used for future plans."
       }
      ]
     },
@@ -12277,7 +12587,7 @@
     "en": "Obligation, need & ability"
    },
    "intro": {
-    "en": "<p>Spanish expresses \"have to\", \"must\" and \"can\" with a few key structures. Each has a different strength and tone.</p><table><tr><th>structure</th><th>meaning</th><th>example</th></tr><tr><td><b>tener que</b> + inf.</td><td>personal obligation (have to)</td><td>Tengo que estudiar.</td></tr><tr><td><b>hay que</b> + inf.</td><td>general necessity (one must), impersonal</td><td>Hay que llegar pronto.</td></tr><tr><td><b>deber</b> + inf.</td><td>moral duty or advice (should)</td><td>Debes descansar.</td></tr><tr><td><b>necesitar</b> + inf. / noun</td><td>need</td><td>Necesito dormir.</td></tr><tr><td><b>poder</b> + inf.</td><td>ability or permission (can)</td><td>¿Puedo entrar?</td></tr><tr><td><b>saber</b> + inf.</td><td>learned skill (know how to)</td><td>Sé nadar.</td></tr></table><p><b>Tener que</b> conjugates with the person and always takes <b>que</b>: <b>tengo que, tienes que, tiene que</b>. <b>Hay que</b> never changes. <b>Deber</b> has no <b>que</b> (<b>debo trabajar</b>); <b>deber de</b> + inf. expresses probability: <b>Debe de estar en casa</b> (he is probably at home). Note: <b>no tienes que</b> = you don't have to; <b>no se debe</b> = one must not.</p><ul><li><b>Tengo que</b> trabajar mañana. <i>I have to work tomorrow.</i></li><li><b>Hay que</b> pagar antes de salir. <i>One has to pay before leaving.</i></li><li><b>Debes</b> hablar con ella. <i>You should talk to her.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Tengo estudiar</i> misses <b>que</b>. <i>*Debo que</i> adds an extra <b>que</b>. <i>*Hay que yo estudio</i> is wrong; hay que needs an infinitive. English \"can\" for ability learned is <b>saber</b>: <i>Sé cocinar</i>, not <i>*Puedo cocinar</i> (which says you are allowed or able at the moment).</div><div class=\"tip\">💡 Tip: tener QUE (personal), hay QUE (general), DEBER (no que). If it is a skill you learned, use saber.</div>"
+    "en": "<p>Spanish expresses \"have to\", \"must\" and \"can\" with a few key structures. Each has a different strength and tone.</p><table><tr><th>structure</th><th>meaning</th><th>example</th></tr><tr><td><b>tener que</b> + inf.</td><td>personal obligation (have to)</td><td>Tengo que estudiar.</td></tr><tr><td><b>hay que</b> + inf.</td><td>general necessity (one must), impersonal</td><td>Hay que llegar pronto.</td></tr><tr><td><b>deber</b> + inf.</td><td>moral duty or advice (should)</td><td>Debes descansar.</td></tr><tr><td><b>necesitar</b> + inf. / noun</td><td>need</td><td>Necesito dormir.</td></tr><tr><td><b>poder</b> + inf.</td><td>ability or permission (can)</td><td>¿Puedo entrar?</td></tr><tr><td><b>saber</b> + inf.</td><td>learned skill (know how to)</td><td>Sé nadar.</td></tr></table><p><b>Tener que</b> conjugates with the person and always takes <b>que</b>: <b>tengo que, tienes que, tiene que</b>. <b>Hay que</b> never changes. <b>Deber</b> has no <b>que</b> (<b>debo trabajar</b>); <b>deber de</b> + inf. expresses probability: <b>Debe de estar en casa</b> (he is probably at home). Note: <b>no tienes que</b> = you don't have to; <b>no se debe</b> = one must not.</p><ul><li><b>Tengo que</b> trabajar mañana. <i>I have to work tomorrow.</i></li><li><b>Hay que</b> pagar antes de salir. <i>One has to pay before leaving.</i></li><li><b>Debes</b> hablar con ella. <i>You should talk to her.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: <i>*Tengo estudiar</i> misses <b>que</b>. <i>*Debo que</i> adds an extra <b>que</b>. <i>*Hay que yo estudio</i> is wrong; hay que needs an infinitive. English \"can\" for ability learned is <b>saber</b>: <i>Sé cocinar</i> (I know how to cook); <i>Puedo cocinar</i> means you are able or allowed to cook in a given situation (e.g. <i>Hoy puedo cocinar yo</i>).</div><div class=\"tip\">💡 Tip: tener QUE (personal), hay QUE (general), DEBER (no que). If it is a skill you learned, use saber.</div>"
    },
    "exercises": [
     {
@@ -12307,15 +12617,15 @@
     },
     {
      "type": "gap",
-     "q": "___ que llegar pronto. (impersonal)",
+     "q": "En esta oficina ___ que llegar pronto; es la norma para todos. (one has to)",
      "answer": [
       "Hay"
      ],
      "tr": {
-      "en": "One has to arrive early."
+      "en": "In this office one has to arrive early; it's the rule for everyone."
      },
      "explain": {
-      "en": "general necessity → hay que."
+      "en": "General, impersonal necessity → hay que (invariable)."
      },
      "mistakes": [
       {
@@ -12323,7 +12633,7 @@
         "Tiene"
        ],
        "why": {
-        "en": "tener que needs a subject and a specific person."
+        "en": "tiene que refers to a specific person (he/she/usted); for a rule for everyone use hay que."
        }
       },
       {
@@ -12331,7 +12641,7 @@
         "Es"
        ],
        "why": {
-        "en": "es que is a different structure."
+        "en": "es que means \"it's that\"; it doesn't express obligation."
        }
       }
      ]
@@ -12363,7 +12673,7 @@
     },
     {
      "type": "gap",
-     "q": "Mañana ___ que madrugar. (tener, nosotros)",
+     "q": "Mañana ___ que madrugar. (nosotros)",
      "answer": [
       "tenemos"
      ],
@@ -12371,7 +12681,7 @@
       "en": "Tomorrow we have to get up early."
      },
      "explain": {
-      "en": "nosotros → tenemos que."
+      "en": "Personal obligation with nosotros → tenemos que."
      },
      "mistakes": [
       {
@@ -12387,14 +12697,22 @@
         "tienen"
        ],
        "why": {
-        "en": "tienen is ellos."
+        "en": "tienen is ellos/ustedes."
+       }
+      },
+      {
+       "a": [
+        "hay"
+       ],
+       "why": {
+        "en": "hay que is impersonal; the hint asks for nosotros."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "¿___ entrar? Es una pregunta de permiso.",
+     "q": "—¿___ entrar? —Sí, claro, pasa.",
      "options": [
       "Puedo",
       "Sé",
@@ -12402,10 +12720,10 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "May I come in?"
+      "en": "\"May I come in?\" \"Yes, of course, come in.\""
      },
      "explain": {
-      "en": "permission → poder."
+      "en": "Asking for permission → poder: ¿Puedo entrar?"
      },
      "why": [
       null,
@@ -12413,13 +12731,13 @@
        "en": "saber is for learned skills."
       },
       {
-       "en": "deber is a duty, not a request."
+       "en": "¿Debo entrar? asks whether you are obliged to; the answer \"pasa\" grants permission."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Yo ___ nadar desde pequeño. (saber)",
+     "q": "Yo ___ nadar desde pequeño. (know how to)",
      "answer": [
       "sé"
      ],
@@ -12427,7 +12745,7 @@
       "en": "I have known how to swim since I was little."
      },
      "explain": {
-      "en": "learned skill → saber."
+      "en": "A learned skill → saber + inf.; yo → sé."
      },
      "mistakes": [
       {
@@ -12435,7 +12753,7 @@
         "puedo"
        ],
        "why": {
-        "en": "puedo means \"I'm able/allowed (now)\"."
+        "en": "puedo means \"I'm able/allowed (now)\"; a learned skill is saber."
        }
       },
       {
@@ -12450,83 +12768,77 @@
     },
     {
      "type": "choice",
-     "q": "Aquí no ___ fumar. (poder, se)",
+     "q": "Aquí no ___ fumar: está prohibido.",
      "options": [
-      "tiene que",
-      "se hay",
-      "se puede"
-     ],
-     "answer": 2,
-     "tr": {
-      "en": "You can't smoke here."
-     },
-     "explain": {
-      "en": "no se puede = it is not allowed."
-     },
-     "why": [
-      {
-       "en": "tiene que would be \"has to\", not \"may not\"."
-      },
-      {
-       "en": "hay doesn't combine with fumar this way."
-      },
-      null
-     ]
-    },
-    {
-     "type": "gap",
-     "q": "No ___ que hacer nada. (hay)",
-     "answer": [
+      "se puede",
+      "se sabe",
       "hay"
      ],
+     "answer": 0,
      "tr": {
-      "en": "There is no need to do anything."
+      "en": "You can't smoke here: it's forbidden."
      },
      "explain": {
-      "en": "no hay que = it isn't necessary."
+      "en": "no se puede + inf. = it is not allowed."
      },
-     "mistakes": [
+     "why": [
+      null,
       {
-       "a": [
-        "tiene"
-       ],
-       "why": {
-        "en": "tener que needs a person."
-       }
+       "en": "saber is about know-how, not permission."
       },
       {
-       "a": [
-        "es"
-       ],
-       "why": {
-        "en": "es que is a different structure."
-       }
+       "en": "hay needs que, and no hay que means \"it isn't necessary\", not \"it's forbidden\"."
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Ayer ___ que trabajar hasta las diez.",
+     "q": "Es automático: no ___ que hacer nada.",
      "options": [
-      "tenía",
-      "tendré",
-      "tuve"
+      "hay",
+      "debe",
+      "es"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "Yesterday I had to work until ten."
+      "en": "It's automatic: there's no need to do anything."
      },
      "explain": {
-      "en": "a completed obligation in the past → tuve que."
+      "en": "no hay que + inf. = it isn't necessary (impersonal)."
      },
      "why": [
+      null,
       {
-       "en": "tenía que would be unspecific or unfulfilled."
+       "en": "deber never takes que."
       },
       {
-       "en": "tendré is future."
+       "en": "es que means \"it's that\"; it doesn't express necessity."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Ayer ___ que trabajar hasta las diez, así que llegué muy tarde a casa.",
+     "options": [
+      "tuve",
+      "debí",
+      "tengo"
+     ],
+     "answer": 0,
+     "tr": {
+      "en": "Yesterday I had to work until ten, so I got home very late."
+     },
+     "explain": {
+      "en": "Completed obligation in the past → tuve que."
+     },
+     "why": [
+      null,
+      {
+       "en": "deber never takes que."
       },
-      null
+      {
+       "en": "tengo is present; ayer needs a past tense."
+      }
      ]
     },
     {
@@ -12587,23 +12899,24 @@
     },
     {
      "type": "gap",
-     "q": "¿___ tú cerrar la ventana, por favor? (poder)",
+     "q": "¿___ cerrar la ventana, por favor? Tengo frío. (tú)",
      "answer": [
-      "Puedes"
+      "Puedes",
+      "Podrías"
      ],
      "tr": {
-      "en": "Can you close the window, please?"
+      "en": "Can you close the window, please? I'm cold."
      },
      "explain": {
-      "en": "request → puedes + infinitive."
+      "en": "A request → poder + inf.: ¿Puedes...? (more polite: ¿Podrías...?)."
      },
      "mistakes": [
       {
        "a": [
-        "Podes"
+        "Sabes"
        ],
        "why": {
-        "en": "stem change o → ue."
+        "en": "saber is for learned skills, not requests."
        }
       },
       {
@@ -12611,39 +12924,47 @@
         "Puede"
        ],
        "why": {
-        "en": "puede is él/ella."
+        "en": "puede is él/ella/usted; the hint is tú."
+       }
+      },
+      {
+       "a": [
+        "Debes"
+       ],
+       "why": {
+        "en": "deber expresses duty; it isn't used to ask a favour."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "Para entrar necesitas ___ pasaporte.",
+     "q": "Estoy agotado: ___ dormir más. (I need)",
      "options": [
-      "un",
-      "de",
-      "—que"
+      "necesito",
+      "necesito que",
+      "hay"
      ],
      "answer": 0,
      "tr": {
-      "en": "To get in you need a passport."
+      "en": "I'm exhausted: I need to sleep more."
      },
      "explain": {
-      "en": "necesitar + noun, no preposition."
+      "en": "necesitar + infinitive directly, without que."
      },
      "why": [
       null,
       {
-       "en": "necesitar doesn't take de."
+       "en": "necesitar que is followed by a conjugated verb (subjunctive), not an infinitive."
       },
       {
-       "en": "necesitar is not followed by que here."
+       "en": "hay needs que and is impersonal."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "No ___ que ir. Es opcional. (tú, tener)",
+     "q": "No ___ que ir. Es opcional. (tú)",
      "answer": [
       "tienes"
      ],
@@ -12651,7 +12972,7 @@
       "en": "You don't have to go. It's optional."
      },
      "explain": {
-      "en": "no tienes que = no obligation."
+      "en": "no tener que = no obligation; tú → tienes."
      },
      "mistakes": [
       {
@@ -12668,6 +12989,14 @@
        ],
        "why": {
         "en": "the que is already in the sentence."
+       }
+      },
+      {
+       "a": [
+        "debes"
+       ],
+       "why": {
+        "en": "deber doesn't take que, and no debes means \"you must not\"."
        }
       }
      ]
@@ -12699,15 +13028,15 @@
     },
     {
      "type": "gap",
-     "q": "Antes de viajar, ___ (nosotros) que sacar el billete. (tener)",
+     "q": "Estáis muy cansados; ___ descansar más. (should, vosotros)",
      "answer": [
-      "tenemos"
+      "debéis"
      ],
      "tr": {
-      "en": "Before traveling we have to buy the ticket."
+      "en": "You're very tired; you should rest more."
      },
      "explain": {
-      "en": "nosotros → tenemos que."
+      "en": "Advice → deber + infinitive (no que); vosotros → debéis."
      },
      "mistakes": [
       {
@@ -12715,15 +13044,15 @@
         "tenéis"
        ],
        "why": {
-        "en": "vosotros."
+        "en": "tener needs que; for advice use deber."
        }
       },
       {
        "a": [
-        "tengo"
+        "debes"
        ],
        "why": {
-        "en": "yo."
+        "en": "debes is tú; the hint is vosotros."
        }
       }
      ]
@@ -12738,31 +13067,31 @@
     "en": "Diminutives & augmentatives"
    },
    "intro": {
-    "en": "<p>Spanish adds suffixes to nouns, adjectives and adverbs to show size, affection, contempt or politeness. <b>Diminutives</b> (small, cute, soft) are very common, especially in Latin America and Andalusia.</p><table><tr><th>ending</th><th>use</th><th>example</th></tr><tr><td><b>-ito / -ita</b></td><td>most common (stem ending in o/a)</td><td>perro → perrito, casa → casita</td></tr><tr><td><b>-cito / -cita</b></td><td>nouns in -e, -n, -r</td><td>madre → madrecita, canción → cancioncita</td></tr><tr><td><b>-ecito</b></td><td>one-syllable nouns</td><td>flor → florecita, pan → panecito</td></tr></table><p>Spelling changes: <b>c → qu</b> (poco → poquito, chico → chiquito), <b>g → gu</b> (amigo → amiguito), <b>z → c</b> (lápiz → lapicito). Diminutives can soften a request or show affection: <b>un momentito, un cafecito</b>. Sometimes the meaning changes: <b>un poquito de sal</b> (a little salt), <b>ahorita</b> (right now, in Mexico), <b>cerquita</b> (very close). <b>Augmentatives</b>: <b>-ón / -ona</b> (grande), <b>-azo</b> (impact, hit): <b>casa → casona</b>, <b>libro → librote</b>, <b>cuchillo → cuchillazo</b>; <b>-ísimo</b> is for \"very\".</p><ul><li>Tengo un <b>perrito</b>. <i>I have a little dog.</i></li><li>Espera un <b>momentito</b>. <i>Wait a moment.</i></li><li>Es un <b>hombretón</b>. <i>He is a big, strong man.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: don't add -ito to everything automatically: <i>*madreito</i> → <i>madrecita</i>. Gender stays: <i>casa → casita</i>, <i>libro → librito</i>. Watch for spelling: <i>*pocito</i> from <i>poco</i> should be <i>poquito</i>. Diminutives are informal; avoid them in formal writing.</div><div class=\"tip\">💡 Tip: -ito for vowel endings (o/a), -cito for -e/-n/-r, -ecito for one-syllable words. The ending takes the gender of the noun.</div>"
+    "en": "<p>Spanish adds suffixes to nouns, adjectives and adverbs to show size, affection, contempt or politeness. <b>Diminutives</b> (small, cute, soft) are very common, especially in Latin America and Andalusia.</p><table><tr><th>ending</th><th>use</th><th>example</th></tr><tr><td><b>-ito / -ita</b></td><td>most common (stem ending in o/a)</td><td>perro → perrito, casa → casita</td></tr><tr><td><b>-cito / -cita</b></td><td>nouns in -e, -n, -r or a stressed vowel</td><td>madre → madrecita, canción → cancioncita, café → cafecito</td></tr><tr><td><b>-ecito</b></td><td>one-syllable nouns</td><td>flor → florecita, pan → panecito (in Latin America often florcita, pancito)</td></tr></table><p>Spelling changes: <b>c → qu</b> (poco → poquito, chico → chiquito), <b>g → gu</b> (amigo → amiguito), <b>z → c</b> (lápiz → lapicito). Diminutives can soften a request or show affection: <b>un momentito, un cafecito</b>. Sometimes the meaning changes: <b>un poquito de sal</b> (a little salt), <b>ahorita</b> (right now, in Mexico), <b>cerquita</b> (very close). <b>Augmentatives</b>: <b>-ón / -ona</b>, <b>-ote</b> (big), <b>-azo</b> (big, or a hit/blow): <b>casa → casona</b>, <b>libro → librote</b>, <b>perro → perrazo</b>, <b>cuchillo → cuchillazo</b> (a stab); <b>-ísimo</b> is for \"very\".</p><ul><li>Tengo un <b>perrito</b>. <i>I have a little dog.</i></li><li>Espera un <b>momentito</b>. <i>Wait a moment.</i></li><li>Es un <b>hombretón</b>. <i>He is a big, strong man.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: don't add -ito to everything automatically: <i>*madreito</i> → <i>madrecita</i>. Gender stays: <i>casa → casita</i>, <i>libro → librito</i>. Watch for spelling: <i>*pocito</i> from <i>poco</i> should be <i>poquito</i>. Diminutives are informal; avoid them in formal writing.</div><div class=\"tip\">💡 Tip: -ito for vowel endings (o/a), -cito for -e/-n/-r, -ecito for one-syllable words. The ending takes the gender of the noun.</div>"
    },
    "exercises": [
     {
      "type": "choice",
      "q": "Mi vecino tiene un ___ muy simpático. (perro pequeño)",
      "options": [
-      "perrete",
+      "perroito",
       "perrito",
-      "perroto"
+      "perrón"
      ],
      "answer": 1,
      "tr": {
       "en": "My neighbor has a very nice little dog."
      },
      "explain": {
-      "en": "-o nouns take -ito: perrito."
+      "en": "-o nouns drop the -o and take -ito: perrito."
      },
      "why": [
       {
-       "en": "perrete exists only in some regions and is rarer."
+       "en": "Drop the final -o before -ito."
       },
       null,
       {
-       "en": "perroto is not a real form."
+       "en": "-ón is an augmentative (big), not a diminutive."
       }
      ]
     },
@@ -12803,22 +13132,22 @@
      "options": [
       "momentito",
       "momentote",
-      "momentico"
+      "momentcito"
      ],
      "answer": 0,
      "tr": {
       "en": "Wait a moment, please."
      },
      "explain": {
-      "en": "-o noun → -ito: momentito (politeness)."
+      "en": "-o noun → -ito: momentito (polite softening)."
      },
      "why": [
       null,
       {
-       "en": "momentote would be augmentative (huge)."
+       "en": "-ote is an augmentative (huge)."
       },
       {
-       "en": "momentico is only used in some regions."
+       "en": "-cito is for nouns in -e, -n, -r; momento ends in -o → -ito."
       }
      ]
     },
@@ -12880,12 +13209,12 @@
     },
     {
      "type": "gap",
-     "q": "Mi ___ trabaja en un banco. (amigo)",
+     "q": "Mi hijo juega en el parque con su ___. (amigo)",
      "answer": [
       "amiguito"
      ],
      "tr": {
-      "en": "My little friend works at a bank."
+      "en": "My son plays in the park with his little friend."
      },
      "explain": {
       "en": "amigo → amiguito (g → gu before i)."
@@ -12896,7 +13225,7 @@
         "amigito"
        ],
        "why": {
-        "en": "g becomes gu before i."
+        "en": "g becomes gu before i to keep the hard g."
        }
       },
       {
@@ -12914,23 +13243,23 @@
      "q": "Compré una ___ para mi abuela. (flor)",
      "options": [
       "florecita",
-      "florita",
-      "florcita"
+      "florecito",
+      "florita"
      ],
      "answer": 0,
      "tr": {
       "en": "I bought a little flower for my grandmother."
      },
      "explain": {
-      "en": "one-syllable noun in consonant → -ecita: florecita."
+      "en": "One-syllable noun ending in a consonant → -ecita: florecita (in Latin America also florcita)."
      },
      "why": [
       null,
       {
-       "en": "florita doesn't follow the pattern."
+       "en": "flor is feminine, so the ending is -ecita."
       },
       {
-       "en": "florcita doesn't follow the pattern."
+       "en": "-ita attaches directly only to words ending in -o/-a; flor needs -ecita."
       }
      ]
     },
@@ -12944,7 +13273,7 @@
       "en": "I'd like a little coffee with milk."
      },
      "explain": {
-      "en": "café → cafecito (nouns in -e or accented vowel add -cito)."
+      "en": "café → cafecito (words ending in a stressed vowel or -e add -cito)."
      },
      "mistakes": [
       {
@@ -12952,7 +13281,7 @@
         "cafito"
        ],
        "why": {
-        "en": "use -cito after a vowel stressed or in -e."
+        "en": "After a stressed vowel use -cito: cafecito."
        }
       },
       {
@@ -12960,7 +13289,7 @@
         "cafeito"
        ],
        "why": {
-        "en": "don't add -ito directly."
+        "en": "Don't add -ito directly; use -cito."
        }
       }
      ]
@@ -12969,7 +13298,7 @@
      "type": "choice",
      "q": "Mi hermana tiene un ___ muy bonito. (lápiz)",
      "options": [
-      "lapiz",
+      "lapicita",
       "lapizito",
       "lapicito"
      ],
@@ -12978,11 +13307,11 @@
       "en": "My sister has a very pretty little pencil."
      },
      "explain": {
-      "en": "z → c before -ito: lapicito."
+      "en": "z → c before i: lapicito (masculine like lápiz)."
      },
      "why": [
       {
-       "en": "The word needs a diminutive ending."
+       "en": "lápiz is masculine: lapicito."
       },
       {
        "en": "z becomes c before i."
@@ -13016,27 +13345,27 @@
     },
     {
      "type": "choice",
-     "q": "Hace mucho frío. Un ___ de chocolate caliente me gustaría.",
+     "q": "Mi vecino tiene un ___ enorme que asusta a todos. (perro)",
      "options": [
-      "pocito",
-      "pocoito",
-      "poquito"
+      "perrazo",
+      "perrito",
+      "perraza"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "It's very cold. I'd like a little hot chocolate."
+      "en": "My neighbor has a huge dog that scares everybody."
      },
      "explain": {
-      "en": "poco → poquito."
+      "en": "-azo is an augmentative: perro → perrazo (a huge dog)."
      },
      "why": [
+      null,
       {
-       "en": "c becomes qu."
+       "en": "perrito is a diminutive, but the dog is enorme."
       },
       {
-       "en": "After o is removed, we add -ito."
-      },
-      null
+       "en": "un ___ needs a masculine form: perrazo."
+      }
      ]
     },
     {
@@ -13072,27 +13401,27 @@
     },
     {
      "type": "choice",
-     "q": "Estamos ___ del hotel. (cerca, cariño)",
+     "q": "Estamos ___ del hotel. (cerca, very close)",
      "options": [
-      "cerca",
       "cercita",
-      "cerquita"
+      "cerquita",
+      "cerquito"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": {
       "en": "We are very close to the hotel."
      },
      "explain": {
-      "en": "cerca → cerquita (c → qu)."
+      "en": "cerca → cerquita (c → qu before i; adverbs keep their final vowel)."
      },
      "why": [
       {
-       "en": "cerca is the base word; the diminutive adds meaning \"very close\"."
+       "en": "c becomes qu before i to keep the k sound."
       },
+      null,
       {
-       "en": "c becomes qu to keep the k sound."
-      },
-      null
+       "en": "The adverb cerca ends in -a, so the diminutive is cerquita."
+      }
      ]
     },
     {
@@ -13391,31 +13720,31 @@
     },
     {
      "type": "gap",
-     "q": "Espero ___ amigos. (esperar a)",
+     "q": "Estoy en la estación. Espero ___ mi hermana.",
      "answer": [
-      "a mis"
+      "a"
      ],
      "tr": {
-      "en": "I'm waiting for my friends."
+      "en": "I'm at the station. I'm waiting for my sister."
      },
      "explain": {
-      "en": "esperar + personal a for people."
+      "en": "esperar takes no preposition, but a person object needs the personal a."
      },
      "mistakes": [
       {
        "a": [
-        "de mis"
+        "por"
        ],
        "why": {
-        "en": "esperar doesn't take de."
+        "en": "esperar por is a calque of English \"wait for\"; standard Spanish uses esperar + (personal a)."
        }
       },
       {
        "a": [
-        "por mis"
+        "de"
        ],
        "why": {
-        "en": "esperar doesn't take por."
+        "en": "esperar doesn't take de."
        }
       }
      ]
@@ -13511,7 +13840,7 @@
       "en": "I worry about you."
      },
      "explain": {
-      "en": "preocuparse por."
+      "en": "preocuparse por = to worry about."
      },
      "mistakes": [
       {
@@ -13519,7 +13848,7 @@
         "de"
        ],
        "why": {
-        "en": "de is used with \"ocuparse de\"."
+        "en": "preocuparse de mostly means \"to take care of / see to\"; \"worry about someone\" is preocuparse por."
        }
       },
       {
@@ -13527,7 +13856,7 @@
         "en"
        ],
        "why": {
-        "en": "en doesn't fit."
+        "en": "preocuparse doesn't take en."
        }
       }
      ]
@@ -13598,10 +13927,10 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "I don't remember his name."
+      "en": "I don't remember his/her name."
      },
      "explain": {
-      "en": "acordarse de."
+      "en": "acordarse de = to remember."
      },
      "why": [
       {
@@ -13715,32 +14044,32 @@
     },
     {
      "type": "choice",
-     "q": "Ella dijo que ___ estudiado mucho.",
+     "q": "Cuando empezó el examen, Ana ya ___ estudiado todo el temario.",
      "options": [
-      "habría",
       "ha",
+      "habían",
       "había"
      ],
      "answer": 2,
      "tr": {
-      "en": "She said she had studied a lot."
+      "en": "When the exam started, Ana had already studied the whole syllabus."
      },
      "explain": {
-      "en": "reported past → había."
+      "en": "Studying came before the exam started (a past point) → había + participle; Ana is singular."
      },
      "why": [
       {
-       "en": "habría is conditional."
+       "en": "ha estudiado is present perfect; it doesn't fit a past reference point (cuando empezó)."
       },
       {
-       "en": "ha would suggest present."
+       "en": "habían is plural (ellos); Ana is singular."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "No ___ comido nada antes de salir. (nosotros)",
+     "q": "No ___ comido nada antes de salir. (nosotros, haber)",
      "answer": [
       "habíamos"
      ],
@@ -13827,32 +14156,32 @@
     },
     {
      "type": "choice",
-     "q": "Mi hermano ___ el dinero antes de ir a la tienda.",
+     "q": "Cuando mi hermano llegó a la tienda, se dio cuenta de que ___ el dinero.",
      "options": [
-      "perdió",
+      "perdía",
       "ha perdido",
       "había perdido"
      ],
      "answer": 2,
      "tr": {
-      "en": "My brother had lost the money before going to the store."
+      "en": "When my brother got to the shop, he realized he had lost the money."
      },
      "explain": {
-      "en": "lost earlier than the trip → pluscuamperfecto."
+      "en": "He lost the money before he noticed it → pluscuamperfecto: había perdido."
      },
      "why": [
       {
-       "en": "perdió doesn't show the earlier order."
+       "en": "perdía (imperfect) means 'was losing / used to lose', not a completed earlier action."
       },
       {
-       "en": "ha perdido is present perfect."
+       "en": "ha perdido is present perfect; it doesn't fit after the past se dio cuenta."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "Antes de 2020, yo nunca ___ en avión. (viajar, había + participio)",
+     "q": "Antes de 2020, yo nunca ___ en avión. (viajar)",
      "answer": [
       "había viajado"
      ],
@@ -13943,7 +14272,7 @@
      "options": [
       "has",
       "habías",
-      "hubieras"
+      "tenías"
      ],
      "answer": 1,
      "tr": {
@@ -13954,17 +14283,17 @@
      },
      "why": [
       {
-       "en": "has estado is present perfect."
+       "en": "has estado is present perfect; after the past no sabía you need the past perfect."
       },
       null,
       {
-       "en": "hubieras estado is subjunctive."
+       "en": "tener is not an auxiliary: 'had been' = habías estado, not *tenías estado."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Me dijo que no ___ nada. (ver, había + participio)",
+     "q": "Me dijo que no ___ nada. (ver)",
      "answer": [
       "había visto"
      ],
@@ -14051,26 +14380,30 @@
     },
     {
      "type": "choice",
-     "q": "Yo no ___ que él estaba enfermo.",
+     "q": "Al llegar a casa, me di cuenta de que ___ las llaves en el coche.",
      "options": [
-      "sabía",
-      "he sabido",
-      "supe"
+      "había dejado",
+      "dejaba",
+      "he dejado",
+      "había dejadas"
      ],
      "answer": 0,
      "tr": {
-      "en": "I didn't know that he was sick."
+      "en": "When I got home, I realized I had left the keys in the car."
      },
      "explain": {
-      "en": "background knowledge: imperfect sabía."
+      "en": "Leaving the keys happened before realizing → había dejado; the participle never changes."
      },
      "why": [
       null,
       {
-       "en": "he sabido is present perfect."
+       "en": "dejaba (imperfect) describes a habit or ongoing action, not the earlier completed one."
       },
       {
-       "en": "supe means \"found out\"."
+       "en": "he dejado is present perfect; it doesn't fit after the past me di cuenta."
+      },
+      {
+       "en": "With haber the participle never agrees: había dejado, not *dejadas."
       }
      ]
     },
@@ -14145,7 +14478,7 @@
     },
     {
      "type": "gap",
-     "q": "Me ___ un café con leche. (gustar, tomar)",
+     "q": "Me ___ tomar un café con leche. (gustar)",
      "answer": [
       "gustaría"
      ],
@@ -14161,7 +14494,7 @@
         "gusta"
        ],
        "why": {
-        "en": "that says \"I like it\"."
+        "en": "me gusta says 'I like'; for a polite wish ('I would like') use the conditional."
        }
       },
       {
@@ -14169,7 +14502,7 @@
         "gustara"
        ],
        "why": {
-        "en": "that is subjunctive."
+        "en": "gustara is imperfect subjunctive, not the conditional."
        }
       }
      ]
@@ -14201,12 +14534,12 @@
     },
     {
      "type": "gap",
-     "q": "Dijo que ___ mañana. (venir, él)",
+     "q": "Dijo que ___ al día siguiente. (venir, él)",
      "answer": [
       "vendría"
      ],
      "tr": {
-      "en": "He said that he would come tomorrow."
+      "en": "He said that he would come the next day."
      },
      "explain": {
       "en": "future in the past → conditional: vendría."
@@ -14217,42 +14550,42 @@
         "vendrá"
        ],
        "why": {
-        "en": "after a past verb of saying, use the conditional."
+        "en": "al día siguiente is future seen from the past → conditional, not future."
        }
       },
       {
        "a": [
-        "venía"
+        "vino"
        ],
        "why": {
-        "en": "imperfect."
+        "en": "vino says he already came; the coming was still ahead at that moment."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "¿___ (tú) cerrar la ventana? Hace frío.",
+     "q": "Si tuviera tiempo, ___ un curso de cocina. (hacer, yo)",
      "options": [
-      "Puedes",
-      "Podías",
-      "Podrías"
+      "haría",
+      "hacería",
+      "hiciera"
      ],
-     "answer": 2,
+     "answer": 0,
      "tr": {
-      "en": "Could you close the window? It's cold."
+      "en": "If I had time, I would take a cooking course."
      },
      "explain": {
-      "en": "polite request → podrías."
+      "en": "The main clause of a hypothesis takes the conditional; hacer has the stem har-: haría."
      },
      "why": [
+      null,
       {
-       "en": "puedes is more direct."
+       "en": "The stem is irregular: har-, not hacer-."
       },
       {
-       "en": "podías is imperfect."
-      },
-      null
+       "en": "hiciera is imperfect subjunctive; it belongs in the si-clause, not the result."
+      }
      ]
     },
     {
@@ -14288,26 +14621,26 @@
     },
     {
      "type": "choice",
-     "q": "Tú ___ descansar más. (deber, advice)",
+     "q": "Te veo muy cansado. Creo que ___ descansar más. (deber, soft advice)",
      "options": [
       "deberías",
-      "debías",
-      "debes"
+      "debiste",
+      "deberás"
      ],
      "answer": 0,
      "tr": {
-      "en": "You should rest more."
+      "en": "You look very tired. I think you should rest more."
      },
      "explain": {
-      "en": "advice → deberías."
+      "en": "Soft advice → conditional: deberías."
      },
      "why": [
       null,
       {
-       "en": "debías is imperfect."
+       "en": "debiste means 'you should have' (past); the advice is about now."
       },
       {
-       "en": "debes is a stronger obligation."
+       "en": "deberás (future) is an order or prediction ('you will have to'), not soft advice."
       }
      ]
     },
@@ -14326,18 +14659,18 @@
      "mistakes": [
       {
        "a": [
-        "haceríais"
+        "hacerías"
        ],
        "why": {
-        "en": "haceríais is not a form."
+        "en": "irregular stem: har-, not hacer-."
        }
       },
       {
        "a": [
-        "hacerías"
+        "harás"
        ],
        "why": {
-        "en": "irregular stem: har-."
+        "en": "harás is future; 'would do' needs the conditional."
        }
       }
      ]
@@ -14456,26 +14789,26 @@
     },
     {
      "type": "choice",
-     "q": "Dijeron que ___ a las ocho.",
+     "q": "Dijeron que ___ a las ocho, pero llegaron a las diez.",
      "options": [
       "llegaron",
       "llegarían",
-      "llegan"
+      "llegarán"
      ],
      "answer": 1,
      "tr": {
-      "en": "They said they would arrive at eight."
+      "en": "They said they would arrive at eight, but they arrived at ten."
      },
      "explain": {
-      "en": "future in the past → conditional."
+      "en": "Future seen from the past → conditional: llegarían."
      },
      "why": [
       {
-       "en": "llegaron is a completed past."
+       "en": "llegaron contradicts the sentence: they didn't arrive at eight."
       },
       null,
       {
-       "en": "llegan is present."
+       "en": "llegarán is future; the arrival is already past now, so use the conditional."
       }
      ]
     },
@@ -14512,26 +14845,26 @@
     },
     {
      "type": "choice",
-     "q": "Yo no ___ eso nunca. (decir)",
+     "q": "Yo, en tu lugar, no ___ eso nunca. (decir)",
      "options": [
       "diría",
-      "decería",
+      "deciría",
       "digo"
      ],
      "answer": 0,
      "tr": {
-      "en": "I would never say that."
+      "en": "If I were you, I would never say that."
      },
      "explain": {
-      "en": "decir → dir-: diría."
+      "en": "en tu lugar → hypothetical advice → conditional; decir → dir-: diría."
      },
      "why": [
       null,
       {
-       "en": "The stem is irregular: dir-, not decer-."
+       "en": "The stem is irregular: dir-, not decir-."
       },
       {
-       "en": "digo is present."
+       "en": "digo is present; en tu lugar needs the conditional."
       }
      ]
     },
@@ -14637,7 +14970,7 @@
     },
     {
      "type": "choice",
-     "q": "___ un camarero. (se busca)",
+     "q": "___ camarero con experiencia. (buscar)",
      "options": [
       "Se buscan",
       "Se busca",
@@ -14645,29 +14978,29 @@
      ],
      "answer": 1,
      "tr": {
-      "en": "A waiter is wanted."
+      "en": "Experienced waiter wanted."
      },
      "explain": {
-      "en": "singular noun un camarero → se busca."
+      "en": "singular noun camarero → se busca."
      },
      "why": [
       {
-       "en": "se buscan is plural."
+       "en": "se buscan is plural; camarero is singular."
       },
       null,
       {
-       "en": "Without se it isn't passive."
+       "en": "Without se it means 'he/she is looking for', not 'is wanted'."
       }
      ]
     },
     {
      "type": "gap",
-     "q": "Se ___ muchas casas en esta zona. (construir)",
+     "q": "Cada año se ___ muchas casas en esta zona. (construir)",
      "answer": [
       "construyen"
      ],
      "tr": {
-      "en": "Many houses are built in this area."
+      "en": "Many houses are built in this area every year."
      },
      "explain": {
       "en": "casas is plural → construyen."
@@ -14678,7 +15011,7 @@
         "construye"
        ],
        "why": {
-        "en": "casas is plural."
+        "en": "casas is plural → plural verb."
        }
       },
       {
@@ -14686,7 +15019,7 @@
         "construyó"
        ],
        "why": {
-        "en": "wrong tense."
+        "en": "singular and past; cada año needs the present plural."
        }
       }
      ]
@@ -14711,7 +15044,7 @@
        "en": "fundada is feminine; museo is masculine."
       },
       {
-       "en": "estaba/está fundado describes a state, not the event with a date."
+       "en": "está fundado describes a state, not the event with a date."
       },
       null
      ]
@@ -14765,10 +15098,10 @@
      "why": [
       null,
       {
-       "en": "olvidó is singular."
+       "en": "olvidó is singular; llaves is plural."
       },
       {
-       "en": "olvidé would mean \"I forgot\" with a different structure."
+       "en": "In se me olvidó the subject is the thing forgotten, not yo: *se me olvidé is wrong."
       }
      ]
     },
@@ -14917,7 +15250,7 @@
     },
     {
      "type": "choice",
-     "q": "La tienda ___ cerrada hoy.",
+     "q": "No puedes comprar pan ahora: la panadería ___ cerrada.",
      "options": [
       "es",
       "fue",
@@ -14925,17 +15258,17 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "The shop is closed today."
+      "en": "You can't buy bread now: the bakery is closed."
      },
      "explain": {
       "en": "state/result → estar + participle."
      },
      "why": [
       {
-       "en": "es would describe a permanent trait."
+       "en": "ser + participle is the passive of an action; a current state needs estar."
       },
       {
-       "en": "fue refers to a completed action."
+       "en": "fue cerrada refers to the act of closing, not the state now."
       },
       null
      ]
@@ -15037,7 +15370,7 @@
     "en": "Subjunctive with conjunctions"
    },
    "intro": {
-    "en": "<p>Some conjunctions take the subjunctive depending on meaning. Rule of thumb: <b>unknown, future or unreal → subjunctive; known fact or habit → indicative</b>.</p><table><tr><th>always subjunctive</th><th>subjunctive if future / indicative if fact</th></tr><tr><td><b>para que</b> (so that)</td><td><b>cuando</b> (when)</td></tr><tr><td><b>antes de que</b> (before)</td><td><b>en cuanto, tan pronto como</b> (as soon as)</td></tr><tr><td><b>a menos que, sin que</b> (unless, without)</td><td><b>hasta que</b> (until), <b>después de que</b></td></tr><tr><td><b>con tal de que, a condición de que</b></td><td><b>aunque</b> (although / even if)</td></tr></table><p>Compare: <b>Cuando llego, te llamo</b> (habit, indicative) vs. <b>Cuando llegue, te llamo</b> (future, subjunctive); <b>Aunque llueve, salgo</b> (it rains, a fact) vs. <b>Aunque llueva, saldré</b> (even if it rains, hypothetical). With the same subject use the infinitive: <b>antes de salir</b>, <b>para aprender</b>, <b>sin decir nada</b>. Past with cuando: indicative (<b>Cuando llegué...</b>); in the past, an unfulfilled \"until / before\" can need the imperfect subjunctive: <b>Esperé hasta que llegó</b>.</p><ul><li>Te lo explico <b>para que lo entiendas</b>. <i>I explain it so you understand.</i></li><li>Llámame <b>en cuanto llegues</b>. <i>Call me as soon as you arrive.</i></li><li>Saldré <b>aunque llueva</b>. <i>I'll go out even if it rains.</i></li><li>No salgas <b>sin que yo lo sepa</b>. <i>Don't go out without my knowing.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: never use the future after <i>cuando</i>: <i>*cuando llegaré</i> → <i>cuando llegue</i>. <i>*Para que aprendes</i> must be <i>aprendas</i>. Same subject: <i>*antes de que yo salga yo</i> is wrong; use <i>antes de salir</i>.</div><div class=\"tip\">💡 Tip: ask yourself \"has it happened yet?\" If not (or unknown), use the subjunctive.</div>"
+    "en": "<p>Some conjunctions take the subjunctive depending on meaning. Rule of thumb: <b>unknown, future or unreal → subjunctive; known fact or habit → indicative</b>.</p><table><tr><th>always subjunctive</th><th>subjunctive if future / indicative if fact</th></tr><tr><td><b>para que</b> (so that)</td><td><b>cuando</b> (when)</td></tr><tr><td><b>antes de que</b> (before)</td><td><b>en cuanto, tan pronto como</b> (as soon as)</td></tr><tr><td><b>a menos que, sin que</b> (unless, without)</td><td><b>hasta que</b> (until), <b>después de que</b></td></tr><tr><td><b>con tal de que, a condición de que</b></td><td><b>aunque</b> (although / even if)</td></tr></table><p>Compare: <b>Cuando llego, te llamo</b> (habit, indicative) vs. <b>Cuando llegue, te llamo</b> (future, subjunctive); <b>Aunque llueve, salgo</b> (it rains, a fact) vs. <b>Aunque llueva, saldré</b> (even if it rains, hypothetical). With the same subject use the infinitive: <b>antes de salir</b>, <b>para aprender</b>, <b>sin decir nada</b>. In the past, facts take the indicative (<b>Cuando llegué...</b>, <b>Esperé hasta que llegó</b>); <b>antes de que</b> always takes the subjunctive, in the past the imperfect subjunctive: <b>Me fui antes de que llegara</b>.</p><ul><li>Te lo explico <b>para que lo entiendas</b>. <i>I explain it so you understand.</i></li><li>Llámame <b>en cuanto llegues</b>. <i>Call me as soon as you arrive.</i></li><li>Saldré <b>aunque llueva</b>. <i>I'll go out even if it rains.</i></li><li>No salgas <b>sin que yo lo sepa</b>. <i>Don't go out without my knowing.</i></li></ul><div class=\"warn\">⚠️ Common mistakes: never use the future after <i>cuando</i>: <i>*cuando llegaré</i> → <i>cuando llegue</i>. <i>*Para que aprendes</i> must be <i>aprendas</i>. Same subject: <i>*antes de que yo salga yo</i> is wrong; use <i>antes de salir</i>.</div><div class=\"tip\">💡 Tip: ask yourself \"has it happened yet?\" If not (or unknown), use the subjunctive.</div>"
    },
    "exercises": [
     {
@@ -15098,7 +15431,7 @@
     },
     {
      "type": "choice",
-     "q": "Cuando ___ a casa, siempre ceno. (habitual)",
+     "q": "Cuando ___ a casa, siempre ceno.",
      "options": [
       "llegaré",
       "llego",
@@ -15154,7 +15487,7 @@
     },
     {
      "type": "choice",
-     "q": "Aunque ___ mucho, saldré. (hypothetical)",
+     "q": "No sé qué tiempo hará mañana, pero aunque ___, saldré.",
      "options": [
       "llueva",
       "llueve",
@@ -15162,18 +15495,18 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "Even if it rains a lot, I'll go out."
+      "en": "I don't know what the weather will be like tomorrow, but even if it rains, I'll go out."
      },
      "explain": {
-      "en": "hypothetical → subjunctive."
+      "en": "Not known yet → hypothetical 'even if' → subjunctive."
      },
      "why": [
       null,
       {
-       "en": "llueve states a fact."
+       "en": "llueve states a fact, but the weather tomorrow is unknown."
       },
       {
-       "en": "lloverá is future."
+       "en": "no future after aunque in this sense; use the subjunctive."
       }
      ]
     },
@@ -15235,7 +15568,7 @@
     },
     {
      "type": "gap",
-     "q": "Cuando ___ (yo) tiempo, te llamo. (tener, future)",
+     "q": "Ahora estoy ocupado; cuando ___ (yo) tiempo esta tarde, te llamo. (tener)",
      "answer": [
       "tenga"
      ],
@@ -15266,32 +15599,32 @@
     },
     {
      "type": "choice",
-     "q": "Aunque ___ cansado, siempre sonríe. (fact)",
+     "q": "En cuanto ___ a casa ayer, me duché.",
      "options": [
-      "estará",
-      "esté",
-      "está"
+      "llegue",
+      "llegara",
+      "llegué"
      ],
      "answer": 2,
      "tr": {
-      "en": "Although he is tired, he always smiles."
+      "en": "As soon as I got home yesterday, I took a shower."
      },
      "explain": {
-      "en": "fact → indicative."
+      "en": "A past, real event → indicative: llegué."
      },
      "why": [
       {
-       "en": "estará would be future."
+       "en": "llegue is for future events; this happened yesterday."
       },
       {
-       "en": "esté would suggest hypothetical."
+       "en": "llegara would make a real past event sound unreal or pending."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "Estudio para ___ buenas notas. (sacar, mismo sujeto)",
+     "q": "Estudio para ___ buenas notas. (sacar)",
      "answer": [
       "sacar"
      ],
@@ -15347,15 +15680,15 @@
     },
     {
      "type": "gap",
-     "q": "Después de que ___ (ellos), cerramos. (irse, future)",
+     "q": "Esta noche, después de que ___ (ellos), cerraremos la tienda. (irse)",
      "answer": [
       "se vayan"
      ],
      "tr": {
-      "en": "After they leave, we'll close."
+      "en": "Tonight, after they leave, we'll close the shop."
      },
      "explain": {
-      "en": "future → subjunctive."
+      "en": "Not happened yet (esta noche) → subjunctive: se vayan."
      },
      "mistakes": [
       {
@@ -15363,7 +15696,7 @@
         "se van"
        ],
        "why": {
-        "en": "future needs the subjunctive."
+        "en": "the leaving is still ahead → subjunctive."
        }
       },
       {
@@ -15378,7 +15711,7 @@
     },
     {
      "type": "choice",
-     "q": "___ salir, apaga la luz. (before, same subject)",
+     "q": "___ salir, apaga la luz.",
      "options": [
       "Antes de que",
       "Antes que",
@@ -15503,7 +15836,7 @@
    "exercises": [
     {
      "type": "choice",
-     "q": "\"Estudio mucho.\" → Dijo que ___ mucho.",
+     "q": "\"Estudio Medicina.\" → Hace diez años me dijo que ___ Medicina.",
      "options": [
       "estudia",
       "estudió",
@@ -15511,17 +15844,17 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "\"I study a lot.\" → He said he studied a lot."
+      "en": "\"I'm studying medicine.\" → Ten years ago he told me he was studying medicine."
      },
      "explain": {
       "en": "present → imperfect after a past reporting verb."
      },
      "why": [
       {
-       "en": "estudia would stay in the present, which is wrong after dijo que."
+       "en": "ten years later it is no longer true now, so the present must shift back."
       },
       {
-       "en": "estudió is a completed event."
+       "en": "estudió says he studied it (completed), not what he was doing then."
       },
       null
      ]
@@ -15549,10 +15882,10 @@
       },
       {
        "a": [
-        "venía"
+        "vino"
        ],
        "why": {
-        "en": "imperfect isn't the usual shift here."
+        "en": "vino says he already came; the coming was still ahead."
        }
       }
      ]
@@ -15696,10 +16029,11 @@
     },
     {
      "type": "gap",
-     "q": "\"Hoy hace frío.\" → Dijo que ___ hacía frío. (ese día)",
+     "q": "\"Hoy hace frío.\" → Dijo que ___ hacía frío.",
      "answer": [
       "ese día",
-      "aquel día"
+      "aquel día",
+      "ese mismo día"
      ],
      "tr": {
       "en": "He said that it was cold that day."
@@ -15743,22 +16077,22 @@
      },
      "why": [
       {
-       "en": "te would be you."
+       "en": "te would mean 'you'; from my point of view the speaker loved me."
       },
       {
-       "en": "se is not a pronoun here."
+       "en": "se quería would mean he loved himself."
       },
       null
      ]
     },
     {
      "type": "gap",
-     "q": "\"Estoy cansada.\" → Ella dijo que ___ cansada. (estar)",
+     "q": "\"Estoy cansada.\" → Ayer ella dijo que ___ cansada. (estar)",
      "answer": [
       "estaba"
      ],
      "tr": {
-      "en": "She said she was tired."
+      "en": "Yesterday she said she was tired."
      },
      "explain": {
       "en": "present → imperfect."
@@ -15769,7 +16103,7 @@
         "está"
        ],
        "why": {
-        "en": "stays in present, wrong."
+        "en": "after a past reporting verb the present shifts back to the imperfect."
        }
       },
       {
@@ -15777,14 +16111,14 @@
         "estuvo"
        ],
        "why": {
-        "en": "indefinido."
+        "en": "estuvo (indefinido) presents it as a closed event; a state at that time is imperfect."
        }
       }
      ]
     },
     {
      "type": "choice",
-     "q": "\"Mañana saldré.\" → Dijo que saldría ___.",
+     "q": "\"Mañana saldré.\" (dicho hace un mes) → Me dijo que saldría ___.",
      "options": [
       "hoy",
       "mañana",
@@ -15792,7 +16126,7 @@
      ],
      "answer": 2,
      "tr": {
-      "en": "\"Tomorrow I'll leave.\" → He said he would leave the next day."
+      "en": "\"I'll leave tomorrow.\" (said a month ago) → He told me he would leave the next day."
      },
      "explain": {
       "en": "mañana → al día siguiente."
@@ -15802,7 +16136,7 @@
        "en": "hoy is a different day."
       },
       {
-       "en": "mañana remains only if said the same day."
+       "en": "a month later 'mañana' would point to the wrong day."
       },
       null
      ]
@@ -15840,7 +16174,7 @@
     },
     {
      "type": "choice",
-     "q": "\"Voy al cine.\" → Dijo que ___ al cine.",
+     "q": "\"Voy al cine.\" → El sábado pasado dijo que ___ al cine.",
      "options": [
       "iba",
       "fue",
@@ -15848,7 +16182,7 @@
      ],
      "answer": 0,
      "tr": {
-      "en": "He said he was going to the cinema."
+      "en": "Last Saturday he said he was going to the cinema."
      },
      "explain": {
       "en": "present → imperfect: iba."
@@ -15921,12 +16255,12 @@
     },
     {
      "type": "gap",
-     "q": "\"Quiero un café.\" → Dijo que ___ un café. (querer)",
+     "q": "\"Quiero un café.\" → Ayer en el bar dijo que ___ un café. (querer)",
      "answer": [
       "quería"
      ],
      "tr": {
-      "en": "He said he wanted a coffee."
+      "en": "Yesterday at the bar he said he wanted a coffee."
      },
      "explain": {
       "en": "present → imperfect."
@@ -15937,7 +16271,7 @@
         "quiere"
        ],
        "why": {
-        "en": "shifts back."
+        "en": "after a past reporting verb the present shifts back."
        }
       },
       {
@@ -15945,7 +16279,7 @@
         "quiso"
        ],
        "why": {
-        "en": "indefinido means he tried."
+        "en": "quiso (indefinido) means 'wanted and acted on it / tried', not the state."
        }
       }
      ]

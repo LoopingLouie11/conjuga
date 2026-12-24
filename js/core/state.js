@@ -49,6 +49,10 @@
   const saveLocal = () => { mergedCache = null; localStorage.setItem(STORE_KEY, JSON.stringify(state)); };
   const save = () => { saveLocal(); K.scheduleSync(); };
   const S = () => state.settings;
+  // Grammatik-Lektion bestanden? Spanisch: erst bei 100 % (ältere Einträge mit weniger zählen als offen, der Bestwert bleibt erhalten);
+  // andere Kurse: ab 80 % (Feld done).
+  const LESSON_PASS = COURSE.id === 'es' ? 100 : 80;
+  const lessonDone = (x) => !!(x && x.done && (LESSON_PASS < 100 || (x.best || 0) >= LESSON_PASS));
 
   // Lernstand aller Geräte zusammenführen (eigene Zählungen + die der anderen Geräte)
   function allStats() {
@@ -102,5 +106,5 @@
 
   // Nach Änderungen am Lernstand ohne Speichern (z. B. addActivity) den Zusammenführungs-Cache verwerfen
   const invalidateStats = () => { mergedCache = null; };
-  Object.assign(K, { state, defaults, STORE_KEY, saveLocal, save, S, allStats, invalidateStats });
+  Object.assign(K, { state, defaults, STORE_KEY, saveLocal, save, S, allStats, invalidateStats, lessonDone, LESSON_PASS });
 })();
