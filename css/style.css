@@ -562,3 +562,5 @@ html[data-size="xlarge"] { --fs: 1.25; }
 .vcard.typed:not(.flipped) .vc-speak { visibility: hidden; } /* Vorlesen würde die Lösung verraten */
 .vinfo-btns { display: flex; gap: 6px; }
 .vtype-tog.on { background: var(--accent); color: var(--on-accent, #fff); }
+.vt-preview { flex: none; display: flex; flex-direction: column; gap: 6px; }
+.vt-preview .hint { margin: 0; text-align: center; }

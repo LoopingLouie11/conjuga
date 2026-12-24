@@ -239,9 +239,9 @@
 
   // Tipp-Modus: bekannte Wörter werden abgefragt (Muttersprache → Spanisch eintippen); neue Wörter zuerst als Karte zeigen
   const typeMode = () => VS().answer === 'type';
-  const isTyped = (card) => !!card && typeMode() && card.kind !== 'new' && card.dir === 'de-es';
+  const isTyped = (card) => !!card && typeMode() && card.dir === 'de-es';
   function cardDir(kind) {
-    if (typeMode()) return kind === 'new' ? 'es-de' : 'de-es';
+    if (typeMode()) return 'de-es';
     const d = VS().dir;
     return d === 'mixed' ? (Math.random() < 0.5 ? 'es-de' : 'de-es') : d;
   }
@@ -466,7 +466,10 @@
   }
   function typeBoxHtml() {
     const keys = (window.Conj && window.Conj.ACCENT_KEYS) || [];
-    return `<div class="vtype" id="vtype">
+    // neues Wort: erst Bedeutung + spanisches Wort zeigen, dann „Type it →“ → Wort verschwindet, aus dem Gedächtnis tippen
+    const preview = deck[0] && deck[0].kind === 'new';
+    return `${preview ? `<div class="vt-preview" id="vtPrev"><p class="hint">${esc(t('vocab.typeNewHint'))}</p><button class="btn primary block" id="vtStart">${esc(t('vocab.typeStart'))} →</button></div>` : ''}
+    <div class="vtype ${preview ? 'hidden' : ''}" id="vtype">
       <input class="answer" id="vtIn" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" lang="${esc((window.COURSE && window.COURSE.id) || 'es')}" enterkeyhint="done" placeholder="${esc(t('vocab.typePh'))}">
       ${keys.length ? `<div class="accentbar vt-acc">${keys.map((k) => `<button type="button">${esc(k)}</button>`).join('')}</div>` : ''}
       <div class="vt-fb" id="vtFb" aria-live="polite"></div>
@@ -477,6 +480,16 @@
     const inp = $('#vtIn'), fb = $('#vtFb'), act = $('#vtAct');
     const w = byId(deck[0].id);
     let done = false;
+    const prev = $('#vtPrev');
+    if (prev) {
+      if (!flipped) flip(); // Lösung zum Einprägen zeigen
+      $('#vtStart').onclick = () => {
+        if (flipped) flip();
+        prev.remove();
+        $('#vtype').classList.remove('hidden');
+        inp.focus({ preventScroll: true });
+      };
+    }
     const acc = $('#vtype .vt-acc');
     if (acc) acc.addEventListener('pointerdown', (e) => {
       const b = e.target.closest('button');
@@ -522,7 +535,7 @@
     $('#vtCheck').onclick = check;
     $('#vtShow').onclick = () => { if (!done) finish('shown'); };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
-    inp.focus({ preventScroll: true });
+    if (!prev) inp.focus({ preventScroll: true });
   }
 
   function renderLearn() {
