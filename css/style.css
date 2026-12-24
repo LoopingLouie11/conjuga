@@ -550,17 +550,3 @@ html[data-size="large"] { --fs: 1.12; }
 html[data-size="xlarge"] { --fs: 1.25; }
 /* Vokabeln: Hinweis in Klammern hinter einer Wortform, z. B. „el chollo (Spain)“ */
 .vtag { font-size: .7em; font-weight: 500; color: var(--muted); white-space: nowrap; }
-/* Vokabeln, Tipp-Modus: Eingabe statt Wisch-Knöpfe (js/vocab.js typeBoxHtml) */
-.vtype { flex: none; display: flex; flex-direction: column; gap: 6px; }
-.vtype .answer { margin: 0; }
-.vtype .accentbar { margin: 0; }
-.vt-fb { font-size: calc(15px * var(--fs, 1)); min-height: 1.2em; }
-.vt-fb .sol { font-weight: 700; }
-.vt-actions { display: flex; gap: 8px; }
-.vt-actions .btn { flex: 1; }
-.vt-actions .btn.primary { flex: 2; }
-.vcard.typed:not(.flipped) .vc-speak { visibility: hidden; } /* Vorlesen würde die Lösung verraten */
-.vinfo-btns { display: flex; gap: 6px; }
-.vtype-tog.on { background: var(--accent); color: var(--on-accent, #fff); }
-.vt-preview { flex: none; display: flex; flex-direction: column; gap: 6px; }
-.vt-preview .hint { margin: 0; text-align: center; }
