@@ -110,5 +110,27 @@ for (const inf of Object.keys(V)) {
     fail++; console.log('✗ Datenbank-Verb fehlerhaft:', inf);
   }
 }
+// Einstufung: reine Rechtschreibänderungen sind regelmäßig, echte Abweichungen unregelmäßig
+const kinds = {
+  regular: 'hablar comer vivir levantarse',
+  spelling: 'buscar llegar cruzar coger dirigir vencer distinguir leer creer equivocarse',
+  irregular: 'ser ir tener pensar empezar conocer conducir construir enviar escribir seguir elegir sentarse',
+};
+for (const [kind, list] of Object.entries(kinds)) {
+  for (const v of list.split(' ')) {
+    const r = C.conjugate(v, V);
+    const got = r.irregular ? 'irregular' : r.spelling ? 'spelling' : 'regular';
+    total++;
+    if (got !== kind) { fail++; console.log(`✗ Einstufung ${v}: erwartet ${kind}, erhalten ${got}`); }
+  }
+}
+// Endungen für die Markierung
+const endings = { 'comer.imperfecto': 'ía ías ía íamos íais ían', 'hablar.condicional': 'ía ías ía íamos íais ían', 'vivir.imperativo': '- e a amos id an' };
+for (const [k, exp] of Object.entries(endings)) {
+  const [v, tn] = k.split('.');
+  const got = [0, 1, 2, 3, 4, 5].map((i) => C.endingOf(v, tn, i) || '-').join(' ');
+  total++;
+  if (got !== exp) { fail++; console.log(`✗ Endung ${k}: erwartet ${exp}, erhalten ${got}`); }
+}
 console.log(`\n${total - fail}/${total} Tests bestanden`);
 process.exit(fail ? 1 : 0);

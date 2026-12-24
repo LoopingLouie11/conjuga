@@ -113,10 +113,12 @@
       else if (/guir$/.test(v.base) && stem.endsWith('gu')) stem = stem.slice(0, -1);
       else if (/c[eií]r$/.test(v.base) && stem.endsWith('c')) {
         const before = stem.slice(-2, -1);
-        stem = stem.slice(0, -1) + (VOWEL.includes(before) ? 'zc' : 'z');
+        // Vokal + -cer/-cir → -zc- ist eine echte Unregelmäßigkeit (im Rechtschreib-Grundmuster nicht enthalten)
+        if (!VOWEL.includes(before)) stem = stem.slice(0, -1) + 'z';
+        else if (!v.ortho) stem = stem.slice(0, -1) + 'zc';
       }
     }
-    if (v.uir && stem.endsWith('u')) {
+    if (v.uir && !v.ortho && stem.endsWith('u')) {
       if (/^[aeoáéó]/.test(end)) return stem + 'y' + end;
       if (/^i[aeoó]/.test(end)) return stem + 'y' + end.slice(1);
       return stem + end;
@@ -183,6 +185,7 @@
       uir: /[^gq]uir$/.test(base),
       def,
       naive: !!(opts && opts.naive),
+      ortho: !!(opts && opts.ortho),
     };
   }
 
@@ -331,16 +334,44 @@
     return { g, base, reflexive, cls: m ? (m[1] === 'ír' ? 'ir' : m[1]) : null };
   }
 
-  const GRAMMAR_KEYS = ['st', 'yo', 'pret', 'fut', 'impT', 'impNos', 'part', 'ger', 'o', 'like', 'acc'];
+  // Einstufung durch Vergleich der Formen:
+  //   unregelmäßig  = mindestens eine Form weicht vom Rechtschreib-Grundmuster ab (tengo, pienso, conozco, construyo, envío, escrito)
+  //   Rechtschreibung = regelmäßig, nur die Schreibung passt sich an (busqué, llegué, cojo, venzo, distingo, leyó)
+  const sameForms = (a, b) =>
+    a.participio === b.participio && a.gerundio === b.gerundio &&
+    Object.keys(a.tenses).every((k) => a.tenses[k].every((f, i) => f === b.tenses[k][i]));
+  function classify(inf, db, real) {
+    real = real || conjugate(inf, db);
+    const ortho = conjugate(inf, {}, { ortho: true });
+    if (!real || !ortho) return { irregular: false, spelling: false };
+    if (!sameForms(real, ortho)) return { irregular: true, spelling: false };
+    return { irregular: false, spelling: !sameForms(ortho, conjugate(inf, {}, { naive: true })) };
+  }
+  const isIrregular = (inf, db) => classify(inf, db || {}).irregular;
+  const hasSpellingChange = (inf, db) => classify(inf, db || {}).spelling;
 
-  function isIrregular(inf, db) {
-    const { grammar, base } = resolveDef(inf, db);
-    if (GRAMMAR_KEYS.some((k) => grammar[k])) return true;
-    // Rein orthografische Änderungen (buscar, coger, conocer, construir, leer) zählen als unregelmäßig
-    return /(car|gar|zar|g[ei]r|guir|c[eií]r|[^gq]uir|[aeo][eí]r)$/.test(base);
+  // Regelmäßige Endung einer Form (für die farbige Markierung); null bei zusammengesetzten Zeiten
+  function endingOf(inf, tense, i) {
+    const base = inf.trim().toLowerCase().replace(/se$/, '');
+    const m = base.match(/(ar|er|ir|ír)$/);
+    if (!m) return null;
+    const cls = m[1] === 'ír' ? 'ir' : m[1];
+    const sub = END.subjuntivo[cls];
+    switch (tense) {
+      case 'presente': case 'indefinido': case 'imperfecto': case 'subjuntivo': return END[tense][cls][i];
+      case 'futuro': case 'condicional': return END[tense][i];
+      case 'subjuntivoImperfecto': {
+        const e = cls === 'ar' ? ['ara', 'aras', 'ara', 'áramos', 'arais', 'aran'] : ['iera', 'ieras', 'iera', 'iéramos', 'ierais', 'ieran'];
+        return e[i];
+      }
+      case 'imperativo': return [null, END.presente[cls][2], sub[2], sub[3], cls[0] + 'd', sub[5]][i];
+      case 'imperativoNegativo': return i === 0 ? null : sub[i];
+      default: return null;
+    }
   }
 
   // opts.naive: reines Grundmuster ohne Rechtschreibregeln (zum Markieren von Abweichungen)
+  // opts.ortho: regelmäßiges Muster mit Rechtschreibregeln (c→qu, g→j, leyó …), aber ohne -zc- und -uir → y
   function conjugate(inf, db, opts) {
     db = db || {};
     inf = inf.trim().toLowerCase();
@@ -352,16 +383,21 @@
       en: def ? def.en : null,
       known: !!def,
       reflexive,
-      irregular: isIrregular(inf, db),
+      irregular: false,
+      spelling: false,
       participio: r.participio,
       gerundio: reflexive ? addEnclitic(r.gerundio, 'se') : r.gerundio,
       tenses: {},
       alternatives: {},
     };
+    const finish = () => {
+      if (!opts) Object.assign(out, classify(inf, db, out));
+      return out;
+    };
     if (!reflexive) {
       out.tenses = r.tenses;
       out.alternatives.subjuntivoImperfecto = r.subjImpSe.map((f) => [f]);
-      return out;
+      return finish();
     }
     for (const k of Object.keys(r.tenses)) {
       if (k === 'imperativo') {
@@ -381,7 +417,7 @@
       }
     }
     out.alternatives.subjuntivoImperfecto = r.subjImpSe.map((f, i) => [REFL[i] + ' ' + f]);
-    return out;
+    return finish();
   }
 
   function isInfinitive(s) {
@@ -411,7 +447,7 @@
   const api = {
     ...META,
     PERSONS, PERSONS_SHORT, IMP_PERSONS, TENSES, REFL,
-    conjugate, isInfinitive, isIrregular, stripAccents, addEnclitic, grammarOf,
+    conjugate, isInfinitive, isIrregular, hasSpellingChange, endingOf, stripAccents, addEnclitic, grammarOf,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Conj = api;

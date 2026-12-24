@@ -149,6 +149,8 @@ main {
 .detail-meta b { font-weight: 600; }
 .legend { font-size: calc(13px * var(--fs, 1)); color: var(--muted); margin: 8px 0 12px; }
 .irr { color: var(--bad); font-weight: 600; }
+.spell { color: var(--warn); text-decoration: underline dotted; text-underline-offset: 3px; }
+.badge.spell { background: var(--warn-bg); color: var(--warn); text-decoration: none; }
 .unknown-note { background: var(--warn-bg); color: var(--warn); padding: 10px 12px; border-radius: 10px; font-size: calc(14px * var(--fs, 1)); margin-top: 12px; }
 .mood { font-size: calc(13px * var(--fs, 1)); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 22px 4px 8px; }
 .tables { display: grid; grid-template-columns: 1fr; gap: 10px; }

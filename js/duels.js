@@ -86,6 +86,7 @@
     let verbs = Object.keys(window.VERBS || {});
     if (S.focusVerb && window.VERBS[S.focusVerb]) verbs = [S.focusVerb];
     else if (S.verbSet === 'favorites' && A.state.favorites.length) verbs = A.state.favorites.filter((v) => window.VERBS[v]);
+    else if (S.verbSet === 'custom' && (S.customVerbs || []).length) verbs = S.customVerbs.filter((v) => window.VERBS[v]);
     const tenses = (S.tenses || []).filter((id) => Conj.TENSES.some((x) => x.id === id));
     const persons = (tn) => {
       const all = [0, 1, 2, 3, 4, 5].filter((p) => !IMP.includes(tn) || (Conj.IMP_PERSONS || [])[p] != null);

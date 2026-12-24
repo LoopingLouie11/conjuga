@@ -31,6 +31,7 @@
       case 'regular': return ALL_VERBS.filter((v) => !conj(v).irregular);
       case 'reflexive': return ALL_VERBS.filter((v) => conj(v).reflexive);
       case 'favorites': return state.favorites.length ? state.favorites.slice() : [];
+      case 'custom': return (S().customVerbs || []).filter((v) => conj(v)); // Spanisch: einzeln ausgewählte Verben
       default: return ALL_VERBS;
     }
   }
@@ -331,8 +332,89 @@
     flush();
     return h;
   }
+  // Spanisch: Endung aus der Engine (Conj.endingOf) statt aus dem gemeinsamen Anfang aller Formen
+  // (sonst fehlt bei comía/hablaría das í). Abweichungen getrennt nach unregelmäßig (rot) und Rechtschreibung (unterstrichen).
+  function diffMask(a, b, keepDel = true) {
+    const m = Array(a.length).fill(false);
+    if (a === b) return m;
+    let p = 0;
+    while (p < a.length && p < b.length && a[p] === b[p]) p++;
+    let q = 0;
+    while (q < a.length - p && q < b.length - p && a[a.length - 1 - q] === b[b.length - 1 - q]) q++;
+    if (p < a.length - q) for (let i = p; i < a.length - q; i++) m[i] = true;
+    else if (keepDel && a.length) m[Math.min(p, a.length - 1)] = true; // nur etwas weggefallen (pon statt pone, haré statt haceré)
+    return m;
+  }
+  // Unregelmäßig = Abweichung vom Rechtschreib-Grundmuster; Rechtschreibung = was danach noch vom reinen Grundmuster abweicht
+  function stemMask(a, naive, ortho) {
+    const x = diffMask(a, ortho);
+    const idx = [], red = [];
+    for (let i = 0; i < a.length; i++) if (!x[i]) { idx.push(i); red.push(a[i]); }
+    const s = diffMask(red.join(''), naive, false);
+    const cls = x.map((v) => (v ? 'x' : ''));
+    s.forEach((v, k) => { if (v) cls[idx[k]] = 'o'; });
+    return cls;
+  }
+  const ENCL = /(nos|os|te|se)$/;
+  function markFormEs(form, naive, ortho, end, peel) {
+    if (form == null) return '–';
+    let tail = '';
+    // Bejahter Imperativ reflexiver Verben: angehängtes Pronomen abtrennen (levánta|te)
+    if (peel) {
+      const m = form.match(ENCL);
+      if (m) {
+        tail = m[1];
+        form = form.slice(0, -tail.length);
+        naive = naive.replace(ENCL, '');
+        ortho = ortho.replace(ENCL, '');
+      }
+    }
+    let cls;
+    if (end && form.endsWith(end)) {
+      const cut = (w) => (w.endsWith(end) ? w.slice(0, -end.length) : w);
+      const st = form.slice(0, -end.length);
+      cls = stemMask(st, cut(naive), cut(ortho)).concat(Array(end.length).fill('e'));
+    } else {
+      cls = stemMask(form, naive, ortho);
+      // Endung nur, soweit sie wirklich am Wortende steht (leyó: y = Rechtschreibung, ó = Endung)
+      let k = 0;
+      while (end && k < end.length && k < form.length && form[form.length - 1 - k] === end[end.length - 1 - k]) k++;
+      for (let i = form.length - k; i < form.length; i++) if (!cls[i] && form[i] !== ' ') cls[i] = 'e';
+    }
+    let h = '', cur = null, buf = '';
+    const CL = { x: 'cx', e: 'ce', o: 'co' };
+    const flush = () => { if (buf) h += cur ? `<span class="${CL[cur]}">${esc(buf)}</span>` : esc(buf); buf = ''; };
+    for (let i = 0; i < form.length; i++) { if (cls[i] !== cur) { flush(); cur = cls[i]; } buf += form[i]; }
+    flush();
+    return h + esc(tail);
+  }
+  function conjTableHtmlEs(verb, tense, person) {
+    const c = conj(verb), reg = conjugate(verb, {}, { naive: true }), orth = conjugate(verb, {}, { ortho: true });
+    const forms = c.tenses[tense], naive = reg.tenses[tense], ortho = orth.tenses[tense];
+    const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
+    const compound = COMPOUND_TENSES.has(tense);
+    let rows = '', spell = false;
+    forms.forEach((f, i) => {
+      if (f == null) return;
+      let html;
+      if (compound) {
+        // Hilfsverb haber + Partizip: das Partizip mit -ado/-ido als Endung
+        const words = f.split(' '), part = words.pop();
+        const nP = naive[i].split(' ').pop(), oP = ortho[i].split(' ').pop();
+        const pe = nP.slice(-3);
+        html = `<span class="ce">${esc(words.join(' '))}</span> ${markFormEs(part, nP, oP, pe)}`;
+      } else {
+        html = markFormEs(f, naive[i] || f, ortho[i] || f, Conj.endingOf(verb, tense, i), c.reflexive && tense === 'imperativo');
+      }
+      if (html.includes('class="co"')) spell = true;
+      rows += `<tr class="${i === person ? 'cur' : ''}"><td class="p">${esc(labels[i])}</td><td>${html}</td></tr>`;
+    });
+    return `<table class="ctable-t">${rows}</table>
+      <div class="ctable-legend"><span class="ce">${esc(t('ctable.ending'))}</span> · <span class="cx">${esc(t('ctable.irregular'))}</span>${spell ? ` · <span class="co">${esc(t('ctable.spelling'))}</span>` : ''}</div>`;
+  }
   const COMPOUND_TENSES = new Set(COMPOUND);
   function conjTableHtml(verb, tense, person) {
+    if (Conj.endingOf) return conjTableHtmlEs(verb, tense, person);
     const c = conj(verb), reg = conjugate(verb, {}, { naive: true });
     const forms = c.tenses[tense], naive = reg.tenses[tense];
     const labels = isImp(tense) ? IMP_PERSONS : PERSONS;
@@ -456,13 +538,14 @@
     const f = S().focusVerb;
     const vs = S().verbSet || '';
     const grp = vs.startsWith('group:') && GROUP[vs.slice(6)];
-    const label = f || (grp ? grp.name : null);
+    const cv = vs === 'custom' ? (S().customVerbs || []) : [];
+    const label = f || (grp ? grp.name : null) || (cv.length ? (cv.length > 4 ? cv.slice(0, 4).join(', ') + ' +' + (cv.length - 4) : cv.join(', ')) : null);
     $('#focusBanner').classList.toggle('hidden', !label);
     if (label) $('#focusVerbName').textContent = label;
   }
   $('#focusClear').addEventListener('click', () => {
     S().focusVerb = null;
-    if ((S().verbSet || '').startsWith('group:')) S().verbSet = 'all';
+    if ((S().verbSet || '').startsWith('group:') || S().verbSet === 'custom') S().verbSet = 'all';
     save(); renderFocusBanner(); nextQuestion();
   });
 

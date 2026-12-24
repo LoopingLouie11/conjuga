@@ -17,6 +17,8 @@
 .ctable-legend { font-size: calc(12px * var(--fs, 1)); color: var(--muted); padding: 6px 12px 10px; }
 .ce { color: var(--blue); font-weight: 600; }
 .cx { color: var(--on-status); background: var(--bad); border-radius: 4px; padding: 0 2px; font-weight: 600; }
+/* Spanisch: reine Rechtschreibänderung (busqué, cojo) – regelmäßig, nur anders geschrieben */
+.co { color: var(--warn); font-weight: 600; text-decoration: underline dotted; text-underline-offset: 3px; }
 
 /* Aussprache-Knopf: pulsiert, solange gesprochen wird */
 .vc-speak.speaking { background: var(--accent); animation: speakpulse 1s ease-in-out infinite; }
@@ -29,3 +31,10 @@
   position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
   background: var(--surface); padding: 8px 0; box-shadow: 0 -8px 8px -4px var(--surface);
 }
+
+/* Spanisch: einzelne Verben im Einstellungs-Blatt auswählen (js/settings.js) */
+.pick-hint { font-size: calc(13px * var(--fs, 1)); color: var(--muted); margin: 2px 0 8px; }
+.pick-search { margin: 0; }
+.pick-none { font-size: calc(13px * var(--fs, 1)); color: var(--muted); }
+.pick-actions { display: flex; gap: 16px; margin: -4px 0 8px; }
+.pick-actions .linkish { border: 0; background: none; padding: 4px 0; color: var(--accent); font-size: calc(14px * var(--fs, 1)); font-weight: 600; }

@@ -8,6 +8,7 @@
   const { $, esc, t, TENSE, isImp, GROUP, meaning, conj, ALL_VERBS, members, groupsOfVerb, chip, BASE_SETS } = K;
   const { state, S, save } = K;
   let verbFilter = 'all';
+  const ES = !!Conj.endingOf; // nur der Spanischkurs liefert Endungen und das Rechtschreib-Grundmuster
   function renderVerbFilter() {
     const el = $('#verbFilter');
     el.innerHTML = '';
@@ -60,14 +61,18 @@
     const c = conj(inf);
     if (!c) return;
     const reg = conjugate(inf, {}, { naive: true }); // reines Grundmuster zum Vergleich
+    // Spanisch: rot nur echte Unregelmäßigkeiten, reine Rechtschreibänderungen (busqué, cojo) unterstrichen
+    const orth = ES ? conjugate(inf, {}, { ortho: true }) : reg;
+    const mk = (f, o, n) => (f !== o ? 'irr' : f !== n ? 'spell' : '');
     K.show('detail');
     $('#dInf').textContent = inf;
     $('#dDe').textContent = meaning(inf, c);
     updateStar();
     $('#dMeta').innerHTML =
-      `<span>${esc(t('detail.participle'))} <b class="${c.participio !== reg.participio ? 'irr' : ''}">${esc(c.participio)}</b></span>` +
-      `<span>${esc(t('detail.gerund'))} <b class="${c.gerundio !== reg.gerundio ? 'irr' : ''}">${esc(c.gerundio)}</b></span>` +
+      `<span>${esc(t('detail.participle'))} <b class="${mk(c.participio, orth.participio, reg.participio)}">${esc(c.participio)}</b></span>` +
+      `<span>${esc(t('detail.gerund'))} <b class="${mk(c.gerundio, orth.gerundio, reg.gerundio)}">${esc(c.gerundio)}</b></span>` +
       (c.irregular ? `<span class="badge irr">${esc(t('detail.irregular'))}</span>` : `<span class="badge">${esc(t('detail.regular'))}</span>`) +
+      (c.spelling ? `<span class="badge spell">${esc(t('detail.spelling'))}</span>` : '') +
       groupsOfVerb(inf).filter((id) => !id.startsWith('reg-')).map((id) => `<button class="group-tag" data-group="${id}">${esc(GROUP[id].name)}</button>`).join('') +
       (c.known ? '' : `<div class="unknown-note">${esc(t('detail.unknown'))}</div>`);
     let html = '';
@@ -82,13 +87,17 @@
       html += `<div class="tense-card"><h4>${esc(tn.name)}</h4><div class="sub">${esc(tn.en)}</div><table>`;
       c.tenses[tn.id].forEach((f, i) => {
         if (f == null) return;
-        const irr = f !== reg.tenses[tn.id][i];
-        html += `<tr><td class="p">${esc(labels[i])}</td><td class="${irr ? 'irr' : ''}">${esc(f)}</td></tr>`;
+        html += `<tr><td class="p">${esc(labels[i])}</td><td class="${mk(f, orth.tenses[tn.id][i], reg.tenses[tn.id][i])}">${esc(f)}</td></tr>`;
       });
       html += '</table></div>';
     });
     html += '</div>';
     $('#dTables').innerHTML = html;
+    const lg = $('#view-detail .legend');
+    if (ES && lg) {
+      lg.querySelector('.spell-legend')?.remove();
+      if (c.spelling || /class="spell"/.test(html)) lg.insertAdjacentHTML('beforeend', `<span class="spell-legend"> · <span class="spell">${esc(t('detail.spellingLegend'))}</span></span>`);
+    }
   }
   $('#dMeta').addEventListener('click', (e) => {
     const b = e.target.closest('[data-group]');
@@ -124,7 +133,14 @@
   const SHORT_IMP = Conj.SHORT_IMP;
 
   // Stamm/Endung trennen: gemeinsamer Anfang aller Formen = Stamm
-  function markEndings(forms, compound) {
+  // (Spanisch: Endung aus der Engine, sonst würde z. B. bei comía nur das „a“ markiert)
+  function markEndings(forms, compound, verb, tid) {
+    if (ES && !compound) return forms.map((f, i) => {
+      const e = f == null ? null : Conj.endingOf(verb, tid, i);
+      if (f == null) return null;
+      if (!e || !f.endsWith(e)) return esc(f);
+      return esc(f.slice(0, -e.length)) + `<span class="end">${esc(e)}</span>`;
+    });
     if (compound) return forms.map((f) => (f == null ? null : `<span class="end">${esc(f.split(' ')[0])}</span> ${esc(f.split(' ').slice(1).join(' '))}`));
     const fs = forms.filter(Boolean);
     let p = fs[0];
@@ -134,7 +150,7 @@
 
   function endingsTable(tid) {
     const verbs = Conj.MODEL_VERBS;
-    const cols = verbs.map((v) => markEndings(conj(v).tenses[tid], COMPOUND.includes(tid)));
+    const cols = verbs.map((v) => markEndings(conj(v).tenses[tid], COMPOUND.includes(tid), v, tid));
     const labels = isImp(tid) ? SHORT_IMP : SHORT_P;
     let h = '<table class="endings"><tr><th></th>' + verbs.map((v) => `<th>${v}</th>`).join('') + '</tr>';
     for (let i = 0; i < 6; i++) {
@@ -148,11 +164,12 @@
   function exampleCard(verb, tid) {
     const c = conj(verb);
     const reg = conjugate(verb, {}, { naive: true });
+    const orth = ES ? conjugate(verb, {}, { ortho: true }) : reg;
     const labels = isImp(tid) ? SHORT_IMP : SHORT_P;
     let h = `<div class="ex-card" data-verb="${esc(verb)}"><h5>${esc(verb)} <span>· ${esc(TENSE[tid].name.replace('Pretérito ', '').replace(/^./, (m) => m.toUpperCase()))}</span></h5><table>`;
     c.tenses[tid].forEach((f, i) => {
       if (f == null) return;
-      h += `<tr><td class="p">${labels[i]}</td><td class="${f !== reg.tenses[tid][i] ? 'irr' : ''}">${esc(f)}</td></tr>`;
+      h += `<tr><td class="p">${labels[i]}</td><td class="${f !== orth.tenses[tid][i] ? 'irr' : f !== reg.tenses[tid][i] ? 'spell' : ''}">${esc(f)}</td></tr>`;
     });
     return h + '</table></div>';
   }

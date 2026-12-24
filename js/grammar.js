@@ -152,15 +152,10 @@
       desc: 'Verbs ending in <b>vowel + -cer/-cir</b> form yo with <b>-zco</b> and the present subjunctive with <b>-zca</b>. Verbs ending in <b>-ducir</b> also have an irregular (strong) preterite: conduje, tradujo, produjeron.',
       test: (g, b) => RX.zco.test(b) && !g.yo, examples: [['conocer', 'presente'], ['conducir', 'indefinido']], show: pres0,
     },
-    {
-      id: 'cer-zo', cat: 'Irregular yo form', name: 'consonant + -cer → -zo', short: 'vencer → venzo',
-      desc: 'If a consonant comes before <b>-cer</b>, <b>c → z</b> before a and o: yo venzo, subjunctive venza.',
-      test: (g, b) => /[^aeiouáéíóú]cer$/.test(b), examples: [['vencer', 'presente']], show: pres0,
-    },
     // ——— Rechtschreibung ———
     {
       id: 'car-gar-zar', cat: 'Spelling changes', name: '-car / -gar / -zar', short: 'buscar → busqué',
-      desc: 'To keep the pronunciation the same before <b>e</b>, the spelling changes: <b>c → qu</b>, <b>g → gu</b>, <b>z → c</b>. Affects yo in the preterite (busqué, llegué, empecé) and the whole present subjunctive (busque, llegue, empiece).',
+      desc: 'To keep the pronunciation the same before <b>e</b>, the spelling changes: <b>c → qu</b>, <b>g → gu</b>, <b>z → c</b>. Affects yo in the preterite (busqué, llegué, empecé) and the whole present subjunctive (busque, llegue, empiece). Verbs with only spelling changes count as <b>regular</b>.',
       test: (g, b) => RX.cgz.test(b), examples: [['buscar', 'indefinido'], ['llegar', 'subjuntivo']], show: (c) => c.tenses.indefinido[0],
     },
     {
@@ -169,23 +164,28 @@
       test: (g, b) => RX.gj.test(b), examples: [['coger', 'presente'], ['escoger', 'subjuntivo']], show: pres0,
     },
     {
+      id: 'cer-zo', cat: 'Spelling changes', name: 'consonant + -cer → -zo', short: 'vencer → venzo',
+      desc: 'If a consonant comes before <b>-cer</b>, <b>c → z</b> before a and o: yo venzo, subjunctive venza.',
+      test: (g, b) => /[^aeiouáéíóú]cer$/.test(b), examples: [['vencer', 'presente']], show: pres0,
+    },
+    {
       id: 'guir', cat: 'Spelling changes', name: '-guir', short: 'seguir → sigo',
       desc: 'Before <b>a</b> and <b>o</b>, the silent <b>u</b> is dropped: <b>gu → g</b> (sigo, distinga).',
       test: (g, b) => RX.guir.test(b), examples: [['seguir', 'presente']], show: pres0,
     },
     {
       id: 'uir', cat: 'Spelling changes', name: '-uir → y', short: 'construir → construyo',
-      desc: 'Verbs ending in <b>-uir</b> insert a <b>y</b> before a, e, o (construyo, construyes, construya) and form the 3rd person preterite with <b>y</b> (construyó, construyeron). nosotros and vosotros stay regular.',
+      desc: 'Verbs ending in <b>-uir</b> insert a <b>y</b> before a, e, o (construyo, construyes, construya) and form the 3rd person preterite with <b>y</b> (construyó, construyeron). nosotros and vosotros stay regular. Because the y is also heard, these verbs count as <b>irregular</b>.',
       test: (g, b) => RX.uir.test(b), examples: [['construir', 'presente'], ['construir', 'indefinido']], show: pres0,
     },
     {
       id: 'vowel-stem', cat: 'Spelling changes', name: 'Vowel stem (leer, caer)', short: 'leer → leyó',
-      desc: 'If the stem ends in a vowel, an unstressed <b>i</b> between vowels becomes <b>y</b> (leyó, leyeron, leyendo, leyera). In the other forms the <b>i</b> takes an accent (leí, leíste, leímos, leído).',
+      desc: 'If the stem ends in a vowel, an unstressed <b>i</b> between vowels becomes <b>y</b> (leyó, leyeron, leyendo, leyera). In the other forms the <b>i</b> takes an accent (leí, leíste, leímos, leído). Verbs with only spelling changes count as <b>regular</b>.',
       test: (g, b) => RX.vowel.test(b), examples: [['leer', 'indefinido']], show: (c) => c.tenses.indefinido[2],
     },
     {
       id: 'acc', cat: 'Spelling changes', name: 'Accent on í / ú', short: 'enviar → envío',
-      desc: 'In some verbs ending in <b>-iar/-uar</b>, the i or u is stressed and takes an accent in the stem-stressed forms: envío, envías … but enviamos. This also applies in the present subjunctive (envíe).',
+      desc: 'In some verbs ending in <b>-iar/-uar</b>, the i or u is stressed and takes an accent in the stem-stressed forms: envío, envías … but enviamos. This also applies in the present subjunctive (envíe). Because the stress shifts, these verbs count as <b>irregular</b>.',
       test: (g) => !!g.acc, examples: [['enviar', 'presente'], ['continuar', 'presente']], show: pres0,
     },
     // ——— Irregular stems ———
@@ -223,17 +223,17 @@
     {
       id: 'reg-ar', cat: 'Regular', name: 'Regular -ar verbs', short: 'hablar',
       desc: 'Follow the pattern of <i>hablar</i> without exception.',
-      test: (g, b, r, irr, cls) => !irr && cls === 'ar', examples: [['hablar', 'presente']],
+      test: (g, b, r, irr, cls, spell) => !irr && !spell && cls === 'ar', examples: [['hablar', 'presente']],
     },
     {
       id: 'reg-er', cat: 'Regular', name: 'Regular -er verbs', short: 'comer',
       desc: 'Follow the pattern of <i>comer</i> without exception.',
-      test: (g, b, r, irr, cls) => !irr && cls === 'er', examples: [['comer', 'presente']],
+      test: (g, b, r, irr, cls, spell) => !irr && !spell && cls === 'er', examples: [['comer', 'presente']],
     },
     {
       id: 'reg-ir', cat: 'Regular', name: 'Regular -ir verbs', short: 'vivir',
       desc: 'Follow the pattern of <i>vivir</i> without exception. They differ from -er verbs only in nosotros/vosotros of the present (vivimos, vivís) and in the vosotros imperative (vivid).',
-      test: (g, b, r, irr, cls) => !irr && cls === 'ir', examples: [['vivir', 'presente']],
+      test: (g, b, r, irr, cls, spell) => !irr && !spell && cls === 'ir', examples: [['vivir', 'presente']],
     },
   ];
 
@@ -241,7 +241,8 @@
   function groupsOf(inf, db, Conj) {
     const { g, base, reflexive, cls } = Conj.grammarOf(inf, db);
     const irr = Conj.isIrregular(inf, db);
-    return GROUPS.filter((gr) => gr.test(g, base, reflexive, irr, cls)).map((gr) => gr.id);
+    const spell = !irr && !!(Conj.hasSpellingChange && Conj.hasSpellingChange(inf, db));
+    return GROUPS.filter((gr) => gr.test(g, base, reflexive, irr, cls, spell)).map((gr) => gr.id);
   }
 
   const api = { TENSE_INFO, GROUPS, groupsOf };
