@@ -45,8 +45,13 @@ for (const course of ['es', 'pt', 'fr', 'it', 'en']) {
       if (!POS.includes(w.pos) || !LVL.includes(w.lvl)) { problems.push(`${p.id}: ${w.w} – pos/lvl ungültig`); continue; }
       if (w.pos === 'noun' && !w.g && course !== 'en') problems.push(`${p.id}: ${w.w} – Nomen ohne Genus`);
       if (base.has(w.w.toLowerCase() + '|' + w.pos)) { problems.push(`${p.id}: ${w.w} – schon im Grundwortschatz, übersprungen`); continue; }
-      let id = `pk.${p.id}.${slug(w.w)}`, n = 2;
-      while (ids.has(id)) id = `pk.${p.id}.${slug(w.w)}${n++}`;
+      // Spanisch: feste IDs in den Quelldateien (Feld id), damit Korrekturen am Wort den Lernstand nicht verlieren
+      let id = w.id;
+      if (!id) {
+        id = `pk.${p.id}.${slug(w.w)}`; let n = 2;
+        while (ids.has(id)) id = `pk.${p.id}.${slug(w.w)}${n++}`;
+      }
+      if (ids.has(id)) { problems.push(`${p.id}: ${w.w} – doppelte ID ${id}`); continue; }
       ids.add(id);
       const e = { id, es: w.w, en: w.en, pos: w.pos };
       if (w.g) e.g = w.g;

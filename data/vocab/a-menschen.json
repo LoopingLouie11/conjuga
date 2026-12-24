@@ -204,7 +204,7 @@
   "id": "nieta.noun"
  },
  {
-  "es": "el marido",
+  "es": "el marido, el esposo",
   "de": "der Ehemann, der Mann",
   "pos": "noun",
   "g": "m",
@@ -225,18 +225,6 @@
   "exDe": "Diese Frau ist meine Spanischlehrerin.",
   "note": "bedeutet „Frau“ allgemein und „Ehefrau“ (mi mujer)",
   "id": "mujer.noun"
- },
- {
-  "es": "el esposo",
-  "de": "der Ehemann, der Gatte",
-  "pos": "noun",
-  "g": "m",
-  "lvl": "A2",
-  "topic": "Familie & Personen",
-  "ex": "Su esposo trabaja en el hospital.",
-  "exDe": "Ihr Ehemann arbeitet im Krankenhaus.",
-  "note": "etwas formeller als el marido",
-  "id": "esposo.noun"
  },
  {
   "es": "la esposa",
@@ -1257,7 +1245,7 @@
   "id": "estres.noun"
  },
  {
-  "es": "el médico",
+  "es": "el médico, el doctor",
   "de": "der Arzt",
   "pos": "noun",
   "g": "m",
@@ -1267,18 +1255,6 @@
   "exDe": "Ich muss zum Arzt gehen.",
   "note": "weiblich: la médica",
   "id": "medico.noun"
- },
- {
-  "es": "el doctor",
-  "de": "der Doktor, der Arzt",
-  "pos": "noun",
-  "g": "m",
-  "lvl": "A1",
-  "topic": "Körper & Gesundheit",
-  "ex": "El doctor Ruiz es muy simpático.",
-  "exDe": "Doktor Ruiz ist sehr nett.",
-  "note": "weiblich: la doctora",
-  "id": "doctor.noun"
  },
  {
   "es": "el enfermero",

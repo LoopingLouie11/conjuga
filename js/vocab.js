@@ -61,6 +61,14 @@
       }
     }
     for (const id of Object.keys(m)) if (m[id].nw) delete m[id]; // „wieder neu“
+    // Zusammengefasste Wörter (data/vocab-aliases.json): der Lernstand der alten ID gilt für das neue Wort,
+    // sofern dort nichts Neueres steht. Die alten Einträge bleiben gespeichert, werden aber nicht mehr gezählt.
+    for (const [from, to] of Object.entries(window.VOCAB_ALIASES || {})) {
+      const it = m[from];
+      if (!it) continue;
+      if (!m[to] || (it.t || 0) > (m[to].t || 0)) m[to] = it;
+      delete m[from];
+    }
     return (mergedItems = m);
   }
   function allCustom() {
@@ -96,7 +104,9 @@
     for (const sl of slices()) for (const [id, p] of Object.entries(sl.packs || {})) if (!m[id] || (p.t || 0) > (m[id].t || 0)) m[id] = p;
     return m;
   }
-  const packOn = (id) => !!(packState()[id] || {}).on;
+  // Spanisch: alle Pakete sind automatisch dabei (neue Wörter kommen nach und nach ins Lernen); entfernte Pakete bleiben aus
+  const PACKS_DEFAULT_ON = ((window.COURSE && window.COURSE.id) || 'es') === 'es';
+  const packOn = (id) => { const p = packState()[id]; return p ? !!p.on : PACKS_DEFAULT_ON; };
   function packTitle(id) {
     const p = (packIndex || []).find((x) => x.id === id);
     return p ? p.en : id;
@@ -183,12 +193,16 @@
 
   // ——— Hilfen ———
   const dayAt = (iv) => A.startOfDay(Date.now() + iv * DAY) + 4 * 3600e3;
+  // Artikel farbig – auch bei mehreren Formen („el médico, el doctor“, „el dependiente, la dependienta“, „el alumno / la alumna“);
+  // Hinweise in Klammern („(Spain)“, „(coll.)“) dezent
   function articleHtml(es) {
-    return esc(es).replace(/^(el\/la|los\/las|el|la|los|las)\s/i, (m, art) => {
-      const a = art.toLowerCase();
-      const cls = a.includes('/') ? 'mf' : a === 'el' || a === 'los' ? 'm' : 'f';
-      return `<span class="art ${cls}">${art}</span> `;
-    });
+    return esc(es)
+      .replace(/(^|,\s+|\s\/\s)(el\/la|los\/las|el|la|los|las)\s/gi, (m, pre, art) => {
+        const a = art.toLowerCase();
+        const cls = a.includes('/') ? 'mf' : a === 'el' || a === 'los' ? 'm' : 'f';
+        return `${pre}<span class="art ${cls}">${art}</span> `;
+      })
+      .replace(/\s\(([^()]{1,30})\)/g, ' <span class="vtag">($1)</span>');
   }
   // Aussprache über js/speech.js (iPhone-Besonderheiten sind dort gelöst).
   // Knopf zeigt, dass gesprochen wird; ohne Ton nach kurzer Zeit ein Hinweis (nur bei manuellem Tippen).
@@ -936,7 +950,7 @@
     if (topic === null) h += `<div class="empty">${esc(t('vocab.noWords'))}</div>`;
     // Zusatzpakete zum Hinzufügen/Entfernen
     if (packIndex && packIndex.length) {
-      h += `<div class="gcat">${esc(t('vocab.packs'))}</div><p class="hint">${esc(t('vocab.packsHint'))}</p><div class="vpacks">` +
+      h += `<div class="gcat">${esc(t('vocab.packs'))}</div><p class="hint">${esc(t(PACKS_DEFAULT_ON ? 'vocab.packsHintAuto' : 'vocab.packsHint'))}</p><div class="vpacks">` +
         packIndex.map((p) => `<div class="vpack${packOn(p.id) ? ' on' : ''}"><span class="vcat-icon">${esc(p.icon)}</span>
           <span class="vpack-name"><b>${esc(p.en)}</b><small>${esc(t('vocab.catWords', { n: p.count }))} · A2–B2</small></span>
           <button class="btn small ${packOn(p.id) ? 'ghost' : 'primary'}" data-pack="${esc(p.id)}">${esc(packOn(p.id) ? t('vocab.packRemove') : t('vocab.packAdd'))}</button></div>`).join('') + '</div>';

@@ -230,7 +230,7 @@
       'vocab.nNew': '{n} new',
       'vocab.change': 'Change',
       'vocab.again': 'Don’t know', 'vocab.delete': 'Delete', 'vocab.master': 'Very well', 'vocab.know': 'Know it',
-      'vocab.packs': 'Extra packs', 'vocab.packsHint': 'More advanced topic words (A2–B2) beyond the core vocabulary. Added packs appear as their own category and in your reviews.',
+      'vocab.packs': 'Extra packs', 'vocab.packsHintAuto': 'More advanced topic words (A2–B2) beyond the core vocabulary. All packs are included automatically – their new words are mixed into your learning bit by bit. Remove a pack if you don’t want it.', 'vocab.packsHint': 'More advanced topic words (A2–B2) beyond the core vocabulary. Added packs appear as their own category and in your reviews.',
       'vocab.packAdd': '+ Add', 'vocab.packRemove': 'Remove', 'vocab.packRemoveConfirm': 'Remove this pack? Your progress on these words is kept if you add it again later.',
       'vocab.search': 'Search (Spanish or English)',
       'vocab.addWord': '＋ Add your own word',

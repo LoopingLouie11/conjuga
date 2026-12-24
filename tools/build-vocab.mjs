@@ -31,6 +31,8 @@ const ICONS = {};
 if (fs.existsSync('data/vocab-icons')) {
   for (const f of fs.readdirSync('data/vocab-icons').filter((f) => f.endsWith('.json'))) Object.assign(ICONS, JSON.parse(fs.readFileSync(path.join('data/vocab-icons', f), 'utf8')));
 }
+// Zusammengefasste Wörter: data/vocab-aliases.json = { alteId: neueId } – der Lernstand der alten ID gilt für die neue (js/vocab.js)
+const ALIASES = fs.existsSync('data/vocab-aliases.json') ? JSON.parse(fs.readFileSync('data/vocab-aliases.json', 'utf8')) : {};
 // Feine Kategorien: data/vocab-cats/cats.json = { categories: [...], words: { id: catId } }
 const CATS = fs.existsSync('data/vocab-cats/cats.json') ? JSON.parse(fs.readFileSync('data/vocab-cats/cats.json', 'utf8')) : {};
 let fallback = 0;
@@ -75,11 +77,21 @@ for (const [file, list] of data) {
 fs.writeFileSync('js/vocab-data.js',
   '// Automatisch erzeugt aus data/vocab/*.json – nicht von Hand bearbeiten (node tools/build-vocab.mjs)\n' +
   `self.VOCAB = ${JSON.stringify(out)};\n` +
-  `self.VOCAB_CATS = ${JSON.stringify((CATS.categories || []).filter((c) => out.some((w) => w.cat === c.id)).map(({ de, ...c }) => c))};\n`);
+  `self.VOCAB_CATS = ${JSON.stringify((CATS.categories || []).filter((c) => out.some((w) => w.cat === c.id)).map(({ de, ...c }) => c))};\n` +
+  `self.VOCAB_ALIASES = ${JSON.stringify(ALIASES)};\n`);
 const byTopic = {};
 for (const w of out) byTopic[w.topic] = (byTopic[w.topic] || 0) + 1;
 console.log(`${out.length} Wörter aus ${files.length} Dateien · Englisch (Quelle): ${out.length - fallback} · Icons: ${out.filter((w) => w.icon).length} · Kategorien: ${(CATS.categories || []).length}`);
 if (CATS.words) { const n = out.filter((w) => !w.cat).length; if (n) problems.push(`${n} Wörter ohne Kategorie`); }
+{
+  // Alias-Ziele müssen existieren (Grundwortschatz oder Paket-Quelle)
+  const known = new Set(out.map((w) => w.id));
+  for (const f of fs.existsSync('data/packs/es') ? fs.readdirSync('data/packs/es') : []) for (const w of JSON.parse(fs.readFileSync('data/packs/es/' + f, 'utf8'))) if (w.id) known.add(w.id);
+  for (const [from, to] of Object.entries(ALIASES)) {
+    if (!known.has(to)) problems.push(`Alias ${from} → ${to}: Ziel fehlt`);
+    if (known.has(from)) problems.push(`Alias ${from}: Wort existiert noch`);
+  }
+}
 if (fallback) problems.push(`${fallback} Wörter ohne englische Übersetzung (Fallback auf Deutsch)`);
 console.log(byTopic);
 if (problems.length) console.log('Hinweise:\n- ' + problems.join('\n- '));

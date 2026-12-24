@@ -545,3 +545,5 @@ body:has(#backBtn:not(.hidden)) #view-lessons .learn-seg { display: none; }
 /* Schriftgröße (Profil › Einstellungen › Darstellung): alle Schriftgrößen sind calc(… * var(--fs, 1)) */
 html[data-size="large"] { --fs: 1.12; }
 html[data-size="xlarge"] { --fs: 1.25; }
+/* Vokabeln: Hinweis in Klammern hinter einer Wortform, z. B. „el chollo (Spain)“ */
+.vtag { font-size: .7em; font-weight: 500; color: var(--muted); white-space: nowrap; }

@@ -1631,7 +1631,7 @@
   "id": "tienda.noun2"
  },
  {
-  "es": "el supermercado",
+  "es": "el supermercado, el súper (coll.)",
   "de": "der Supermarkt",
   "pos": "noun",
   "g": "m",
@@ -1856,19 +1856,7 @@
   "id": "caja.noun"
  },
  {
-  "es": "el tique",
-  "de": "der Kassenbon",
-  "pos": "noun",
-  "g": "m",
-  "lvl": "A2",
-  "topic": "Einkaufen & Geld",
-  "ex": "¿Me da el tique, por favor?",
-  "exDe": "Geben Sie mir bitte den Kassenbon?",
-  "note": "Oft geschrieben: el ticket",
-  "id": "tique.noun"
- },
- {
-  "es": "el recibo",
+  "es": "el recibo, el tique (Spain)",
   "de": "die Quittung",
   "pos": "noun",
   "g": "m",
@@ -1903,7 +1891,7 @@
   "id": "cliente.noun2"
  },
  {
-  "es": "el/la dependiente",
+  "es": "el dependiente, la dependienta",
   "de": "der Verkäufer, die Verkäuferin",
   "pos": "noun",
   "g": "mf",
@@ -2667,7 +2655,7 @@
   "id": "armario.noun"
  },
  {
-  "es": "la estantería",
+  "es": "la estantería, el estante",
   "de": "das Regal",
   "pos": "noun",
   "g": "f",
@@ -3354,7 +3342,7 @@
   "id": "cable.noun"
  },
  {
-  "es": "la televisión",
+  "es": "la televisión, la tele (coll.)",
   "de": "der Fernseher, das Fernsehen",
   "pos": "noun",
   "g": "f",
@@ -3477,7 +3465,7 @@
   "id": "revista.noun2"
  },
  {
-  "es": "el bolígrafo",
+  "es": "el bolígrafo, el boli (Spain, coll.)",
   "de": "der Kugelschreiber",
   "pos": "noun",
   "g": "m",

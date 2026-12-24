@@ -79,21 +79,18 @@
  },
  "marido.noun": {
   "en": "the husband",
-  "exEn": "My husband is a teacher."
+  "exEn": "My husband is a teacher.",
+  "noteEn": "el marido is the everyday word in Spain; el esposo sounds a bit more formal there and is the usual word in Latin America. the wife: la mujer / la esposa"
  },
  "mujer.noun": {
   "en": "the woman, the wife",
   "exEn": "That woman is my Spanish teacher.",
   "noteEn": "means “woman” in general and also “wife” (mi mujer)"
  },
- "esposo.noun": {
-  "en": "the husband, the spouse",
-  "exEn": "Her husband works at the hospital.",
-  "noteEn": "a bit more formal than el marido"
- },
  "esposa.noun": {
-  "en": "the wife, the spouse",
-  "exEn": "Let me introduce you to my wife, Laura."
+  "en": "the wife",
+  "exEn": "Let me introduce you to my wife, Laura.",
+  "noteEn": "In Spain, mi mujer is more common in everyday speech; la esposa is a bit more formal and the usual word in Latin America. los esposos = the married couple"
  },
  "hombre.noun": {
   "en": "the man",
@@ -176,7 +173,8 @@
  },
  "adolescente.noun": {
   "en": "the teenager, the adolescent",
-  "exEn": "Teenagers need a lot of sleep."
+  "exEn": "Teenagers need a lot of sleep.",
+  "noteEn": "country/region names usually take no article: Vivo en el/la adolescente. (feminine)"
  },
  "senor.noun": {
   "en": "the gentleman, Mr.",
@@ -322,7 +320,8 @@
  },
  "pelo.noun": {
   "en": "the hair",
-  "exEn": "She has long blond hair."
+  "exEn": "She has long blond hair.",
+  "noteEn": "singular in Spanish: el pelo = hair"
  },
  "cara.noun": {
   "en": "the face",
@@ -494,12 +493,7 @@
  "medico.noun": {
   "en": "the doctor",
   "exEn": "I have to go to the doctor.",
-  "noteEn": "feminine: la médica"
- },
- "doctor.noun": {
-  "en": "the doctor",
-  "exEn": "Dr. Ruiz is very nice.",
-  "noteEn": "feminine: la doctora"
+  "noteEn": "Both are used everywhere. el doctor / la doctora is also the form of address (el doctor García). Feminine: la médica, la doctora"
  },
  "enfermero.noun": {
   "en": "the nurse",
@@ -508,11 +502,13 @@
  },
  "dentista.noun": {
   "en": "the dentist",
-  "exEn": "Tomorrow I have an appointment with the dentist."
+  "exEn": "Tomorrow I have an appointment with the dentist.",
+  "noteEn": "country/region names usually take no article: Vivo en el/la dentista. (feminine)"
  },
  "paciente.noun": {
   "en": "the patient",
-  "exEn": "The patient is in the waiting room."
+  "exEn": "The patient is in the waiting room.",
+  "noteEn": "country/region names usually take no article: Vivo en el/la paciente. (feminine)"
  },
  "cita.noun": {
   "en": "the appointment, the date",
@@ -536,7 +532,7 @@
  "urgencias.noun": {
   "en": "the emergency room, the ER",
   "exEn": "Last night they took him to the ER.",
-  "noteEn": "usually plural · Latin America: la sala de emergencias / las emergencias"
+  "noteEn": "usually plural · also urgencias in Mexico, Colombia, Chile · Argentina: la guardia · Peru, Venezuela and others: (la sala de) emergencias"
  },
  "ambulancia.noun": {
   "en": "the ambulance",
@@ -592,7 +588,8 @@
  },
  "dolor-de-cabeza.noun": {
   "en": "the headache",
-  "exEn": "I've had a headache since yesterday."
+  "exEn": "I've had a headache since yesterday.",
+  "noteEn": "tener dolor de cabeza = to have a headache (no article needed)"
  },
  "sintoma.noun": {
   "en": "the symptom",
@@ -611,7 +608,7 @@
  "resfriado.noun": {
   "en": "the cold",
   "exEn": "I have a really bad cold.",
-  "noteEn": "Latin America: el catarro (Mexico) · el resfrío (Argentina, Chile)"
+  "noteEn": "also: el catarro (Spain and elsewhere) · Mexico, Colombia (colloquial): la gripa · Argentina, Chile: el resfrío"
  },
  "estar-resfriado-a.phrase": {
   "en": "to have a cold",
@@ -888,12 +885,12 @@
  "contento-a.adj": {
   "en": "happy, pleased",
   "exEn": "I'm very happy with my new job.",
-  "noteEn": "with estar"
+  "noteEn": "with estar · contento vs. feliz: estar contento = to be pleased/happy about something (a mood); ser feliz = to be happy (deep, lasting) – estar feliz is also common"
  },
  "feliz.adj": {
   "en": "happy",
   "exEn": "We're very happy here.",
-  "noteEn": "plural: felices"
+  "noteEn": "plural: felices · feliz vs. contento: ser feliz = to be happy in life; estar contento = to be pleased about something right now"
  },
  "triste.adj": {
   "en": "sad",
@@ -980,11 +977,13 @@
  },
  "divertido-a.adj": {
   "en": "fun, funny",
-  "exEn": "My uncle is a lot of fun."
+  "exEn": "My uncle is a lot of fun.",
+  "noteEn": "divertido vs. gracioso: divertido = fun, entertaining (una fiesta divertida); gracioso = funny, makes you laugh (un chiste gracioso)"
  },
  "gracioso-a.adj": {
   "en": "funny",
-  "exEn": "What a funny joke!"
+  "exEn": "What a funny joke!",
+  "noteEn": "gracioso vs. divertido: gracioso = funny, makes you laugh; divertido = fun, entertaining"
  },
  "serio-a.adj": {
   "en": "serious",
@@ -1163,7 +1162,7 @@
  "idioma.noun": {
   "en": "the language",
   "exEn": "What languages do you speak?",
-  "noteEn": "masculine despite the -a"
+  "noteEn": "masculine despite the -a · el idioma vs. la lengua: both = language; la lengua is a bit more formal (la lengua materna) and also means the tongue"
  },
  "conversacion.noun": {
   "en": "the conversation",
@@ -1338,7 +1337,7 @@
  "de-nada.phrase": {
   "en": "you're welcome",
   "exEn": "—Thank you. —You're welcome.",
-  "noteEn": "Latin America: also con gusto (Colombia, Mexico, Chile) · a la orden (Colombia)"
+  "noteEn": "Latin America: also con gusto (Colombia, Mexico, Central America) · a la orden (Colombia, Venezuela)"
  },
  "perdon.phrase": {
   "en": "sorry, excuse me",

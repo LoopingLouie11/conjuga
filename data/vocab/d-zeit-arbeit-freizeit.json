@@ -125,7 +125,7 @@
   "id": "ano.noun"
  },
  {
-  "es": "el fin de semana",
+  "es": "el fin de semana, el finde (Spain, coll.)",
   "de": "das Wochenende",
   "pos": "noun",
   "g": "m",
@@ -504,7 +504,7 @@
   "id": "antes.adv"
  },
  {
-  "es": "todavía",
+  "es": "todavía, aún",
   "de": "noch",
   "pos": "adv",
   "lvl": "A2",
@@ -1412,7 +1412,7 @@
   "id": "profesion.noun"
  },
  {
-  "es": "el sueldo",
+  "es": "el sueldo, el salario",
   "de": "das Gehalt, der Lohn",
   "pos": "noun",
   "g": "m",
@@ -2387,7 +2387,7 @@
   "id": "cantante.noun"
  },
  {
-  "es": "la película",
+  "es": "la película, la peli (coll.)",
   "de": "der Film",
   "pos": "noun",
   "g": "f",
@@ -2599,7 +2599,7 @@
   "id": "tableta.noun"
  },
  {
-  "es": "internet",
+  "es": "el internet",
   "de": "das Internet",
   "pos": "noun",
   "g": "m",

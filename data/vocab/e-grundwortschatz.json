@@ -960,17 +960,6 @@
   "id": "asi.adv"
  },
  {
-  "es": "aún",
-  "de": "noch",
-  "pos": "adv",
-  "lvl": "A2",
-  "topic": "Adverbien",
-  "ex": "Aún no sé qué voy a hacer.",
-  "exDe": "Ich weiß noch nicht, was ich machen werde.",
-  "note": "= todavía; aun (ohne Akzent) = sogar",
-  "id": "aun.adv"
- },
- {
   "es": "a menudo",
   "de": "oft",
   "pos": "adv",
@@ -981,7 +970,7 @@
   "id": "a-menudo.adv"
  },
  {
-  "es": "quizás",
+  "es": "quizás, tal vez",
   "de": "vielleicht",
   "pos": "adv",
   "lvl": "A2",
@@ -990,17 +979,6 @@
   "exDe": "Vielleicht hast du recht.",
   "note": "auch: quizá; oft mit Subjuntivo",
   "id": "quizas.adv"
- },
- {
-  "es": "tal vez",
-  "de": "vielleicht",
-  "pos": "adv",
-  "lvl": "A2",
-  "topic": "Adverbien",
-  "ex": "Tal vez es mejor esperar.",
-  "exDe": "Vielleicht ist es besser zu warten.",
-  "note": "oft mit Subjuntivo",
-  "id": "tal-vez.adv"
  },
  {
   "es": "a lo mejor",
