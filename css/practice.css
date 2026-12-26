@@ -38,3 +38,5 @@
 .pick-none { font-size: calc(13px * var(--fs, 1)); color: var(--muted); }
 .pick-actions { display: flex; gap: 16px; margin: -4px 0 8px; }
 .pick-actions .linkish { border: 0; background: none; padding: 4px 0; color: var(--accent); font-size: calc(14px * var(--fs, 1)); font-weight: 600; }
+.irr-only { margin: 4px 0 6px; }
+.irr-only .chip { margin-bottom: 4px; }

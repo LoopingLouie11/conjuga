@@ -39,17 +39,21 @@
     else synth.onvoiceschanged = pickVoice;
   }
 
-  // Text fürs Vorlesen aufbereiten: nur die erste Variante, ohne Klammer-/Schrägstrich-Endungen
-  // la casa · el/la joven → el joven · casado/a → casado · marié(e) → marié · heureux/-euse → heureux
+  // Text fürs Vorlesen aufbereiten: alle Varianten (an Kommas nur eine kurze Pause), ohne Klammer-/Schrägstrich-Endungen
+  // el médico, el doctor → beide · el alumno / la alumna → beide · el/la joven → el joven · casado/a → casado · marié(e) → marié
   function clean(text) {
     return String(text)
-      .replace(/^([\p{L}']+)\/[\p{L}']+\s/u, '$1 ')     // Artikelpaar am Anfang: el/la, o/a, le/la
-      .replace(/\([^)]*\)/g, '')                        // marié(e), (rouge)
+      .replace(/(^|,\s*|\s\/\s)([\p{L}']+)\/[\p{L}']+\s/gu, '$1$2 ') // Artikelpaar: el/la, o/a, le/la
+      .replace(/\([^)]*\)/g, '')                        // marié(e), (coll.), (Spain)
+      .replace(/\s+\/\s+|;\s+/g, ', ')                    // el alumno / la alumna → el alumno, la alumna
       .replace(/\/-?[\p{L}]+/gu, '')                    // casado/a, heureux/-euse, bom/boa
-      .split(/\s+\/\s+|,\s+|;\s+/)[0]
       .replace(/\s+/g, ' ')
+      .replace(/\s+,/g, ',')
+      .replace(/,\s*$/, '')
       .trim();
   }
+  // die einzelnen Formen eines Eintrags (z. B. für Hörübungen: jede gesprochene Form ist eine richtige Antwort)
+  const variants = (text) => clean(text).split(/,\s+/).filter(Boolean);
 
   let unlocked = false;
   function unlock() {
@@ -136,5 +140,5 @@
     return true;
   }
 
-  root.Speech = { speak, unlock, clean, get supported() { return supported; }, get voice() { return voice; } };
+  root.Speech = { speak, unlock, clean, variants, get supported() { return supported; }, get voice() { return voice; } };
 })(typeof self !== 'undefined' ? self : this);

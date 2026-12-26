@@ -94,7 +94,14 @@
     const i = arr.indexOf(v);
     if (i >= 0) { if (arr.length > 1) arr.splice(i, 1); } else arr.push(v);
   }
+  // Beim Antippen eines Chips wird der Inhalt neu aufgebaut – dabei die Scroll-Position des Blatts behalten (sonst springt es nach oben)
   function renderSettings() {
+    const body = document.querySelector('#sheet .sheet-body');
+    const top = body ? body.scrollTop : 0;
+    renderSettingsNow();
+    if (body) body.scrollTop = top;
+  }
+  function renderSettingsNow() {
     const s = S();
     const tc = $('#tenseChips');
     tc.innerHTML = '';
@@ -125,7 +132,18 @@
     base.className = 'chips wrap';
     BASE_SETS.forEach(([v, l]) => base.appendChild(chip(l, s.verbSet === v && !s.focusVerb, pickSet(v))));
     vc.appendChild(base);
-    if (window.COURSE.id === 'es') renderVerbPicker(vc);
+    if (window.COURSE.id === 'es') {
+      // nur unregelmäßige Formen abfragen (gilt für „Irregular“, einzelne Verben und „Practice this verb“)
+      const io = document.createElement('div');
+      io.className = 'irr-only';
+      io.appendChild(chip(t('settings.irrOnly'), s.irrOnly !== false, () => { s.irrOnly = s.irrOnly === false; renderSettings(); }));
+      const hint = document.createElement('div');
+      hint.className = 'pick-hint';
+      hint.textContent = t('settings.irrOnlyHint');
+      io.appendChild(hint);
+      vc.appendChild(io);
+      renderVerbPicker(vc);
+    }
     let cat = '', row;
     Grammar.GROUPS.filter((g) => g.id !== 'reflexive').forEach((g) => {
       if (g.cat !== cat) {

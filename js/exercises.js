@@ -244,17 +244,23 @@
     const easy = list.filter((w) => w.lvl === 'A1' || w.lvl === 'A2');
     return easy.length ? easy : list;
   }
-  // Mögliche Schreibweisen eines Wortes: Vorlesetext, ggf. ohne Artikel
+  // Mögliche Schreibweisen eines Wortes: jede gesprochene Form (el médico, el doctor), ggf. ohne Artikel
   function wordAnswers(w) {
-    const full = window.Speech.clean(w.es);
-    const out = [full, w.es];
+    const S = window.Speech;
+    const forms = S.variants ? S.variants(w.es) : [S.clean(w.es)];
+    const out = [S.clean(w.es), w.es];
+    for (const full of forms) {
+      out.push(full);
+      if (w.pos === 'noun' || !w.pos) {
+        const noArt = full.replace(/^[\p{L}]+['’]/u, '').replace(/^(?:[\p{L}]{1,3})\s+(?=\S)/u, '');
+        if (noArt && noArt !== full) out.push(noArt);
+      }
+    }
     if (w.pos === 'noun' || !w.pos) {
-      const noArt = full.replace(/^[\p{L}]+['’]/u, '').replace(/^(?:[\p{L}]{1,3})\s+(?=\S)/u, '');
-      if (noArt && noArt !== full) out.push(noArt);
       const a2 = w.es.replace(/^[\p{L}]+(?:\/[\p{L}]+)?['’\s]\s*/u, '');
       if (a2 && a2 !== w.es) out.push(a2);
     }
-    return out;
+    return [...new Set(out)];
   }
   function speakText(text) { return String(text).replace(/[,;]\s+/g, '. '); }
 

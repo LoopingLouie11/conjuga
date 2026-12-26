@@ -13,7 +13,21 @@
 
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
   // Gibt es die Form? (defektive Verben wie soler haben z. B. kein Futur)
-  const hasForm = (v, t, p) => { const c = conj(v); return !!(c && c.tenses[t] && c.tenses[t][p] != null); };
+  const formExists = (v, t, p) => { const c = conj(v); return !!(c && c.tenses[t] && c.tenses[t][p] != null); };
+  // Spanisch, „Only irregular forms“: bei „Irregular“, einzeln ausgewählten Verben und „Practice this verb“ nur Formen abfragen,
+  // die wirklich vom (Rechtschreib-)Grundmuster abweichen – bei tener also tengo, tuve, tendré, aber nicht tenía.
+  // Regelmäßige Verben in der Auswahl werden normal abgefragt.
+  const irrOnly = () => !!Conj.orthoOf && S().irrOnly !== false && (!!S().focusVerb || S().verbSet === 'irregular' || S().verbSet === 'custom');
+  const orthoCache = new Map();
+  function isIrrForm(v, t, p) {
+    const c = conj(v);
+    if (!c || !c.irregular) return true; // regelmäßiges Verb: alle Formen
+    if (!orthoCache.has(v)) orthoCache.set(v, Conj.orthoOf(v, window.VERBS));
+    const o = orthoCache.get(v);
+    return !!(o && o.tenses[t] && c.tenses[t][p] !== o.tenses[t][p]);
+  }
+  // Wird diese Form abgefragt? (gibt es sie – soler hat z. B. kein Futur – und passt sie zu „Only irregular forms“)
+  const hasForm = (v, t, p) => formExists(v, t, p) && (!irrOnly() || isIrrForm(v, t, p));
 
   function allowedPersons(tense) {
     let ps = S().persons.slice();
@@ -163,6 +177,15 @@
     }
     $('#checkBtn').disabled = false;
     const tenses = S().tenses;
+    if (!verbs.some((v) => tenses.some((tn) => allowedPersons(tn).some((p) => hasForm(v, tn, p))))) {
+      current = null;
+      $('#qTense').textContent = '';
+      $('#qVerb').textContent = t('practice.noVerbs');
+      $('#qDe').textContent = t(irrOnly() ? 'practice.noIrrForms' : 'practice.noFormsHint');
+      body.innerHTML = '';
+      $('#checkBtn').disabled = true;
+      return;
+    }
 
     if (pmode() !== 'free') {
       const st = srsState(verbs);
